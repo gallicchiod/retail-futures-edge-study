@@ -1,0 +1,73 @@
+{
+ "versione": 1,
+ "descrizione": "Parametri dello Stadio 5 (quanto e verso), integrazione dell'08/11/2026 (SWEEP_PIANO_v2.md, sezioni 3, 4, 6, 11.7; sweep CONFIRMED dal validator, plateau PARI in 5/5). Decisione di Dennis del 07/11/2026 (docs/DELEGA_S05_GO_FINO_S10_20261107.md): il verso e' d2 su V_h30_k100 per MNQ e MGC (modello unico a tre classi scende / niente / sale, +-1 = V, 0 = Q = 0), nessun verso su MES; il quanto e' il regressore M59 sulle 59 colonne della base ricca per i tre mercati. In goal_train il livello predefinito e' l'esteso (86 celle: regola del 31/10). Il codice non ha default: ogni chiave letta sta qui. Si risigilla (pipeline/sigilli.json) con una voce in ERRATA a ogni cambio.",
+ "verso": {
+  "candidato": "V_d2",
+  "architettura": "d2: HistGradientBoostingClassifier multiclasse sulle 132 colonne (59 della base ricca + 69 indicatori + 4 pivot dello zigzag); classi 0/1/2 = scende/niente/sale; +1/-1 = V_h30_k100, 0 = Q = 0; le righe con Q = 1 e V non definita restano fuori dall'allenamento; calibrazione OvR-isotonica con normalizzazione se ogni classe ha almeno 200 righe fuori piega, altrimenti temperature scaling",
+  "etichetta": "V",
+  "riferimento": {"nome": "V_base", "colonne": 59, "livello": "completo", "nota": "Base-verso: GBM binario del segno sulle 59 colonne, sempre alla griglia del completo (16 celle) in ogni livello (la scala di Delta_v non cambia con il livello); nel livello rapido (solo prove) cella A."},
+  "mercati": ["MNQ", "MGC"],
+  "senza_verso": {"MES": {"motivo": "MES/V non ammissibile (veto del validator della fase B) e Dennis ha deciso nessun verso su MES", "decisione": "Dennis 2026-11-07", "candidati_vietati": ["V", "RVF"]}},
+  "decisione": "Dennis 2026-11-07 (docs/DELEGA_S05_GO_FINO_S10_20261107.md)",
+  "avvisi_per_lo_stadio_6": ["effetto in calo (2023 il piu' debole)", "vantaggio piccolo dove si opera", "costi vicini al segnale su MNQ", "30-36 % delle righe operative senza etichetta V", "solo d2 e' calibrata"]
+ },
+ "quanto": {
+  "candidato": "M59",
+  "etichetta": "M",
+  "colonne": 59,
+  "quantili": [0.1, 0.5, 0.9],
+  "mercati": ["MNQ", "MES", "MGC"],
+  "nota": "Regressore quadratico (squared_error) sulla sola base ricca di 59 colonne, cella scelta per R2 di validazione interna; alla cella scelta anche i tre regressori a perdita quantile (0,10; 0,50; 0,90), riordinati riga per riga se incrociati (contati). La fase B ha misurato che gli indicatori non aggiungono R2 (Delta R2 circa 0): il quanto e' volatilita'. Gamma e condizionato non si integrano."
+ },
+ "livelli": {
+  "predefinito": "esteso",
+  "ufficiali": ["completo", "esteso"],
+  "celle": {"rapido": 1, "completo": 16, "esteso": 86},
+  "nota": "Regola del 31/10: in goal_train va il livello piu' alto. L'esteso (81 + 5 celle del passo 2) e' il predefinito e l'unico definitivo a valle (guardia); il completo e' lanciabile come confronto ufficiale ma non e' definitivo; il rapido (cella A) serve solo alle prove (--prova)."
+ },
+ "pieghe": {
+  "anni_valutazione": [2019, 2020, 2021, 2022, 2023],
+  "embargo_giorni": 7,
+  "blocchi_interni": 5,
+  "minimo_righe_per_classe": 30,
+  "tolleranza_parita": 0.002,
+  "massimo_righe_shap": 20000,
+  "nota": "Le stesse pieghe, blocchi interni e costanti dello Stadio 4 (confrontate con le costanti congelate del codice e con la config dello Stadio 4)."
+ },
+ "colonne": {"n_ricca": 59, "n_indicatori": 69, "n_pivot": 4, "n_pieno": 132},
+ "calibrazione": {
+  "isotonica_minimo_righe": 1000,
+  "isotonica_minimo_per_classe": 200,
+  "platt_minimo_per_classe": 50,
+  "tre_classi_minimo_per_classe_isotonica": 200,
+  "tre_classi_minimo_per_classe_temperatura": 50,
+  "forzata": {"binaria": null, "classi": null},
+  "nota": "Base-verso: regola di B3 3.3 (isotonica se le righe sono >= 1000 e positivi e negativi >= 200, Platt se entrambe >= 50). d2: OvR-isotonica se ogni classe ha >= 200 righe fuori piega, temperature scaling se almeno 50, altrimenti errore duro (K6). Nessuna variante forzata: la regola registrata dai canarini della fase B (B_adfe43b/canarini/riepilogo.json) coincide con la regola di default per entrambi i modelli."
+ },
+ "seme_gbm": 42,
+ "processi": {"pieghe_in_parallelo": 5, "metodo": "spawn", "thread_per_processo": 1, "nota": "Le 5 pieghe sono indipendenti e deterministiche: ognuna gira in un processo a un thread (spawn). Il risultato non dipende dal numero di processi (test con 1 e 5)."},
+ "repliche": {"ammesse": false, "motivo": "Nessun piano sigillato definisce un null per d2 (la fase B lo ha misurato solo per l'architettura (a)): definirlo ora sarebbe una misura nuova senza domanda. --repliche con lo stadio 5 e' un errore duro dichiarato (SWEEP_PIANO_v2.md 16, D2); la domanda per Dennis e' nel piano."},
+ "sincronizzazione": {
+  "descrizione": "Tabella 2.5 del piano: i pezzi che lavorano insieme (Dennis 6/11). Il manifest la riporta e 5v ne verifica h, riga di decisione e unita' a1.",
+  "unita": "a1 = atr60/sqrt(60) (colonna atr60_pct dello step 1.4, la stessa di C1)",
+  "pezzi": [
+   {"pezzo": "quando C1 (Stadio 4)", "partenza": "close della riga t, ingresso lo[t+1]", "orizzonte": 30, "soglia": "0,75 * U_30", "allineato": "riferimento"},
+   {"pezzo": "verso d2", "partenza": "idem", "orizzonte": 30, "soglia": "+-1 = barriera 1,00 * U_30; 0 = Q = 0", "allineato": "partenza, orizzonte, unita': allineati; soglia: NON allineata (0,75 contro 1,00), dichiarata: la banda 0,75-1,00 esce dall'allenamento di d2 ed e' prevista in prova come una delle tre classi"},
+   {"pezzo": "quanto M", "partenza": "idem", "orizzonte": 30, "soglia": "nessuna (continua)", "allineato": "allineato"},
+   {"pezzo": "base-verso", "partenza": "idem", "orizzonte": 30, "soglia": "come V", "allineato": "allineato con d2"}
+  ],
+  "orizzonte_atteso": 30
+ },
+ "verifica5": {
+  "descrizione": "Stadio 5v: schema e manifest, rilancio identico ristretto alla cella scelta, prova dello spostamento con tagli, controllo negativo con una colonna con segno che guarda avanti, confronto al bit con lo sweep di ricerca, tabella di sincronizzazione.",
+  "tagli_spostamento": ["2019-06-14T12:00:00+00:00", "2021-03-09T09:30:00+00:00", "2022-10-20T15:45:00+00:00"],
+  "controllo_negativo": {"piega": 3, "soglia_auc": 0.05, "soglia_r2": 0.05, "seme": 20261106, "orizzonte_minuti": 30},
+  "ricerca": {
+   "cartella": "${RFES_OUTPUT_ROOT}/s05_quanto_verso/SWEEP_f920494",
+   "tolleranza_scalari": 1e-12,
+   "tolleranza_relativa": 1e-9,
+   "nota": "Sweep di ricerca (commit f9204943, verdetto CONFIRMED del validator, plateau PARI in 5/5): per i livelli completo ed esteso contiene le uscite per (mercato, piega, livello). Obbligatorio per i livelli ufficiali; non applicabile al rapido."
+  }
+ },
+ "schema": "pipeline/schemi/s05_quanto_verso.json"
+}

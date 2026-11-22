@@ -1,0 +1,42 @@
+[
+ {
+  "id": "globex_20251127_guasto_raffreddamento_chi1",
+  "da": "2025-11-27T20:36:00-06:00",
+  "a": "2025-11-28T07:30:00-06:00",
+  "fonte": "https://www.thetradenews.com/cme-group-markets-remain-halted/ (The TRADE, «CME Group markets remain halted»: CME «first notified … at 8.40pm CT on Thursday», «futures and options markets opened at 7.30am CT», «All day orders and GTDs for 28 November 2025 remain cancelled»); https://www.fi-desk.com/cme-group-outage-boosts-fmxs-case-bofa-says/ (The DESK: «Globex Futures & Options markets would pre-open at 7:00 CT and open at 7:30»); https://www.kitco.com/news/off-the-wire/2025-11-28/fx-commods-and-stock-futures-hit-longest-cme-outage-years e https://www.kitco.com/news/off-the-wire/2025-11-28/global-futures-reopen-after-exchange-operator-cme-hit-hours-long (Reuters via Kitco: «CME … posted about outages at 0240 GMT» = 20:40 CT, «By 1335 GMT … trading … had resumed»); https://www.nst.com.my/amp/business/corporate/2025/11/1324925/trading-bursa-malaysia-derivatives-market-halted-due-globex (Bursa Malaysia via NST: «Halt Time: 10:36 AM … all derivatives products traded on Globex» = 20:36 CT)",
+  "consultata": "2026-10-18",
+  "descrizione": "Guasto del sistema di raffreddamento del data center CyrusOne CHI1: tutti i future e le opzioni Globex (GC e MGC, CL, NG, ES e NQ, ZN, 6E, BTC) fermi dalla sera di giovedì 27/11/2025 (giorno del Ringraziamento) a venerdì 28/11/2025. «da» è il primo istante documentato del fermo, le 20:36 CT (-06:00) secondo Bursa Malaysia; CME avvisa i partecipanti alle 20:40 CT e Reuters riporta l'ultima stampa del WTI alle 20:47 CT, quindi l'inizio vero sta fra le 20:36 e le 20:47: la finestra parte dal primo orario documentato. «a» è la ripresa dell'abbinamento, le 07:30 CT di venerdì 28/11/2025 (preapertura alle 07:00, nessun abbinamento in preapertura); i minuti da «da» incluso ad «a» escluso sono quelli dell'interruzione. Orari per gruppo distinti non pubblicati: CME dà un solo orario per «futures and options». Le chiusure anticipate programmate del 28/11 (12:15 CT per indici e tassi, 13:45 CT per gli altri) non risultano modificate dopo il guasto e restano nel calendario degli orari; il calendario porta le ore programmate, questa voce porta il guasto",
+  "mercati": [
+   "GC",
+   "CL",
+   "NG",
+   "ES",
+   "NQ",
+   "ZN",
+   "6E",
+   "BTC"
+  ]
+ },
+ {
+  "id": "globex_20260225_metalli",
+  "da": "2026-02-25T12:15:00-06:00",
+  "a": "2026-02-25T13:45:00-06:00",
+  "fonte": "https://www.finnewsnetwork.com.au/archives/finance_news_network4092740.html (Finance News Network, «CME Group Restores Metals, Natural Gas Trading»: «halted the CME Globex Metals and Natural Gas futures and options markets at 12:15 p.m. Central Time (CT)», «Natural gas futures and options markets … reopening at 12:50 p.m. CT», «Metals markets followed later, with trading resuming at 1:45 p.m. CT»); https://www.marketscreener.com/news/cme-group-due-to-technical-issues-the-cme-globex-metals-and-natural-gas-futures-and-options-marke-ce7e5cd8d888fe23 (MarketScreener, titolo dell'avviso CME: «due to technical issues, the CME Globex metals and natural gas futures and options markets have been halted»)",
+  "consultata": "2026-10-20",
+  "descrizione": "Guasto tecnico di mercoledì 25/02/2026 (alcune pagine stampano 26 febbraio, che è la data di pubblicazione). Questa voce vale per i soli metalli COMEX (GC e MGC, «mercati»); il gas naturale NYMEX (NG) ha la voce globex_20260225_gas_naturale; CL, ES, NQ, ZN, 6E e BTC hanno lavorato normalmente. «da» è l'ora del fermo, le 12:15 CT (-06:00), «a» è la riapertura dei metalli, le 13:45 CT; da incluso, a escluso. Gli ordini day e GTD del giorno sono stati cancellati",
+  "mercati": [
+   "GC"
+  ]
+ },
+ {
+  "id": "globex_20260225_gas_naturale",
+  "da": "2026-02-25T12:15:00-06:00",
+  "a": "2026-02-25T12:50:00-06:00",
+  "fonte": "https://www.finnewsnetwork.com.au/archives/finance_news_network4092740.html (Finance News Network, «CME Group Restores Metals, Natural Gas Trading»: «halted the CME Globex Metals and Natural Gas futures and options markets at 12:15 p.m. Central Time (CT)», «Natural gas futures and options markets … reopening at 12:50 p.m. CT», «Metals markets followed later, with trading resuming at 1:45 p.m. CT»); https://www.marketscreener.com/news/cme-group-due-to-technical-issues-the-cme-globex-metals-and-natural-gas-futures-and-options-marke-ce7e5cd8d888fe23 (MarketScreener, titolo dell'avviso CME: «due to technical issues, the CME Globex metals and natural gas futures and options markets have been halted»)",
+  "consultata": "2026-10-20",
+  "descrizione": "Lo stesso guasto tecnico di mercoledì 25/02/2026 per il gas naturale NYMEX (NG, «mercati»): fermo dalle 12:15 CT (-06:00) alla riapertura delle 12:50 CT; da incluso, a escluso. I metalli hanno la voce globex_20260225_metalli; gli altri mercati hanno lavorato normalmente",
+  "mercati": [
+   "NG"
+  ]
+ }
+]

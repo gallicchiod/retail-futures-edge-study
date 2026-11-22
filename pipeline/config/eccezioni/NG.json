@@ -1,0 +1,157 @@
+{
+ "descrizione": "Eccezioni spiegate e sigillate per NG. Un salto oltre la soglia, una sessione fuori norma o una barra fuori dai minuti aperti non in questo elenco ferma lo step 1. Ogni voce ha la sua spiegazione e la data in cui è stata aggiunta. Copia pubblica redatta: nelle spiegazioni i valori di prezzo, volume e le grandezze ricavate (ampiezze, rendimenti, scale) sono sostituiti da «[omesso: dati del fornitore]»; per le voci dal 2024-01-01 resta solo un testo fisso. Lo stadio 1.2 usa solo istante, sessione e posizione: i testi non entrano in nessun calcolo (pipeline/s01_dati/README.md).",
+ "salti_spiegati": [
+  {
+   "ts_utc": "2022-08-16T07:04:00+00:00",
+   "spiegazione": "martedì 16/08/2022 alle 07:04 UTC (09:04 CEST, primi minuti del mercato europeo del gas, TTF apre alle 08:00 CET): movimento del solo mercato con volume ([omesso: dati del fornitore] contro barre notturne sottili). Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: tiene). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-16 (a mano, una per una: NG_2022-06-01_2024-06-30_a_mano.json, sha256 628b5f3d4e18a105180799aa2d381c197632fd8df5f26c043a608b8eacd55b8e; proposte NG_2022-06-01_2024-06-30.json, sha256 96db5f693189c51353c663481cfa6ff6faf52a622305999d47d16855d8156575; autore Claude Fable 5.1, dopo aver letto ogni voce delle proposte NG_2022-06-01_2024-06-30.json (16/10/2026, delega multi-asset); sigillo PROVVISORIO fino alla revisione (Fase 3 del piano))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2022-08-26T01:02:00+00:00",
+   "spiegazione": "venerdì 26/08/2022 alle 01:02 UTC (giovedì 21:02 ET, sessione notturna sottile): movimento del solo mercato con volume [omesso: dati del fornitore]. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte. Nelle 10 barre dopo: close [omesso: dati del fornitore], cioè metà del salto resta (livello: tiene, sopra [omesso: dati del fornitore]). Non è una stampa isolata: le barre seguenti restano sul livello nuovo. Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-16 (a mano, una per una: NG_2022-06-01_2024-06-30_a_mano.json, sha256 628b5f3d4e18a105180799aa2d381c197632fd8df5f26c043a608b8eacd55b8e; proposte NG_2022-06-01_2024-06-30.json, sha256 96db5f693189c51353c663481cfa6ff6faf52a622305999d47d16855d8156575; autore Claude Fable 5.1, dopo aver letto ogni voce delle proposte NG_2022-06-01_2024-06-30.json (16/10/2026, delega multi-asset); sigillo PROVVISORIO fino alla revisione (Fase 3 del piano))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2022-12-22T07:10:00+00:00",
+   "spiegazione": "giovedì 22/12/2022 alle 07:10 UTC (08:10 CET, prima mezz'ora del mercato europeo del gas): movimento del solo mercato con volume [omesso: dati del fornitore]. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: tiene, rientra di un terzo). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-16 (a mano, una per una: NG_2022-06-01_2024-06-30_a_mano.json, sha256 628b5f3d4e18a105180799aa2d381c197632fd8df5f26c043a608b8eacd55b8e; proposte NG_2022-06-01_2024-06-30.json, sha256 96db5f693189c51353c663481cfa6ff6faf52a622305999d47d16855d8156575; autore Claude Fable 5.1, dopo aver letto ogni voce delle proposte NG_2022-06-01_2024-06-30.json (16/10/2026, delega multi-asset); sigillo PROVVISORIO fino alla revisione (Fase 3 del piano))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2022-12-28T01:29:00+00:00",
+   "spiegazione": "mercoledì 28/12/2022 alle 01:29 UTC (martedì 20:29 ET, sessione notturna sottile in settimana festiva): movimento del solo mercato con volume [omesso: dati del fornitore]. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte; il close precedente ([omesso: dati del fornitore]) era già sceso da [omesso: dati del fornitore]. Nelle 10 barre dopo: close [omesso: dati del fornitore], il livello rientra per metà ma resta sotto [omesso: dati del fornitore] (livello: non tiene per intero). Non è una stampa isolata: le barre seguenti scambiano sotto il livello di prima. Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-16 (a mano, una per una: NG_2022-06-01_2024-06-30_a_mano.json, sha256 628b5f3d4e18a105180799aa2d381c197632fd8df5f26c043a608b8eacd55b8e; proposte NG_2022-06-01_2024-06-30.json, sha256 96db5f693189c51353c663481cfa6ff6faf52a622305999d47d16855d8156575; autore Claude Fable 5.1, dopo aver letto ogni voce delle proposte NG_2022-06-01_2024-06-30.json (16/10/2026, delega multi-asset); sigillo PROVVISORIO fino alla revisione (Fase 3 del piano))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2023-01-10T06:59:00+00:00",
+   "spiegazione": "martedì 10/01/2023 alle 06:59 UTC (07:59 CET, apertura del mercato europeo del gas): movimento del solo mercato con volume [omesso: dati del fornitore]. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: tiene). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-16 (a mano, una per una: NG_2022-06-01_2024-06-30_a_mano.json, sha256 628b5f3d4e18a105180799aa2d381c197632fd8df5f26c043a608b8eacd55b8e; proposte NG_2022-06-01_2024-06-30.json, sha256 96db5f693189c51353c663481cfa6ff6faf52a622305999d47d16855d8156575; autore Claude Fable 5.1, dopo aver letto ogni voce delle proposte NG_2022-06-01_2024-06-30.json (16/10/2026, delega multi-asset); sigillo PROVVISORIO fino alla revisione (Fase 3 del piano))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2023-02-02T05:29:00+00:00",
+   "spiegazione": "giovedì 02/02/2023 alle 05:29 UTC (00:29 ET, sessione asiatica sottile): movimento del solo mercato con volume [omesso: dati del fornitore]. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte. Nelle 10 barre dopo: close [omesso: dati del fornitore], il livello rientra di due terzi ma resta sotto [omesso: dati del fornitore] (livello: non tiene per intero). Non è una stampa isolata: volume e barre seguenti sotto il livello di prima. Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-16 (a mano, una per una: NG_2022-06-01_2024-06-30_a_mano.json, sha256 628b5f3d4e18a105180799aa2d381c197632fd8df5f26c043a608b8eacd55b8e; proposte NG_2022-06-01_2024-06-30.json, sha256 96db5f693189c51353c663481cfa6ff6faf52a622305999d47d16855d8156575; autore Claude Fable 5.1, dopo aver letto ogni voce delle proposte NG_2022-06-01_2024-06-30.json (16/10/2026, delega multi-asset); sigillo PROVVISORIO fino alla revisione (Fase 3 del piano))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2023-03-29T04:09:00+00:00",
+   "spiegazione": "mercoledì 29/03/2023 alle 04:09 UTC (00:09 ET, sessione asiatica sottile): movimento del solo mercato con volume [omesso: dati del fornitore]. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: tiene). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-16 (a mano, una per una: NG_2022-06-01_2024-06-30_a_mano.json, sha256 628b5f3d4e18a105180799aa2d381c197632fd8df5f26c043a608b8eacd55b8e; proposte NG_2022-06-01_2024-06-30.json, sha256 96db5f693189c51353c663481cfa6ff6faf52a622305999d47d16855d8156575; autore Claude Fable 5.1, dopo aver letto ogni voce delle proposte NG_2022-06-01_2024-06-30.json (16/10/2026, delega multi-asset); sigillo PROVVISORIO fino alla revisione (Fase 3 del piano))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2023-05-22T01:35:00+00:00",
+   "spiegazione": "lunedì 22/05/2023 alle 01:35 UTC (domenica 21:35 ET, prime ore della settimana, mercato sottile): movimento del solo mercato con volume [omesso: dati del fornitore]. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: tiene). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-16 (a mano, una per una: NG_2022-06-01_2024-06-30_a_mano.json, sha256 628b5f3d4e18a105180799aa2d381c197632fd8df5f26c043a608b8eacd55b8e; proposte NG_2022-06-01_2024-06-30.json, sha256 96db5f693189c51353c663481cfa6ff6faf52a622305999d47d16855d8156575; autore Claude Fable 5.1, dopo aver letto ogni voce delle proposte NG_2022-06-01_2024-06-30.json (16/10/2026, delega multi-asset); sigillo PROVVISORIO fino alla revisione (Fase 3 del piano))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2023-08-15T01:08:00+00:00",
+   "spiegazione": "martedì 15/08/2023 alle 01:08 UTC (lunedì 21:08 ET, sessione notturna sottile): movimento del solo mercato con volume [omesso: dati del fornitore]. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: tiene). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-16 (a mano, una per una: NG_2022-06-01_2024-06-30_a_mano.json, sha256 628b5f3d4e18a105180799aa2d381c197632fd8df5f26c043a608b8eacd55b8e; proposte NG_2022-06-01_2024-06-30.json, sha256 96db5f693189c51353c663481cfa6ff6faf52a622305999d47d16855d8156575; autore Claude Fable 5.1, dopo aver letto ogni voce delle proposte NG_2022-06-01_2024-06-30.json (16/10/2026, delega multi-asset); sigillo PROVVISORIO fino alla revisione (Fase 3 del piano))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2023-11-16T15:30:00+00:00",
+   "spiegazione": "giovedì 16/11/2023 alle 15:30 UTC (10:30 ET): minuto del rapporto settimanale EIA sulle scorte di gas naturale (ogni giovedì alle 10:30 ET), non presente nel calendario macro in casa. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore] (il più alto fra le voci). Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: tiene). Movimento vero da comunicato: resta com'è.",
+   "aggiunto": "2026-10-16 (a mano, una per una: NG_2022-06-01_2024-06-30_a_mano.json, sha256 628b5f3d4e18a105180799aa2d381c197632fd8df5f26c043a608b8eacd55b8e; proposte NG_2022-06-01_2024-06-30.json, sha256 96db5f693189c51353c663481cfa6ff6faf52a622305999d47d16855d8156575; autore Claude Fable 5.1, dopo aver letto ogni voce delle proposte NG_2022-06-01_2024-06-30.json (16/10/2026, delega multi-asset); sigillo PROVVISORIO fino alla revisione (Fase 3 del piano))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2022-06-12T22:00:00+00:00",
+   "spiegazione": "Classe riapertura: primo minuto aperto 2022-06-12 22:00 UTC dopo una chiusura dichiarata del calendario. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore], volume [omesso: dati del fornitore]; close prima [omesso: dati del fornitore]; rendimento sul close prima [omesso: dati del fornitore] volte la scala e ampiezza [omesso: dati del fornitore] volte (scala [omesso: dati del fornitore] bp, media dei true range delle barre vere prima); livello nelle 10 barre dopo: non serve (close [omesso: dati del fornitore]). Movimento vero alla classe di calendario indicata: resta com'è.",
+   "aggiunto": "2026-10-16 (accetta-eccezioni: proposte NG_2022-06-01_2024-06-30.json, sha256 96db5f693189c51353c663481cfa6ff6faf52a622305999d47d16855d8156575; campione di 5 voci; lette da Claude Fable 5.1: 10 su 10)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2023-01-02T23:00:00+00:00",
+   "spiegazione": "Classe riapertura: primo minuto aperto 2023-01-02 23:00 UTC dopo una chiusura dichiarata del calendario. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore], volume [omesso: dati del fornitore]; close prima [omesso: dati del fornitore]; rendimento sul close prima [omesso: dati del fornitore] volte la scala e ampiezza [omesso: dati del fornitore] volte (scala [omesso: dati del fornitore] bp, media dei true range delle barre vere prima); livello nelle 10 barre dopo: non serve (close [omesso: dati del fornitore]). Movimento vero alla classe di calendario indicata: resta com'è.",
+   "aggiunto": "2026-10-16 (accetta-eccezioni: proposte NG_2022-06-01_2024-06-30.json, sha256 96db5f693189c51353c663481cfa6ff6faf52a622305999d47d16855d8156575; campione di 5 voci; lette da Claude Fable 5.1: 10 su 10)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2023-01-29T23:00:00+00:00",
+   "spiegazione": "Classe riapertura: primo minuto aperto 2023-01-29 23:00 UTC dopo una chiusura dichiarata del calendario. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore], volume [omesso: dati del fornitore]; close prima [omesso: dati del fornitore]; rendimento sul close prima [omesso: dati del fornitore] volte la scala e ampiezza [omesso: dati del fornitore] volte (scala [omesso: dati del fornitore] bp, media dei true range delle barre vere prima); livello nelle 10 barre dopo: non serve (close [omesso: dati del fornitore]). Movimento vero alla classe di calendario indicata: resta com'è.",
+   "aggiunto": "2026-10-16 (accetta-eccezioni: proposte NG_2022-06-01_2024-06-30.json, sha256 96db5f693189c51353c663481cfa6ff6faf52a622305999d47d16855d8156575; campione di 5 voci; lette da Claude Fable 5.1: 10 su 10)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2023-03-05T23:00:00+00:00",
+   "spiegazione": "Classe riapertura: primo minuto aperto 2023-03-05 23:00 UTC dopo una chiusura dichiarata del calendario. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore], volume [omesso: dati del fornitore]; close prima [omesso: dati del fornitore]; rendimento sul close prima [omesso: dati del fornitore] volte la scala e ampiezza [omesso: dati del fornitore] volte (scala [omesso: dati del fornitore] bp, media dei true range delle barre vere prima); livello nelle 10 barre dopo: non serve (close [omesso: dati del fornitore]). Movimento vero alla classe di calendario indicata: resta com'è.",
+   "aggiunto": "2026-10-16 (accetta-eccezioni: proposte NG_2022-06-01_2024-06-30.json, sha256 96db5f693189c51353c663481cfa6ff6faf52a622305999d47d16855d8156575; campione di 5 voci; lette da Claude Fable 5.1: 10 su 10)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2023-04-02T22:00:00+00:00",
+   "spiegazione": "Classe riapertura: primo minuto aperto 2023-04-02 22:00 UTC dopo una chiusura dichiarata del calendario. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore], volume [omesso: dati del fornitore]; close prima [omesso: dati del fornitore]; rendimento sul close prima [omesso: dati del fornitore] volte la scala e ampiezza [omesso: dati del fornitore] volte (scala [omesso: dati del fornitore] bp, media dei true range delle barre vere prima); livello nelle 10 barre dopo: non serve (close [omesso: dati del fornitore]). Movimento vero alla classe di calendario indicata: resta com'è.",
+   "aggiunto": "2026-10-16 (accetta-eccezioni: proposte NG_2022-06-01_2024-06-30.json, sha256 96db5f693189c51353c663481cfa6ff6faf52a622305999d47d16855d8156575; campione di 5 voci; lette da Claude Fable 5.1: 10 su 10)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2023-05-21T22:00:00+00:00",
+   "spiegazione": "Classe riapertura: primo minuto aperto 2023-05-21 22:00 UTC dopo una chiusura dichiarata del calendario. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore], volume [omesso: dati del fornitore]; close prima [omesso: dati del fornitore]; rendimento sul close prima [omesso: dati del fornitore] volte la scala e ampiezza [omesso: dati del fornitore] volte (scala [omesso: dati del fornitore] bp, media dei true range delle barre vere prima); livello nelle 10 barre dopo: non serve (close [omesso: dati del fornitore]). Movimento vero alla classe di calendario indicata: resta com'è.",
+   "aggiunto": "2026-10-16 (accetta-eccezioni: proposte NG_2022-06-01_2024-06-30.json, sha256 96db5f693189c51353c663481cfa6ff6faf52a622305999d47d16855d8156575; campione di 5 voci; lette da Claude Fable 5.1: 10 su 10)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2023-05-24T22:00:00+00:00",
+   "spiegazione": "Classe riapertura: primo minuto aperto 2023-05-24 22:00 UTC dopo una chiusura dichiarata del calendario. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore], volume [omesso: dati del fornitore]; close prima [omesso: dati del fornitore]; rendimento sul close prima [omesso: dati del fornitore] volte la scala e ampiezza [omesso: dati del fornitore] volte (scala [omesso: dati del fornitore] bp, media dei true range delle barre vere prima); livello nelle 10 barre dopo: non serve (close [omesso: dati del fornitore]). Movimento vero alla classe di calendario indicata: resta com'è.",
+   "aggiunto": "2026-10-16 (accetta-eccezioni: proposte NG_2022-06-01_2024-06-30.json, sha256 96db5f693189c51353c663481cfa6ff6faf52a622305999d47d16855d8156575; campione di 5 voci; lette da Claude Fable 5.1: 10 su 10)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2024-03-03T23:00:00+00:00",
+   "spiegazione": "Voce del periodo 2024-2025 (esame chiuso e conferma): nella copia pubblica restano solo l'istante, il tipo e la classe; spiegazione omessa: dati del fornitore.",
+   "aggiunto": "2026-10-16 (accetta-eccezioni: proposte NG_2022-06-01_2024-06-30.json, sha256 96db5f693189c51353c663481cfa6ff6faf52a622305999d47d16855d8156575; campione di 5 voci; lette da Claude Fable 5.1: 10 su 10)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2024-03-10T22:00:00+00:00",
+   "spiegazione": "Voce del periodo 2024-2025 (esame chiuso e conferma): nella copia pubblica restano solo l'istante, il tipo e la classe; spiegazione omessa: dati del fornitore.",
+   "aggiunto": "2026-10-16 (accetta-eccezioni: proposte NG_2022-06-01_2024-06-30.json, sha256 96db5f693189c51353c663481cfa6ff6faf52a622305999d47d16855d8156575; campione di 5 voci; lette da Claude Fable 5.1: 10 su 10)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2024-06-23T22:00:00+00:00",
+   "spiegazione": "Voce del periodo 2024-2025 (esame chiuso e conferma): nella copia pubblica restano solo l'istante, il tipo e la classe; spiegazione omessa: dati del fornitore.",
+   "aggiunto": "2026-10-16 (accetta-eccezioni: proposte NG_2022-06-01_2024-06-30.json, sha256 96db5f693189c51353c663481cfa6ff6faf52a622305999d47d16855d8156575; campione di 5 voci; lette da Claude Fable 5.1: 10 su 10)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": false
+  }
+ ],
+ "sessioni_spiegate": [],
+ "barre_fuori_sessione_spiegate": []
+}

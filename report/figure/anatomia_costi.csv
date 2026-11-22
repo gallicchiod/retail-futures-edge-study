@@ -1,0 +1,59 @@
+contratto,descrizione,componente,usd_per_lato,usd_per_giro,bps_per_giro_ordine_di_grandezza,stato,etichetta
+MGC,Micro Gold (COMEX),commissione IBKR,0.25,0.5,,"listino ufficiale (file dei costi, versione 2026-10-09)",C251
+MGC,Micro Gold (COMEX),tariffa di borsa,0.7,1.4,,"listino ufficiale (file dei costi, versione 2026-10-09)",C252
+MGC,Micro Gold (COMEX),tariffa regolamentare,0.01,0.02,,"listino ufficiale (file dei costi, versione 2026-10-09)",C253
+MGC,Micro Gold (COMEX),spread al pavimento di un tick (due mezzi spread),0.5,1.0,,specifica del contratto (tick × moltiplicatore); lo spread misurato non si pubblica,C254
+MGC,Micro Gold (COMEX),TOTALE tariffe più pavimento,,2.92,,limite inferiore: senza spread oltre il tick e senza scivolamento,C255
+MGC,Micro Gold (COMEX),"giro in bps del nozionale, ordine di grandezza",,,circa 1,mediana di un anno (2024-09-27 → 2025-09-26) con lo spread misurato sul micro o al pavimento sul contratto grande; valore esatto non pubblicato,C12
+MGC,Micro Gold (COMEX),"giro in bps sulle operazioni della prova del 12/11 a 60 minuti, ordine di grandezza",,,circa 2,media sulle operazioni (righe S20) con lo spread misurato; valore esatto non pubblicato,C233
+MGC,Micro Gold (COMEX),scivolamento,,,,non misurato: il libro dei costi non lo contiene (0 nei backtest),
+MGC,Micro Gold (COMEX),finanziamento,,,,non applicabile ai future in giornata; interessi sul margine non inclusi,
+MES,Micro E-mini S&P 500 (CME),commissione IBKR,0.25,0.5,,"listino ufficiale (file dei costi, versione 2026-10-09)",C256
+MES,Micro E-mini S&P 500 (CME),tariffa di borsa,0.35,0.7,,"listino ufficiale (file dei costi, versione 2026-10-09)",C257
+MES,Micro E-mini S&P 500 (CME),tariffa regolamentare,0.01,0.02,,"listino ufficiale (file dei costi, versione 2026-10-09)",C258
+MES,Micro E-mini S&P 500 (CME),spread al pavimento di un tick (due mezzi spread),0.625,1.25,,specifica del contratto (tick × moltiplicatore); lo spread misurato non si pubblica,C259
+MES,Micro E-mini S&P 500 (CME),TOTALE tariffe più pavimento,,2.47,,limite inferiore: senza spread oltre il tick e senza scivolamento,C260
+MES,Micro E-mini S&P 500 (CME),"giro in bps del nozionale, ordine di grandezza",,,sotto 1,mediana di un anno (2024-09-27 → 2025-09-26) con lo spread misurato sul micro o al pavimento sul contratto grande; valore esatto non pubblicato,C23
+MES,Micro E-mini S&P 500 (CME),"giro in bps sulle operazioni della prova del 12/11 a 60 minuti, ordine di grandezza",,,circa 1,media sulle operazioni (righe S20) con lo spread misurato; valore esatto non pubblicato,C232
+MES,Micro E-mini S&P 500 (CME),scivolamento,,,,non misurato: il libro dei costi non lo contiene (0 nei backtest),
+MES,Micro E-mini S&P 500 (CME),finanziamento,,,,non applicabile ai future in giornata; interessi sul margine non inclusi,
+MNQ,Micro E-mini Nasdaq-100 (CME),commissione IBKR,0.25,0.5,,"listino ufficiale (file dei costi, versione 2026-10-09)",C261
+MNQ,Micro E-mini Nasdaq-100 (CME),tariffa di borsa,0.35,0.7,,"listino ufficiale (file dei costi, versione 2026-10-09)",C262
+MNQ,Micro E-mini Nasdaq-100 (CME),tariffa regolamentare,0.01,0.02,,"listino ufficiale (file dei costi, versione 2026-10-09)",C263
+MNQ,Micro E-mini Nasdaq-100 (CME),spread al pavimento di un tick (due mezzi spread),0.25,0.5,,specifica del contratto (tick × moltiplicatore); lo spread misurato non si pubblica,C264
+MNQ,Micro E-mini Nasdaq-100 (CME),TOTALE tariffe più pavimento,,1.72,,limite inferiore: senza spread oltre il tick e senza scivolamento,C265
+MNQ,Micro E-mini Nasdaq-100 (CME),"giro in bps del nozionale, ordine di grandezza",,,sotto 1,mediana di un anno (2024-09-27 → 2025-09-26) con lo spread misurato sul micro o al pavimento sul contratto grande; valore esatto non pubblicato,C34
+MNQ,Micro E-mini Nasdaq-100 (CME),"giro in bps sulle operazioni della prova del 12/11 a 60 minuti, ordine di grandezza",,,sotto 1,media sulle operazioni (righe S20) con lo spread misurato; valore esatto non pubblicato,C231
+MNQ,Micro E-mini Nasdaq-100 (CME),scivolamento,,,,non misurato: il libro dei costi non lo contiene (0 nei backtest),
+MNQ,Micro E-mini Nasdaq-100 (CME),finanziamento,,,,non applicabile ai future in giornata; interessi sul margine non inclusi,
+GC,Gold (COMEX),commissione IBKR,0.85,1.7,,"listino ufficiale (file dei costi, versione 2026-10-09)",C266
+GC,Gold (COMEX),tariffa di borsa,1.65,3.3,,"listino ufficiale (file dei costi, versione 2026-10-09)",C267
+GC,Gold (COMEX),tariffa regolamentare,0.01,0.02,,"listino ufficiale (file dei costi, versione 2026-10-09)",C268
+GC,Gold (COMEX),spread al pavimento di un tick (due mezzi spread),5.0,10.0,,specifica del contratto (tick × moltiplicatore); lo spread misurato non si pubblica,C269
+GC,Gold (COMEX),TOTALE tariffe più pavimento,,15.02,,limite inferiore: senza spread oltre il tick e senza scivolamento,C270
+GC,Gold (COMEX),"giro in bps del nozionale, ordine di grandezza",,,sotto 1,mediana di un anno (2024-09-27 → 2025-09-26) con lo spread misurato sul micro o al pavimento sul contratto grande; valore esatto non pubblicato,C45
+GC,Gold (COMEX),scivolamento,,,,non misurato: il libro dei costi non lo contiene (0 nei backtest),
+GC,Gold (COMEX),finanziamento,,,,non applicabile ai future in giornata; interessi sul margine non inclusi,
+ES,E-mini S&P 500 (CME),commissione IBKR,0.85,1.7,,"listino ufficiale (file dei costi, versione 2026-10-09)",C271
+ES,E-mini S&P 500 (CME),tariffa di borsa,1.38,2.76,,"listino ufficiale (file dei costi, versione 2026-10-09)",C272
+ES,E-mini S&P 500 (CME),tariffa regolamentare,0.01,0.02,,"listino ufficiale (file dei costi, versione 2026-10-09)",C273
+ES,E-mini S&P 500 (CME),spread al pavimento di un tick (due mezzi spread),6.25,12.5,,specifica del contratto (tick × moltiplicatore); lo spread misurato non si pubblica,C274
+ES,E-mini S&P 500 (CME),TOTALE tariffe più pavimento,,16.98,,limite inferiore: senza spread oltre il tick e senza scivolamento,C275
+ES,E-mini S&P 500 (CME),"giro in bps del nozionale, ordine di grandezza",,,sotto 1,mediana di un anno (2024-09-27 → 2025-09-26) con lo spread misurato sul micro o al pavimento sul contratto grande; valore esatto non pubblicato,C56
+ES,E-mini S&P 500 (CME),scivolamento,,,,non misurato: il libro dei costi non lo contiene (0 nei backtest),
+ES,E-mini S&P 500 (CME),finanziamento,,,,non applicabile ai future in giornata; interessi sul margine non inclusi,
+NQ,E-mini Nasdaq-100 (CME),commissione IBKR,0.85,1.7,,"listino ufficiale (file dei costi, versione 2026-10-09)",C276
+NQ,E-mini Nasdaq-100 (CME),tariffa di borsa,1.38,2.76,,"listino ufficiale (file dei costi, versione 2026-10-09)",C277
+NQ,E-mini Nasdaq-100 (CME),tariffa regolamentare,0.01,0.02,,"listino ufficiale (file dei costi, versione 2026-10-09)",C278
+NQ,E-mini Nasdaq-100 (CME),spread al pavimento di un tick (due mezzi spread),2.5,5.0,,specifica del contratto (tick × moltiplicatore); lo spread misurato non si pubblica,C279
+NQ,E-mini Nasdaq-100 (CME),TOTALE tariffe più pavimento,,9.48,,limite inferiore: senza spread oltre il tick e senza scivolamento,C280
+NQ,E-mini Nasdaq-100 (CME),"giro in bps del nozionale, ordine di grandezza",,,sotto 1,mediana di un anno (2024-09-27 → 2025-09-26) con lo spread misurato sul micro o al pavimento sul contratto grande; valore esatto non pubblicato,C67
+NQ,E-mini Nasdaq-100 (CME),scivolamento,,,,non misurato: il libro dei costi non lo contiene (0 nei backtest),
+NQ,E-mini Nasdaq-100 (CME),finanziamento,,,,non applicabile ai future in giornata; interessi sul margine non inclusi,
+SOLUSDT,SOL perpetuo USDT-M (Binance),"commissione degli ordini che prendono liquidità (taker), bps per lato",,,"5,0","listino Binance, livello base (valore esatto per lato, non ordine di grandezza)",C68
+SOLUSDT,SOL perpetuo USDT-M (Binance),"giro in bps, ordine di grandezza",,,circa 10,commissioni più spread misurato (non pubblicato) e tasso di finanziamento,C73
+DOGEUSDT,DOGE perpetuo USDT-M (Binance),"commissione degli ordini che prendono liquidità (taker), bps per lato",,,"5,0","listino Binance, livello base (valore esatto per lato, non ordine di grandezza)",C68
+DOGEUSDT,DOGE perpetuo USDT-M (Binance),"giro in bps, ordine di grandezza",,,circa 10,commissioni più spread misurato (non pubblicato) e tasso di finanziamento,C78
+BTCUSDT (2 gambe),"BTC pronti + perpetuo, due gambe (Binance)","giro in bps, ordine di grandezza",,,circa 30,"commissioni (10 bps per lato a pronti, 5 sul perpetuo) più spread misurato (non pubblicato)",C81
+ETHUSDT (2 gambe),"ETH pronti + perpetuo, due gambe (Binance)","giro in bps, ordine di grandezza",,,circa 30,"commissioni (10 bps per lato a pronti, 5 sul perpetuo) più spread misurato (non pubblicato)",C85
+SOLUSDT (2 gambe),"SOL pronti + perpetuo, due gambe (Binance)","giro in bps, ordine di grandezza",,,circa 30,"commissioni (10 bps per lato a pronti, 5 sul perpetuo) più spread misurato (non pubblicato)",C89

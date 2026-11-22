@@ -1,0 +1,1415 @@
+{
+ "descrizione": "Eccezioni spiegate e sigillate per CL. Un salto oltre la soglia, una sessione fuori norma o una barra fuori dai minuti aperti non in questo elenco ferma lo step 1. Ogni voce ha la sua spiegazione e la data in cui è stata aggiunta. Copia pubblica redatta: nelle spiegazioni i valori di prezzo, volume e le grandezze ricavate (ampiezze, rendimenti, scale) sono sostituiti da «[omesso: dati del fornitore]»; per le voci dal 2024-01-01 resta solo un testo fisso. Lo stadio 1.2 usa solo istante, sessione e posizione: i testi non entrano in nessun calcolo (pipeline/s01_dati/README.md).",
+ "salti_spiegati": [
+  {
+   "ts_utc": "2024-10-07T22:33:00+00:00",
+   "spiegazione": "Voce del periodo 2024-2025 (esame chiuso e conferma): nella copia pubblica restano solo l'istante, il tipo e la classe; spiegazione omessa: dati del fornitore.",
+   "aggiunto": "2026-10-11 (prove dello step 1 sulla finestra 16/09-29/11/2024 per lo step 2; ERRATA voce 5)",
+   "corretto": "2026-10-12 (ERRATA voce 8: la frase «il livello resta» era sbagliata; la decisione di tenere la barra non cambia)"
+  },
+  {
+   "ts_utc": "2024-10-27T22:00:00+00:00",
+   "spiegazione": "Voce del periodo 2024-2025 (esame chiuso e conferma): nella copia pubblica restano solo l'istante, il tipo e la classe; spiegazione omessa: dati del fornitore.",
+   "aggiunto": "2026-10-11 (prove dello step 1 sulla finestra 16/09-29/11/2024 per lo step 2; ERRATA voce 5)"
+  },
+  {
+   "ts_utc": "2024-11-03T23:00:00+00:00",
+   "spiegazione": "Voce del periodo 2024-2025 (esame chiuso e conferma): nella copia pubblica restano solo l'istante, il tipo e la classe; spiegazione omessa: dati del fornitore.",
+   "aggiunto": "2026-10-11 (prove dello step 1 sulla finestra 16/09-29/11/2024 per lo step 2; ERRATA voce 5)"
+  },
+  {
+   "ts_utc": "2024-01-07T23:00:00+00:00",
+   "spiegazione": "Voce del periodo 2024-2025 (esame chiuso e conferma): nella copia pubblica restano solo l'istante, il tipo e la classe; spiegazione omessa: dati del fornitore.",
+   "aggiunto": "2026-10-12 (accetta-eccezioni: proposte CL_2024-01-01_2024-12-31.json, sha256 56ab2b370e2629a98c11ef7cf6c15167db1d8d7deb0cd0c48e2d64ede8e97d16; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12/10/2026: 6 su 6)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2024-04-07T22:00:00+00:00",
+   "spiegazione": "Voce del periodo 2024-2025 (esame chiuso e conferma): nella copia pubblica restano solo l'istante, il tipo e la classe; spiegazione omessa: dati del fornitore.",
+   "aggiunto": "2026-10-12 (accetta-eccezioni: proposte CL_2024-01-01_2024-12-31.json, sha256 56ab2b370e2629a98c11ef7cf6c15167db1d8d7deb0cd0c48e2d64ede8e97d16; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12/10/2026: 6 su 6)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2024-04-14T22:00:00+00:00",
+   "spiegazione": "Voce del periodo 2024-2025 (esame chiuso e conferma): nella copia pubblica restano solo l'istante, il tipo e la classe; spiegazione omessa: dati del fornitore.",
+   "aggiunto": "2026-10-12 (accetta-eccezioni: proposte CL_2024-01-01_2024-12-31.json, sha256 56ab2b370e2629a98c11ef7cf6c15167db1d8d7deb0cd0c48e2d64ede8e97d16; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12/10/2026: 6 su 6)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2024-06-02T22:00:00+00:00",
+   "spiegazione": "Voce del periodo 2024-2025 (esame chiuso e conferma): nella copia pubblica restano solo l'istante, il tipo e la classe; spiegazione omessa: dati del fornitore.",
+   "aggiunto": "2026-10-12 (accetta-eccezioni: proposte CL_2024-01-01_2024-12-31.json, sha256 56ab2b370e2629a98c11ef7cf6c15167db1d8d7deb0cd0c48e2d64ede8e97d16; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12/10/2026: 6 su 6)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2024-07-14T22:00:00+00:00",
+   "spiegazione": "Voce del periodo 2024-2025 (esame chiuso e conferma): nella copia pubblica restano solo l'istante, il tipo e la classe; spiegazione omessa: dati del fornitore.",
+   "aggiunto": "2026-10-12 (accetta-eccezioni: proposte CL_2024-01-01_2024-12-31.json, sha256 56ab2b370e2629a98c11ef7cf6c15167db1d8d7deb0cd0c48e2d64ede8e97d16; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12/10/2026: 6 su 6)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2024-12-15T23:00:00+00:00",
+   "spiegazione": "Voce del periodo 2024-2025 (esame chiuso e conferma): nella copia pubblica restano solo l'istante, il tipo e la classe; spiegazione omessa: dati del fornitore.",
+   "aggiunto": "2026-10-12 (accetta-eccezioni: proposte CL_2024-01-01_2024-12-31.json, sha256 56ab2b370e2629a98c11ef7cf6c15167db1d8d7deb0cd0c48e2d64ede8e97d16; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12/10/2026: 6 su 6)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2024-01-31T05:30:00+00:00",
+   "spiegazione": "Voce del periodo 2024-2025 (esame chiuso e conferma): nella copia pubblica restano solo l'istante, il tipo e la classe; spiegazione omessa: dati del fornitore.",
+   "aggiunto": "2026-10-12 (a mano, una per una: CL_2024-01-01_2024-12-31_a_mano.json, sha256 1c814122258f74a8a0e70ea935e056c054cde97a3e239ca29bc68f5810265b06; proposte CL_2024-01-01_2024-12-31.json, sha256 56ab2b370e2629a98c11ef7cf6c15167db1d8d7deb0cd0c48e2d64ede8e97d16; autore Claude (Opus 5.5), 12/10/2026, una voce per volta dopo aver letto l'evidenza)",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2024-05-31T00:00:00+00:00",
+   "spiegazione": "Voce del periodo 2024-2025 (esame chiuso e conferma): nella copia pubblica restano solo l'istante, il tipo e la classe; spiegazione omessa: dati del fornitore.",
+   "aggiunto": "2026-10-12 (a mano, una per una: CL_2024-01-01_2024-12-31_a_mano.json, sha256 1c814122258f74a8a0e70ea935e056c054cde97a3e239ca29bc68f5810265b06; proposte CL_2024-01-01_2024-12-31.json, sha256 56ab2b370e2629a98c11ef7cf6c15167db1d8d7deb0cd0c48e2d64ede8e97d16; autore Claude (Opus 5.5), 12/10/2026, una voce per volta dopo aver letto l'evidenza)",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2017-08-27T22:00:00+00:00",
+   "spiegazione": "Classe riapertura: primo minuto aperto 2017-08-27 22:00 UTC dopo una chiusura dichiarata del calendario. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore], volume [omesso: dati del fornitore]; close prima [omesso: dati del fornitore]; rendimento sul close prima [omesso: dati del fornitore] volte la scala e ampiezza [omesso: dati del fornitore] volte (scala [omesso: dati del fornitore] bp, media dei true range delle barre vere prima); livello nelle 10 barre dopo: non serve (close [omesso: dati del fornitore]). Movimento vero alla classe di calendario indicata: resta com'è.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2017-01-01_2017-12-31.json, sha256 7ed7adf0a9ad66df84fabcc1824f4cb7cbb5e8a820dd5fd1ff673201b10f8abe; campione di 1 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 1 su 1)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2017-02-07T21:30:00+00:00",
+   "spiegazione": "martedì 07/02/2017 alle 16:30 ET (15:30 CT): 16:30 ET, ora del rapporto settimanale API sulle scorte di greggio (il martedì; il giorno dopo nelle settimane con un lunedì festivo). Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: non serve). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2017-01-01_2017-12-31_a_mano.json, sha256 11422e93da441d495fcf5c57184b905e7c9e62242e8a55818eb9c888e6a8783f; proposte CL_2017-01-01_2017-12-31.json, sha256 7ed7adf0a9ad66df84fabcc1824f4cb7cbb5e8a820dd5fd1ff673201b10f8abe; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2017-05-15T02:41:00+00:00",
+   "spiegazione": "domenica 14/05/2017 alle 22:41 ET (21:41 CT): movimento del solo mercato, con volume; causa non identificata nelle fonti in casa. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: tiene). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2017-01-01_2017-12-31_a_mano.json, sha256 11422e93da441d495fcf5c57184b905e7c9e62242e8a55818eb9c888e6a8783f; proposte CL_2017-01-01_2017-12-31.json, sha256 7ed7adf0a9ad66df84fabcc1824f4cb7cbb5e8a820dd5fd1ff673201b10f8abe; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2017-06-13T20:30:00+00:00",
+   "spiegazione": "martedì 13/06/2017 alle 16:30 ET (15:30 CT): 16:30 ET, ora del rapporto settimanale API sulle scorte di greggio (il martedì; il giorno dopo nelle settimane con un lunedì festivo). Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: tiene). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2017-01-01_2017-12-31_a_mano.json, sha256 11422e93da441d495fcf5c57184b905e7c9e62242e8a55818eb9c888e6a8783f; proposte CL_2017-01-01_2017-12-31.json, sha256 7ed7adf0a9ad66df84fabcc1824f4cb7cbb5e8a820dd5fd1ff673201b10f8abe; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2017-06-14T23:09:00+00:00",
+   "spiegazione": "mercoledì 14/06/2017 alle 19:09 ET (18:09 CT): movimento del solo mercato, con volume; causa non identificata nelle fonti in casa. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: non serve). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2017-01-01_2017-12-31_a_mano.json, sha256 11422e93da441d495fcf5c57184b905e7c9e62242e8a55818eb9c888e6a8783f; proposte CL_2017-01-01_2017-12-31.json, sha256 7ed7adf0a9ad66df84fabcc1824f4cb7cbb5e8a820dd5fd1ff673201b10f8abe; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2017-07-05T20:30:00+00:00",
+   "spiegazione": "mercoledì 05/07/2017 alle 16:30 ET (15:30 CT): 16:30 ET, ora del rapporto settimanale API sulle scorte di greggio (il martedì; il giorno dopo nelle settimane con un lunedì festivo). Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: non serve). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2017-01-01_2017-12-31_a_mano.json, sha256 11422e93da441d495fcf5c57184b905e7c9e62242e8a55818eb9c888e6a8783f; proposte CL_2017-01-01_2017-12-31.json, sha256 7ed7adf0a9ad66df84fabcc1824f4cb7cbb5e8a820dd5fd1ff673201b10f8abe; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2017-07-11T20:30:00+00:00",
+   "spiegazione": "martedì 11/07/2017 alle 16:30 ET (15:30 CT): 16:30 ET, ora del rapporto settimanale API sulle scorte di greggio (il martedì; il giorno dopo nelle settimane con un lunedì festivo). Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: non serve). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2017-01-01_2017-12-31_a_mano.json, sha256 11422e93da441d495fcf5c57184b905e7c9e62242e8a55818eb9c888e6a8783f; proposte CL_2017-01-01_2017-12-31.json, sha256 7ed7adf0a9ad66df84fabcc1824f4cb7cbb5e8a820dd5fd1ff673201b10f8abe; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2017-07-18T20:30:00+00:00",
+   "spiegazione": "martedì 18/07/2017 alle 16:30 ET (15:30 CT): 16:30 ET, ora del rapporto settimanale API sulle scorte di greggio (il martedì; il giorno dopo nelle settimane con un lunedì festivo). Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: non serve). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2017-01-01_2017-12-31_a_mano.json, sha256 11422e93da441d495fcf5c57184b905e7c9e62242e8a55818eb9c888e6a8783f; proposte CL_2017-01-01_2017-12-31.json, sha256 7ed7adf0a9ad66df84fabcc1824f4cb7cbb5e8a820dd5fd1ff673201b10f8abe; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2017-08-01T20:30:00+00:00",
+   "spiegazione": "martedì 01/08/2017 alle 16:30 ET (15:30 CT): 16:30 ET, ora del rapporto settimanale API sulle scorte di greggio (il martedì; il giorno dopo nelle settimane con un lunedì festivo). Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: NQ [omesso: dati del fornitore] bp (volume ×[omesso: dati del fornitore]). Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: tiene). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2017-01-01_2017-12-31_a_mano.json, sha256 11422e93da441d495fcf5c57184b905e7c9e62242e8a55818eb9c888e6a8783f; proposte CL_2017-01-01_2017-12-31.json, sha256 7ed7adf0a9ad66df84fabcc1824f4cb7cbb5e8a820dd5fd1ff673201b10f8abe; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2017-10-31T20:30:00+00:00",
+   "spiegazione": "martedì 31/10/2017 alle 16:30 ET (15:30 CT): 16:30 ET, ora del rapporto settimanale API sulle scorte di greggio (il martedì; il giorno dopo nelle settimane con un lunedì festivo). Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: non serve). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2017-01-01_2017-12-31_a_mano.json, sha256 11422e93da441d495fcf5c57184b905e7c9e62242e8a55818eb9c888e6a8783f; proposte CL_2017-01-01_2017-12-31.json, sha256 7ed7adf0a9ad66df84fabcc1824f4cb7cbb5e8a820dd5fd1ff673201b10f8abe; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2018-04-15T22:00:00+00:00",
+   "spiegazione": "Classe riapertura: primo minuto aperto 2018-04-15 22:00 UTC dopo una chiusura dichiarata del calendario. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore], volume [omesso: dati del fornitore]; close prima [omesso: dati del fornitore]; rendimento sul close prima [omesso: dati del fornitore] volte la scala e ampiezza [omesso: dati del fornitore] volte (scala [omesso: dati del fornitore] bp, media dei true range delle barre vere prima); livello nelle 10 barre dopo: non serve (close [omesso: dati del fornitore]). Movimento vero alla classe di calendario indicata: resta com'è.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; campione di 9 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 43 su 43)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2018-07-11T14:30:00+00:00",
+   "spiegazione": "Classe evento_eia: 2018-07-11 14:30 UTC, calendari/eia_wpsr_petrolio_2010_2025.csv (sha256 10d444aec09f…). Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore], volume [omesso: dati del fornitore]; close prima [omesso: dati del fornitore]; rendimento sul close prima [omesso: dati del fornitore] volte la scala e ampiezza [omesso: dati del fornitore] volte (scala [omesso: dati del fornitore] bp, media dei true range delle barre vere prima); livello nelle 10 barre dopo: non serve (close [omesso: dati del fornitore]). Movimento vero alla classe di calendario indicata: resta com'è.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; campione di 9 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 43 su 43)",
+   "classe": "evento_eia",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2018-09-23T22:00:00+00:00",
+   "spiegazione": "Classe riapertura: primo minuto aperto 2018-09-23 22:00 UTC dopo una chiusura dichiarata del calendario. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore], volume [omesso: dati del fornitore]; close prima [omesso: dati del fornitore]; rendimento sul close prima [omesso: dati del fornitore] volte la scala e ampiezza [omesso: dati del fornitore] volte (scala [omesso: dati del fornitore] bp, media dei true range delle barre vere prima); livello nelle 10 barre dopo: non serve (close [omesso: dati del fornitore]). Movimento vero alla classe di calendario indicata: resta com'è.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; campione di 9 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 43 su 43)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2018-01-08T23:37:00+00:00",
+   "spiegazione": "lunedì 08/01/2018 alle 18:37 ET (17:37 CT): movimento del solo mercato, con volume; causa non identificata nelle fonti in casa. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: non serve). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2018-01-01_2018-12-31_a_mano.json, sha256 8acebbb605ccff9fd33d77ae99af6474bc5054b1dbb0f152e5f2bcb190ee8340; proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2018-01-09T21:30:00+00:00",
+   "spiegazione": "martedì 09/01/2018 alle 16:30 ET (15:30 CT): 16:30 ET, ora del rapporto settimanale API sulle scorte di greggio (il martedì; il giorno dopo nelle settimane con un lunedì festivo). Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: non serve). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2018-01-01_2018-12-31_a_mano.json, sha256 8acebbb605ccff9fd33d77ae99af6474bc5054b1dbb0f152e5f2bcb190ee8340; proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2018-01-19T02:36:00+00:00",
+   "spiegazione": "giovedì 18/01/2018 alle 21:36 ET (20:36 CT): movimento del solo mercato, con volume; causa non identificata nelle fonti in casa. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: tiene). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2018-01-01_2018-12-31_a_mano.json, sha256 8acebbb605ccff9fd33d77ae99af6474bc5054b1dbb0f152e5f2bcb190ee8340; proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2018-02-16T02:49:00+00:00",
+   "spiegazione": "giovedì 15/02/2018 alle 21:49 ET (20:49 CT): movimento del solo mercato, con volume; causa non identificata nelle fonti in casa. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: non serve). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2018-01-01_2018-12-31_a_mano.json, sha256 8acebbb605ccff9fd33d77ae99af6474bc5054b1dbb0f152e5f2bcb190ee8340; proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2018-02-21T01:00:00+00:00",
+   "spiegazione": "martedì 20/02/2018 alle 20:00 ET (19:00 CT): movimento del solo mercato, con volume; causa non identificata nelle fonti in casa. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: tiene). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2018-01-01_2018-12-31_a_mano.json, sha256 8acebbb605ccff9fd33d77ae99af6474bc5054b1dbb0f152e5f2bcb190ee8340; proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2018-03-20T05:44:00+00:00",
+   "spiegazione": "martedì 20/03/2018 alle 01:44 ET (00:44 CT): movimento del solo mercato, con volume; causa non identificata nelle fonti in casa. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: tiene). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2018-01-01_2018-12-31_a_mano.json, sha256 8acebbb605ccff9fd33d77ae99af6474bc5054b1dbb0f152e5f2bcb190ee8340; proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2018-03-20T20:30:00+00:00",
+   "spiegazione": "martedì 20/03/2018 alle 16:30 ET (15:30 CT): 16:30 ET, ora del rapporto settimanale API sulle scorte di greggio (il martedì; il giorno dopo nelle settimane con un lunedì festivo). Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: tiene). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2018-01-01_2018-12-31_a_mano.json, sha256 8acebbb605ccff9fd33d77ae99af6474bc5054b1dbb0f152e5f2bcb190ee8340; proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2018-04-03T20:30:00+00:00",
+   "spiegazione": "martedì 03/04/2018 alle 16:30 ET (15:30 CT): 16:30 ET, ora del rapporto settimanale API sulle scorte di greggio (il martedì; il giorno dopo nelle settimane con un lunedì festivo). Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: non serve). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2018-01-01_2018-12-31_a_mano.json, sha256 8acebbb605ccff9fd33d77ae99af6474bc5054b1dbb0f152e5f2bcb190ee8340; proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2018-04-05T23:02:00+00:00",
+   "spiegazione": "giovedì 05/04/2018 alle 19:02 ET (18:02 CT): movimento del solo mercato, con volume; causa non identificata nelle fonti in casa. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: non serve). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2018-01-01_2018-12-31_a_mano.json, sha256 8acebbb605ccff9fd33d77ae99af6474bc5054b1dbb0f152e5f2bcb190ee8340; proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2018-04-18T00:03:00+00:00",
+   "spiegazione": "martedì 17/04/2018 alle 20:03 ET (19:03 CT): movimento del solo mercato, con volume; causa non identificata nelle fonti in casa. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: tiene). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2018-01-01_2018-12-31_a_mano.json, sha256 8acebbb605ccff9fd33d77ae99af6474bc5054b1dbb0f152e5f2bcb190ee8340; proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2018-05-17T00:03:00+00:00",
+   "spiegazione": "mercoledì 16/05/2018 alle 20:03 ET (19:03 CT): shock comune a più mercati nello stesso minuto (notizia fuori dai calendari in casa). Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: ES [omesso: dati del fornitore] bp (volume ×[omesso: dati del fornitore]); NQ [omesso: dati del fornitore] bp (volume ×[omesso: dati del fornitore]). Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: tiene). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2018-01-01_2018-12-31_a_mano.json, sha256 8acebbb605ccff9fd33d77ae99af6474bc5054b1dbb0f152e5f2bcb190ee8340; proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2018-05-20T22:02:00+00:00",
+   "spiegazione": "domenica 20/05/2018 alle 18:02 ET (17:02 CT): primi minuti dopo la riapertura delle 17:00 CT, con il libro ancora sottile. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: non serve). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2018-01-01_2018-12-31_a_mano.json, sha256 8acebbb605ccff9fd33d77ae99af6474bc5054b1dbb0f152e5f2bcb190ee8340; proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2018-05-28T23:06:00+00:00",
+   "spiegazione": "lunedì 28/05/2018 alle 19:06 ET (18:06 CT): movimento del solo mercato, con volume; causa non identificata nelle fonti in casa. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: non serve). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2018-01-01_2018-12-31_a_mano.json, sha256 8acebbb605ccff9fd33d77ae99af6474bc5054b1dbb0f152e5f2bcb190ee8340; proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2018-06-12T22:41:00+00:00",
+   "spiegazione": "martedì 12/06/2018 alle 18:41 ET (17:41 CT): movimento del solo mercato, con volume; causa non identificata nelle fonti in casa. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: non serve). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2018-01-01_2018-12-31_a_mano.json, sha256 8acebbb605ccff9fd33d77ae99af6474bc5054b1dbb0f152e5f2bcb190ee8340; proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2018-07-10T04:35:00+00:00",
+   "spiegazione": "martedì 10/07/2018 alle 00:35 ET (23:35 CT): movimento del solo mercato, con volume; causa non identificata nelle fonti in casa. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: non serve). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2018-01-01_2018-12-31_a_mano.json, sha256 8acebbb605ccff9fd33d77ae99af6474bc5054b1dbb0f152e5f2bcb190ee8340; proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2018-07-11T00:53:00+00:00",
+   "spiegazione": "martedì 10/07/2018 alle 20:53 ET (19:53 CT): movimento del solo mercato, con volume; causa non identificata nelle fonti in casa. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: non serve). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2018-01-01_2018-12-31_a_mano.json, sha256 8acebbb605ccff9fd33d77ae99af6474bc5054b1dbb0f152e5f2bcb190ee8340; proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2018-07-17T20:30:00+00:00",
+   "spiegazione": "martedì 17/07/2018 alle 16:30 ET (15:30 CT): 16:30 ET, ora del rapporto settimanale API sulle scorte di greggio (il martedì; il giorno dopo nelle settimane con un lunedì festivo). Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: non serve). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2018-01-01_2018-12-31_a_mano.json, sha256 8acebbb605ccff9fd33d77ae99af6474bc5054b1dbb0f152e5f2bcb190ee8340; proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2018-07-31T20:30:00+00:00",
+   "spiegazione": "martedì 31/07/2018 alle 16:30 ET (15:30 CT): 16:30 ET, ora del rapporto settimanale API sulle scorte di greggio (il martedì; il giorno dopo nelle settimane con un lunedì festivo). Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: NQ [omesso: dati del fornitore] bp (volume ×[omesso: dati del fornitore]). Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: tiene). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2018-01-01_2018-12-31_a_mano.json, sha256 8acebbb605ccff9fd33d77ae99af6474bc5054b1dbb0f152e5f2bcb190ee8340; proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2018-08-14T20:30:00+00:00",
+   "spiegazione": "martedì 14/08/2018 alle 16:30 ET (15:30 CT): 16:30 ET, ora del rapporto settimanale API sulle scorte di greggio (il martedì; il giorno dopo nelle settimane con un lunedì festivo). Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: tiene). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2018-01-01_2018-12-31_a_mano.json, sha256 8acebbb605ccff9fd33d77ae99af6474bc5054b1dbb0f152e5f2bcb190ee8340; proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2018-09-11T20:30:00+00:00",
+   "spiegazione": "martedì 11/09/2018 alle 16:30 ET (15:30 CT): 16:30 ET, ora del rapporto settimanale API sulle scorte di greggio (il martedì; il giorno dopo nelle settimane con un lunedì festivo). Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: non serve). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2018-01-01_2018-12-31_a_mano.json, sha256 8acebbb605ccff9fd33d77ae99af6474bc5054b1dbb0f152e5f2bcb190ee8340; proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2018-09-18T20:30:00+00:00",
+   "spiegazione": "martedì 18/09/2018 alle 16:30 ET (15:30 CT): 16:30 ET, ora del rapporto settimanale API sulle scorte di greggio (il martedì; il giorno dopo nelle settimane con un lunedì festivo). Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: non serve). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2018-01-01_2018-12-31_a_mano.json, sha256 8acebbb605ccff9fd33d77ae99af6474bc5054b1dbb0f152e5f2bcb190ee8340; proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2018-09-25T20:30:00+00:00",
+   "spiegazione": "martedì 25/09/2018 alle 16:30 ET (15:30 CT): 16:30 ET, ora del rapporto settimanale API sulle scorte di greggio (il martedì; il giorno dopo nelle settimane con un lunedì festivo). Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: non serve). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2018-01-01_2018-12-31_a_mano.json, sha256 8acebbb605ccff9fd33d77ae99af6474bc5054b1dbb0f152e5f2bcb190ee8340; proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2018-10-16T20:30:00+00:00",
+   "spiegazione": "martedì 16/10/2018 alle 16:30 ET (15:30 CT): 16:30 ET, ora del rapporto settimanale API sulle scorte di greggio (il martedì; il giorno dopo nelle settimane con un lunedì festivo). Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: non serve). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2018-01-01_2018-12-31_a_mano.json, sha256 8acebbb605ccff9fd33d77ae99af6474bc5054b1dbb0f152e5f2bcb190ee8340; proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2018-11-06T21:30:00+00:00",
+   "spiegazione": "martedì 06/11/2018 alle 16:30 ET (15:30 CT): 16:30 ET, ora del rapporto settimanale API sulle scorte di greggio (il martedì; il giorno dopo nelle settimane con un lunedì festivo). Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: non serve). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2018-01-01_2018-12-31_a_mano.json, sha256 8acebbb605ccff9fd33d77ae99af6474bc5054b1dbb0f152e5f2bcb190ee8340; proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2018-11-23T03:09:00+00:00",
+   "spiegazione": "giovedì 22/11/2018 alle 22:09 ET (21:09 CT): movimento del solo mercato, con volume; causa non identificata nelle fonti in casa. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: GC [omesso: dati del fornitore] bp (volume ×[omesso: dati del fornitore]). Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: tiene). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2018-01-01_2018-12-31_a_mano.json, sha256 8acebbb605ccff9fd33d77ae99af6474bc5054b1dbb0f152e5f2bcb190ee8340; proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2018-12-11T21:30:00+00:00",
+   "spiegazione": "martedì 11/12/2018 alle 16:30 ET (15:30 CT): 16:30 ET, ora del rapporto settimanale API sulle scorte di greggio (il martedì; il giorno dopo nelle settimane con un lunedì festivo). Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: tiene). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2018-01-01_2018-12-31_a_mano.json, sha256 8acebbb605ccff9fd33d77ae99af6474bc5054b1dbb0f152e5f2bcb190ee8340; proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2018-12-18T05:58:00+00:00",
+   "spiegazione": "martedì 18/12/2018 alle 00:58 ET (23:58 CT): movimento del solo mercato, con volume; causa non identificata nelle fonti in casa. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: non serve). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2018-01-01_2018-12-31_a_mano.json, sha256 8acebbb605ccff9fd33d77ae99af6474bc5054b1dbb0f152e5f2bcb190ee8340; proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2019-04-21T22:00:00+00:00",
+   "spiegazione": "Classe riapertura: primo minuto aperto 2019-04-21 22:00 UTC dopo una chiusura dichiarata del calendario. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore], volume [omesso: dati del fornitore]; close prima [omesso: dati del fornitore]; rendimento sul close prima [omesso: dati del fornitore] volte la scala e ampiezza [omesso: dati del fornitore] volte (scala [omesso: dati del fornitore] bp, media dei true range delle barre vere prima); livello nelle 10 barre dopo: non serve (close [omesso: dati del fornitore]). Movimento vero alla classe di calendario indicata: resta com'è.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2019-01-01_2019-12-31.json, sha256 ba569c17cfd23004c0d39ba3948d3440ffbd59cf27534e6b8eb85b2269e317ba; campione di 6 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 8 su 8)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2019-05-05T22:00:00+00:00",
+   "spiegazione": "Classe riapertura: primo minuto aperto 2019-05-05 22:00 UTC dopo una chiusura dichiarata del calendario. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore], volume [omesso: dati del fornitore]; close prima [omesso: dati del fornitore]; rendimento sul close prima [omesso: dati del fornitore] volte la scala e ampiezza [omesso: dati del fornitore] volte (scala [omesso: dati del fornitore] bp, media dei true range delle barre vere prima); livello nelle 10 barre dopo: non serve (close [omesso: dati del fornitore]). Movimento vero alla classe di calendario indicata: resta com'è.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2019-01-01_2019-12-31.json, sha256 ba569c17cfd23004c0d39ba3948d3440ffbd59cf27534e6b8eb85b2269e317ba; campione di 6 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 8 su 8)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2019-05-19T22:00:00+00:00",
+   "spiegazione": "Classe riapertura: primo minuto aperto 2019-05-19 22:00 UTC dopo una chiusura dichiarata del calendario. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore], volume [omesso: dati del fornitore]; close prima [omesso: dati del fornitore]; rendimento sul close prima [omesso: dati del fornitore] volte la scala e ampiezza [omesso: dati del fornitore] volte (scala [omesso: dati del fornitore] bp, media dei true range delle barre vere prima); livello nelle 10 barre dopo: non serve (close [omesso: dati del fornitore]). Movimento vero alla classe di calendario indicata: resta com'è.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2019-01-01_2019-12-31.json, sha256 ba569c17cfd23004c0d39ba3948d3440ffbd59cf27534e6b8eb85b2269e317ba; campione di 6 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 8 su 8)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2019-06-30T22:00:00+00:00",
+   "spiegazione": "Classe riapertura: primo minuto aperto 2019-06-30 22:00 UTC dopo una chiusura dichiarata del calendario. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore], volume [omesso: dati del fornitore]; close prima [omesso: dati del fornitore]; rendimento sul close prima [omesso: dati del fornitore] volte la scala e ampiezza [omesso: dati del fornitore] volte (scala [omesso: dati del fornitore] bp, media dei true range delle barre vere prima); livello nelle 10 barre dopo: non serve (close [omesso: dati del fornitore]). Movimento vero alla classe di calendario indicata: resta com'è.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2019-01-01_2019-12-31.json, sha256 ba569c17cfd23004c0d39ba3948d3440ffbd59cf27534e6b8eb85b2269e317ba; campione di 6 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 8 su 8)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2019-09-01T22:00:00+00:00",
+   "spiegazione": "Classe riapertura: primo minuto aperto 2019-09-01 22:00 UTC dopo una chiusura dichiarata del calendario. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore], volume [omesso: dati del fornitore]; close prima [omesso: dati del fornitore]; rendimento sul close prima [omesso: dati del fornitore] volte la scala e ampiezza [omesso: dati del fornitore] volte (scala [omesso: dati del fornitore] bp, media dei true range delle barre vere prima); livello nelle 10 barre dopo: non serve (close [omesso: dati del fornitore]). Movimento vero alla classe di calendario indicata: resta com'è.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2019-01-01_2019-12-31.json, sha256 ba569c17cfd23004c0d39ba3948d3440ffbd59cf27534e6b8eb85b2269e317ba; campione di 6 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 8 su 8)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2019-09-15T22:02:00+00:00",
+   "spiegazione": "Classe riapertura: primo minuto aperto 2019-09-15 22:00 UTC dopo una chiusura dichiarata del calendario. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore], volume [omesso: dati del fornitore]; close prima [omesso: dati del fornitore]; rendimento sul close prima [omesso: dati del fornitore] volte la scala e ampiezza [omesso: dati del fornitore] volte (scala [omesso: dati del fornitore] bp, media dei true range delle barre vere prima); livello nelle 10 barre dopo: non serve (close [omesso: dati del fornitore]). Movimento vero alla classe di calendario indicata: resta com'è.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2019-01-01_2019-12-31.json, sha256 ba569c17cfd23004c0d39ba3948d3440ffbd59cf27534e6b8eb85b2269e317ba; campione di 6 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 8 su 8)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2019-09-22T22:00:00+00:00",
+   "spiegazione": "Classe riapertura: primo minuto aperto 2019-09-22 22:00 UTC dopo una chiusura dichiarata del calendario. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore], volume [omesso: dati del fornitore]; close prima [omesso: dati del fornitore]; rendimento sul close prima [omesso: dati del fornitore] volte la scala e ampiezza [omesso: dati del fornitore] volte (scala [omesso: dati del fornitore] bp, media dei true range delle barre vere prima); livello nelle 10 barre dopo: non serve (close [omesso: dati del fornitore]). Movimento vero alla classe di calendario indicata: resta com'è.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2019-01-01_2019-12-31.json, sha256 ba569c17cfd23004c0d39ba3948d3440ffbd59cf27534e6b8eb85b2269e317ba; campione di 6 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 8 su 8)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2019-01-23T21:30:00+00:00",
+   "spiegazione": "mercoledì 23/01/2019 alle 16:30 ET (15:30 CT): 16:30 ET, ora del rapporto settimanale API sulle scorte di greggio (il martedì; il giorno dopo nelle settimane con un lunedì festivo). Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: non serve). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2019-01-01_2019-12-31_a_mano.json, sha256 698bef8899736ef6b7cfb1938b323c99046f2be9e5052979fe8bc9406bf37681; proposte CL_2019-01-01_2019-12-31.json, sha256 ba569c17cfd23004c0d39ba3948d3440ffbd59cf27534e6b8eb85b2269e317ba; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2019-02-15T00:01:00+00:00",
+   "spiegazione": "giovedì 14/02/2019 alle 19:01 ET (18:01 CT): movimento del solo mercato, con volume; causa non identificata nelle fonti in casa. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: non serve). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2019-01-01_2019-12-31_a_mano.json, sha256 698bef8899736ef6b7cfb1938b323c99046f2be9e5052979fe8bc9406bf37681; proposte CL_2019-01-01_2019-12-31.json, sha256 ba569c17cfd23004c0d39ba3948d3440ffbd59cf27534e6b8eb85b2269e317ba; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2019-02-26T21:30:00+00:00",
+   "spiegazione": "martedì 26/02/2019 alle 16:30 ET (15:30 CT): 16:30 ET, ora del rapporto settimanale API sulle scorte di greggio (il martedì; il giorno dopo nelle settimane con un lunedì festivo). Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: tiene). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2019-01-01_2019-12-31_a_mano.json, sha256 698bef8899736ef6b7cfb1938b323c99046f2be9e5052979fe8bc9406bf37681; proposte CL_2019-01-01_2019-12-31.json, sha256 ba569c17cfd23004c0d39ba3948d3440ffbd59cf27534e6b8eb85b2269e317ba; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2019-03-12T20:30:00+00:00",
+   "spiegazione": "martedì 12/03/2019 alle 16:30 ET (15:30 CT): 16:30 ET, ora del rapporto settimanale API sulle scorte di greggio (il martedì; il giorno dopo nelle settimane con un lunedì festivo). Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: non serve). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2019-01-01_2019-12-31_a_mano.json, sha256 698bef8899736ef6b7cfb1938b323c99046f2be9e5052979fe8bc9406bf37681; proposte CL_2019-01-01_2019-12-31.json, sha256 ba569c17cfd23004c0d39ba3948d3440ffbd59cf27534e6b8eb85b2269e317ba; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2019-04-18T20:30:00+00:00",
+   "spiegazione": "giovedì 18/04/2019 alle 16:30 ET (15:30 CT): 16:30 ET, ora del rapporto settimanale API sulle scorte di greggio (il martedì; il giorno dopo nelle settimane con un lunedì festivo). Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: non serve). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2019-01-01_2019-12-31_a_mano.json, sha256 698bef8899736ef6b7cfb1938b323c99046f2be9e5052979fe8bc9406bf37681; proposte CL_2019-01-01_2019-12-31.json, sha256 ba569c17cfd23004c0d39ba3948d3440ffbd59cf27534e6b8eb85b2269e317ba; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2019-06-25T20:30:00+00:00",
+   "spiegazione": "martedì 25/06/2019 alle 16:30 ET (15:30 CT): 16:30 ET, ora del rapporto settimanale API sulle scorte di greggio (il martedì; il giorno dopo nelle settimane con un lunedì festivo). Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: non serve). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2019-01-01_2019-12-31_a_mano.json, sha256 698bef8899736ef6b7cfb1938b323c99046f2be9e5052979fe8bc9406bf37681; proposte CL_2019-01-01_2019-12-31.json, sha256 ba569c17cfd23004c0d39ba3948d3440ffbd59cf27534e6b8eb85b2269e317ba; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2019-07-09T20:30:00+00:00",
+   "spiegazione": "martedì 09/07/2019 alle 16:30 ET (15:30 CT): 16:30 ET, ora del rapporto settimanale API sulle scorte di greggio (il martedì; il giorno dopo nelle settimane con un lunedì festivo). Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: non serve). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2019-01-01_2019-12-31_a_mano.json, sha256 698bef8899736ef6b7cfb1938b323c99046f2be9e5052979fe8bc9406bf37681; proposte CL_2019-01-01_2019-12-31.json, sha256 ba569c17cfd23004c0d39ba3948d3440ffbd59cf27534e6b8eb85b2269e317ba; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2019-07-16T20:30:00+00:00",
+   "spiegazione": "martedì 16/07/2019 alle 16:30 ET (15:30 CT): 16:30 ET, ora del rapporto settimanale API sulle scorte di greggio (il martedì; il giorno dopo nelle settimane con un lunedì festivo). Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: non serve). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2019-01-01_2019-12-31_a_mano.json, sha256 698bef8899736ef6b7cfb1938b323c99046f2be9e5052979fe8bc9406bf37681; proposte CL_2019-01-01_2019-12-31.json, sha256 ba569c17cfd23004c0d39ba3948d3440ffbd59cf27534e6b8eb85b2269e317ba; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2019-09-15T22:03:00+00:00",
+   "spiegazione": "domenica 15/09/2019 alle 18:03 ET (17:03 CT): primi minuti dopo la riapertura delle 17:00 CT, con il libro ancora sottile. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: tiene). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2019-01-01_2019-12-31_a_mano.json, sha256 698bef8899736ef6b7cfb1938b323c99046f2be9e5052979fe8bc9406bf37681; proposte CL_2019-01-01_2019-12-31.json, sha256 ba569c17cfd23004c0d39ba3948d3440ffbd59cf27534e6b8eb85b2269e317ba; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2019-11-18T07:17:00+00:00",
+   "spiegazione": "lunedì 18/11/2019 alle 02:17 ET (01:17 CT): shock comune a più mercati nello stesso minuto (notizia fuori dai calendari in casa). Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: GC [omesso: dati del fornitore] bp (volume ×[omesso: dati del fornitore]); ES [omesso: dati del fornitore] bp (volume ×[omesso: dati del fornitore]); NQ [omesso: dati del fornitore] bp (volume ×[omesso: dati del fornitore]); ZN [omesso: dati del fornitore] bp (volume ×[omesso: dati del fornitore]). Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: non serve). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2019-01-01_2019-12-31_a_mano.json, sha256 698bef8899736ef6b7cfb1938b323c99046f2be9e5052979fe8bc9406bf37681; proposte CL_2019-01-01_2019-12-31.json, sha256 ba569c17cfd23004c0d39ba3948d3440ffbd59cf27534e6b8eb85b2269e317ba; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2019-12-03T19:08:00+00:00",
+   "spiegazione": "martedì 03/12/2019 alle 14:08 ET (13:08 CT): movimento del solo mercato, con volume; causa non identificata nelle fonti in casa. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: non serve). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2019-01-01_2019-12-31_a_mano.json, sha256 698bef8899736ef6b7cfb1938b323c99046f2be9e5052979fe8bc9406bf37681; proposte CL_2019-01-01_2019-12-31.json, sha256 ba569c17cfd23004c0d39ba3948d3440ffbd59cf27534e6b8eb85b2269e317ba; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2019-12-17T21:30:00+00:00",
+   "spiegazione": "martedì 17/12/2019 alle 16:30 ET (15:30 CT): 16:30 ET, ora del rapporto settimanale API sulle scorte di greggio (il martedì; il giorno dopo nelle settimane con un lunedì festivo). Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: tiene). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2019-01-01_2019-12-31_a_mano.json, sha256 698bef8899736ef6b7cfb1938b323c99046f2be9e5052979fe8bc9406bf37681; proposte CL_2019-01-01_2019-12-31.json, sha256 ba569c17cfd23004c0d39ba3948d3440ffbd59cf27534e6b8eb85b2269e317ba; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2020-01-12T23:00:00+00:00",
+   "spiegazione": "Classe riapertura: primo minuto aperto 2020-01-12 23:00 UTC dopo una chiusura dichiarata del calendario. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore], volume [omesso: dati del fornitore]; close prima [omesso: dati del fornitore]; rendimento sul close prima [omesso: dati del fornitore] volte la scala e ampiezza [omesso: dati del fornitore] volte (scala [omesso: dati del fornitore] bp, media dei true range delle barre vere prima); livello nelle 10 barre dopo: non serve (close [omesso: dati del fornitore]). Movimento vero alla classe di calendario indicata: resta com'è.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2020-01-01_2020-12-31.json, sha256 0a81fb795e07a678e1cb3de19509ff7679fdce392cec87d9ed8c6d2e8f7c2d8e; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 9 su 9)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2020-01-19T23:00:00+00:00",
+   "spiegazione": "Classe riapertura: primo minuto aperto 2020-01-19 23:00 UTC dopo una chiusura dichiarata del calendario. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore], volume [omesso: dati del fornitore]; close prima [omesso: dati del fornitore]; rendimento sul close prima [omesso: dati del fornitore] volte la scala e ampiezza [omesso: dati del fornitore] volte (scala [omesso: dati del fornitore] bp, media dei true range delle barre vere prima); livello nelle 10 barre dopo: non serve (close [omesso: dati del fornitore]). Movimento vero alla classe di calendario indicata: resta com'è.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2020-01-01_2020-12-31.json, sha256 0a81fb795e07a678e1cb3de19509ff7679fdce392cec87d9ed8c6d2e8f7c2d8e; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 9 su 9)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2020-01-26T23:00:00+00:00",
+   "spiegazione": "Classe riapertura: primo minuto aperto 2020-01-26 23:00 UTC dopo una chiusura dichiarata del calendario. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore], volume [omesso: dati del fornitore]; close prima [omesso: dati del fornitore]; rendimento sul close prima [omesso: dati del fornitore] volte la scala e ampiezza [omesso: dati del fornitore] volte (scala [omesso: dati del fornitore] bp, media dei true range delle barre vere prima); livello nelle 10 barre dopo: non serve (close [omesso: dati del fornitore]). Movimento vero alla classe di calendario indicata: resta com'è.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2020-01-01_2020-12-31.json, sha256 0a81fb795e07a678e1cb3de19509ff7679fdce392cec87d9ed8c6d2e8f7c2d8e; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 9 su 9)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2020-02-02T23:00:00+00:00",
+   "spiegazione": "Classe riapertura: primo minuto aperto 2020-02-02 23:00 UTC dopo una chiusura dichiarata del calendario. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore], volume [omesso: dati del fornitore]; close prima [omesso: dati del fornitore]; rendimento sul close prima [omesso: dati del fornitore] volte la scala e ampiezza [omesso: dati del fornitore] volte (scala [omesso: dati del fornitore] bp, media dei true range delle barre vere prima); livello nelle 10 barre dopo: non serve (close [omesso: dati del fornitore]). Movimento vero alla classe di calendario indicata: resta com'è.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2020-01-01_2020-12-31.json, sha256 0a81fb795e07a678e1cb3de19509ff7679fdce392cec87d9ed8c6d2e8f7c2d8e; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 9 su 9)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2020-03-08T22:02:00+00:00",
+   "spiegazione": "Classe riapertura: primo minuto aperto 2020-03-08 22:00 UTC dopo una chiusura dichiarata del calendario. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore], volume [omesso: dati del fornitore]; close prima [omesso: dati del fornitore]; rendimento sul close prima [omesso: dati del fornitore] volte la scala e ampiezza [omesso: dati del fornitore] volte (scala [omesso: dati del fornitore] bp, media dei true range delle barre vere prima); livello nelle 10 barre dopo: non serve (close [omesso: dati del fornitore]). Movimento vero alla classe di calendario indicata: resta com'è.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2020-01-01_2020-12-31.json, sha256 0a81fb795e07a678e1cb3de19509ff7679fdce392cec87d9ed8c6d2e8f7c2d8e; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 9 su 9)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2020-05-06T22:00:00+00:00",
+   "spiegazione": "Classe riapertura: primo minuto aperto 2020-05-06 22:00 UTC dopo una chiusura dichiarata del calendario. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore], volume [omesso: dati del fornitore]; close prima [omesso: dati del fornitore]; rendimento sul close prima [omesso: dati del fornitore] volte la scala e ampiezza [omesso: dati del fornitore] volte (scala [omesso: dati del fornitore] bp, media dei true range delle barre vere prima); livello nelle 10 barre dopo: non serve (close [omesso: dati del fornitore]). Movimento vero alla classe di calendario indicata: resta com'è.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2020-01-01_2020-12-31.json, sha256 0a81fb795e07a678e1cb3de19509ff7679fdce392cec87d9ed8c6d2e8f7c2d8e; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 9 su 9)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2020-08-09T22:00:00+00:00",
+   "spiegazione": "Classe riapertura: primo minuto aperto 2020-08-09 22:00 UTC dopo una chiusura dichiarata del calendario. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore], volume [omesso: dati del fornitore]; close prima [omesso: dati del fornitore]; rendimento sul close prima [omesso: dati del fornitore] volte la scala e ampiezza [omesso: dati del fornitore] volte (scala [omesso: dati del fornitore] bp, media dei true range delle barre vere prima); livello nelle 10 barre dopo: non serve (close [omesso: dati del fornitore]). Movimento vero alla classe di calendario indicata: resta com'è.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2020-01-01_2020-12-31.json, sha256 0a81fb795e07a678e1cb3de19509ff7679fdce392cec87d9ed8c6d2e8f7c2d8e; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 9 su 9)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2020-11-01T23:00:00+00:00",
+   "spiegazione": "Classe riapertura: primo minuto aperto 2020-11-01 23:00 UTC dopo una chiusura dichiarata del calendario. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore], volume [omesso: dati del fornitore]; close prima [omesso: dati del fornitore]; rendimento sul close prima [omesso: dati del fornitore] volte la scala e ampiezza [omesso: dati del fornitore] volte (scala [omesso: dati del fornitore] bp, media dei true range delle barre vere prima); livello nelle 10 barre dopo: non serve (close [omesso: dati del fornitore]). Movimento vero alla classe di calendario indicata: resta com'è.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2020-01-01_2020-12-31.json, sha256 0a81fb795e07a678e1cb3de19509ff7679fdce392cec87d9ed8c6d2e8f7c2d8e; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 9 su 9)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2020-12-20T23:00:00+00:00",
+   "spiegazione": "Classe riapertura: primo minuto aperto 2020-12-20 23:00 UTC dopo una chiusura dichiarata del calendario. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore], volume [omesso: dati del fornitore]; close prima [omesso: dati del fornitore]; rendimento sul close prima [omesso: dati del fornitore] volte la scala e ampiezza [omesso: dati del fornitore] volte (scala [omesso: dati del fornitore] bp, media dei true range delle barre vere prima); livello nelle 10 barre dopo: non serve (close [omesso: dati del fornitore]). Movimento vero alla classe di calendario indicata: resta com'è.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2020-01-01_2020-12-31.json, sha256 0a81fb795e07a678e1cb3de19509ff7679fdce392cec87d9ed8c6d2e8f7c2d8e; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 9 su 9)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2020-01-05T23:01:00+00:00",
+   "spiegazione": "domenica 05/01/2020 alle 18:01 ET (17:01 CT): primi minuti dopo la riapertura delle 17:00 CT, con il libro ancora sottile. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: GC [omesso: dati del fornitore] bp (volume ×[omesso: dati del fornitore]). Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: non serve). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2020-01-01_2020-12-31_a_mano.json, sha256 2c11b8dabb4d7353e0f229d96d6d40cbf6d1d4ff6b7137b8576a73da62140272; proposte CL_2020-01-01_2020-12-31.json, sha256 0a81fb795e07a678e1cb3de19509ff7679fdce392cec87d9ed8c6d2e8f7c2d8e; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2020-05-11T12:00:00+00:00",
+   "spiegazione": "lunedì 11/05/2020 alle 08:00 ET (07:00 CT): movimento del solo mercato, con volume; causa non identificata nelle fonti in casa. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: non serve). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2020-01-01_2020-12-31_a_mano.json, sha256 2c11b8dabb4d7353e0f229d96d6d40cbf6d1d4ff6b7137b8576a73da62140272; proposte CL_2020-01-01_2020-12-31.json, sha256 0a81fb795e07a678e1cb3de19509ff7679fdce392cec87d9ed8c6d2e8f7c2d8e; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2020-10-27T20:30:00+00:00",
+   "spiegazione": "martedì 27/10/2020 alle 16:30 ET (15:30 CT): 16:30 ET, ora del rapporto settimanale API sulle scorte di greggio (il martedì; il giorno dopo nelle settimane con un lunedì festivo). Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: non serve). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2020-01-01_2020-12-31_a_mano.json, sha256 2c11b8dabb4d7353e0f229d96d6d40cbf6d1d4ff6b7137b8576a73da62140272; proposte CL_2020-01-01_2020-12-31.json, sha256 0a81fb795e07a678e1cb3de19509ff7679fdce392cec87d9ed8c6d2e8f7c2d8e; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2020-12-01T21:30:00+00:00",
+   "spiegazione": "martedì 01/12/2020 alle 16:30 ET (15:30 CT): 16:30 ET, ora del rapporto settimanale API sulle scorte di greggio (il martedì; il giorno dopo nelle settimane con un lunedì festivo). Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: non serve). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2020-01-01_2020-12-31_a_mano.json, sha256 2c11b8dabb4d7353e0f229d96d6d40cbf6d1d4ff6b7137b8576a73da62140272; proposte CL_2020-01-01_2020-12-31.json, sha256 0a81fb795e07a678e1cb3de19509ff7679fdce392cec87d9ed8c6d2e8f7c2d8e; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2020-12-04T01:45:00+00:00",
+   "spiegazione": "giovedì 03/12/2020 alle 20:45 ET (19:45 CT): movimento del solo mercato, con volume; causa non identificata nelle fonti in casa. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: non serve). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2020-01-01_2020-12-31_a_mano.json, sha256 2c11b8dabb4d7353e0f229d96d6d40cbf6d1d4ff6b7137b8576a73da62140272; proposte CL_2020-01-01_2020-12-31.json, sha256 0a81fb795e07a678e1cb3de19509ff7679fdce392cec87d9ed8c6d2e8f7c2d8e; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2020-12-29T21:30:00+00:00",
+   "spiegazione": "martedì 29/12/2020 alle 16:30 ET (15:30 CT): 16:30 ET, ora del rapporto settimanale API sulle scorte di greggio (il martedì; il giorno dopo nelle settimane con un lunedì festivo). Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: non serve). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2020-01-01_2020-12-31_a_mano.json, sha256 2c11b8dabb4d7353e0f229d96d6d40cbf6d1d4ff6b7137b8576a73da62140272; proposte CL_2020-01-01_2020-12-31.json, sha256 0a81fb795e07a678e1cb3de19509ff7679fdce392cec87d9ed8c6d2e8f7c2d8e; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2021-02-14T23:00:00+00:00",
+   "spiegazione": "Classe riapertura: primo minuto aperto 2021-02-14 23:00 UTC dopo una chiusura dichiarata del calendario. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore], volume [omesso: dati del fornitore]; close prima [omesso: dati del fornitore]; rendimento sul close prima [omesso: dati del fornitore] volte la scala e ampiezza [omesso: dati del fornitore] volte (scala [omesso: dati del fornitore] bp, media dei true range delle barre vere prima); livello nelle 10 barre dopo: non serve (close [omesso: dati del fornitore]). Movimento vero alla classe di calendario indicata: resta com'è.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2021-01-01_2021-12-31.json, sha256 c1d5ed31ce13c1c90064e34778b95998291c54b6042bf3e374f48115c8ec4d71; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 9 su 9)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2021-03-07T23:00:00+00:00",
+   "spiegazione": "Classe riapertura: primo minuto aperto 2021-03-07 23:00 UTC dopo una chiusura dichiarata del calendario. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore], volume [omesso: dati del fornitore]; close prima [omesso: dati del fornitore]; rendimento sul close prima [omesso: dati del fornitore] volte la scala e ampiezza [omesso: dati del fornitore] volte (scala [omesso: dati del fornitore] bp, media dei true range delle barre vere prima); livello nelle 10 barre dopo: non serve (close [omesso: dati del fornitore]). Movimento vero alla classe di calendario indicata: resta com'è.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2021-01-01_2021-12-31.json, sha256 c1d5ed31ce13c1c90064e34778b95998291c54b6042bf3e374f48115c8ec4d71; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 9 su 9)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2021-05-09T22:00:00+00:00",
+   "spiegazione": "Classe riapertura: primo minuto aperto 2021-05-09 22:00 UTC dopo una chiusura dichiarata del calendario. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore], volume [omesso: dati del fornitore]; close prima [omesso: dati del fornitore]; rendimento sul close prima [omesso: dati del fornitore] volte la scala e ampiezza [omesso: dati del fornitore] volte (scala [omesso: dati del fornitore] bp, media dei true range delle barre vere prima); livello nelle 10 barre dopo: non serve (close [omesso: dati del fornitore]). Movimento vero alla classe di calendario indicata: resta com'è.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2021-01-01_2021-12-31.json, sha256 c1d5ed31ce13c1c90064e34778b95998291c54b6042bf3e374f48115c8ec4d71; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 9 su 9)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2021-07-18T22:00:00+00:00",
+   "spiegazione": "Classe riapertura: primo minuto aperto 2021-07-18 22:00 UTC dopo una chiusura dichiarata del calendario. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore], volume [omesso: dati del fornitore]; close prima [omesso: dati del fornitore]; rendimento sul close prima [omesso: dati del fornitore] volte la scala e ampiezza [omesso: dati del fornitore] volte (scala [omesso: dati del fornitore] bp, media dei true range delle barre vere prima); livello nelle 10 barre dopo: non serve (close [omesso: dati del fornitore]). Movimento vero alla classe di calendario indicata: resta com'è.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2021-01-01_2021-12-31.json, sha256 c1d5ed31ce13c1c90064e34778b95998291c54b6042bf3e374f48115c8ec4d71; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 9 su 9)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2021-08-08T22:00:00+00:00",
+   "spiegazione": "Classe riapertura: primo minuto aperto 2021-08-08 22:00 UTC dopo una chiusura dichiarata del calendario. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore], volume [omesso: dati del fornitore]; close prima [omesso: dati del fornitore]; rendimento sul close prima [omesso: dati del fornitore] volte la scala e ampiezza [omesso: dati del fornitore] volte (scala [omesso: dati del fornitore] bp, media dei true range delle barre vere prima); livello nelle 10 barre dopo: non serve (close [omesso: dati del fornitore]). Movimento vero alla classe di calendario indicata: resta com'è.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2021-01-01_2021-12-31.json, sha256 c1d5ed31ce13c1c90064e34778b95998291c54b6042bf3e374f48115c8ec4d71; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 9 su 9)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2021-09-26T22:00:00+00:00",
+   "spiegazione": "Classe riapertura: primo minuto aperto 2021-09-26 22:00 UTC dopo una chiusura dichiarata del calendario. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore], volume [omesso: dati del fornitore]; close prima [omesso: dati del fornitore]; rendimento sul close prima [omesso: dati del fornitore] volte la scala e ampiezza [omesso: dati del fornitore] volte (scala [omesso: dati del fornitore] bp, media dei true range delle barre vere prima); livello nelle 10 barre dopo: non serve (close [omesso: dati del fornitore]). Movimento vero alla classe di calendario indicata: resta com'è.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2021-01-01_2021-12-31.json, sha256 c1d5ed31ce13c1c90064e34778b95998291c54b6042bf3e374f48115c8ec4d71; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 9 su 9)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2021-11-14T23:00:00+00:00",
+   "spiegazione": "Classe riapertura: primo minuto aperto 2021-11-14 23:00 UTC dopo una chiusura dichiarata del calendario. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore], volume [omesso: dati del fornitore]; close prima [omesso: dati del fornitore]; rendimento sul close prima [omesso: dati del fornitore] volte la scala e ampiezza [omesso: dati del fornitore] volte (scala [omesso: dati del fornitore] bp, media dei true range delle barre vere prima); livello nelle 10 barre dopo: non serve (close [omesso: dati del fornitore]). Movimento vero alla classe di calendario indicata: resta com'è.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2021-01-01_2021-12-31.json, sha256 c1d5ed31ce13c1c90064e34778b95998291c54b6042bf3e374f48115c8ec4d71; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 9 su 9)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2021-11-21T23:00:00+00:00",
+   "spiegazione": "Classe riapertura: primo minuto aperto 2021-11-21 23:00 UTC dopo una chiusura dichiarata del calendario. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore], volume [omesso: dati del fornitore]; close prima [omesso: dati del fornitore]; rendimento sul close prima [omesso: dati del fornitore] volte la scala e ampiezza [omesso: dati del fornitore] volte (scala [omesso: dati del fornitore] bp, media dei true range delle barre vere prima); livello nelle 10 barre dopo: non serve (close [omesso: dati del fornitore]). Movimento vero alla classe di calendario indicata: resta com'è.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2021-01-01_2021-12-31.json, sha256 c1d5ed31ce13c1c90064e34778b95998291c54b6042bf3e374f48115c8ec4d71; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 9 su 9)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2021-12-19T23:00:00+00:00",
+   "spiegazione": "Classe riapertura: primo minuto aperto 2021-12-19 23:00 UTC dopo una chiusura dichiarata del calendario. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore], volume [omesso: dati del fornitore]; close prima [omesso: dati del fornitore]; rendimento sul close prima [omesso: dati del fornitore] volte la scala e ampiezza [omesso: dati del fornitore] volte (scala [omesso: dati del fornitore] bp, media dei true range delle barre vere prima); livello nelle 10 barre dopo: non serve (close [omesso: dati del fornitore]). Movimento vero alla classe di calendario indicata: resta com'è.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2021-01-01_2021-12-31.json, sha256 c1d5ed31ce13c1c90064e34778b95998291c54b6042bf3e374f48115c8ec4d71; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 9 su 9)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2021-02-22T21:49:00+00:00",
+   "spiegazione": "lunedì 22/02/2021 alle 16:49 ET (15:49 CT): movimento del solo mercato, con volume; causa non identificata nelle fonti in casa. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: non serve). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2021-01-01_2021-12-31_a_mano.json, sha256 93125e605a07ac8b57ae95edc6b946a57ad4e95b2590ec7c0b0110edb523e650; proposte CL_2021-01-01_2021-12-31.json, sha256 c1d5ed31ce13c1c90064e34778b95998291c54b6042bf3e374f48115c8ec4d71; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2021-07-20T20:30:00+00:00",
+   "spiegazione": "martedì 20/07/2021 alle 16:30 ET (15:30 CT): 16:30 ET, ora del rapporto settimanale API sulle scorte di greggio (il martedì; il giorno dopo nelle settimane con un lunedì festivo). Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: non serve). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2021-01-01_2021-12-31_a_mano.json, sha256 93125e605a07ac8b57ae95edc6b946a57ad4e95b2590ec7c0b0110edb523e650; proposte CL_2021-01-01_2021-12-31.json, sha256 c1d5ed31ce13c1c90064e34778b95998291c54b6042bf3e374f48115c8ec4d71; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2022-02-27T23:00:00+00:00",
+   "spiegazione": "Classe riapertura: primo minuto aperto 2022-02-27 23:00 UTC dopo una chiusura dichiarata del calendario. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore], volume [omesso: dati del fornitore]; close prima [omesso: dati del fornitore]; rendimento sul close prima [omesso: dati del fornitore] volte la scala e ampiezza [omesso: dati del fornitore] volte (scala [omesso: dati del fornitore] bp, media dei true range delle barre vere prima); livello nelle 10 barre dopo: non serve (close [omesso: dati del fornitore]). Movimento vero alla classe di calendario indicata: resta com'è.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2022-01-01_2022-12-31.json, sha256 89e9db8c15f31573db12d02636a4e2ddd3e6c23373587392a0c95c49b98cbef3; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 6 su 6)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2022-03-06T23:00:00+00:00",
+   "spiegazione": "Classe riapertura: primo minuto aperto 2022-03-06 23:00 UTC dopo una chiusura dichiarata del calendario. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore], volume [omesso: dati del fornitore]; close prima [omesso: dati del fornitore]; rendimento sul close prima [omesso: dati del fornitore] volte la scala e ampiezza [omesso: dati del fornitore] volte (scala [omesso: dati del fornitore] bp, media dei true range delle barre vere prima); livello nelle 10 barre dopo: non serve (close [omesso: dati del fornitore]). Movimento vero alla classe di calendario indicata: resta com'è.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2022-01-01_2022-12-31.json, sha256 89e9db8c15f31573db12d02636a4e2ddd3e6c23373587392a0c95c49b98cbef3; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 6 su 6)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2022-03-27T22:00:00+00:00",
+   "spiegazione": "Classe riapertura: primo minuto aperto 2022-03-27 22:00 UTC dopo una chiusura dichiarata del calendario. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore], volume [omesso: dati del fornitore]; close prima [omesso: dati del fornitore]; rendimento sul close prima [omesso: dati del fornitore] volte la scala e ampiezza [omesso: dati del fornitore] volte (scala [omesso: dati del fornitore] bp, media dei true range delle barre vere prima); livello nelle 10 barre dopo: non serve (close [omesso: dati del fornitore]). Movimento vero alla classe di calendario indicata: resta com'è.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2022-01-01_2022-12-31.json, sha256 89e9db8c15f31573db12d02636a4e2ddd3e6c23373587392a0c95c49b98cbef3; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 6 su 6)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2022-04-06T22:00:00+00:00",
+   "spiegazione": "Classe riapertura: primo minuto aperto 2022-04-06 22:00 UTC dopo una chiusura dichiarata del calendario. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore], volume [omesso: dati del fornitore]; close prima [omesso: dati del fornitore]; rendimento sul close prima [omesso: dati del fornitore] volte la scala e ampiezza [omesso: dati del fornitore] volte (scala [omesso: dati del fornitore] bp, media dei true range delle barre vere prima); livello nelle 10 barre dopo: non serve (close [omesso: dati del fornitore]). Movimento vero alla classe di calendario indicata: resta com'è.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2022-01-01_2022-12-31.json, sha256 89e9db8c15f31573db12d02636a4e2ddd3e6c23373587392a0c95c49b98cbef3; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 6 su 6)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2022-06-12T22:00:00+00:00",
+   "spiegazione": "Classe riapertura: primo minuto aperto 2022-06-12 22:00 UTC dopo una chiusura dichiarata del calendario. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore], volume [omesso: dati del fornitore]; close prima [omesso: dati del fornitore]; rendimento sul close prima [omesso: dati del fornitore] volte la scala e ampiezza [omesso: dati del fornitore] volte (scala [omesso: dati del fornitore] bp, media dei true range delle barre vere prima); livello nelle 10 barre dopo: non serve (close [omesso: dati del fornitore]). Movimento vero alla classe di calendario indicata: resta com'è.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2022-01-01_2022-12-31.json, sha256 89e9db8c15f31573db12d02636a4e2ddd3e6c23373587392a0c95c49b98cbef3; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 6 su 6)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2022-10-02T22:00:00+00:00",
+   "spiegazione": "Classe riapertura: primo minuto aperto 2022-10-02 22:00 UTC dopo una chiusura dichiarata del calendario. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore], volume [omesso: dati del fornitore]; close prima [omesso: dati del fornitore]; rendimento sul close prima [omesso: dati del fornitore] volte la scala e ampiezza [omesso: dati del fornitore] volte (scala [omesso: dati del fornitore] bp, media dei true range delle barre vere prima); livello nelle 10 barre dopo: non serve (close [omesso: dati del fornitore]). Movimento vero alla classe di calendario indicata: resta com'è.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2022-01-01_2022-12-31.json, sha256 89e9db8c15f31573db12d02636a4e2ddd3e6c23373587392a0c95c49b98cbef3; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 6 su 6)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2022-03-06T23:01:00+00:00",
+   "spiegazione": "domenica 06/03/2022 alle 18:01 ET (17:01 CT): primi minuti dopo la riapertura delle 17:00 CT, con il libro ancora sottile. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: GC [omesso: dati del fornitore] bp (volume ×[omesso: dati del fornitore]). Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: non serve). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2022-01-01_2022-12-31_a_mano.json, sha256 5fa7093de0e33e3fc1f572684561dc309f0f5a37f45326f4b5a1f577e773bc21; proposte CL_2022-01-01_2022-12-31.json, sha256 89e9db8c15f31573db12d02636a4e2ddd3e6c23373587392a0c95c49b98cbef3; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2022-05-10T23:47:00+00:00",
+   "spiegazione": "martedì 10/05/2022 alle 19:47 ET (18:47 CT): movimento del solo mercato, con volume; causa non identificata nelle fonti in casa. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: non serve). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2022-01-01_2022-12-31_a_mano.json, sha256 5fa7093de0e33e3fc1f572684561dc309f0f5a37f45326f4b5a1f577e773bc21; proposte CL_2022-01-01_2022-12-31.json, sha256 89e9db8c15f31573db12d02636a4e2ddd3e6c23373587392a0c95c49b98cbef3; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2022-07-12T23:13:00+00:00",
+   "spiegazione": "martedì 12/07/2022 alle 19:13 ET (18:13 CT): movimento del solo mercato, con volume; causa non identificata nelle fonti in casa. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: tiene). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2022-01-01_2022-12-31_a_mano.json, sha256 5fa7093de0e33e3fc1f572684561dc309f0f5a37f45326f4b5a1f577e773bc21; proposte CL_2022-01-01_2022-12-31.json, sha256 89e9db8c15f31573db12d02636a4e2ddd3e6c23373587392a0c95c49b98cbef3; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2022-11-23T01:00:00+00:00",
+   "spiegazione": "martedì 22/11/2022 alle 20:00 ET (19:00 CT): movimento del solo mercato, con volume; causa non identificata nelle fonti in casa. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: ZN [omesso: dati del fornitore] bp (volume ×[omesso: dati del fornitore]). Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: non serve). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2022-01-01_2022-12-31_a_mano.json, sha256 5fa7093de0e33e3fc1f572684561dc309f0f5a37f45326f4b5a1f577e773bc21; proposte CL_2022-01-01_2022-12-31.json, sha256 89e9db8c15f31573db12d02636a4e2ddd3e6c23373587392a0c95c49b98cbef3; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2023-03-26T22:00:00+00:00",
+   "spiegazione": "Classe riapertura: primo minuto aperto 2023-03-26 22:00 UTC dopo una chiusura dichiarata del calendario. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore], volume [omesso: dati del fornitore]; close prima [omesso: dati del fornitore]; rendimento sul close prima [omesso: dati del fornitore] volte la scala e ampiezza [omesso: dati del fornitore] volte (scala [omesso: dati del fornitore] bp, media dei true range delle barre vere prima); livello nelle 10 barre dopo: non serve (close [omesso: dati del fornitore]). Movimento vero alla classe di calendario indicata: resta com'è.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2023-01-01_2023-12-31.json, sha256 f144ab2b825195ab7a52c16fd636b9e3dbcd0824c9b87641b1ec05c0d647e5fd; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 7 su 7)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2023-04-02T22:00:00+00:00",
+   "spiegazione": "Classe riapertura: primo minuto aperto 2023-04-02 22:00 UTC dopo una chiusura dichiarata del calendario. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore], volume [omesso: dati del fornitore]; close prima [omesso: dati del fornitore]; rendimento sul close prima [omesso: dati del fornitore] volte la scala e ampiezza [omesso: dati del fornitore] volte (scala [omesso: dati del fornitore] bp, media dei true range delle barre vere prima); livello nelle 10 barre dopo: non serve (close [omesso: dati del fornitore]). Movimento vero alla classe di calendario indicata: resta com'è.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2023-01-01_2023-12-31.json, sha256 f144ab2b825195ab7a52c16fd636b9e3dbcd0824c9b87641b1ec05c0d647e5fd; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 7 su 7)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2023-06-04T22:00:00+00:00",
+   "spiegazione": "Classe riapertura: primo minuto aperto 2023-06-04 22:00 UTC dopo una chiusura dichiarata del calendario. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore], volume [omesso: dati del fornitore]; close prima [omesso: dati del fornitore]; rendimento sul close prima [omesso: dati del fornitore] volte la scala e ampiezza [omesso: dati del fornitore] volte (scala [omesso: dati del fornitore] bp, media dei true range delle barre vere prima); livello nelle 10 barre dopo: non serve (close [omesso: dati del fornitore]). Movimento vero alla classe di calendario indicata: resta com'è.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2023-01-01_2023-12-31.json, sha256 f144ab2b825195ab7a52c16fd636b9e3dbcd0824c9b87641b1ec05c0d647e5fd; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 7 su 7)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2023-10-08T22:00:00+00:00",
+   "spiegazione": "Classe riapertura: primo minuto aperto 2023-10-08 22:00 UTC dopo una chiusura dichiarata del calendario. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore], volume [omesso: dati del fornitore]; close prima [omesso: dati del fornitore]; rendimento sul close prima [omesso: dati del fornitore] volte la scala e ampiezza [omesso: dati del fornitore] volte (scala [omesso: dati del fornitore] bp, media dei true range delle barre vere prima); livello nelle 10 barre dopo: non serve (close [omesso: dati del fornitore]). Movimento vero alla classe di calendario indicata: resta com'è.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2023-01-01_2023-12-31.json, sha256 f144ab2b825195ab7a52c16fd636b9e3dbcd0824c9b87641b1ec05c0d647e5fd; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 7 su 7)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2023-10-15T22:00:00+00:00",
+   "spiegazione": "Classe riapertura: primo minuto aperto 2023-10-15 22:00 UTC dopo una chiusura dichiarata del calendario. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore], volume [omesso: dati del fornitore]; close prima [omesso: dati del fornitore]; rendimento sul close prima [omesso: dati del fornitore] volte la scala e ampiezza [omesso: dati del fornitore] volte (scala [omesso: dati del fornitore] bp, media dei true range delle barre vere prima); livello nelle 10 barre dopo: non serve (close [omesso: dati del fornitore]). Movimento vero alla classe di calendario indicata: resta com'è.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2023-01-01_2023-12-31.json, sha256 f144ab2b825195ab7a52c16fd636b9e3dbcd0824c9b87641b1ec05c0d647e5fd; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 7 su 7)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2023-10-22T22:00:00+00:00",
+   "spiegazione": "Classe riapertura: primo minuto aperto 2023-10-22 22:00 UTC dopo una chiusura dichiarata del calendario. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore], volume [omesso: dati del fornitore]; close prima [omesso: dati del fornitore]; rendimento sul close prima [omesso: dati del fornitore] volte la scala e ampiezza [omesso: dati del fornitore] volte (scala [omesso: dati del fornitore] bp, media dei true range delle barre vere prima); livello nelle 10 barre dopo: non serve (close [omesso: dati del fornitore]). Movimento vero alla classe di calendario indicata: resta com'è.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2023-01-01_2023-12-31.json, sha256 f144ab2b825195ab7a52c16fd636b9e3dbcd0824c9b87641b1ec05c0d647e5fd; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 7 su 7)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2023-11-19T23:00:00+00:00",
+   "spiegazione": "Classe riapertura: primo minuto aperto 2023-11-19 23:00 UTC dopo una chiusura dichiarata del calendario. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore], volume [omesso: dati del fornitore]; close prima [omesso: dati del fornitore]; rendimento sul close prima [omesso: dati del fornitore] volte la scala e ampiezza [omesso: dati del fornitore] volte (scala [omesso: dati del fornitore] bp, media dei true range delle barre vere prima); livello nelle 10 barre dopo: non serve (close [omesso: dati del fornitore]). Movimento vero alla classe di calendario indicata: resta com'è.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2023-01-01_2023-12-31.json, sha256 f144ab2b825195ab7a52c16fd636b9e3dbcd0824c9b87641b1ec05c0d647e5fd; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 7 su 7)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2023-05-03T22:02:00+00:00",
+   "spiegazione": "mercoledì 03/05/2023 alle 18:02 ET (17:02 CT): primi minuti dopo la riapertura delle 17:00 CT, con il libro ancora sottile. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: GC [omesso: dati del fornitore] bp (volume ×[omesso: dati del fornitore]). Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: tiene). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2023-01-01_2023-12-31_a_mano.json, sha256 bda316e734d3587e681da9a9916bb971d13bc96547edd89c9fe052ec98521fcd; proposte CL_2023-01-01_2023-12-31.json, sha256 f144ab2b825195ab7a52c16fd636b9e3dbcd0824c9b87641b1ec05c0d647e5fd; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2023-05-03T22:04:00+00:00",
+   "spiegazione": "mercoledì 03/05/2023 alle 18:04 ET (17:04 CT): primi minuti dopo la riapertura delle 17:00 CT, con il libro ancora sottile. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: non tiene). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2023-01-01_2023-12-31_a_mano.json, sha256 bda316e734d3587e681da9a9916bb971d13bc96547edd89c9fe052ec98521fcd; proposte CL_2023-01-01_2023-12-31.json, sha256 f144ab2b825195ab7a52c16fd636b9e3dbcd0824c9b87641b1ec05c0d647e5fd; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2023-05-15T19:53:00+00:00",
+   "spiegazione": "lunedì 15/05/2023 alle 15:53 ET (14:53 CT): movimento del solo mercato, con volume; causa non identificata nelle fonti in casa. Barra: open [omesso: dati del fornitore], high [omesso: dati del fornitore], low [omesso: dati del fornitore], close [omesso: dati del fornitore] contro [omesso: dati del fornitore] ([omesso: dati del fornitore] bp, [omesso: dati del fornitore] volte la scala di [omesso: dati del fornitore] bp), ampiezza [omesso: dati del fornitore] volte, volume [omesso: dati del fornitore]. Nello stesso minuto: nessun altro mercato si muove. Nelle 10 barre dopo: close [omesso: dati del fornitore] (livello: non serve). Movimento vero: resta com'è.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2023-01-01_2023-12-31_a_mano.json, sha256 bda316e734d3587e681da9a9916bb971d13bc96547edd89c9fe052ec98521fcd; proposte CL_2023-01-01_2023-12-31.json, sha256 f144ab2b825195ab7a52c16fd636b9e3dbcd0824c9b87641b1ec05c0d647e5fd; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2024-01-01T23:00:00+00:00",
+   "spiegazione": "Voce del periodo 2024-2025 (esame chiuso e conferma): nella copia pubblica restano solo l'istante, il tipo e la classe; spiegazione omessa: dati del fornitore.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2024-01-01_2024-01-05.json, sha256 7de402a7ec9fb4ef664634d7911e8f395136e8a9209c0b98b52b958e1dc2b8df; campione di 1 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 1 su 1)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2025-01-12T23:00:00+00:00",
+   "spiegazione": "Voce del periodo 2024-2025 (esame chiuso e conferma): nella copia pubblica restano solo l'istante, il tipo e la classe; spiegazione omessa: dati del fornitore.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2025-01-01_2025-09-26.json, sha256 cc7b0a4662723bcd5ffe382e5a1ddfe659d32a4fcd43c45a9ceb4061134d4cff; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 14 su 14)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2025-02-23T23:00:00+00:00",
+   "spiegazione": "Voce del periodo 2024-2025 (esame chiuso e conferma): nella copia pubblica restano solo l'istante, il tipo e la classe; spiegazione omessa: dati del fornitore.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2025-01-01_2025-09-26.json, sha256 cc7b0a4662723bcd5ffe382e5a1ddfe659d32a4fcd43c45a9ceb4061134d4cff; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 14 su 14)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2025-03-30T22:00:00+00:00",
+   "spiegazione": "Voce del periodo 2024-2025 (esame chiuso e conferma): nella copia pubblica restano solo l'istante, il tipo e la classe; spiegazione omessa: dati del fornitore.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2025-01-01_2025-09-26.json, sha256 cc7b0a4662723bcd5ffe382e5a1ddfe659d32a4fcd43c45a9ceb4061134d4cff; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 14 su 14)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2025-04-06T22:00:00+00:00",
+   "spiegazione": "Voce del periodo 2024-2025 (esame chiuso e conferma): nella copia pubblica restano solo l'istante, il tipo e la classe; spiegazione omessa: dati del fornitore.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2025-01-01_2025-09-26.json, sha256 cc7b0a4662723bcd5ffe382e5a1ddfe659d32a4fcd43c45a9ceb4061134d4cff; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 14 su 14)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2025-04-13T22:00:00+00:00",
+   "spiegazione": "Voce del periodo 2024-2025 (esame chiuso e conferma): nella copia pubblica restano solo l'istante, il tipo e la classe; spiegazione omessa: dati del fornitore.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2025-01-01_2025-09-26.json, sha256 cc7b0a4662723bcd5ffe382e5a1ddfe659d32a4fcd43c45a9ceb4061134d4cff; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 14 su 14)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2025-04-27T22:00:00+00:00",
+   "spiegazione": "Voce del periodo 2024-2025 (esame chiuso e conferma): nella copia pubblica restano solo l'istante, il tipo e la classe; spiegazione omessa: dati del fornitore.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2025-01-01_2025-09-26.json, sha256 cc7b0a4662723bcd5ffe382e5a1ddfe659d32a4fcd43c45a9ceb4061134d4cff; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 14 su 14)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2025-05-04T22:00:00+00:00",
+   "spiegazione": "Voce del periodo 2024-2025 (esame chiuso e conferma): nella copia pubblica restano solo l'istante, il tipo e la classe; spiegazione omessa: dati del fornitore.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2025-01-01_2025-09-26.json, sha256 cc7b0a4662723bcd5ffe382e5a1ddfe659d32a4fcd43c45a9ceb4061134d4cff; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 14 su 14)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2025-05-11T22:00:00+00:00",
+   "spiegazione": "Voce del periodo 2024-2025 (esame chiuso e conferma): nella copia pubblica restano solo l'istante, il tipo e la classe; spiegazione omessa: dati del fornitore.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2025-01-01_2025-09-26.json, sha256 cc7b0a4662723bcd5ffe382e5a1ddfe659d32a4fcd43c45a9ceb4061134d4cff; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 14 su 14)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2025-05-18T22:00:00+00:00",
+   "spiegazione": "Voce del periodo 2024-2025 (esame chiuso e conferma): nella copia pubblica restano solo l'istante, il tipo e la classe; spiegazione omessa: dati del fornitore.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2025-01-01_2025-09-26.json, sha256 cc7b0a4662723bcd5ffe382e5a1ddfe659d32a4fcd43c45a9ceb4061134d4cff; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 14 su 14)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2025-06-22T22:00:00+00:00",
+   "spiegazione": "Voce del periodo 2024-2025 (esame chiuso e conferma): nella copia pubblica restano solo l'istante, il tipo e la classe; spiegazione omessa: dati del fornitore.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2025-01-01_2025-09-26.json, sha256 cc7b0a4662723bcd5ffe382e5a1ddfe659d32a4fcd43c45a9ceb4061134d4cff; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 14 su 14)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2025-08-12T22:00:00+00:00",
+   "spiegazione": "Voce del periodo 2024-2025 (esame chiuso e conferma): nella copia pubblica restano solo l'istante, il tipo e la classe; spiegazione omessa: dati del fornitore.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2025-01-01_2025-09-26.json, sha256 cc7b0a4662723bcd5ffe382e5a1ddfe659d32a4fcd43c45a9ceb4061134d4cff; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 14 su 14)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2025-08-17T22:00:00+00:00",
+   "spiegazione": "Voce del periodo 2024-2025 (esame chiuso e conferma): nella copia pubblica restano solo l'istante, il tipo e la classe; spiegazione omessa: dati del fornitore.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2025-01-01_2025-09-26.json, sha256 cc7b0a4662723bcd5ffe382e5a1ddfe659d32a4fcd43c45a9ceb4061134d4cff; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 14 su 14)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2025-09-07T22:00:00+00:00",
+   "spiegazione": "Voce del periodo 2024-2025 (esame chiuso e conferma): nella copia pubblica restano solo l'istante, il tipo e la classe; spiegazione omessa: dati del fornitore.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2025-01-01_2025-09-26.json, sha256 cc7b0a4662723bcd5ffe382e5a1ddfe659d32a4fcd43c45a9ceb4061134d4cff; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 14 su 14)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2025-09-14T22:00:00+00:00",
+   "spiegazione": "Voce del periodo 2024-2025 (esame chiuso e conferma): nella copia pubblica restano solo l'istante, il tipo e la classe; spiegazione omessa: dati del fornitore.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2025-01-01_2025-09-26.json, sha256 cc7b0a4662723bcd5ffe382e5a1ddfe659d32a4fcd43c45a9ceb4061134d4cff; campione di 5 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 14 su 14)",
+   "classe": "riapertura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2025-05-30T11:56:00+00:00",
+   "spiegazione": "Voce del periodo 2024-2025 (esame chiuso e conferma): nella copia pubblica restano solo l'istante, il tipo e la classe; spiegazione omessa: dati del fornitore.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2025-01-01_2025-09-26_a_mano.json, sha256 f0d0e053714bf9299e29de1bf294c6a0d5ad53aaa6c8af9a8e111a74e8953a6e; proposte CL_2025-01-01_2025-09-26.json, sha256 cc7b0a4662723bcd5ffe382e5a1ddfe659d32a4fcd43c45a9ceb4061134d4cff; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2025-06-18T19:13:00+00:00",
+   "spiegazione": "Voce del periodo 2024-2025 (esame chiuso e conferma): nella copia pubblica restano solo l'istante, il tipo e la classe; spiegazione omessa: dati del fornitore.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2025-01-01_2025-09-26_a_mano.json, sha256 f0d0e053714bf9299e29de1bf294c6a0d5ad53aaa6c8af9a8e111a74e8953a6e; proposte CL_2025-01-01_2025-09-26.json, sha256 cc7b0a4662723bcd5ffe382e5a1ddfe659d32a4fcd43c45a9ceb4061134d4cff; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2025-07-10T11:35:00+00:00",
+   "spiegazione": "Voce del periodo 2024-2025 (esame chiuso e conferma): nella copia pubblica restano solo l'istante, il tipo e la classe; spiegazione omessa: dati del fornitore.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2025-01-01_2025-09-26_a_mano.json, sha256 f0d0e053714bf9299e29de1bf294c6a0d5ad53aaa6c8af9a8e111a74e8953a6e; proposte CL_2025-01-01_2025-09-26.json, sha256 cc7b0a4662723bcd5ffe382e5a1ddfe659d32a4fcd43c45a9ceb4061134d4cff; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "ts_utc": "2025-09-03T09:33:00+00:00",
+   "spiegazione": "Voce del periodo 2024-2025 (esame chiuso e conferma): nella copia pubblica restano solo l'istante, il tipo e la classe; spiegazione omessa: dati del fornitore.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2025-01-01_2025-09-26_a_mano.json, sha256 f0d0e053714bf9299e29de1bf294c6a0d5ad53aaa6c8af9a8e111a74e8953a6e; proposte CL_2025-01-01_2025-09-26.json, sha256 cc7b0a4662723bcd5ffe382e5a1ddfe659d32a4fcd43c45a9ceb4061134d4cff; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  }
+ ],
+ "sessioni_spiegate": [
+  {
+   "sessione": "2020-02-28",
+   "spiegazione": "Sessione 28/02/2020: la prima barra arriva alle 02:00 CT, nove ore dopo l'apertura delle 17:00 CT del 27/02, e dalle 07:59 alle 14:00 CT manca un altro tratto di sei ore; solo per GC, CL e ZN, mentre ES ha la sessione intera. È un buco del dato in una settimana di mercato agitato, non un fatto di mercato: i minuti restano mancanti, buco lungo dichiarato. Da segnalare: riguarda dati usati anche dalla corsa DEF.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2020-01-01_2020-12-31_a_mano.json, sha256 2c11b8dabb4d7353e0f229d96d6d40cbf6d1d4ff6b7137b8576a73da62140272; proposte CL_2020-01-01_2020-12-31.json, sha256 0a81fb795e07a678e1cb3de19509ff7679fdce392cec87d9ed8c6d2e8f7c2d8e; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "sessione": "2020-06-30",
+   "spiegazione": "Sessione 30/06/2020: nessuna barra dalle 09:10 CT alla chiusura delle 16:00 CT, e poi fino alle 19:00 CT, per GC, CL e ZN (590 minuti in fila sul minuto Databento); ES, NQ e 6E hanno la sessione intera e perdono solo le prime due ore di quella dopo. È un buco del dato, non un fatto di mercato: i minuti restano mancanti, buco lungo dichiarato.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2020-01-01_2020-12-31_a_mano.json, sha256 2c11b8dabb4d7353e0f229d96d6d40cbf6d1d4ff6b7137b8576a73da62140272; proposte CL_2020-01-01_2020-12-31.json, sha256 0a81fb795e07a678e1cb3de19509ff7679fdce392cec87d9ed8c6d2e8f7c2d8e; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "sessione": "2020-07-01",
+   "spiegazione": "Sessione 01/07/2020: nessuna barra dalle 17:00 alle 19:00 CT del 30/06, cioè per le prime due ore della sessione, nello stesso intervallo in tutti e sette i mercati (GC, ES, NQ, CL, ZN, 6E, BTC). È un buco del dato, del fornitore o della borsa, non un fatto di mercato: i minuti restano mancanti, buco lungo dichiarato, nessuna barra inventata.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2020-01-01_2020-12-31_a_mano.json, sha256 2c11b8dabb4d7353e0f229d96d6d40cbf6d1d4ff6b7137b8576a73da62140272; proposte CL_2020-01-01_2020-12-31.json, sha256 0a81fb795e07a678e1cb3de19509ff7679fdce392cec87d9ed8c6d2e8f7c2d8e; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  },
+  {
+   "sessione": "2022-07-20",
+   "spiegazione": "Sessione 20/07/2022 di CL: la prima barra arriva alle 19:00 CT del 19/07, due ore dopo l'apertura; il resto della sessione è completo. Buco del dato del solo CL: i minuti restano mancanti, buco lungo dichiarato.",
+   "aggiunto": "2026-10-13 (a mano, una per una: CL_2022-01-01_2022-12-31_a_mano.json, sha256 5fa7093de0e33e3fc1f572684561dc309f0f5a37f45326f4b5a1f577e773bc21; proposte CL_2022-01-01_2022-12-31.json, sha256 89e9db8c15f31573db12d02636a4e2ddd3e6c23373587392a0c95c49b98cbef3; autore Claude (Opus 5.5), dopo aver letto ogni voce (12/10/2026; le voci BTC rilette il 13/10/2026 dopo la correzione del calendario cripto e della classe delle scadenze); sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026))",
+   "classe": "spiegata_a_mano",
+   "letta": true
+  }
+ ],
+ "barre_fuori_sessione_spiegate": [
+  {
+   "ts_utc": "2024-11-15T22:00:00+00:00",
+   "posizione": "al_minuto_di_chiusura",
+   "spiegazione": "Voce del periodo 2024-2025 (esame chiuso e conferma): nella copia pubblica restano solo l'istante, il tipo e la classe; spiegazione omessa: dati del fornitore.",
+   "aggiunto": "2026-10-11 (prove dello step 1 sulla finestra 16/09-29/11/2024 per lo step 2; ERRATA voce 5)"
+  },
+  {
+   "ts_utc": "2018-05-07T21:00:00+00:00",
+   "posizione": "al_minuto_di_chiusura",
+   "spiegazione": "Classe bordo_al_minuto_di_chiusura: barra fuori sessione sul minuto di bordo del calendario; volume [omesso: dati del fornitore], open [omesso: dati del fornitore], close [omesso: dati del fornitore]. Stampa al bordo, non un minuto di negoziazione: si esclude dalle righe e si elenca nel manifesto.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; campione di 9 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 43 su 43)",
+   "classe": "bordo_al_minuto_di_chiusura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2018-05-11T21:00:00+00:00",
+   "posizione": "al_minuto_di_chiusura",
+   "spiegazione": "Classe bordo_al_minuto_di_chiusura: barra fuori sessione sul minuto di bordo del calendario; volume [omesso: dati del fornitore], open [omesso: dati del fornitore], close [omesso: dati del fornitore]. Stampa al bordo, non un minuto di negoziazione: si esclude dalle righe e si elenca nel manifesto.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; campione di 9 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 43 su 43)",
+   "classe": "bordo_al_minuto_di_chiusura",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2018-05-14T21:00:00+00:00",
+   "posizione": "al_minuto_di_chiusura",
+   "spiegazione": "Classe bordo_al_minuto_di_chiusura: barra fuori sessione sul minuto di bordo del calendario; volume [omesso: dati del fornitore], open [omesso: dati del fornitore], close [omesso: dati del fornitore]. Stampa al bordo, non un minuto di negoziazione: si esclude dalle righe e si elenca nel manifesto.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; campione di 9 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 43 su 43)",
+   "classe": "bordo_al_minuto_di_chiusura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2018-05-15T21:00:00+00:00",
+   "posizione": "al_minuto_di_chiusura",
+   "spiegazione": "Classe bordo_al_minuto_di_chiusura: barra fuori sessione sul minuto di bordo del calendario; volume [omesso: dati del fornitore], open [omesso: dati del fornitore], close [omesso: dati del fornitore]. Stampa al bordo, non un minuto di negoziazione: si esclude dalle righe e si elenca nel manifesto.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; campione di 9 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 43 su 43)",
+   "classe": "bordo_al_minuto_di_chiusura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2018-05-16T21:00:00+00:00",
+   "posizione": "al_minuto_di_chiusura",
+   "spiegazione": "Classe bordo_al_minuto_di_chiusura: barra fuori sessione sul minuto di bordo del calendario; volume [omesso: dati del fornitore], open [omesso: dati del fornitore], close [omesso: dati del fornitore]. Stampa al bordo, non un minuto di negoziazione: si esclude dalle righe e si elenca nel manifesto.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; campione di 9 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 43 su 43)",
+   "classe": "bordo_al_minuto_di_chiusura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2018-05-21T21:00:00+00:00",
+   "posizione": "al_minuto_di_chiusura",
+   "spiegazione": "Classe bordo_al_minuto_di_chiusura: barra fuori sessione sul minuto di bordo del calendario; volume [omesso: dati del fornitore], open [omesso: dati del fornitore], close [omesso: dati del fornitore]. Stampa al bordo, non un minuto di negoziazione: si esclude dalle righe e si elenca nel manifesto.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; campione di 9 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 43 su 43)",
+   "classe": "bordo_al_minuto_di_chiusura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2018-05-22T21:00:00+00:00",
+   "posizione": "al_minuto_di_chiusura",
+   "spiegazione": "Classe bordo_al_minuto_di_chiusura: barra fuori sessione sul minuto di bordo del calendario; volume [omesso: dati del fornitore], open [omesso: dati del fornitore], close [omesso: dati del fornitore]. Stampa al bordo, non un minuto di negoziazione: si esclude dalle righe e si elenca nel manifesto.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; campione di 9 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 43 su 43)",
+   "classe": "bordo_al_minuto_di_chiusura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2018-05-23T21:00:00+00:00",
+   "posizione": "al_minuto_di_chiusura",
+   "spiegazione": "Classe bordo_al_minuto_di_chiusura: barra fuori sessione sul minuto di bordo del calendario; volume [omesso: dati del fornitore], open [omesso: dati del fornitore], close [omesso: dati del fornitore]. Stampa al bordo, non un minuto di negoziazione: si esclude dalle righe e si elenca nel manifesto.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; campione di 9 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 43 su 43)",
+   "classe": "bordo_al_minuto_di_chiusura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2018-05-25T21:00:00+00:00",
+   "posizione": "al_minuto_di_chiusura",
+   "spiegazione": "Classe bordo_al_minuto_di_chiusura: barra fuori sessione sul minuto di bordo del calendario; volume [omesso: dati del fornitore], open [omesso: dati del fornitore], close [omesso: dati del fornitore]. Stampa al bordo, non un minuto di negoziazione: si esclude dalle righe e si elenca nel manifesto.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; campione di 9 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 43 su 43)",
+   "classe": "bordo_al_minuto_di_chiusura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2018-05-28T17:00:00+00:00",
+   "posizione": "al_minuto_di_chiusura",
+   "spiegazione": "Classe bordo_al_minuto_di_chiusura: barra fuori sessione sul minuto di bordo del calendario; volume [omesso: dati del fornitore], open [omesso: dati del fornitore], close [omesso: dati del fornitore]. Stampa al bordo, non un minuto di negoziazione: si esclude dalle righe e si elenca nel manifesto.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; campione di 9 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 43 su 43)",
+   "classe": "bordo_al_minuto_di_chiusura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2018-05-29T21:00:00+00:00",
+   "posizione": "al_minuto_di_chiusura",
+   "spiegazione": "Classe bordo_al_minuto_di_chiusura: barra fuori sessione sul minuto di bordo del calendario; volume [omesso: dati del fornitore], open [omesso: dati del fornitore], close [omesso: dati del fornitore]. Stampa al bordo, non un minuto di negoziazione: si esclude dalle righe e si elenca nel manifesto.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; campione di 9 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 43 su 43)",
+   "classe": "bordo_al_minuto_di_chiusura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2018-05-31T21:00:00+00:00",
+   "posizione": "al_minuto_di_chiusura",
+   "spiegazione": "Classe bordo_al_minuto_di_chiusura: barra fuori sessione sul minuto di bordo del calendario; volume [omesso: dati del fornitore], open [omesso: dati del fornitore], close [omesso: dati del fornitore]. Stampa al bordo, non un minuto di negoziazione: si esclude dalle righe e si elenca nel manifesto.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; campione di 9 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 43 su 43)",
+   "classe": "bordo_al_minuto_di_chiusura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2018-06-01T21:00:00+00:00",
+   "posizione": "al_minuto_di_chiusura",
+   "spiegazione": "Classe bordo_al_minuto_di_chiusura: barra fuori sessione sul minuto di bordo del calendario; volume [omesso: dati del fornitore], open [omesso: dati del fornitore], close [omesso: dati del fornitore]. Stampa al bordo, non un minuto di negoziazione: si esclude dalle righe e si elenca nel manifesto.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; campione di 9 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 43 su 43)",
+   "classe": "bordo_al_minuto_di_chiusura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2018-06-08T21:00:00+00:00",
+   "posizione": "al_minuto_di_chiusura",
+   "spiegazione": "Classe bordo_al_minuto_di_chiusura: barra fuori sessione sul minuto di bordo del calendario; volume [omesso: dati del fornitore], open [omesso: dati del fornitore], close [omesso: dati del fornitore]. Stampa al bordo, non un minuto di negoziazione: si esclude dalle righe e si elenca nel manifesto.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; campione di 9 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 43 su 43)",
+   "classe": "bordo_al_minuto_di_chiusura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2018-06-11T21:00:00+00:00",
+   "posizione": "al_minuto_di_chiusura",
+   "spiegazione": "Classe bordo_al_minuto_di_chiusura: barra fuori sessione sul minuto di bordo del calendario; volume [omesso: dati del fornitore], open [omesso: dati del fornitore], close [omesso: dati del fornitore]. Stampa al bordo, non un minuto di negoziazione: si esclude dalle righe e si elenca nel manifesto.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; campione di 9 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 43 su 43)",
+   "classe": "bordo_al_minuto_di_chiusura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2018-06-12T21:00:00+00:00",
+   "posizione": "al_minuto_di_chiusura",
+   "spiegazione": "Classe bordo_al_minuto_di_chiusura: barra fuori sessione sul minuto di bordo del calendario; volume [omesso: dati del fornitore], open [omesso: dati del fornitore], close [omesso: dati del fornitore]. Stampa al bordo, non un minuto di negoziazione: si esclude dalle righe e si elenca nel manifesto.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; campione di 9 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 43 su 43)",
+   "classe": "bordo_al_minuto_di_chiusura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2018-06-13T21:00:00+00:00",
+   "posizione": "al_minuto_di_chiusura",
+   "spiegazione": "Classe bordo_al_minuto_di_chiusura: barra fuori sessione sul minuto di bordo del calendario; volume [omesso: dati del fornitore], open [omesso: dati del fornitore], close [omesso: dati del fornitore]. Stampa al bordo, non un minuto di negoziazione: si esclude dalle righe e si elenca nel manifesto.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; campione di 9 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 43 su 43)",
+   "classe": "bordo_al_minuto_di_chiusura",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2018-06-14T21:00:00+00:00",
+   "posizione": "al_minuto_di_chiusura",
+   "spiegazione": "Classe bordo_al_minuto_di_chiusura: barra fuori sessione sul minuto di bordo del calendario; volume [omesso: dati del fornitore], open [omesso: dati del fornitore], close [omesso: dati del fornitore]. Stampa al bordo, non un minuto di negoziazione: si esclude dalle righe e si elenca nel manifesto.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; campione di 9 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 43 su 43)",
+   "classe": "bordo_al_minuto_di_chiusura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2018-06-15T21:00:00+00:00",
+   "posizione": "al_minuto_di_chiusura",
+   "spiegazione": "Classe bordo_al_minuto_di_chiusura: barra fuori sessione sul minuto di bordo del calendario; volume [omesso: dati del fornitore], open [omesso: dati del fornitore], close [omesso: dati del fornitore]. Stampa al bordo, non un minuto di negoziazione: si esclude dalle righe e si elenca nel manifesto.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; campione di 9 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 43 su 43)",
+   "classe": "bordo_al_minuto_di_chiusura",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2018-06-20T21:00:00+00:00",
+   "posizione": "al_minuto_di_chiusura",
+   "spiegazione": "Classe bordo_al_minuto_di_chiusura: barra fuori sessione sul minuto di bordo del calendario; volume [omesso: dati del fornitore], open [omesso: dati del fornitore], close [omesso: dati del fornitore]. Stampa al bordo, non un minuto di negoziazione: si esclude dalle righe e si elenca nel manifesto.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; campione di 9 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 43 su 43)",
+   "classe": "bordo_al_minuto_di_chiusura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2018-06-22T21:00:00+00:00",
+   "posizione": "al_minuto_di_chiusura",
+   "spiegazione": "Classe bordo_al_minuto_di_chiusura: barra fuori sessione sul minuto di bordo del calendario; volume [omesso: dati del fornitore], open [omesso: dati del fornitore], close [omesso: dati del fornitore]. Stampa al bordo, non un minuto di negoziazione: si esclude dalle righe e si elenca nel manifesto.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; campione di 9 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 43 su 43)",
+   "classe": "bordo_al_minuto_di_chiusura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2018-06-25T21:00:00+00:00",
+   "posizione": "al_minuto_di_chiusura",
+   "spiegazione": "Classe bordo_al_minuto_di_chiusura: barra fuori sessione sul minuto di bordo del calendario; volume [omesso: dati del fornitore], open [omesso: dati del fornitore], close [omesso: dati del fornitore]. Stampa al bordo, non un minuto di negoziazione: si esclude dalle righe e si elenca nel manifesto.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; campione di 9 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 43 su 43)",
+   "classe": "bordo_al_minuto_di_chiusura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2018-06-26T21:00:00+00:00",
+   "posizione": "al_minuto_di_chiusura",
+   "spiegazione": "Classe bordo_al_minuto_di_chiusura: barra fuori sessione sul minuto di bordo del calendario; volume [omesso: dati del fornitore], open [omesso: dati del fornitore], close [omesso: dati del fornitore]. Stampa al bordo, non un minuto di negoziazione: si esclude dalle righe e si elenca nel manifesto.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; campione di 9 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 43 su 43)",
+   "classe": "bordo_al_minuto_di_chiusura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2018-06-27T21:00:00+00:00",
+   "posizione": "al_minuto_di_chiusura",
+   "spiegazione": "Classe bordo_al_minuto_di_chiusura: barra fuori sessione sul minuto di bordo del calendario; volume [omesso: dati del fornitore], open [omesso: dati del fornitore], close [omesso: dati del fornitore]. Stampa al bordo, non un minuto di negoziazione: si esclude dalle righe e si elenca nel manifesto.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; campione di 9 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 43 su 43)",
+   "classe": "bordo_al_minuto_di_chiusura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2018-06-29T21:00:00+00:00",
+   "posizione": "al_minuto_di_chiusura",
+   "spiegazione": "Classe bordo_al_minuto_di_chiusura: barra fuori sessione sul minuto di bordo del calendario; volume [omesso: dati del fornitore], open [omesso: dati del fornitore], close [omesso: dati del fornitore]. Stampa al bordo, non un minuto di negoziazione: si esclude dalle righe e si elenca nel manifesto.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; campione di 9 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 43 su 43)",
+   "classe": "bordo_al_minuto_di_chiusura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2018-07-02T21:00:00+00:00",
+   "posizione": "al_minuto_di_chiusura",
+   "spiegazione": "Classe bordo_al_minuto_di_chiusura: barra fuori sessione sul minuto di bordo del calendario; volume [omesso: dati del fornitore], open [omesso: dati del fornitore], close [omesso: dati del fornitore]. Stampa al bordo, non un minuto di negoziazione: si esclude dalle righe e si elenca nel manifesto.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; campione di 9 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 43 su 43)",
+   "classe": "bordo_al_minuto_di_chiusura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2018-07-03T21:00:00+00:00",
+   "posizione": "al_minuto_di_chiusura",
+   "spiegazione": "Classe bordo_al_minuto_di_chiusura: barra fuori sessione sul minuto di bordo del calendario; volume [omesso: dati del fornitore], open [omesso: dati del fornitore], close [omesso: dati del fornitore]. Stampa al bordo, non un minuto di negoziazione: si esclude dalle righe e si elenca nel manifesto.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; campione di 9 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 43 su 43)",
+   "classe": "bordo_al_minuto_di_chiusura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2018-07-04T17:00:00+00:00",
+   "posizione": "al_minuto_di_chiusura",
+   "spiegazione": "Classe bordo_al_minuto_di_chiusura: barra fuori sessione sul minuto di bordo del calendario; volume [omesso: dati del fornitore], open [omesso: dati del fornitore], close [omesso: dati del fornitore]. Stampa al bordo, non un minuto di negoziazione: si esclude dalle righe e si elenca nel manifesto.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; campione di 9 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 43 su 43)",
+   "classe": "bordo_al_minuto_di_chiusura",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2018-07-05T21:00:00+00:00",
+   "posizione": "al_minuto_di_chiusura",
+   "spiegazione": "Classe bordo_al_minuto_di_chiusura: barra fuori sessione sul minuto di bordo del calendario; volume [omesso: dati del fornitore], open [omesso: dati del fornitore], close [omesso: dati del fornitore]. Stampa al bordo, non un minuto di negoziazione: si esclude dalle righe e si elenca nel manifesto.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; campione di 9 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 43 su 43)",
+   "classe": "bordo_al_minuto_di_chiusura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2018-07-06T21:00:00+00:00",
+   "posizione": "al_minuto_di_chiusura",
+   "spiegazione": "Classe bordo_al_minuto_di_chiusura: barra fuori sessione sul minuto di bordo del calendario; volume [omesso: dati del fornitore], open [omesso: dati del fornitore], close [omesso: dati del fornitore]. Stampa al bordo, non un minuto di negoziazione: si esclude dalle righe e si elenca nel manifesto.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; campione di 9 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 43 su 43)",
+   "classe": "bordo_al_minuto_di_chiusura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2018-07-09T21:00:00+00:00",
+   "posizione": "al_minuto_di_chiusura",
+   "spiegazione": "Classe bordo_al_minuto_di_chiusura: barra fuori sessione sul minuto di bordo del calendario; volume [omesso: dati del fornitore], open [omesso: dati del fornitore], close [omesso: dati del fornitore]. Stampa al bordo, non un minuto di negoziazione: si esclude dalle righe e si elenca nel manifesto.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; campione di 9 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 43 su 43)",
+   "classe": "bordo_al_minuto_di_chiusura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2018-07-10T21:00:00+00:00",
+   "posizione": "al_minuto_di_chiusura",
+   "spiegazione": "Classe bordo_al_minuto_di_chiusura: barra fuori sessione sul minuto di bordo del calendario; volume [omesso: dati del fornitore], open [omesso: dati del fornitore], close [omesso: dati del fornitore]. Stampa al bordo, non un minuto di negoziazione: si esclude dalle righe e si elenca nel manifesto.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; campione di 9 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 43 su 43)",
+   "classe": "bordo_al_minuto_di_chiusura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2018-07-12T21:00:00+00:00",
+   "posizione": "al_minuto_di_chiusura",
+   "spiegazione": "Classe bordo_al_minuto_di_chiusura: barra fuori sessione sul minuto di bordo del calendario; volume [omesso: dati del fornitore], open [omesso: dati del fornitore], close [omesso: dati del fornitore]. Stampa al bordo, non un minuto di negoziazione: si esclude dalle righe e si elenca nel manifesto.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; campione di 9 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 43 su 43)",
+   "classe": "bordo_al_minuto_di_chiusura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2018-07-13T21:00:00+00:00",
+   "posizione": "al_minuto_di_chiusura",
+   "spiegazione": "Classe bordo_al_minuto_di_chiusura: barra fuori sessione sul minuto di bordo del calendario; volume [omesso: dati del fornitore], open [omesso: dati del fornitore], close [omesso: dati del fornitore]. Stampa al bordo, non un minuto di negoziazione: si esclude dalle righe e si elenca nel manifesto.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; campione di 9 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 43 su 43)",
+   "classe": "bordo_al_minuto_di_chiusura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2018-07-17T21:00:00+00:00",
+   "posizione": "al_minuto_di_chiusura",
+   "spiegazione": "Classe bordo_al_minuto_di_chiusura: barra fuori sessione sul minuto di bordo del calendario; volume [omesso: dati del fornitore], open [omesso: dati del fornitore], close [omesso: dati del fornitore]. Stampa al bordo, non un minuto di negoziazione: si esclude dalle righe e si elenca nel manifesto.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; campione di 9 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 43 su 43)",
+   "classe": "bordo_al_minuto_di_chiusura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2018-07-18T21:00:00+00:00",
+   "posizione": "al_minuto_di_chiusura",
+   "spiegazione": "Classe bordo_al_minuto_di_chiusura: barra fuori sessione sul minuto di bordo del calendario; volume [omesso: dati del fornitore], open [omesso: dati del fornitore], close [omesso: dati del fornitore]. Stampa al bordo, non un minuto di negoziazione: si esclude dalle righe e si elenca nel manifesto.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; campione di 9 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 43 su 43)",
+   "classe": "bordo_al_minuto_di_chiusura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2018-08-01T21:00:00+00:00",
+   "posizione": "al_minuto_di_chiusura",
+   "spiegazione": "Classe bordo_al_minuto_di_chiusura: barra fuori sessione sul minuto di bordo del calendario; volume [omesso: dati del fornitore], open [omesso: dati del fornitore], close [omesso: dati del fornitore]. Stampa al bordo, non un minuto di negoziazione: si esclude dalle righe e si elenca nel manifesto.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; campione di 9 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 43 su 43)",
+   "classe": "bordo_al_minuto_di_chiusura",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2018-08-02T21:00:00+00:00",
+   "posizione": "al_minuto_di_chiusura",
+   "spiegazione": "Classe bordo_al_minuto_di_chiusura: barra fuori sessione sul minuto di bordo del calendario; volume [omesso: dati del fornitore], open [omesso: dati del fornitore], close [omesso: dati del fornitore]. Stampa al bordo, non un minuto di negoziazione: si esclude dalle righe e si elenca nel manifesto.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; campione di 9 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 43 su 43)",
+   "classe": "bordo_al_minuto_di_chiusura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2018-08-03T21:00:00+00:00",
+   "posizione": "al_minuto_di_chiusura",
+   "spiegazione": "Classe bordo_al_minuto_di_chiusura: barra fuori sessione sul minuto di bordo del calendario; volume [omesso: dati del fornitore], open [omesso: dati del fornitore], close [omesso: dati del fornitore]. Stampa al bordo, non un minuto di negoziazione: si esclude dalle righe e si elenca nel manifesto.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; campione di 9 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 43 su 43)",
+   "classe": "bordo_al_minuto_di_chiusura",
+   "letta": true,
+   "nel_campione": false
+  },
+  {
+   "ts_utc": "2018-08-05T21:59:00+00:00",
+   "posizione": "al_minuto_prima_della_riapertura",
+   "spiegazione": "Classe bordo_al_minuto_prima_della_riapertura: barra fuori sessione sul minuto di bordo del calendario; volume [omesso: dati del fornitore], open [omesso: dati del fornitore], close [omesso: dati del fornitore]. Stampa al bordo, non un minuto di negoziazione: si esclude dalle righe e si elenca nel manifesto.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2018-01-01_2018-12-31.json, sha256 b4da8e500ecce52d493569adb7edbd44816ad5a29112ee6746a234d0c66ef708; campione di 9 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 43 su 43)",
+   "classe": "bordo_al_minuto_prima_della_riapertura",
+   "letta": true,
+   "nel_campione": true
+  },
+  {
+   "ts_utc": "2019-05-02T21:00:00+00:00",
+   "posizione": "al_minuto_di_chiusura",
+   "spiegazione": "Classe bordo_al_minuto_di_chiusura: barra fuori sessione sul minuto di bordo del calendario; volume [omesso: dati del fornitore], open [omesso: dati del fornitore], close [omesso: dati del fornitore]. Stampa al bordo, non un minuto di negoziazione: si esclude dalle righe e si elenca nel manifesto.",
+   "aggiunto": "2026-10-13 (accetta-eccezioni: proposte CL_2019-01-01_2019-12-31.json, sha256 ba569c17cfd23004c0d39ba3948d3440ffbd59cf27534e6b8eb85b2269e317ba; campione di 6 voci; lette da Claude (Opus 5.5): tutte le voci lette una per una il 12-13/10/2026; sigillo PROVVISORIO fino alla revisione di Claude (delega V2 di Dennis del 13/10/2026): 8 su 8)",
+   "classe": "bordo_al_minuto_di_chiusura",
+   "letta": true,
+   "nel_campione": true
+  }
+ ]
+}

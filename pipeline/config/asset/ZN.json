@@ -1,0 +1,103 @@
+{
+ "asset": "ZN",
+ "descrizione": "Treasury a 10 anni. Solo mercato incrociato (come in DEF): dati sul contratto di ricerca ZN (Databento ZN.v.0, ohlcv-1m), contratto negoziato ZN con le sue quote bbo-1m (delega multi-asset 16/10/2026).",
+ "ricerca": {
+  "voce_costi": "ZN",
+  "minuto": {
+   "file": "minuto_ZN.parquet",
+   "chiave_manifest": "minuto_ZN",
+   "dbn": "minuto_ZN.dbn.zst",
+   "continuo": "ZN.v.0"
+  },
+  "simboli": {
+   "file": "mappe_ZN.json",
+   "chiave": "ZN.v.0"
+  },
+  "regola_contratto": "continuo Databento v.0 (contratto con più volume); il cambio vale dalle 00:00 UTC della data d'inizio dell'intervallo nei metadati DBN",
+  "volume": "ZN",
+  "scadenze_nel_continuo": null,
+  "nota_scadenze": "nessuna scadenza dentro il continuo v.0: il continuo passa al contratto nuovo prima della scadenza (validazione del calendario 2017-2025, docs/pipeline_pulita/calendario/README.md: i vuoti di scadenza oltre 60 minuti sono solo di BTC)",
+  "radice": "ZN"
+ },
+ "negoziato": {
+  "voce_costi": "ZN",
+  "quote": {
+   "file": "bbo_ZN.parquet",
+   "chiave_manifest": "ZN",
+   "dbn": "bbo_ZN.dbn.zst",
+   "continuo": "ZN.v.0"
+  },
+  "quote_roll": null,
+  "radice": "ZN",
+  "contratto_negoziato": {
+   "regola": "segue_il_contratto_di_ricerca",
+   "origine": "delega mappa dei margini 16/10/2026, lettura non presidiata: il micro (o lo stesso contratto) ha la stessa consegna del contratto di ricerca a volume e cambia nello stesso istante (00:00 UTC della data di cambio del continuo, step 1); la regola COMEX (first notice day) resta all'oro"
+  }
+ },
+ "calendario": {
+  "file": "calendario/cme.json",
+  "gruppo": "tassi"
+ },
+ "eccezioni": "eccezioni/ZN.json",
+ "roll": {
+  "ancoraggio": "prima_barra",
+  "salto": "log close della riga precedente (vecchio contratto) - log open della barra di roll (nuovo contratto), tolto alla barra di roll (decisione D4)"
+ },
+ "bersagli_anticipo": {
+  "origine": "Solo mercato incrociato: nessun bersaglio.",
+  "pivot_righe": null,
+  "w5_barre_orarie": null
+ },
+ "input": {
+  "incrociati": [
+   "BTC",
+   "ES",
+   "CL",
+   "NQ",
+   "6E",
+   "GC"
+  ],
+  "nota_incrociati": "gli stessi mercati dell'oro più GC, meno l'asset (delega multi-asset 16/10/2026); l'ordine di DEF non è verificabile nel worktree: cambia solo l'ordine delle colonne",
+  "eventi": [
+   "macro"
+  ],
+  "cot": {
+   "fonte": "cot_calendari",
+   "file": "cot/cot_ZN_043602.csv",
+   "categoria": "lev_money",
+   "colonna_disponibile": "tff_disponibile_dal_utc",
+   "origine": "CFTC in casa (dati_famiglie/cot); managed_money (disaggregato) per le merci, lev_money (TFF) per i finanziari"
+  },
+  "confronto_volume": {
+   "cartella": "${RFES_DATA_ROOT}/ibkr/raw/TRADES",
+   "manifest": "${RFES_DATA_ROOT}/ibkr/manifest_TRADES.json",
+   "radice_ricerca": "ZN",
+   "radice_negoziato": "ZN",
+   "nota": "cartella IBKR TRADES dell'oro: per questo asset non ci sono file, lo step 3 scrive «misura non disponibile» al roll"
+  }
+ },
+ "prep": {
+  "anticipi": {
+   "Q_R_triangolo": {
+    "righe": "h o T",
+    "minuti_massimi": 240,
+    "origine": "PIANO §6: esattamente h o T minuti, al più 240"
+   },
+   "pivot": {
+    "righe": {
+     "15": 94,
+     "60": 139,
+     "240": 319
+    },
+    "origine": "Fase 0, ALLEGATO_FASE0 §1.1: h + max(window_list) - 1 righe, window_list [20, 40, 60, 80] del run oro (DEF/data/table_GC.json, campo pivot); W5 di quadro_ricerca: 80 + 80 - 1 barre orarie. Valori approvati da Dennis l'11/10 (condizione 3)."
+   },
+   "W5": {
+    "barre_orarie": 159,
+    "origine": "Fase 0, ALLEGATO_FASE0 §1.1: h + max(window_list) - 1 righe, window_list [20, 40, 60, 80] del run oro (DEF/data/table_GC.json, campo pivot); W5 di quadro_ricerca: 80 + 80 - 1 barre orarie. Valori approvati da Dennis l'11/10 (condizione 3)."
+   },
+   "catena_LSTM": {
+    "regola": "misura per perturbazione (controllo c2)"
+   }
+  }
+ }
+}

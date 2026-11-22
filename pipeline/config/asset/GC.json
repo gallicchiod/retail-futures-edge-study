@@ -1,0 +1,140 @@
+{
+ "asset": "GC",
+ "descrizione": "Oro. Dati e (dopo) input e bersagli sul contratto di ricerca GC (Databento GC.v.0, ohlcv-1m). Il contratto negoziato è MGC: quote bbo-1m di MGC.v.0 e voce MGC di COSTI_IBKR.json. Il volume è quello di GC.",
+ "ricerca": {
+  "voce_costi": "GC",
+  "minuto": {
+   "file": "minuto_GC.parquet",
+   "chiave_manifest": "minuto_GC",
+   "dbn": "minuto_GC.dbn.zst",
+   "continuo": "GC.v.0"
+  },
+  "simboli": {
+   "file": "mappe_GC.json",
+   "chiave": "GC.v.0"
+  },
+  "regola_contratto": "continuo Databento v.0 (contratto con più volume); il cambio vale dalle 00:00 UTC della data d'inizio dell'intervallo nei metadati DBN",
+  "volume": "GC (contratto di ricerca), non MGC",
+  "radice": "GC",
+  "scadenze_nel_continuo": null,
+  "nota_scadenze": "nessuna scadenza dentro il continuo v.0: il continuo passa al contratto nuovo prima della scadenza (validazione del calendario 2017-2025, docs/pipeline_pulita/calendario/README.md: i vuoti di scadenza oltre 60 minuti sono solo di BTC)"
+ },
+ "negoziato": {
+  "voce_costi": "MGC",
+  "quote": {
+   "file": "bbo_MGC.parquet",
+   "chiave_manifest": "MGC",
+   "dbn": "bbo_MGC.dbn.zst",
+   "continuo": "MGC.v.0"
+  },
+  "quote_roll": {
+   "descrizione": "Seconda fonte di quote del contratto negoziato nei giorni UTC in cui MGC.v.0 sta su un altro contratto (decisione di Dennis del 12/10/2026 sera): quote Databento bbo-1m comprate per contratto (simbolo grezzo) il 12/10/2026, 44 file (importo pagato omesso nella copia pubblica; ERRATA voce 11, RAPPORTO_ACQUISTI_SIGILLI.md). Il contratto è noto dal simbolo. Nessun ripiego: un file dichiarato e assente o diverso, o una riga che dovrebbe avere la seconda fonte e non sta in una finestra, ferma lo step 1",
+   "cartella": "${RFES_DATA_ROOT}/bbo_MGC_roll",
+   "manifest": "manifest_bbo_roll.json",
+   "sha256_manifest": "f3473f857f078147ddc3b9125e93b6ddf8628546d6aab696efcf035910393b3d",
+   "schema": "bbo-1m",
+   "file": "bbo_{nome}.parquet",
+   "campo_sha": "sha256_parquet",
+   "simbologia_v0": {
+    "file": "${RFES_DATA_ROOT}/misure/preventivo_quote_roll_MGC_2017_2025.json",
+    "sha256": "12d14f735e7b8456c97133a5509d486000dd2f2b3088cc6880e2691f6897170d",
+    "chiave": "intervalli_del_continuo",
+    "nota": "instrument_id → codice dei contratti di MGC.v.0: intervalli dei metadati DBN con il codice risolto da Databento (symbology.resolve) per il preventivo del 12/10/2026 (commit fd65038a)"
+   },
+   "percorsi": "relativi alla radice del repository"
+  },
+  "radice": "MGC",
+  "contratto_negoziato": {
+   "regola": "giorni_dalla_scadenza",
+   "mesi_attivi": [
+    "G",
+    "J",
+    "M",
+    "Q",
+    "Z"
+   ],
+   "mesi_attivi_origine": "successione del continuo GC.v.0 di Databento 2017-2025 (quadro_ricerca/dati_famiglie/databento/mappe_GC.json): passa solo per febbraio, aprile, giugno, agosto e dicembre, mai per ottobre",
+   "riferimento": "first_notice_day",
+   "riferimento_definizione": "ultimo giorno lavorativo della borsa nel mese che precede il mese di consegna (specifica COMEX per GC e MGC)",
+   "n_giorni_lavorativi_prima": 2,
+   "cambio": "alle 00:00 UTC della data di roll",
+   "origine": "regola di roll di quadro_dati (config/global_config.json → roll.famiglie.metalli_consegna_fisica, decisione di Dennis del 28/09/2026) e principio di Dennis del 12/10/2026: lo spread si misura sul contratto più liquido e negoziabile, non su quello in scadenza",
+   "giorni_lavorativi": "calendario della borsa del gruppo (cme.json: giorni di negoziazione non festivi)"
+  }
+ },
+ "calendario": {
+  "file": "calendario/cme.json",
+  "gruppo": "metalli"
+ },
+ "eccezioni": "eccezioni/GC.json",
+ "roll": {
+  "ancoraggio": "prima_barra",
+  "salto": "log close della riga precedente (vecchio contratto) - log open della barra di roll (nuovo contratto), tolto alla barra di roll (decisione D4)"
+ },
+ "bersagli_anticipo": {
+  "origine": "Fase 0, ALLEGATO_FASE0 §1.1: h + max(window_list) - 1 righe, window_list [20, 40, 60, 80] del run oro (DEF/data/table_GC.json, campo pivot); W5 di quadro_ricerca: 80 + 80 - 1 barre orarie. Valori approvati da Dennis l'11/10 (condizione 3).",
+  "pivot_righe": {
+   "15": 94,
+   "60": 139,
+   "240": 319
+  },
+  "w5_barre_orarie": 159
+ },
+ "input": {
+  "incrociati": [
+   "BTC",
+   "ES",
+   "CL",
+   "NQ",
+   "ZN",
+   "6E"
+  ],
+  "nota_incrociati": "stessi mercati e stesso ordine di DEF (CROSS meno l'asset, DEF/common.py:40 e 345-356); i loro dati sono le uscite dello step 1 di ciascun mercato, nella stessa finestra",
+  "eventi": [
+   "macro"
+  ],
+  "cot": {
+   "fonte": "cot_calendari",
+   "file": "cot/cot_GC_088691.csv",
+   "categoria": "managed_money",
+   "colonna_disponibile": "disagg_disponibile_dal_utc",
+   "origine": "DEF/common.py:250-253 (COT_FILES)"
+  },
+  "confronto_def": {
+   "tabella": "${RFES_DATA_ROOT}/def_reference/table_GC.parquet",
+   "manifest": "${RFES_DATA_ROOT}/def_reference/MANIFEST_GC.json",
+   "nota": "sola lettura: la tabella di DEF serve solo a misurare l'equivalenza colonna per colonna"
+  },
+  "confronto_volume": {
+   "cartella": "${RFES_DATA_ROOT}/ibkr/raw/TRADES",
+   "manifest": "${RFES_DATA_ROOT}/ibkr/manifest_TRADES.json",
+   "radice_ricerca": "GC",
+   "radice_negoziato": "MGC",
+   "nota": "minuto IBKR TRADES del contratto MGC con la stessa consegna del contratto GC della riga (allegato §5.5); solo per la misura del volume, non entra negli input"
+  }
+ },
+ "prep": {
+  "anticipi": {
+   "Q_R_triangolo": {
+    "righe": "h o T",
+    "minuti_massimi": 240,
+    "origine": "PIANO §6: esattamente h o T minuti, al più 240"
+   },
+   "pivot": {
+    "righe": {
+     "15": 94,
+     "60": 139,
+     "240": 319
+    },
+    "origine": "Fase 0, ALLEGATO_FASE0 §1.1: h + max(window_list) - 1 righe, window_list [20, 40, 60, 80] del run oro (DEF/data/table_GC.json, campo pivot); W5 di quadro_ricerca: 80 + 80 - 1 barre orarie. Valori approvati da Dennis l'11/10 (condizione 3)."
+   },
+   "W5": {
+    "barre_orarie": 159,
+    "origine": "Fase 0, ALLEGATO_FASE0 §1.1: h + max(window_list) - 1 righe, window_list [20, 40, 60, 80] del run oro (DEF/data/table_GC.json, campo pivot); W5 di quadro_ricerca: 80 + 80 - 1 barre orarie. Valori approvati da Dennis l'11/10 (condizione 3)."
+   },
+   "catena_LSTM": {
+    "regola": "misura per perturbazione (controllo c2)"
+   }
+  }
+ }
+}

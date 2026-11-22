@@ -1,0 +1,59 @@
+{
+ "schema": "schema_stadio_v1",
+ "stadio": "3",
+ "nome": "s03_etichette",
+ "versione": 1,
+ "descrizione": "Schema dati dello Stadio 3 (etichette): ingressi, colonne, tipi, chiavi, regola dei NaN e orizzonte di ogni etichetta. Controllato da pipeline/s03_etichette/schema.py e dai test.",
+ "ingressi": {
+  "prep.parquet": {
+   "da": "stadio 1.4 (3_prep)",
+   "colonne_usate": ["ts", "sessione", "riempito", "roll", "contratto_ricerca", "lo", "lh", "ll", "lc", "atr60_pct", "costo_lato", "mezzo_spread"],
+   "maschera": "ts < esame_dal (config): le righe dell'esame 2024-2025 non vengono lette"
+  },
+  "input.parquet": {
+   "da": "stadio 2 (2_input), 93 colonne float32",
+   "colonne_usate": "le 23 della base (volatilità e orologio) e le rappresentanti di cluster.json che non sono dello zigzag; 4 colonne dello zigzag corretto (piv_*) si calcolano dai prezzi; 3 colonne di calendario (c_*) dal solo ts",
+   "colonne_di_etichetta": "nessuna: né fra le 93 né fra le 68 della misura (controlla_nessuna_etichetta)"
+  }
+ },
+ "chiavi": {
+  "riga": "posizione della riga di decisione in prep.parquet (int64); unica e strettamente crescente; sono le righe a griglia di 15 minuti (minuto UTC multiplo di 15, barra vera)",
+  "ts": "istante della riga di decisione = prep.ts[riga]; l'etichetta è decisa al close della riga, l'ingresso è a lo[riga+1]"
+ },
+ "etichette": {
+  "file": "etichette/<cella>.parquet (una per cella del livello), scritto con research.target_sistema.esiti.Esiti.salva",
+  "colonne": {
+   "riga": "int64", "y": "double", "ref": "int8", "vstat": "int8", "Lp": "double", "Lm": "double", "Up": "int64", "Um": "int64",
+   "c_in": "int64", "c_p": "int64", "c_m": "int64", "c_mm": "int64"
+  },
+  "significato": {
+   "y": "etichetta; NaN dove non è definita (vedi regola_nan)",
+   "Lp, Lm": "uscita gemella: lordo log del trade nel verso +1 (lungo) e -1 (corto); NaN se la finestra non è valida",
+   "Up, Um": "riga d'uscita della gemella nel verso +1 e -1 (-1 se non valida)",
+   "ref, vstat": "orientamento (+1) e verso statico (0 = nessuna operazione): costanti per queste etichette",
+   "c_in, c_p, c_m, c_mm": "righe da cui si leggono i costi (ingresso, uscita lungo, uscita corto, nozionale)"
+  },
+  "per_famiglia": {
+   "Q": {"ruolo": "quando", "valori": [0, 1], "orizzonte": "h minuti", "definizione": "1 se max(hi_h - e, e - lo_h) >= k * U_h, U_h = a1 * sqrt(h), a1 = atr60 / sqrt(60), e = lo[t+1]"},
+   "M": {"ruolo": "quanto", "valori": "continua >= 0", "orizzonte": "h minuti", "definizione": "max(hi_h - e, e - lo_h) / a1"},
+   "V": {"ruolo": "verso", "valori": [-1, 1], "orizzonte": "h minuti", "definizione": "prima barriera toccata fra e +- k * U_h entro h righe, +1 sopra, -1 sotto; NaN se nessuna o entrambe nella stessa barra"},
+   "RVF": {"ruolo": "verso", "valori": "continua", "orizzonte": "h minuti", "definizione": "(lc[t+h] - e) / sqrt(somma dei quadrati dei rendimenti a 1 minuto)"},
+   "TB": {"ruolo": "verso", "valori": [-1, 0, 1], "orizzonte": "H minuti", "definizione": "tripla barriera a e +- (u * atr60 + 2 * costo), 0 se nessuna entro H righe (o entrambe nella stessa barra); solo MGC"}
+  },
+  "regola_nan": {
+   "Q, M, RVF": "NaN se e solo se la finestra in avanti non è valida o atr60 non è finito > 0",
+   "TB": "come Q ma anche se costo_lato + mezzo_spread non è finito (i mercati con costi dal 2019 hanno NaN prima)",
+   "V": "finita solo se la finestra è valida, atr60 valido e una sola barriera è toccata per prima: NaN anche in tutti gli altri casi",
+   "finestra_valida": "le h righe dopo t coprono esattamente h minuti di orologio, stesso contratto di ricerca a t e t+h, nessun roll in (t, t+h], stessa sessione; ricalcolo indipendente in controlli.finestra_indipendente",
+   "mai": "valori infiniti"
+  }
+ },
+ "uscite": {
+  "controlli.json": "3.3: una voce per cella (copertura per anno, pieghe, classi, righe)",
+  "misura.json": "Delta per cella e piega in r = 0: auc_pieno, auc_base, delta, misurabile (5 pieghe 2019-2023)",
+  "plateau.json": "profilo del centro in questo mercato (livello esteso e completo)",
+  "finali.json": "le etichette finali (valori della config) con file e sha256",
+  "manifest.json": "impronta degli ingressi, codice (pipeline e ricerca), parametri, sha256 delle uscite"
+ },
+ "livelli": {"rapido": "solo prove", "completo": "confronto", "esteso": "goal_train: tutte le celle, Delta in r = 0 e regola del plateau con la scala del null congelata"}
+}

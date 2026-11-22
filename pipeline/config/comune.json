@@ -1,0 +1,313 @@
+{
+ "versione": 1,
+ "descrizione": "Parametri comuni della pipeline pulita (DELEGA PIPELINE PULITA, 2026-10-11). Il codice non ha default: ogni chiave letta sta qui, nella config dell'asset o nel calendario.",
+ "taglio_utc": "2025-09-28T00:00:00+00:00",
+ "conferma": {
+  "oscura_prezzi_dal": "2025-09-28T00:00:00+00:00"
+ },
+ "radice_uscite": "${RFES_OUTPUT_ROOT}",
+ "fonti": {
+  "minuto": {
+   "cartella": "${RFES_DATA_ROOT}/databento",
+   "manifest": "manifest_minuto.json",
+   "campo_sha": "sha256_parquet",
+   "campo_sha_dbn": "sha256_dbn"
+  },
+  "quote": {
+   "cartella": "${RFES_DATA_ROOT}/bbo",
+   "manifest": "manifest_bbo.json",
+   "campo_sha": "sha256_parquet",
+   "campo_sha_dbn": "sha256_dbn"
+  },
+  "costi": {
+   "file": "${RFES_COSTS_FILE}",
+   "lettore": "${RFES_COSTS_READER}",
+   "campi_letti_nello_step_1": [
+    "tick",
+    "prezzo_plausibile"
+   ],
+   "nota": "Nello step 1 nessuna tariffa e nessun costo: solo tick e banda plausibile del contratto, per controllare prezzi e quote (decisione D7).",
+   "campi_letti_nello_step_3": [
+    "tick",
+    "prezzo_plausibile",
+    "moltiplicatore",
+    "intervallo_atteso_bps_lato",
+    "tariffa_lato_usd",
+    "costo_lato"
+   ],
+   "nota_step_3": "Nello step 3 tariffa per lato (commissione IBKR + fee di borsa e regolamentari) e costo per lato in frazione del nozionale si leggono solo con le funzioni di costi_ibkr.py (tariffa_lato_usd, costo_lato, giro_bps), per il contratto negoziato; lo spread solo dalle quote Databento bbo del contratto negoziato, con pavimento 1 tick (REGOLA_COSTI, punti 1-6)."
+  }
+ },
+ "dati": {
+  "buco_max_riempito_min": 30,
+  "nota_buco": "si riempiono solo i buchi di 1-29 minuti mancanti fatti tutti di minuti di sessione aperta, nelle sessioni regolari; un buco che tocca una chiusura dichiarata (pausa giornaliera, fine settimana, festivo, pausa programmata) non si riempie mai; nelle sessioni speciali del calendario (festivi e chiusure anticipate) non si riempie niente (decisione 2 di Dennis, 2026-10-11)",
+  "quote_eta_max_min": 5,
+  "spread_max_tick": 50,
+  "salto_k_atr": 20,
+  "salto_barre_atr": 60,
+  "sessione_vuoto_estremo_min": 60,
+  "tolleranza_griglia_tick": 1e-06
+ },
+ "input": {
+  "descrizione": "Parametri dello step 2 (input). Finestre in righe della griglia dello step 1, cioè minuti di sessione con dati (le pause e i buchi lunghi non hanno righe: le finestre li scavalcano senza diventare NaN). Valori = quelli di DEF (FeatureEngineer con i default, common.py), con le correzioni D3 approvate da Dennis.",
+  "fonti": {
+   "cot_calendari": {
+    "cartella": "${RFES_DATA_ROOT}",
+    "manifest": "MANIFEST_COT_CALENDARI.json",
+    "sha256_manifest": "7f154cb03ba8c029d9f269a47d0a41374430daa74175526a9c3cf430f6701aab"
+   }
+  },
+  "serie": {
+   "P": "prezzi × exp(agg_pausa): salto di roll e salto di riapertura dopo ogni buco non riempito tolti (misure di volatilità e incrementi di 1 minuto)",
+   "R": "prezzi × exp(agg_roll): solo il salto di roll tolto (rendimenti su più minuti, distanze da livelli, posizioni in un intervallo)"
+  },
+  "fe": {
+   "ma": [
+    5,
+    10,
+    20,
+    50,
+    200
+   ],
+   "rsi_span": 14,
+   "bb": 20,
+   "bb_std": 2.0,
+   "macd": [
+    12,
+    26,
+    9
+   ],
+   "atr": 14,
+   "adx": 14,
+   "stoch_k": 14,
+   "stoch_d": 3,
+   "cci": 20,
+   "cci_costante": 0.015,
+   "williams": 14,
+   "roc": 10,
+   "momentum": 10,
+   "volatilita": 20,
+   "volatilita_annua": 252,
+   "volatility_shift": 20,
+   "atr_percentile_righe": 6240,
+   "atr_percentile_min": 50,
+   "volume_mediana_righe": 200,
+   "volume_mediana_min": 20,
+   "volume_clip": 100.0
+  },
+  "propri": {
+   "rv": [
+    30,
+    120,
+    1380,
+    6900
+   ],
+   "range": [
+    60,
+    240
+   ],
+   "rendimenti": [
+    5,
+    15,
+    60,
+    240,
+    1380
+   ],
+   "volrel_occorrenze": 20,
+   "volrel_min": 5,
+   "ema_emivite": [
+    8,
+    32,
+    128,
+    512
+   ],
+   "pendenza_emivita": 32,
+   "pendenza_righe": 15,
+   "estremi": [
+    1380,
+    6900
+   ],
+   "compressione": [
+    30,
+    1380
+   ]
+  },
+  "orologio": {
+   "fuso": "America/New_York",
+   "apertura_globex_min": 1080
+  },
+  "eventi": {
+   "tappo_min": 10080,
+   "macro": [
+    {
+     "fonte": "cot_calendari",
+     "file": "calendari/fomc_statement_2010_2025.csv",
+     "colonna_ora": "ora_utc",
+     "colonna_non_programmata": "non_programmata"
+    },
+    {
+     "fonte": "cot_calendari",
+     "file": "calendari/cpi_2010_2025.csv",
+     "colonna_ora": "ora_utc",
+     "colonna_non_programmata": null
+    },
+    {
+     "fonte": "cot_calendari",
+     "file": "calendari/nfp_employment_situation_2010_2025.csv",
+     "colonna_ora": "ora_utc",
+     "colonna_non_programmata": null
+    }
+   ],
+   "eia": [
+    {
+     "fonte": "cot_calendari",
+     "file": "calendari/eia_wpsr_petrolio_2010_2025.csv",
+     "colonna_ora": "ora_utc",
+     "colonna_non_programmata": null
+    }
+   ]
+  },
+  "cot": {
+   "latenza_min": 1,
+   "colonna_rilascio": "release_datetime_utc"
+  },
+  "incrociati": {
+   "tolleranza_min": 60,
+   "rendimenti": [
+    1,
+    15,
+    60,
+    240
+   ],
+   "rv_righe": 60,
+   "rv_min": 30
+  },
+  "gruppi": {
+   "VOL": {
+    "nomi": [
+     "atr_pct",
+     "daily_range_pct",
+     "atr_percentile_52w",
+     "volatility",
+     "volatility_shift",
+     "bb_width_pct",
+     "v_rv30",
+     "v_rv120",
+     "v_rv1380",
+     "v_rv6900",
+     "v_range60",
+     "v_range240",
+     "v_compr"
+    ],
+    "prefissi": [
+     "x_rv60_"
+    ]
+   },
+   "CLOCK": {
+    "nomi": [
+     "o_mod_et",
+     "o_dow_et",
+     "o_min_since_open",
+     "o_to_next_macro",
+     "o_since_last_macro",
+     "o_to_next_eia",
+     "o_since_last_eia"
+    ],
+    "prefissi": []
+   },
+   "BASE": {
+    "nomi": [
+     "atr_pct"
+    ],
+    "piu": [
+     "CLOCK"
+    ]
+   },
+   "VO": {
+    "nomi": [],
+    "piu": [
+     "VOL",
+     "CLOCK"
+    ]
+   },
+   "X": "tutte le colonne fuori da VOL e CLOCK (DEF/common.py:454-459)"
+  },
+  "blocchi": {
+   "mesi": 12,
+   "riscaldamento_giorni": 45,
+   "nota": "decisione di Dennis del 12/10/2026 (tetto di 3 GB per processo). Il riscaldamento copre la finestra più lunga in righe (6 900, circa 5 giorni), le 20 occorrenze dello stesso minuto ET di l1_volrel_mod (20 sessioni, circa 28 giorni) e la memoria delle EMA (emivita 512 righe: dopo 45 giorni il peso del punto di partenza è sotto 10^-20). Con la finestra dentro un blocco solo il calcolo parte dalla prima riga della finestra."
+  }
+ },
+ "prep": {
+  "controlli_fino_a": "2025-09-28T00:00:00+00:00",
+  "descrizione": "Parametri dello step 3 (preparazione al labeling). Il contratto negoziato e i costi stanno nella config dell'asset; qui le regole comuni.",
+  "atr60": {
+   "righe_finestra": 60,
+   "finestre": 14,
+   "serie": "P",
+   "origine": "LVG/lvg_common.py:88-104 (atr60), con la regola unica delle pause (serie P, salto di riapertura tolto) invece del range che attraversa la pausa"
+  },
+  "quote": {
+   "tolleranza_tick": 3,
+   "righe_finestra": 30,
+   "righe_minime": 10,
+   "nota": "consegna dell'instrument delle quote riconosciuta in modo causale: alla riga t, mediana degli scarti (mid − close del contratto di ricerca)/tick sulle ultime 30 righe dello stesso instrument e dello stesso contratto di ricerca, con almeno 10 righe; stessa consegna se |mediana| ≤ 3 tick. Una volta riconosciuto, il codice resta (fatto statico della definizione dello strumento)."
+  },
+  "bersaglio_piantato": {
+   "famiglia": "rendimento_h",
+   "h_minuti": 15,
+   "nota": "bersaglio piantato per provare che i sette controlli funzionano: 1 se close(t+h) > open(t+1), finestra valida se le h righe dopo t coprono esattamente h minuti, stesso contratto di ricerca e nessun roll. Non è un bersaglio di ricerca."
+  },
+  "controlli": {
+   "seme": 1,
+   "righe_c1": 3000,
+   "righe_c2_per_classe": 20,
+   "righe_extra_c2": 5,
+   "perturbazione_log": 0.05,
+   "riscaldamento_addestramento_giorni": 15,
+   "addestramento_giorni_massimi": 31,
+   "nota_addestramento": "addestramento al più nei 31 giorni prima del mese di test (e non prima dei 15 giorni di riscaldamento dall'inizio della finestra): sulla storia intera gli input letti per i controlli restano circa due mesi, non nove anni (tetto di 3 GB). Sulla prova del 16/09-29/11/2024 non cambia nulla: l'addestramento era già 01/10-30/10",
+   "purging_giorni": 1,
+   "addestramento_max": 50000,
+   "auc_piantata": 0.7,
+   "banda_minima_auc": 0.02,
+   "errori_standard": 3,
+   "bootstrap": 300,
+   "seme_bootstrap": 42,
+   "seme_permutazione_giorni": 4,
+   "seme_permutazione_righe": 5,
+   "seme_piantato": 6,
+   "hgb": {
+    "learning_rate": 0.1,
+    "max_iter": 100,
+    "max_leaf_nodes": 15,
+    "min_samples_leaf": 200,
+    "l2_regularization": 1.0,
+    "max_bins": 63,
+    "early_stopping": false,
+    "random_state": 42
+   },
+   "origine": "TRI/ridotta/trr_controlli.py (versione dopo l'errata 1) e LVG/controlli.py; HGB come DEF/common.py:58-59"
+  }
+ },
+ "verifica": {
+  "tagli_aggiuntivi": [],
+  "conteggio_d55_atteso": null,
+  "controllo_negativo_calendario": false,
+  "controllo_negativo_prima_di": "2025-09-28T00:00:00+00:00"
+ },
+ "eccezioni_proposte": {
+  "minuti_dopo_l_evento": 2,
+  "riapertura_entro_minuti": 2,
+  "barre_di_contesto": {
+   "prima": 5,
+   "dopo": 10
+  },
+  "campione": {
+   "quota": 0.1,
+   "minimo": 5,
+   "seme": 1
+  },
+  "nota": "Strumento delle proposte di eccezione dello step 1 (pipeline/eccezioni.py). Decisione di Dennis del 12/10/2026: le classi con un evento di calendario preciso (evento dei calendari di input.eventi nel minuto della barra o nei minuti_dopo_l_evento dopo; riapertura dopo una chiusura dichiarata entro riapertura_entro_minuti; barra su un minuto di bordo; scadenza dentro il continuo dichiarata nell'asset) si sigillano con lo script più un campione letto, max(minimo, quota × voci) per classe, estratto col seme; il resto uno per uno, a mano. Un salto del close il cui livello non tiene nelle barre_di_contesto.dopo barre seguenti resta da spiegare anche se cade su un evento."
+ }
+}

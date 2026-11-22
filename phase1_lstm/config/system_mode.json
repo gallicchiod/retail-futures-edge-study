@@ -1,0 +1,21 @@
+{
+  "schema": "system_mode_v1",
+  "note": "SSOT dello stato del sistema (delega 13/09/2026, branch pulito). La catena LSTM e' DISATTIVATA, non cancellata: il codice resta in algorithm/ e negli entry point storici, ma ogni entry point di produzione chiama algorithm.chain_switch.assert_lstm_chain_enabled() come prima istruzione e si ferma con errore duro se enabled=false. Si riaccende SOLO per ricerca (Traccia B fabbrica di regole, Traccia C regime lungo) mettendo enabled=true, mai per il live: il registry nega comunque il live (strategy_lab.registry.assert_live_allowed).",
+  "active_system": "long_per_asset",
+  "lstm_chain": {
+    "enabled": false,
+    "disabled_utc": "2026-09-13T22:30:00Z",
+    "reason": "Ramo LSTM CLOSED / FALSIFIED (docs/lstm_final/LSTM_FINAL_VERDICT.md); certificati di produzione ritirati (storage/runs_<asset>/CERTIFICATI_RITIRATI.json); audit delle analisi esterne 13/09 (docs/audit/AUDIT_AGENTI_ESTERNI_LSTM_POLICY_20260913.md).",
+    "guarded_entry_points": [
+      "legacy_lstm/gold_train.py", "legacy_lstm/gold_live.py", "legacy_lstm/gold_live_run.py", "legacy_lstm/gold_live_automate.py", "legacy_lstm/gold_live_all.py",
+      "scripts/run_full_pipeline.py", "scripts/regenerate_chain_certificates.py"
+    ]
+  },
+  "long_per_asset": {
+    "enabled": true,
+    "deployable": false,
+    "config": "config/long_asset.json",
+    "evidence": "docs/VERDETTO_LONG_PER_ASSET_20260913.md",
+    "note": "Baseline certificata su ES e GC (registry long_vol_target_es/gc); BTC ritirato il 2026-10-09 (long_vol_target_btc failed: 48,2 % mesi positivi con la tariffa MBT ufficiale sulla finestra intera, MBT non negoziabile retail IB UK; config/long_asset.json → ritirati.BTC). deployable=false finche' Dennis non da' il via scritto ai soldi veri; l'adattatore live non esiste ancora."
+  }
+}

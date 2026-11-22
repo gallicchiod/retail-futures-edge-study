@@ -1,0 +1,106 @@
+{
+ "asset": "BTC",
+ "descrizione": "Bitcoin (future CME). Dati e (dopo) input sul contratto di ricerca BTC (Databento BTC.v.0, ohlcv-1m). Contratto negoziato dichiarato: MBT (quote bbo-1m di MBT.v.0, dal 02/05/2021), ma MBT NON è negoziabile da un cliente retail IB UK e BTC è uscito dal sistema certificato il 09/10/2026: BTC resta negli step 1-3 solo per la ricerca e come mercato incrociato (decisione D8). Il volume è quello di BTC.",
+ "ricerca": {
+  "voce_costi": "BTC",
+  "minuto": {
+   "file": "minuto_BTC.parquet",
+   "chiave_manifest": "minuto_BTC",
+   "dbn": "minuto_BTC.dbn.zst",
+   "continuo": "BTC.v.0"
+  },
+  "simboli": null,
+  "regola_contratto": "continuo Databento v.0 (contratto con più volume); il cambio vale dalle 00:00 UTC della data d'inizio dell'intervallo nei metadati DBN",
+  "volume": "BTC (contratto di ricerca), non MBT",
+  "nota_simboli": "nessun mappe_BTC.json in quadro_ricerca: il codice del contratto è l'instrument_id (allegato §5.3)",
+  "scadenze_nel_continuo": {
+   "regola": "ultima_sessione_entro_l_ultimo_venerdi_del_mese",
+   "fine_negoziazione": {
+    "ora": "16:00",
+    "fuso": "Europe/London"
+   },
+   "ultima_barra_entro_minuti": 30,
+   "fonte": "secondaria: specifica del future Bitcoin CME (fine della negoziazione alle 16:00 di Londra dell'ultimo venerdì del mese del contratto, o del giorno lavorativo prima) come la ripubblicano broker e fornitori; date confermate da IBKR (quadro_ricerca/risultati/famiglie_20261002/COSTI_FONTI.md:158) e dai minuti Databento (il continuo smette alla fine della negoziazione in 91 delle 93 scadenze da gennaio 2018 a settembre 2025; in novembre e dicembre 2024 è già sul contratto nuovo: docs/pipeline_pulita/calendario/README.md). Il sito CME non si legge in automatico (termini d'uso)",
+   "decisione": "Dennis, 12/10/2026: alle scadenze i minuti dopo la fine della negoziazione restano un buco lungo dichiarato, non si riempiono e non si passa al contratto nuovo prima della sessione dopo"
+  },
+  "nota_scadenze": "il continuo BTC.v.0 di Databento resta sul contratto in scadenza per tutta la data di scadenza: dopo le 16:00 di Londra non ci sono barre fino alla chiusura",
+  "radice": "BTC"
+ },
+ "negoziato": {
+  "voce_costi": "MBT",
+  "quote": {
+   "file": "bbo_MBT.parquet",
+   "chiave_manifest": "MBT",
+   "dbn": "bbo_MBT.dbn.zst",
+   "continuo": "MBT.v.0"
+  },
+  "quote_roll": null,
+  "negoziabile": false,
+  "nota": "MBT non negoziabile da un cliente retail IB UK (config/long_asset.json → ritirati, 09/10/2026): solo ricerca (D8)"
+ },
+ "calendario": {
+  "file": "calendario/cme.json",
+  "gruppo": "cripto"
+ },
+ "eccezioni": "eccezioni/BTC.json",
+ "roll": {
+  "ancoraggio": "prima_barra",
+  "salto": "log close della riga precedente (vecchio contratto) - log open della barra di roll (nuovo contratto), tolto alla barra di roll (decisione D4)"
+ },
+ "bersagli_anticipo": {
+  "origine": "Fase 0, ALLEGATO_FASE0 §1.1: h + max(window_list) - 1 righe col window_list del run BTC di DEF (runs_btc/train_20250901_000000). W5 non dichiarato per BTC.",
+  "pivot_righe": {
+   "15": 77,
+   "60": 122,
+   "240": 302
+  },
+  "w5_barre_orarie": null
+ },
+ "input": {
+  "incrociati": [
+   "ES",
+   "CL",
+   "NQ",
+   "ZN",
+   "6E",
+   "GC"
+  ],
+  "nota_incrociati": "gli stessi mercati dell'oro più GC, meno l'asset (delega mappa dei margini 16/10/2026)",
+  "eventi": [
+   "macro"
+  ],
+  "cot": null,
+  "nota_cot": "nessun rapporto COT di Bitcoin in casa: colonne COT assenti (step 2 lo ammette)",
+  "confronto_volume": {
+   "cartella": "${RFES_DATA_ROOT}/ibkr/raw/TRADES",
+   "manifest": "${RFES_DATA_ROOT}/ibkr/manifest_TRADES.json",
+   "radice_ricerca": "BTC",
+   "radice_negoziato": "MBT",
+   "nota": "cartella IBKR TRADES dell'oro: per BTC non ci sono file"
+  }
+ },
+ "prep": {
+  "anticipi": {
+   "Q_R_triangolo": {
+    "righe": "h o T",
+    "minuti_massimi": 240,
+    "origine": "PIANO §6: esattamente h o T minuti, al più 240"
+   },
+   "pivot": {
+    "righe": {
+     "15": 94,
+     "60": 139,
+     "240": 319
+    },
+    "origine": "Fase 0, ALLEGATO_FASE0 §1.1: h + max(window_list) - 1 righe, window_list [20, 40, 60, 80] del run oro (DEF/data/table_GC.json, campo pivot); W5 di quadro_ricerca: 80 + 80 - 1 barre orarie. Valori approvati da Dennis l'11/10 (condizione 3)."
+   },
+   "W5": {
+    "barre_orarie": 159,
+    "origine": "Fase 0, ALLEGATO_FASE0 §1.1: h + max(window_list) - 1 righe, window_list [20, 40, 60, 80] del run oro (DEF/data/table_GC.json, campo pivot); W5 di quadro_ricerca: 80 + 80 - 1 barre orarie. Valori approvati da Dennis l'11/10 (condizione 3)."
+   },
+   "catena_LSTM": {
+    "regola": "misura per perturbazione (controllo c2)"
+   }
+  }
+ }
+}

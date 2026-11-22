@@ -1,0 +1,96 @@
+{
+ "versione": 1,
+ "descrizione": "Parametri dello Stadio 3 (etichette), 3.1. I valori di oggi sono i centrali scelti da Dennis il 31/10/2026 (Q_h30_k075, M_h30, V_h30_k100, RVF_h30, TB_u1_H30 solo per l'oro). Lo sweep fine (research/s03_etichette/SWEEP_PIANO.md) li ha CONFERMATI tutti (verdetto del validator del 02/11/2026, MANTIENI): questo file si risigilla (pipeline/sigilli.json) con una voce in ERRATA a ogni cambio. La GRIGLIA dichiarata (sezione 'griglie', le 205 celle di SWEEP_PIANO 2.2) è fissa e non si ricentra mai; il 'valore_scelto' di ogni etichetta è un puntatore dentro la griglia, e si cambia solo quello. Il codice non ha default: ogni chiave letta sta qui.",
+ "mercati": {
+  "GC": "MGC",
+  "ES": "MES",
+  "NQ": "MNQ"
+ },
+ "esame_dal": "2024-01-01T00:00:00+00:00",
+ "esame_nota": "Dal 2024-01-01 in poi sta l'esame 2024-2025 (chiuso): nessuna riga con istante >= esame_dal entra nello stadio. La lettura di prep.parquet filtra in lettura e il massimo letto si controlla.",
+ "etichette": {
+  "Q": {"ruolo": "quando", "blocco": "B2", "valore_scelto": {"h": 30, "k": 0.75}, "mercati": ["MNQ", "MES", "MGC"],
+        "assi": [["h", "orizzonte"], ["k", "soglia_Q"]]},
+  "M": {"ruolo": "quanto", "blocco": "B2", "valore_scelto": {"h": 30}, "mercati": ["MNQ", "MES", "MGC"],
+        "assi": [["h", "orizzonte"]]},
+  "V": {"ruolo": "verso", "blocco": "B2", "valore_scelto": {"h": 30, "k": 1.0}, "mercati": ["MNQ", "MES", "MGC"],
+        "assi": [["h", "orizzonte"], ["k", "soglia_V"]]},
+  "RVF": {"ruolo": "verso", "blocco": "B1", "valore_scelto": {"h": 30}, "mercati": ["MNQ", "MES", "MGC"],
+          "assi": [["h", "orizzonte"]]},
+  "TB": {"ruolo": "verso", "blocco": "B1", "valore_scelto": {"u": 1.0, "H": 30}, "mercati": ["MGC"],
+         "assi": [["u", "barriera_TB"], ["H", "orizzonte"]]}
+ },
+ "griglie": {
+  "descrizione": "Griglie FISSE, identiche a SWEEP_PIANO.md sezione 2.2: il centro della griglia (elemento di mezzo dell'asse esteso, dove si applica la regola del plateau) non dipende dal valore scelto; rapido/completo/esteso ne prendono 1/3/5 valori attorno al centro. Il valore scelto deve stare dentro la griglia esteso; un asse non crescente o senza 5 valori è un errore duro.",
+  "orizzonte": {"rapido": [20, 30, 45], "completo": [20, 30, 45], "esteso": [15, 20, 30, 45, 60]},
+  "soglia_Q": {"rapido": [0.75], "completo": [0.60, 0.75, 0.90], "esteso": [0.50, 0.60, 0.75, 0.90, 1.00]},
+  "soglia_V": {"rapido": [1.00], "completo": [0.75, 1.00, 1.25], "esteso": [0.50, 0.75, 1.00, 1.25, 1.50]},
+  "barriera_TB": {"rapido": [1.00], "completo": [0.75, 1.00, 1.25], "esteso": [0.50, 0.75, 1.00, 1.25, 1.50]}
+ },
+ "livello_predefinito": "esteso",
+ "livello_predefinito_nota": "In goal_train va sempre il livello più alto (esteso); rapido e completo servono solo per le prove (regola di Dennis del 31/10).",
+ "decisione": {
+  "passo_tavola_minuti": 5,
+  "passo_griglia_minuti": 15,
+  "regola": "tavola delle righe = minuto UTC multiplo di 5 e barra vera (riempito = falso), come la tavola della ricerca; le righe di decisione delle etichette sono quelle della tavola con minuto multiplo di 15 (research.target_sistema.famiglie.righe_griglia, PASSO_GRIGLIA = 15, congelato)",
+  "ingresso": "close della riga t, ingresso a lo[t+1] (mai lo[t])"
+ },
+ "pieghe": {
+  "anni_valutazione": [2019, 2020, 2021, 2022, 2023],
+  "inizio_allenamento": "2017-01-01",
+  "fine_allenamento_mese_giorno": "12-25",
+  "embargo_giorni": 7,
+  "minimo_pieghe_misurabili": 4,
+  "minimo_righe_per_classe": 30
+ },
+ "ingressi": {
+  "descrizione": "Colonne d'ingresso della misura (dalle 93 di input.parquet dello stadio 2 più le 4 colonne dello zigzag corretto, calcolate dai prezzi): il modello di base ha 23 colonne di volatilità e orologio più 3 di calendario noto in anticipo, il pieno aggiunge le 42 rappresentanti di cluster.json.",
+  "base_comune": ["daily_range_pct", "bb_width_pct", "atr_pct", "atr_percentile_52w", "volatility", "volatility_shift", "v_rv30", "v_rv120", "v_rv1380", "v_rv6900", "v_range60", "v_range240", "v_compr"],
+  "base_orologio": ["o_mod_et", "o_dow_et", "o_min_since_open", "o_since_last_macro"],
+  "partner_rv60": {
+   "MNQ": ["BTC", "ES", "CL", "ZN", "6E", "GC"],
+   "MES": ["BTC", "CL", "NQ", "ZN", "6E", "GC"],
+   "MGC": ["BTC", "ES", "CL", "NQ", "ZN", "6E"]
+  },
+  "calendario": ["c_mod_utc", "c_dst_ny", "c_mese_utc"],
+  "colonne_pivot": ["piv_tipo", "piv_dist", "piv_minuti", "piv_ritr"],
+  "zigzag_x": 1.0,
+  "cluster": {
+   "file": "${RFES_OUTPUT_ROOT}/audit_indicatori/cluster.json",
+   "sha256": "b9d0dc7c2697ce65604b5a3638d8ab22e6bda3b17883dab6b8d4d325add547f4",
+   "campo": "rappresentanti",
+   "attese": 42
+  },
+  "n_base": 26,
+  "n_pieno": 68
+ },
+ "controlli": {
+  "descrizione": "3.3: controllo e post-filtro. Le soglie di copertura valgono per le etichette finali (valore scelto) e sono la quota minima di righe di decisione con etichetta finita. Sono TARATE SUI DATI DI R3 (copertura misurata 2017-2023: Q, M, RVF 0,96-0,97; V 0,26-0,27, finita solo se una barriera è toccata entro l'orizzonte; TB 0,974 su MGC) con un margine, e valgono come GUARDIA per dati futuri o per un ricalcolo con dati diversi: non sono un criterio di scelta delle etichette.",
+  "copertura_minima": {"Q": 0.90, "M": 0.90, "V": 0.15, "RVF": 0.90, "TB": 0.55},
+  "righe_minime_per_piega": 1000,
+  "massimo_assoluto_continue": 1000000.0
+ },
+ "verifica3": {
+  "descrizione": "Stadio 3v: tagli della prova dello spostamento (le etichette prima del taglio non cambiano se il futuro non esiste), soglia di scoperta del controllo negativo (colonna piantata che guarda avanti: Delta deve salire di almeno questo valore) e seme della colonna mescolata.",
+  "tagli_spostamento": ["2020-06-15T12:00:00+00:00", "2022-03-10T09:30:00+00:00"],
+  "soglia_controllo_negativo": 0.05,
+  "seme": 20261101
+ },
+ "plateau": {
+  "descrizione": "Regola del plateau di SWEEP_PIANO.md sezione 7, applicata dal livello esteso con la scala del null (sigma per cella, R = 99 repliche della ricerca) letta da un file congelato prodotto dalla ricerca. Il file è consegnato (pipeline/config/s03_sigma_null.json): il codice lo esige (errore duro se manca o se lo sha256 non coincide).",
+  "file_sigma": "pipeline/config/s03_sigma_null.json",
+  "file_sigma_sha256": "152026082c34c395e94f1ff2ff034dd140d1137bb32c7abf2397f32bdf198e72",
+  "file_sigma_nota": "sha256 del file congelato consegnato dalla ricerca il 02/11/2026 (copia di research/s03_etichette/SWEEP_validator/s03_sigma_null.json, verdetto CONFERMATO del validator). Se è null il livello esteso non parte.",
+  "sigma_origine": {
+   "repliche": 99,
+   "ddof": 1,
+   "piano_sha256": "ef42f6a75088d31dd74af0fe54e959391c713ccd5ca45c3604746ce98335e799",
+   "commit": "6642aef29d699a8b379711a0db93d32cd1078987",
+   "nota": "il file di sigma deve venire dalla corsa SWEEP con questo piano sigillato e questo commit (R = 99, ddof 1); un altro piano, un altro commit o un altro numero di repliche è un errore duro"
+  },
+  "uscita_sweep": "${RFES_OUTPUT_ROOT}/s03_etichette/SWEEP_6642aef",
+  "uscita_sweep_nota": "cartella della corsa SWEEP (etichette, gara r0, aggrega/regola.json) contro cui lo stadio 3v verifica al bit le etichette, i Delta in r = 0, i profili e le decisioni; consegnata il 02/11/2026 (SWEEP_6642aef, commit 6642aef2). Se è null lo stadio 3v dell'esteso non parte.",
+  "tolleranza_sigma": 3.0,
+  "minimo_pieghe": 4
+ }
+}

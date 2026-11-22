@@ -1,0 +1,13 @@
+# Staged pipeline (pipeline/) and its tests. Versions are the ones the study ran with (Python 3.12).
+# The stage manifests record numpy, pandas, pyarrow, scikit-learn and shap: a different version makes the
+# definitive-output guard reject an earlier output, so keep these pins for a bit-identical regeneration.
+numpy==1.26.4
+pandas==2.2.2
+pyarrow==23.0.1
+scikit-learn==1.4.2
+scipy==1.13.1
+shap==0.44.1
+numba==0.63.1
+threadpoolctl==3.6.0
+databento==0.86.0
+pytest==7.4.3

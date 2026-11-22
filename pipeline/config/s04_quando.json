@@ -1,0 +1,60 @@
+{
+ "versione": 1,
+ "descrizione": "Parametri dello Stadio 4 (modello del quando), integrazione del 06/11/2026. Decisione di Dennis del 05/11/2026: il quando e' C1, il GBM di sola volatilita' (59 colonne: volatilita', orologio e calendario noto in anticipo) con la griglia di 16 scelta sulla validazione interna di ogni piega, calibrazione isotonica/Platt con regola di conteggio e uscite fuori campione per lo Stadio 5 (B3_PIANO.md sezioni 2.2, 3.2, 3.3, 3.8). Deroga di Dennis allo sweep esteso per il solo Stadio 4: in goal_train il livello predefinito e' il completo (16 celle); l'esteso (86 celle) resta disponibile come parametro. Il codice non ha default: ogni chiave letta sta qui. Si risigilla (pipeline/sigilli.json) con una voce in ERRATA a ogni cambio.",
+ "candidato": {
+  "nome": "C1",
+  "descrizione": "HistGradientBoostingClassifier sulle 59 colonne della base ricca (26 di R3, atr60_pct, 32 nuove); cella scelta fra quelle del livello sulla validazione interna di ogni piega; calibrazione 3.3; nessun altro candidato (C2, C3, C4 e C1_15 restano della ricerca)",
+  "etichetta_quando": "Q",
+  "etichetta_quanto": "M"
+ },
+ "livelli": {
+  "predefinito": "completo",
+  "ufficiali": ["completo", "esteso"],
+  "celle": {"rapido": 1, "completo": 16, "esteso": 86},
+  "nota": "Deroga del 05/11/2026 alla regola del 31/10 (in goal_train va il livello piu' alto): per lo Stadio 4 il predefinito e' il completo, l'esteso (81 + 5 celle) si lancia con --livello esteso. Il rapido serve solo alle prove (--prova)."
+ },
+ "pieghe": {
+  "anni_valutazione": [2019, 2020, 2021, 2022, 2023],
+  "embargo_giorni": 7,
+  "blocchi_interni": 5,
+  "minimo_righe_per_classe": 30,
+  "tolleranza_parita": 0.002,
+  "massimo_righe_shap": 20000,
+  "nota": "Le stesse pieghe esterne dello Stadio 3 (modello.limiti); validazione interna: adattamento [2017-01-01, 25/12 di Y-2), validazione [01/01 di Y-1, 18/12 di Y-1) (B3_PIANO.md 2.4). Ogni valore e' confrontato con la costante congelata del codice."
+ },
+ "colonne": {
+  "n_base_r3": 26,
+  "n_ricca": 59,
+  "partner": {"MNQ": ["ES", "GC"], "MES": ["NQ", "GC"], "MGC": ["ES", "NQ"]},
+  "gruppo_calendario": {"MNQ": "equity", "MES": "equity", "MGC": "metalli"},
+  "calendario_cme": "pipeline/config/calendario/cme.json",
+  "calendario_cme_sha256": "a70eac1ae40ecef7380218e5abb7a84fae8150d3bca555a977ca009853ce86c0",
+  "id_mercato": {"MNQ": 1, "MES": 2, "MGC": 3}
+ },
+ "calibrazione": {
+  "isotonica_minimo_righe": 1000,
+  "isotonica_minimo_per_classe": 200,
+  "platt_minimo_per_classe": 50,
+  "nota": "Regola di B3_PIANO.md 3.3, nel codice congelato (regola_calibrazione): isotonica se le righe sono >= 1000 e positivi e negativi >= 200; altrimenti Platt se entrambe le classi hanno almeno 50 righe; altrimenti calibrazione non misurabile (errore duro)."
+ },
+ "quote": {"q80": 0.8, "q90": 0.9},
+ "seme_gbm": 42,
+ "repliche": {
+  "n": 199,
+  "seme": 20261026,
+  "tipo": "permutazione di sessioni intere dentro l'anno (null secondario di B3)",
+  "nota": "Confronto col caso dello Stadio 4 (solo con --repliche): il null secondario di B3_PIANO.md sezione 5 per C1 solo. Per ogni replica r (1..n) l'etichetta del quando di ogni riga e' quella della riga con lo stesso minuto di sessione nella sessione permutata dello stesso anno (default_rng(seme + r), una permutazione per anno nell'ordine 2019..2023, 2017, 2018; funzioni congelate di research/s03_etichette/r1_comune.py e research/target_sistema/mescola.py, copiate in pipeline/s04_quando/congelato/permutazione_*.py); C1 si riallena alla cella scelta in r = 0 e si misura l'AUC sulla prova. Scala del caso per piega (media, deviazione, q95) e p = (1 + #{AUC_caso >= AUC osservata})/(n + 1). Informazione: nessun cancello. Differenza dichiarata da B3: il calendario delle permutazioni e' quello del mercato stesso (in B3 l'unione dei tre mercati; in uno stadio per asset gli altri due non ci sono)."
+ },
+ "verifica4": {
+  "descrizione": "Stadio 4v: rilancio identico, prova dello spostamento con tagli, controllo negativo con colonne che guardano avanti, confronto al bit con la corsa di ricerca B3.",
+  "tagli_spostamento": ["2019-06-14T12:00:00+00:00", "2021-03-09T09:30:00+00:00", "2022-10-20T15:45:00+00:00"],
+  "controllo_negativo": {"piega": 3, "soglia_auc": 0.05, "seme": 20261106, "orizzonte_minuti": 30},
+  "ricerca": {
+   "cartella": "${RFES_OUTPUT_ROOT}/s04_quando/B3_f8d85f4",
+   "livello": "completo",
+   "tolleranza": 1e-12,
+   "nota": "Corsa B3 (commit f8d85f4e, verdetto FALSIFIED del 05/11/2026, validator Fable 5.1): per C1 le uscite uscite/<mercato>/F<anno>/C1.parquet (punteggi, p_cal), soglie.json, calibratori.json e r0.json (cella scelta, AUC di prova). Obbligatoria per il livello completo nelle uscite ufficiali; per rapido ed esteso non esiste una corsa di ricerca e il confronto non si applica."
+  }
+ },
+ "schema": "pipeline/schemi/s04_quando.json"
+}

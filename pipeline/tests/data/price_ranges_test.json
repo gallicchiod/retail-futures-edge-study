@@ -1,0 +1,20 @@
+{
+ "description": "TEST FIXTURE, not market data. Round price ranges chosen for the unit tests so that the public cost reader (pipeline/comune/costs_public_reader.py) can derive a plausible band. They are not the vendor minimum and maximum the study used, and must not be used for a real run: a real run takes the minimum and maximum of the user's own price history.",
+ "instruments": {
+  "GC": {"price_min": 1000, "price_max": 4000, "source": "test fixture (round numbers)"},
+  "MGC": {"price_min": 1000, "price_max": 4000, "source": "test fixture (round numbers)"},
+  "ES": {"price_min": 1000, "price_max": 7000, "source": "test fixture (round numbers)"},
+  "MES": {"price_min": 1000, "price_max": 7000, "source": "test fixture (round numbers)"},
+  "NQ": {"price_min": 3000, "price_max": 25000, "source": "test fixture (round numbers)"},
+  "MNQ": {"price_min": 3000, "price_max": 25000, "source": "test fixture (round numbers)"},
+  "CL": {"price_min": 10, "price_max": 150, "source": "test fixture (round numbers)"},
+  "MCL": {"price_min": 10, "price_max": 150, "source": "test fixture (round numbers)"},
+  "NG": {"price_min": 1, "price_max": 10, "source": "test fixture (round numbers)"},
+  "MNG": {"price_min": 1, "price_max": 10, "source": "test fixture (round numbers)"},
+  "ZN": {"price_min": 100, "price_max": 140, "source": "test fixture (round numbers)"},
+  "6E": {"price_min": 0.9, "price_max": 1.6, "source": "test fixture (round numbers)"},
+  "M6E": {"price_min": 0.9, "price_max": 1.6, "source": "test fixture (round numbers)"},
+  "BTC": {"price_min": 3000, "price_max": 130000, "source": "test fixture (round numbers)"},
+  "MBT": {"price_min": 3000, "price_max": 130000, "source": "test fixture (round numbers)"}
+ }
+}

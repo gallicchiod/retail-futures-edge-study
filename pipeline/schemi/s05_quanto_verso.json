@@ -1,0 +1,71 @@
+{
+ "schema": "schema_stadio_v1",
+ "stadio": "5",
+ "nome": "s05_quanto_verso",
+ "versione": 1,
+ "descrizione": "Schema dati dello Stadio 5 (quanto e verso: d2 su V_h30_k100 per MNQ e MGC, quanto M59 per MNQ, MES e MGC): ingressi, colonne, tipi, chiavi e uscite per lo Stadio 6 (SWEEP_PIANO_v2.md sezione 4). Controllato da pipeline/s05_quanto_verso/schema.py e dai test.",
+ "ingressi": {
+  "minuto.parquet": {"da": "stadio 1.2 (1_dati), dell'asset e dei due partner", "colonne_usate": ["ts", "open", "high", "low", "close", "agg_pausa", "sessione", "min_sessione"]},
+  "sessioni.parquet": {"da": "stadio 1.2 (1_dati), dell'asset", "colonne_usate": ["sessione", "giorno_speciale"]},
+  "prep.parquet": {"da": "stadio 1.4 (3_prep)", "colonne_usate": ["ts", "lo", "lh", "ll", "lc", "atr60_pct", "roll", "contratto_ricerca", "e le colonne dei prezzi per lo zigzag (contesto dello Stadio 3)"]},
+  "input.parquet": {"da": "stadio 2 (2_input)", "colonne_usate": "le 23 colonne della base di R3 (config s03_etichette: ingressi) e, per MNQ e MGC, le 69 colonne del catalogo meno le 23 e meno o_to_next_macro; 3 colonne di calendario dal solo ts"},
+  "catalogo.json": {"da": "stadio 2 (2_input)", "uso": "K7: le 69 colonne sono il catalogo (93 nomi) meno le 23 della base e o_to_next_macro"},
+  "etichette/<nome>.parquet": {"da": "stadio 3 (s03_etichette), uscite ufficiali all'esteso con verifica passata (via la guardia dello stadio 4)", "colonne_usate": ["riga", "y"], "etichette": "Q, M e (solo MNQ, MGC) V del valore scelto in pipeline/config/s03_etichette.json"},
+  "uscite/F<anno>/C1.parquet, soglie.json, selezione.json": {"da": "stadio 4 (s04_quando), uscita ufficiale al livello predefinito con 4v passata", "uso": "identita' di righe, ts, is_test, blocco_interno, y_q, y_m e date dei blocchi; p_cal e q80 di C1 per la quota di righe operative senza etichetta V"},
+  "maschera": "ts < esame_dal: nessuna riga dell'esame 2024-2025 entra in memoria"
+ },
+ "uscite": {
+  "cartella": "<radice_uscite>/<asset>/s05_quanto_verso/<finestra>/<commit7|prova>[_<livello>]/",
+  "per_piega": {
+   "cartella": "uscite/F<anno>/",
+   "V_d2.parquet": {
+    "mercati": ["MNQ", "MGC"],
+    "righe": "una per riga di decisione dell'allenamento intero e della prova della piega",
+    "colonne": {
+     "ts": "int64", "riga": "int64", "piega": "int16", "candidato": "string", "cella": "string", "is_test": "bool", "blocco_interno": "int8",
+     "s_scende": "double", "s_niente": "double", "s_sale": "double", "p_scende": "double", "p_niente": "double", "p_sale": "double", "p_up_cond": "double",
+     "y_classi": "double", "y_q": "double", "y_v": "double", "calibratore": "string"
+    },
+    "significato": {
+     "s_*": "probabilita' grezze del softmax: fuori piega a 5 blocchi sull'allenamento, modello finale sulla prova",
+     "p_*": "probabilita' calibrate (OvR-isotonica con normalizzazione, oppure temperatura); somma 1 entro 1e-9; p_up_cond = p_sale / (p_sale + p_scende)",
+     "p_up_cond": "NaN dove p_sale + p_scende = 0 (cioe' p_niente = 1: denominatore nullo, nessun valore inventato); le righe con p_up_cond NaN restano nella tabella e la decisione su come trattarle (scartarle, imputare 0,5, tenere la classe `niente`) e' dello Stadio 6, che legge p_sale, p_scende e p_niente",
+     "y_classi": "-1 / 0 / +1 = scende / niente / sale (V; 0 = Q = 0); NaN dove Q = 1 e V non definita, o Q non definita",
+     "cella": "indice (0-based) della cella scelta nella griglia del livello (esteso: 81 del primo passo + 5 del secondo, indice nella lista completa delle 86)",
+     "blocco_interno": "1-5 per le righe d'allenamento, 0 per la prova"
+    }
+   },
+   "V_base.parquet": {
+    "mercati": ["MNQ", "MGC"],
+    "colonne": {
+     "ts": "int64", "riga": "int64", "piega": "int16", "candidato": "string", "cella": "string", "is_test": "bool", "blocco_interno": "int8",
+     "score_verso": "double", "p_up": "double", "y_verso": "double", "y_q": "double", "calibratore": "string"
+    },
+    "significato": {"score_verso": "punteggio grezzo della base-verso (59 colonne, griglia del completo)", "p_up": "probabilita' calibrata di V = +1", "y_verso": "1 = su, 0 = giu', NaN dove V non e' definita"}
+   },
+   "quanto.parquet": {
+    "mercati": ["MNQ", "MES", "MGC"],
+    "colonne": {
+     "ts": "int64", "riga": "int64", "piega": "int16", "candidato": "string", "cella": "string", "is_test": "bool", "blocco_interno": "int8",
+     "yhat_m": "double", "q10": "double", "q50": "double", "q90": "double", "y_m": "double"
+    },
+    "significato": {"yhat_m": "quanto atteso (unita' a1): fuori piega sull'allenamento, modello finale sulla prova", "q10, q50, q90": "quantili del modello finale, riordinati se incrociati; NaN sull'allenamento (nessuna previsione fuori piega dei quantili)", "y_m": "M_h30 (unita' a1), NaN dove non definita"}
+   },
+   "soglie_s.json": "solo MNQ e MGC: q80 e q90 di s = max(p_sale, p_scende) sulle righe fuori piega della validazione interna (riferimenti causali per le letture S10/S20 dello Stadio 6)",
+   "calibratori.json": "d2 e base-verso: tipo, conteggi, parametri (OvR-isotonica: i tre vettori di nodi X_thresholds e y_thresholds, cosi' le p_* si ricalcolano dalle s_*; temperatura: T); quanto: nessuno",
+   "selezione.json": "per modello (V_d2, V_base, M59): cella scelta (parametri, indice, rango), tutte le metriche di validazione nell'ordine della griglia, passo 2, righe, misurabilita', blocchi",
+   "shap_top.json": "SHAP di controllo sulle righe della validazione interna: V_d2 per classe e somma (prime 10 colonne, quote per famiglia), M59 (prime 10 e quote)"
+  },
+  "verso.json": "{presente, candidato, architettura, mercati_con_verso, motivo, decisione}; per MES presente = false",
+  "misure.json": "per piega: V_d2 (AUC di p_up_cond, Delta_v contro la base-verso, log-loss di prova, ECE e pendenza di p_sale contro 1{V = +1 e Q = 1}, copertura di d2), S20 (quota di righe operative senza etichetta V), M59 (R2, Spearman, pendenza MZ, pinball 0,5, copertura [q10, q90]); sincronizzazione (tabella 2.5 del piano)",
+  "manifest.json": "impronta dei dati in ingresso, codice, parametri, celle e blocchi per piega, versioni, controllo costi, sha256 delle uscite"
+ },
+ "regola_nan": "y_classi, y_v, y_verso, y_m, y_q NaN dove l'etichetta non e' definita; le probabilita' esistono per tutte le righe della finestra (fuori piega anche per le righe senza etichetta). Chiave `riga` unica e crescente, uguale nelle tabelle di una piega; nessun ts >= esame_dal.",
+ "log_loss_e_clip": {
+  "nota": "Due log-loss diverse nella stessa tabella delle misure, con clip diversi: non si confrontano fra loro e la scelta di quale usare e' dello Stadio 6.",
+  "misure.json.V_d2.logloss_prova e logloss_prova_grezze": "sklearn.metrics.log_loss (scikit-learn 1.4.2, labels [0, 1, 2]) sulle p_* calibrate e sulle s_* grezze della prova; il clip e' quello della libreria (eps = 'auto' = epsilon del tipo float64, 2.2e-16); logloss_prova_grezze NaN se una s_* non e' finita",
+  "misure.json.V_d2.ece_classi.log_loss": "-media(log(clip(p della classe vera, 1e-12, 1))) sulle sole righe con p_* e y_classi finite (congelato/misure.py ece_classi): clip esplicito a 1e-12",
+  "calibratori.json (temperatura e OvR-isotonica)": "log(clip(p, 1e-12, 1)) nella calibrazione a temperatura e nella logistica di Platt (congelato/verso.py, eps = 1e-12)",
+  "selezione.json (metrica di validazione del passo di scelta)": "-sklearn.metrics.log_loss del GBM sulle righe di validazione (clip della libreria)"
+ }
+}

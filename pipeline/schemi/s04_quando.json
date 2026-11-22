@@ -1,0 +1,43 @@
+{
+ "schema": "schema_stadio_v1",
+ "stadio": "4",
+ "nome": "s04_quando",
+ "versione": 1,
+ "descrizione": "Schema dati dello Stadio 4 (modello del quando, C1): ingressi, colonne, tipi, chiavi e uscite per lo Stadio 5 (B3_PIANO.md 3.8). Controllato da pipeline/s04_quando/schema.py e dai test.",
+ "ingressi": {
+  "minuto.parquet": {"da": "stadio 1.2 (1_dati), dell'asset e dei due partner", "colonne_usate": ["ts", "open", "high", "low", "close", "agg_pausa", "sessione", "min_sessione"]},
+  "sessioni.parquet": {"da": "stadio 1.2 (1_dati), dell'asset", "colonne_usate": ["sessione", "giorno_speciale"]},
+  "prep.parquet": {"da": "stadio 1.4 (3_prep)", "colonne_usate": ["ts", "lo", "lh", "ll", "lc", "atr60_pct", "roll", "contratto_ricerca"]},
+  "input.parquet": {"da": "stadio 2 (2_input)", "colonne_usate": "le 23 colonne di volatilita' e orologio della base di R3 (config s03_etichette: ingressi); 3 colonne di calendario si calcolano dal ts"},
+  "etichette/<nome>.parquet": {"da": "stadio 3 (s03_etichette), solo uscite ufficiali al livello esteso con verifica passata", "colonne_usate": ["riga", "y"], "etichette": "quando (Q) e quanto (M) del valore scelto in pipeline/config/s03_etichette.json"},
+  "maschera": "ts < esame_dal: nessuna riga dell'esame 2024-2025 entra in memoria"
+ },
+ "uscite": {
+  "cartella": "<radice_uscite>/<asset>/s04_quando/<finestra>/<commit7|prova>[_<livello>][_repliche]/",
+  "per_piega": {
+   "cartella": "uscite/F<anno>/",
+   "C1.parquet": {
+    "righe": "una per riga di decisione dell'allenamento intero e della prova della piega",
+    "colonne": {
+     "ts": "int64", "riga": "int64", "piega": "int16", "candidato": "string", "cella": "string", "is_test": "bool",
+     "blocco_interno": "int8", "score": "double", "p_cal": "double", "y_q": "double", "y_m": "double", "calibratore": "string"
+    },
+    "significato": {
+     "ts": "istante UTC (ns) della riga di decisione; riga: posizione in minuto.parquet e prep.parquet",
+     "cella": "indice (0-based) della cella scelta nella griglia del livello",
+     "blocco_interno": "1-5 per le righe d'allenamento (blocchi di sessioni contigue), 0 per la prova",
+     "score": "punteggio grezzo: fuori piega sull'allenamento, modello finale sulla prova",
+     "p_cal": "probabilita' calibrata (un solo calibratore adattato sui punteggi fuori piega); y_q: etichetta del quando, NaN dove non definita; y_m: etichetta del quanto"
+    }
+   },
+   "soglie.json": "q80 e q90 delle p_cal fuori piega sulla validazione interna (per la cascata dello Stadio 5)",
+   "calibratori.json": "tipo, conteggi e parametri del calibratore",
+   "selezione.json": "cella scelta, parametri, AUC di validazione di tutte le celle, rango",
+   "shap_top.json": "SHAP di controllo (prime 10 colonne e quote per famiglia), righe della validazione interna"
+  },
+  "misure.json": "AUC di prova, calibrazione (Brier, ECE, pendenza) e quota nel 10 % e 20 % piu' sicuro, per piega",
+  "caso.json": "solo con --repliche: scala del caso per piega",
+  "manifest.json": "impronta dei dati in ingresso, codice, parametri, blocchi interni e embarghi, versioni, sha256 delle uscite"
+ },
+ "regola_nan": "y_q e y_m NaN dove la finestra in avanti non e' valida (stadio 3); le righe con y_q NaN restano nelle uscite con score e p_cal (le previsioni fuori piega le calcolano anche per quelle righe)"
+}

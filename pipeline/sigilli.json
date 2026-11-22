@@ -1,0 +1,62 @@
+{
+ "costi_ammessi": {
+  "private": {
+   "costi_file": "31e1fc0fe6bdcdfff176e8dd733136c9b9ca41058d30e525ee6adcf77a4b2167",
+   "costi_lettore": "316e9d967e9f7b9d576a91f2d1745dd9e0dfbd80181a16b588edc42419009eb5"
+  },
+  "public": {
+   "costi_file": "785eb02e7b3a179fa26a18bbc908fd5c201d764e275e5c52535532fd41ea828d",
+   "costi_lettore": "bee7fbcf346558b5dbfd2b096845e8ade7ec4ab756fd0aa8e845dbfeac6b7193"
+  }
+ },
+ "descrizione": "sha256 delle config della pipeline e dei file esterni dei costi; ogni step si rifiuta di partire se un file letto non coincide. Si rigenera con `python -m pipeline sigilla` prima del commit, mai durante un calcolo.",
+ "file": {
+  "config/asset/6E.json": "e27479c85dd4c19dc725a1936651ede89023e74544496f617b30b4345d03edcd",
+  "config/asset/BTC.json": "498a20265bcd09f44c4a84c3d662b1e70c637066d064c23257a4c30fe0901532",
+  "config/asset/CL.json": "19a378de04dfe8c0bc7077f8fd123ee243d02f423472d6832c086a434f411528",
+  "config/asset/ES.json": "670b497e9670c613721f5ed04d2683e07d7e6dd931496fc9226a586bdfbe02f0",
+  "config/asset/GC.json": "3ee1ae36b5092ed8236e4cf3a7ecccd292aeef8a4f645ec7ad55b57a591f4908",
+  "config/asset/NG.json": "8977ea0dc688bbbd6762725d4a26786eca3cd3c213af974ea7f00ce1b5d49da2",
+  "config/asset/NQ.json": "2eafb4c4d73d5ee961ba058a325797da462e9238462554ce80e389f84a2bbe2a",
+  "config/asset/ZN.json": "7a1da575cd42ecaa9c52cb7efc3fe4c8a7d3a165aac28479beea25ed37a1a84d",
+  "config/calendario/cme.json": "a70eac1ae40ecef7380218e5abb7a84fae8150d3bca555a977ca009853ce86c0",
+  "config/comune.json": "67bd5d6c91295ef6e443ef67040a7de8adcd38795b683cfc0f27ac12026d8514",
+  "config/eccezioni/6E.json": "9a6d6736fde157e5c00fca9d8f78a1a6a12cb10e3eb4b28caed0617d16ca3042",
+  "config/eccezioni/BTC.json": "f307fddefb2546ee0882c56cc5e9d458cfc0d1434c62918c12889ab7d9648ee6",
+  "config/eccezioni/CL.json": "5e32331ec42b57454171f407df855c7ed7e959daaa1048e305b22f4ef5017ce4",
+  "config/eccezioni/ES.json": "ad1ccddd6a21d78c1ce3695c7de1db6c0071eef76572e68fa7c75810e971be6f",
+  "config/eccezioni/GC.json": "0f362644ea79cfb8f9e0d61cff399e33429373bab40bcb3bb59e32fc86d5e9bc",
+  "config/eccezioni/NG.json": "94c1ddf52963741036a8ad4f5ad8c2ed00b176e90042c53cebdacdaa102d250f",
+  "config/eccezioni/NQ.json": "a1e1947c57c2a37c73d804735c5b516806d281e56a966562aa6f1d0e7445213d",
+  "config/eccezioni/ZN.json": "a694463962e97227c323d1c9c0795e9d0c8a01786488971e2e4841ed068d7aff",
+  "config/s03_etichette.json": "101695f32db87e2cdc37e8deb9805a9b0ebd75dfc91b48462b74977a6b01c1b6",
+  "config/s04_quando.json": "aa0a0a963a5c8d7b912c660f50851eee9f4aa4e6cc15f627e3ded89912e16745",
+  "config/s05_quanto_verso.json": "36005c57b37106b6b80c18e1bda80bb963303fb63e7de137b770e85b34fd3452"
+ },
+ "origine": {
+  "file": {
+   "config/asset/6E.json": "0d4ea5841fb71ccde797080594902b03e11d3c57d72fb816ec75070703442e57",
+   "config/asset/BTC.json": "d397fe513bd95f0f14b4997bbb6b6c6259c7dcda8017cc6c55100dc7557aeb35",
+   "config/asset/CL.json": "386ca280fe698c8c5b9c49da8bf11e9f17cf2678ffcebc13cca3b6ff10d1d94a",
+   "config/asset/ES.json": "1cace73df76aade46ff96c9c1eea8e9dc854da337bb394c4db7d92d2d17a6fa6",
+   "config/asset/GC.json": "1436243f5e34ff2bb6b9f4099fe54e36a57260080ad0ef5b5adfcb859f3f3503",
+   "config/asset/NG.json": "a0d94e6c4d249b0b021b69b10e88a772745585316a5d7c2e13f1a703f1cd55b9",
+   "config/asset/NQ.json": "e10e13235f33c79c68d196bb6ae597838c8948ae9b97883fdc49bc55ae9b4560",
+   "config/asset/ZN.json": "300b37295521b1a112da326810b94721469e079e5501072c15db787a3ac662a2",
+   "config/calendario/cme.json": "a70eac1ae40ecef7380218e5abb7a84fae8150d3bca555a977ca009853ce86c0",
+   "config/comune.json": "08a018b5e7c348f783b1816f94a3ffbaaf40cd07b187015d75e3f29d9fc11815",
+   "config/eccezioni/6E.json": "b6f22c201beb07aeddd0949cb707a9407404574ae8ebc85d45c6fa30eaf5b46c",
+   "config/eccezioni/BTC.json": "3af8ab3dd61e16f71bd8d6b1c1ed059bfdc4377677db7104fba0ea43de58c6f3",
+   "config/eccezioni/CL.json": "208f1cc7125ed34fa01afdf11e19f142ffec25e3672315a38f5104fedd3ae969",
+   "config/eccezioni/ES.json": "c57074a5f6e9f8055808f70abc9fc683264917b0b715776711c52324724a2694",
+   "config/eccezioni/GC.json": "9e64f2445bfbdc6c3afbd8e09696855d4bb8ca00b96a58fcfa0e5096700a6a0e",
+   "config/eccezioni/NG.json": "d1ac2bf22519ecc9b75af7c9ef3c79e035a244e0ba9b5949e8d15c333b4fee65",
+   "config/eccezioni/NQ.json": "1fd5b5ec25dca9005bf724fdb4bed76e62104903b4e9342a9da3b67035c3d2f3",
+   "config/eccezioni/ZN.json": "0b4929bb2e0cc100a79b8b7b6ba375d7dc68562b535b5608e89f7616402f3167",
+   "config/s03_etichette.json": "1af4196450df4d4cc5ce6c18fb048c989b3e49c840f2670fbb164f6c5f90e07a",
+   "config/s04_quando.json": "9723456913ae8ffce3a9e39a8190052a86695b58fdf3bb4b82e17befe95fcb72",
+   "config/s05_quanto_verso.json": "50a17363062cd77d4fb32d49ba6d4e13d7e2d5b4752e16b372ffaaf8cc282868"
+  },
+  "nota": "sha256 of the config files in the private repository before the public release (commit of the pipeline at the end of the study). They differ from the current seals because machine paths were replaced by ${VAR} placeholders, because the explanations in config/eccezioni/*.json are redacted (vendor bar values omitted) and because the amount paid for data was removed from config/asset/GC.json; see pipeline/README.md."
+ }
+}

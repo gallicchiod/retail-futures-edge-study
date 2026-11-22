@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/
+
+# Outputs and data never go into the repository (vendor data cannot be redistributed)
+*.parquet
+*.dbn
+*.dbn.zst
+*.zst
+*.pkl
+*.pt
+*.h5
+*.keras
+*.npy
+# the example writes wherever --out says; this is the conventional place
+pipeline/examples/synthetic/out/
+# proposals of data exceptions quote vendor data (pipeline/s01_dati/eccezioni.py)
+eccezioni_proposte/
+# LSTM chain: run configs and the global config held credentials in the private repository
+phase1_lstm/config/runs/
+phase1_lstm/config/global_config.json

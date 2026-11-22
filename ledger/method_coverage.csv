@@ -1,0 +1,113 @@
+number,campaign,n_rows,sealed_plan,power_before_data,separate_validator
+1,pipeline_pulita · multi-asset · PIANO_X Fase 2 (pre-analisi 2022-06 → 2024-06),140,yes,after,no
+2,pipeline_pulita · multi-asset · PIANO_X Fase 3 (non eseguita),216,yes,after,no
+3,pipeline_pulita · multi-asset · PIANO_Y Fase 2 (verifica storia intera),128,yes,after,no
+4,"pipeline_pulita · multi-asset · PIANO_Y Fase 3 BTC (prezzi CME proxy, costi Binance)",64,yes,after,no
+5,pipeline_pulita · multi-asset · PIANO_Y Fase 3 BTC su klines Binance (non eseguita),64,yes,after,no
+6,gold_prediction registry · senza famiglia,3,no,nr,no
+7,gold_prediction registry · P3,3,yes,yes,no
+8,gold_prediction registry · P7,3,yes,yes,no
+9,gold_prediction registry · P3b,4,yes,yes,no
+10,gold_prediction registry · P3c,1,yes,yes,no
+11,gold_prediction registry · catena P-ROLL + uscita graduata,2,no,nr,no
+12,gold_prediction registry · USV,14,yes,no,no
+13,gold_prediction registry · P1,2,yes,no,no
+14,gold_prediction registry · P2,3,yes,yes,no
+15,gold_prediction registry · RG,5,yes,no,no
+16,gold_prediction registry · P0,8,yes,no,no
+17,gold_prediction registry · PHASE1,3,yes,yes,no
+18,gold_prediction registry · PHASE1B,4,yes,yes,no
+19,gold_prediction registry · P4,3,no,after,no
+20,gold_prediction registry · OPZIONI_ORO,3,yes,no,no
+21,gold_prediction registry · R3_TICK,3,yes,no,no
+22,gold_prediction registry · KEEP_W,1,no,after,no
+23,gold_prediction registry · LSTM_REVAL,12,no,after,no
+24,gold_prediction registry · Q1_MOMENTUM_CS_USEQ,1,yes,yes,no
+25,gold_prediction registry · Q3_FUTURES_CLASS_RANK,1,yes,yes,no
+26,gold_prediction registry · Q2_MULTIFACTOR_USEQ,1,yes,yes,no
+27,gold_prediction registry · USV_C_ENSEMBLE,1,yes,yes,yes
+28,gold_prediction registry · M2_TRASFERIMENTO_H,1,yes,yes,yes
+29,gold_prediction registry · M2_RAPPRESENTAZIONE_INGRESSO_E_STATO,1,yes,yes,yes
+30,gold_prediction registry · M2_GRANULARITA_B2,1,yes,yes,yes
+31,gold_prediction registry · M2_TRASFERIMENTO_H_REV2,1,yes,yes,yes
+32,gold_prediction registry · M3_RITORNO_MEDIA_INTRADAY,16,yes,yes,yes
+33,gold_prediction registry · M3_RANGE_CALENDARIO_ROLL,3,yes,yes,yes
+34,gold_prediction registry · M3_LOTTO2_CANALE_MOMENTUM,11,yes,yes,yes
+35,gold_prediction registry · EXT_LSTM_MAGNITUDE_CAPTURE,1,no,nr,no
+36,gold_prediction registry · EXT_VWAP_MOMENTUM_VOL_GATE,3,no,nr,no
+37,gold_prediction registry · M1_PORTAFOGLIO_PREMI_RISCHIO_CONTROLLATO,3,yes,yes,yes
+38,gold_prediction registry · LONG_PER_ASSET_VOL_TARGET,3,no,no,no
+39,gold_prediction registry · M5_REGIME_LUNGO_LONG_FLAT_SHORT,1,yes,yes,yes
+40,gold_prediction registry · EXT_LSTM_LONG_FLAT_SWITCH,1,no,nr,no
+41,gold_prediction registry · EXT_GBM_LONG_FLAT_CONTROLLER,1,no,nr,no
+42,gold_prediction registry · EXT_OPZIONI_MAGNITUDO,1,no,nr,no
+43,gold_prediction registry · EXT_SHORT_ANATOMIA,1,no,nr,no
+44,gold_prediction registry · M6_ML_SIGNED_ORO_BTC,2,yes,yes,yes
+45,gold_prediction registry · STADIO_E_QUANDO_DOVE,2,yes,nr,no
+46,gold_prediction registry · METODI_ALTERNATIVI,3,yes,nr,no
+47,gold_prediction registry · RICERCA_360,4,yes,nr,no
+48,gold_prediction registry · 5_TECNICHE,6,yes,nr,no
+49,gold_prediction registry · ANALISI_INVERSA,1,yes,nr,no
+50,gold_prediction registry · REGIME_GIORNALIERO,1,yes,nr,no
+51,gold_prediction registry · M9_GOLD_TRAIN_SHARPE_LOSS,1,yes,yes,no
+52,"gold_prediction research_office (state.db, 29-31/08)",22,no,no,no
+53,"quadro_ricerca · famiglie_20261002 (tredici famiglie, esplorazione < 2022-01-01)",1139,yes,yes,no
+54,quadro_ricerca · screening_ls_20261002 (registro cf_registro → conferma_finalisti/REGISTRO_VARIANTI.md),192,no,nr,no
+55,quadro_ricerca · conferma_finalisti (conferma 2023-09-28 → 2025-09-28),2,yes,nr,no
+56,quadro_ricerca · direzione_gbm (primo giro v1),42,yes,yes,no
+57,quadro_ricerca · direzione_gbm_3 Parte C (logit_sel10),84,yes,canary-gate,no
+58,quadro_ricerca · direzione_gbm_4_filtri addendum (logit_sel10),84,yes,canary-gate,no
+59,quadro_ricerca · esplorazione_larga P2 (pannello cripto),36,yes,canary-gate,no
+60,"quadro_ricerca · esplorazione_larga H (orizzonti brevi, future micro)",36,yes,canary-gate,no
+61,quadro_ricerca · esplorazione_larga M (meta-labeling),8,yes,nr,no
+62,quadro_ricerca · esplorazione_larga R uso 3 (politica per regime),8,yes,nr,no
+63,quadro_ricerca · esplorazione_larga R usi 1-2 (regime come feature),8,yes,nr,no
+64,"quadro_ricerca · ultimo_giro E2 (pannello; logistica primaria, GBM secondario)",84,yes,canary-gate,no
+65,quadro_ricerca · ultimo_giro E3 (eventi estremi),192,yes,after,no
+66,quadro_ricerca · ultimo_giro E0 (long/short contro sempre-long),90,no,nr,no
+67,quadro_ricerca · target_soldi (esplorazione < 2023-09-28),40,yes,canary-gate,no
+68,quadro_ricerca · target_soldi conferma (2023-09-28 → 2025-09-28),4,yes,canary-gate,no
+69,quadro_ricerca · exchange_20261004 (esplorazione),4,yes,nr,no
+70,quadro_ricerca · exchange_20261004 (conferma),1,yes,nr,no
+71,quadro_ricerca · exchange_20261004 (conferma carry),1,yes,nr,no
+72,quadro_ricerca · otto_strategie S1,17,yes,no,no
+73,quadro_ricerca · otto_strategie S2,21,yes,yes,no
+74,quadro_ricerca · otto_strategie S3,11,yes,yes,no
+75,quadro_ricerca · otto_strategie S6,24,yes,yes,no
+76,"quadro_ricerca · finale B6 (anticipo del roll, esplorazione)",2,yes,no,no
+77,quadro_ricerca · finale funding contrarian,2,yes,no,no
+78,quadro_ricerca · sizing_long parte 1 (segnali esistenti),6,yes,no,no
+79,quadro_ricerca · sizing_long parte 2 (sizing mensile della letteratura),12,yes,no,no
+80,quadro_ricerca · sizing_long parte 3 (ingresso sui minimi),9,yes,no,no
+81,"pipeline_pulita · rilevatore (RILEVATORE_QUANDO_QUANTO, fase 4)",21,plan,no,no
+82,"pipeline_pulita · rilevatore (RILEVATORE_QUANDO_QUANTO, giornaliero: obiettivo secondario)",4,plan,no,no
+83,"pipeline_pulita · modulo direzione (MODULO_DIREZIONE, 192 celle)",192,plan,no,no
+84,pipeline_pulita · mappa di pareggio · M1 (rilevatore a orizzonti lunghi),12,plan,after,no
+85,"pipeline_pulita · mappa di pareggio · M4 (MAPPA_PAREGGIO, 200 celle)",200,plan,after,no
+86,pipeline_pulita · mappa di pareggio · M4 punto di lavoro (1 lettura pre-dichiarata sul test),1,plan,after,no
+87,"pipeline_pulita · alta frequenza (ALTA_FREQUENZA, 96 prove)",96,yes,yes,no
+88,"pipeline_pulita · v2 (ANALISI_TARGET_GBM, T1-T10)",10,yes,no,no
+89,pipeline_pulita · v2 punto aggiuntivo LSTM contro GBM · parte A (342 prove),108,plan,no,no
+90,pipeline_pulita · v2 punto aggiuntivo LSTM contro GBM · parte B (342 prove),234,plan,no,no
+91,quadro_ricerca_ma · multi_asset esplorazione 2010-2021 (20 regole; verdetto = emendamento 2),20,yes,yes,no
+92,quadro_ricerca_ma · multi_asset conferma di R3.4,2,yes,yes,no
+93,"quadro_ricerca_ma · multi_asset Parte D (5 strategie nuove, esplorazione 2010-2021)",5,yes,no,no
+94,"pipeline_pulita · multi-asset · PIANO_Z rifacimento col metodo dell'oro (78 celle, N cumulato 690)",78,yes,after,no
+95,"pipeline_pulita · audit degli indicatori · sistema S1 (15 celle, N cumulato 819 = 612 + 192 + 15)",15,yes,nr,no
+96,"gold_prediction · 20261017_m3_famiglie_intraday_oro_rev2 · famiglie intraday sull'oro, scoperta 2020-01 → 2025-09",443,yes,yes,yes
+97,diagnosi del margine 22/10 · ESPLORATIVA · solo validazione,47,yes,no,no
+98,notte 23/10 · parte C · ESPLORATIVA · solo validazione,10,yes,yes,part
+99,margine 23/10 · fase 4 cripto · ESPLORATIVA · solo validazione,12,yes,yes,part
+100,"pipeline_pulita · target_sistema 24/10 Fase 1 (gara, nessuna ammessa)",168,plan,yes,yes
+101,"pipeline_pulita · sistema adattivo 24-25/10 Fase 1-2 (esplorativa; campagna interrotta da Dennis, approccio prematuro)",144,yes,yes,part
+102,pipeline_pulita · s03_etichette fase B (B1 rilettura 168 + B2 nuove 75),243,yes,yes,yes
+103,"pipeline_pulita · s03_etichette R3 rimisura (continuazione del ritorno 1 di 2; sostituisce R2): incremento su base ora+calendario+volatilità, null riallenato R=399",36,yes,yes,yes
+104,"pipeline_pulita · s03_etichette SWEEP fine livelli (esteso) · ESPLORATIVA · plateau intorno a Q_h30_k075, M_h30, V_h30_k100, RVF_h30, TB_u1_H30: incremento su base ora+calendario+volatilità, null riallenato R=99",205,yes,yes,yes
+105,"pipeline_pulita · s04_quando fase B (B3) · il quando oltre la volatilità: base ricca 59 contro 101 (C2) e TOP-15 contro TOP-15 di sola volatilità (C3 vs C1_15), griglia 16, null Bernoulli dalla volatilità calibrata R=199",12,yes,yes,yes
+106,"pipeline_pulita · s05_quanto_verso fase B · verso oltre la volatilità: 132 colonne (base ricca 59 + 93 indicatori) contro base ricca, candidati V/RVF/TB, quattro architetture, quanto M_h30, null Bernoulli dalla base-verso R=199",91,yes,yes,yes
+107,"pipeline_pulita · s05_quanto_verso sweep · d2 (tre classi, V_h30_k100) su MNQ e MGC e quanto M_h30 a 59 colonne sui tre mercati: griglia a tre livelli, plateau esteso-completo, 0 p",435,yes,yes,yes
+108,"pipeline_pulita · s06_selezione fase B · selezione dei trade con soglie fisse per lato sulle probabilità di d2: 4 regole × 4 coperture, misura g in unità a1 contro ingressi casuali a sessioni (max-T, R=1999) e controlli K2/K2c/K3",42,yes,yes,yes
+109,"pipeline_pulita · s05 ritorno 1 · tre tecniche (flusso degli ordini, quando sul sistema lento, regime dal VIX)",6,yes,yes,yes
+110,"pipeline_pulita · milestone quando→sistema 12/11 · ESPLORATIVA, fuori dagli stadi · B1-B5 su S20 di C1, h 60/120/240/CH, K1 R=49 999 con selezione nel null, N 506",1072,yes,yes,yes
+111,pipeline_pulita · quando senza direzione · B0 · ESPLORATIVA,146,yes,yes,yes
+112,pipeline_pulita · notte sistema intraday MNQ 14/11 · PROVA UNICA (1 p) + descrittive,227,yes,yes,yes

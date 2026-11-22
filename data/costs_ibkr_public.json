@@ -1,0 +1,1414 @@
+{
+ "description": "Public extract of the project cost file. Commissions and fees come from the official IBKR (IB UK, IBKR Pro) schedules and exchange fee pages listed per instrument, with consultation dates. Vendor prices and fields computed from them were removed; see the report, sections 5.3-5.4.",
+ "source_file": "COSTI_IBKR.json (private repository quadro_ricerca)",
+ "source_file_sha256": "31e1fc0fe6bdcdfff176e8dd733136c9b9ca41058d30e525ee6adcf77a4b2167",
+ "dropped_instrument_fields": {
+  "prezzo_riferimento": "vendor daily close (Databento) of one date",
+  "prezzo_storico_2010_2025": "minimum and maximum of the vendor daily series 2010-2025",
+  "prezzo_plausibile": "band derived from the vendor minimum and maximum",
+  "giro_bps_al_prezzo_di_riferimento": "round-trip bps computed at the vendor reference price",
+  "intervallo_atteso_bps_lato": "expected bps range per side, computed from the vendor 2010-2025 minimum and maximum"
+ },
+ "dropped_top_level_fields": {
+  "prove_testuali": "verbatim excerpts of the IBKR fee pages (third-party text)",
+  "generatore": "path of the private generator script"
+ },
+ "units": {
+  "fees": "USD per contract per side (one side = one buy or one sell)"
+ },
+ "version": "2026-10-09",
+ "rule_document": "cost rule (report, section 5.3; private original REGOLA_COSTI.md)",
+ "plan": "IBKR Pro (IB UK), Fixed; for US futures Fixed equals Tiered up to 1,000 contracts per month, exchange and regulatory fees charged separately",
+ "spread_rule": "not in this file: measured best bid/offer quotes of the exact instrument, with a floor of one tick (rule 4)",
+ "instruments": {
+  "CL": {
+   "type": "future",
+   "exchange": "NYMEX",
+   "currency": "USD",
+   "multiplier": 1000.0,
+   "tick_size": 0.01,
+   "ibkr_commission_per_side_usd": 0.85,
+   "exchange_fee_per_side_usd": 1.5,
+   "regulatory_fee_per_side_usd": 0.01,
+   "plan": "IBKR Pro Fixed (equal to Tiered up to 1,000 contracts per month)",
+   "sources": {
+    "commission": {
+     "url": "https://www.interactivebrokers.co.uk/en/pricing/commissions-futures.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "719e331b04a7387074588ddded60b8065df64d97a827aa940676010003a9fbd5"
+    },
+    "fees": {
+     "url": "https://www.interactivebrokers.com/en/accounts/fees/NYMEX.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "103da772af878dcc04797d66e75994883705155c9ce0c1b742facfafe4cd66e7"
+    },
+    "specifications": {
+     "url": "https://www.interactivebrokers.com/en/trading/margin-futures-fops.php",
+     "consulted": "2026-10-02",
+     "note": "multiplier and minimum tick read with the IBKR TWS API (reqContractDetails) on 2026-10-02"
+    }
+   },
+   "total_fee_per_side_usd": 2.36
+  },
+  "QM": {
+   "type": "future",
+   "exchange": "NYMEX",
+   "currency": "USD",
+   "multiplier": 500.0,
+   "tick_size": 0.025,
+   "ibkr_commission_per_side_usd": 0.85,
+   "exchange_fee_per_side_usd": 1.2,
+   "regulatory_fee_per_side_usd": 0.01,
+   "plan": "IBKR Pro Fixed (equal to Tiered up to 1,000 contracts per month)",
+   "sources": {
+    "commission": {
+     "url": "https://www.interactivebrokers.co.uk/en/pricing/commissions-futures.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "719e331b04a7387074588ddded60b8065df64d97a827aa940676010003a9fbd5"
+    },
+    "fees": {
+     "url": "https://www.interactivebrokers.com/en/accounts/fees/NYMEX.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "103da772af878dcc04797d66e75994883705155c9ce0c1b742facfafe4cd66e7"
+    },
+    "specifications": {
+     "url": "https://www.interactivebrokers.com/en/trading/margin-futures-fops.php",
+     "consulted": "2026-10-02",
+     "note": "multiplier and minimum tick read with the IBKR TWS API (reqContractDetails) on 2026-10-02"
+    }
+   },
+   "total_fee_per_side_usd": 2.06
+  },
+  "BZ": {
+   "type": "future",
+   "exchange": "NYMEX",
+   "currency": "USD",
+   "multiplier": 1000.0,
+   "tick_size": 0.01,
+   "ibkr_commission_per_side_usd": 0.85,
+   "exchange_fee_per_side_usd": 1.5,
+   "regulatory_fee_per_side_usd": 0.01,
+   "plan": "IBKR Pro Fixed (equal to Tiered up to 1,000 contracts per month)",
+   "sources": {
+    "commission": {
+     "url": "https://www.interactivebrokers.co.uk/en/pricing/commissions-futures.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "719e331b04a7387074588ddded60b8065df64d97a827aa940676010003a9fbd5"
+    },
+    "fees": {
+     "url": "https://www.interactivebrokers.com/en/accounts/fees/NYMEX.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "103da772af878dcc04797d66e75994883705155c9ce0c1b742facfafe4cd66e7"
+    },
+    "specifications": {
+     "url": "https://www.interactivebrokers.com/en/trading/margin-futures-fops.php",
+     "consulted": "2026-10-02",
+     "note": "multiplier and minimum tick read with the IBKR TWS API (reqContractDetails) on 2026-10-02"
+    }
+   },
+   "total_fee_per_side_usd": 2.36
+  },
+  "NG": {
+   "type": "future",
+   "exchange": "NYMEX",
+   "currency": "USD",
+   "multiplier": 10000.0,
+   "tick_size": 0.001,
+   "ibkr_commission_per_side_usd": 0.85,
+   "exchange_fee_per_side_usd": 1.6,
+   "regulatory_fee_per_side_usd": 0.01,
+   "plan": "IBKR Pro Fixed (equal to Tiered up to 1,000 contracts per month)",
+   "sources": {
+    "commission": {
+     "url": "https://www.interactivebrokers.co.uk/en/pricing/commissions-futures.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "719e331b04a7387074588ddded60b8065df64d97a827aa940676010003a9fbd5"
+    },
+    "fees": {
+     "url": "https://www.interactivebrokers.com/en/accounts/fees/NYMEX.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "103da772af878dcc04797d66e75994883705155c9ce0c1b742facfafe4cd66e7"
+    },
+    "specifications": {
+     "url": "https://www.interactivebrokers.com/en/trading/margin-futures-fops.php",
+     "consulted": "2026-10-02",
+     "note": "multiplier and minimum tick read with the IBKR TWS API (reqContractDetails) on 2026-10-02"
+    }
+   },
+   "total_fee_per_side_usd": 2.46
+  },
+  "QG": {
+   "type": "future",
+   "exchange": "NYMEX",
+   "currency": "USD",
+   "multiplier": 2500.0,
+   "tick_size": 0.005,
+   "ibkr_commission_per_side_usd": 0.85,
+   "exchange_fee_per_side_usd": 0.5,
+   "regulatory_fee_per_side_usd": 0.01,
+   "plan": "IBKR Pro Fixed (equal to Tiered up to 1,000 contracts per month)",
+   "sources": {
+    "commission": {
+     "url": "https://www.interactivebrokers.co.uk/en/pricing/commissions-futures.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "719e331b04a7387074588ddded60b8065df64d97a827aa940676010003a9fbd5"
+    },
+    "fees": {
+     "url": "https://www.interactivebrokers.com/en/accounts/fees/NYMEX.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "103da772af878dcc04797d66e75994883705155c9ce0c1b742facfafe4cd66e7"
+    },
+    "specifications": {
+     "url": "https://www.interactivebrokers.com/en/trading/margin-futures-fops.php",
+     "consulted": "2026-10-02",
+     "note": "multiplier and minimum tick read with the IBKR TWS API (reqContractDetails) on 2026-10-02"
+    }
+   },
+   "total_fee_per_side_usd": 1.36
+  },
+  "RB": {
+   "type": "future",
+   "exchange": "NYMEX",
+   "currency": "USD",
+   "multiplier": 42000.0,
+   "tick_size": 0.0001,
+   "ibkr_commission_per_side_usd": 0.85,
+   "exchange_fee_per_side_usd": 1.5,
+   "regulatory_fee_per_side_usd": 0.01,
+   "plan": "IBKR Pro Fixed (equal to Tiered up to 1,000 contracts per month)",
+   "sources": {
+    "commission": {
+     "url": "https://www.interactivebrokers.co.uk/en/pricing/commissions-futures.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "719e331b04a7387074588ddded60b8065df64d97a827aa940676010003a9fbd5"
+    },
+    "fees": {
+     "url": "https://www.interactivebrokers.com/en/accounts/fees/NYMEX.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "103da772af878dcc04797d66e75994883705155c9ce0c1b742facfafe4cd66e7"
+    },
+    "specifications": {
+     "url": "https://www.interactivebrokers.com/en/trading/margin-futures-fops.php",
+     "consulted": "2026-10-02",
+     "note": "multiplier and minimum tick read with the IBKR TWS API (reqContractDetails) on 2026-10-02"
+    }
+   },
+   "total_fee_per_side_usd": 2.36
+  },
+  "HO": {
+   "type": "future",
+   "exchange": "NYMEX",
+   "currency": "USD",
+   "multiplier": 42000.0,
+   "tick_size": 0.0001,
+   "ibkr_commission_per_side_usd": 0.85,
+   "exchange_fee_per_side_usd": 1.5,
+   "regulatory_fee_per_side_usd": 0.01,
+   "plan": "IBKR Pro Fixed (equal to Tiered up to 1,000 contracts per month)",
+   "sources": {
+    "commission": {
+     "url": "https://www.interactivebrokers.co.uk/en/pricing/commissions-futures.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "719e331b04a7387074588ddded60b8065df64d97a827aa940676010003a9fbd5"
+    },
+    "fees": {
+     "url": "https://www.interactivebrokers.com/en/accounts/fees/NYMEX.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "103da772af878dcc04797d66e75994883705155c9ce0c1b742facfafe4cd66e7"
+    },
+    "specifications": {
+     "url": "https://www.interactivebrokers.com/en/trading/margin-futures-fops.php",
+     "consulted": "2026-10-02",
+     "note": "multiplier and minimum tick read with the IBKR TWS API (reqContractDetails) on 2026-10-02"
+    }
+   },
+   "total_fee_per_side_usd": 2.36
+  },
+  "GC": {
+   "type": "future",
+   "exchange": "COMEX",
+   "currency": "USD",
+   "multiplier": 100.0,
+   "tick_size": 0.1,
+   "ibkr_commission_per_side_usd": 0.85,
+   "exchange_fee_per_side_usd": 1.65,
+   "regulatory_fee_per_side_usd": 0.01,
+   "plan": "IBKR Pro Fixed (equal to Tiered up to 1,000 contracts per month)",
+   "sources": {
+    "commission": {
+     "url": "https://www.interactivebrokers.co.uk/en/pricing/commissions-futures.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "719e331b04a7387074588ddded60b8065df64d97a827aa940676010003a9fbd5"
+    },
+    "fees": {
+     "url": "https://www.interactivebrokers.com/en/accounts/fees/COMEX.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "231c0ceb93b6b1625ae24e013e1b9d1d9f790604ac8a6cf3ad0d39f753b99901"
+    },
+    "specifications": {
+     "url": "https://www.interactivebrokers.com/en/trading/margin-futures-fops.php",
+     "consulted": "2026-10-02",
+     "note": "multiplier and minimum tick read with the IBKR TWS API (reqContractDetails) on 2026-10-02"
+    }
+   },
+   "total_fee_per_side_usd": 2.51
+  },
+  "SI": {
+   "type": "future",
+   "exchange": "COMEX",
+   "currency": "USD",
+   "multiplier": 5000.0,
+   "tick_size": 0.005,
+   "ibkr_commission_per_side_usd": 0.85,
+   "exchange_fee_per_side_usd": 1.65,
+   "regulatory_fee_per_side_usd": 0.01,
+   "plan": "IBKR Pro Fixed (equal to Tiered up to 1,000 contracts per month)",
+   "sources": {
+    "commission": {
+     "url": "https://www.interactivebrokers.co.uk/en/pricing/commissions-futures.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "719e331b04a7387074588ddded60b8065df64d97a827aa940676010003a9fbd5"
+    },
+    "fees": {
+     "url": "https://www.interactivebrokers.com/en/accounts/fees/COMEX.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "231c0ceb93b6b1625ae24e013e1b9d1d9f790604ac8a6cf3ad0d39f753b99901"
+    },
+    "specifications": {
+     "url": "https://www.interactivebrokers.com/en/trading/margin-futures-fops.php",
+     "consulted": "2026-10-02",
+     "note": "multiplier and minimum tick read with the IBKR TWS API (reqContractDetails) on 2026-10-02"
+    }
+   },
+   "total_fee_per_side_usd": 2.51
+  },
+  "HG": {
+   "type": "future",
+   "exchange": "COMEX",
+   "currency": "USD",
+   "multiplier": 25000.0,
+   "tick_size": 0.0005,
+   "ibkr_commission_per_side_usd": 0.85,
+   "exchange_fee_per_side_usd": 1.65,
+   "regulatory_fee_per_side_usd": 0.01,
+   "plan": "IBKR Pro Fixed (equal to Tiered up to 1,000 contracts per month)",
+   "sources": {
+    "commission": {
+     "url": "https://www.interactivebrokers.co.uk/en/pricing/commissions-futures.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "719e331b04a7387074588ddded60b8065df64d97a827aa940676010003a9fbd5"
+    },
+    "fees": {
+     "url": "https://www.interactivebrokers.com/en/accounts/fees/COMEX.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "231c0ceb93b6b1625ae24e013e1b9d1d9f790604ac8a6cf3ad0d39f753b99901"
+    },
+    "specifications": {
+     "url": "https://www.interactivebrokers.com/en/trading/margin-futures-fops.php",
+     "consulted": "2026-10-02",
+     "note": "multiplier and minimum tick read with the IBKR TWS API (reqContractDetails) on 2026-10-02"
+    }
+   },
+   "total_fee_per_side_usd": 2.51
+  },
+  "MHG": {
+   "type": "future",
+   "exchange": "COMEX",
+   "currency": "USD",
+   "multiplier": 2500.0,
+   "tick_size": 0.0005,
+   "ibkr_commission_per_side_usd": 0.85,
+   "exchange_fee_per_side_usd": 0.7,
+   "regulatory_fee_per_side_usd": 0.01,
+   "plan": "IBKR Pro Fixed (equal to Tiered up to 1,000 contracts per month)",
+   "sources": {
+    "commission": {
+     "url": "https://www.interactivebrokers.co.uk/en/pricing/commissions-futures.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "719e331b04a7387074588ddded60b8065df64d97a827aa940676010003a9fbd5"
+    },
+    "fees": {
+     "url": "https://www.interactivebrokers.com/en/accounts/fees/COMEX.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "231c0ceb93b6b1625ae24e013e1b9d1d9f790604ac8a6cf3ad0d39f753b99901"
+    },
+    "specifications": {
+     "url": "https://www.interactivebrokers.com/en/trading/margin-futures-fops.php",
+     "consulted": "2026-10-02",
+     "note": "multiplier and minimum tick read with the IBKR TWS API (reqContractDetails) on 2026-10-02"
+    }
+   },
+   "total_fee_per_side_usd": 1.56
+  },
+  "ES": {
+   "type": "future",
+   "exchange": "CME",
+   "currency": "USD",
+   "multiplier": 50.0,
+   "tick_size": 0.25,
+   "ibkr_commission_per_side_usd": 0.85,
+   "exchange_fee_per_side_usd": 1.38,
+   "regulatory_fee_per_side_usd": 0.01,
+   "plan": "IBKR Pro Fixed (equal to Tiered up to 1,000 contracts per month)",
+   "sources": {
+    "commission": {
+     "url": "https://www.interactivebrokers.co.uk/en/pricing/commissions-futures.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "719e331b04a7387074588ddded60b8065df64d97a827aa940676010003a9fbd5"
+    },
+    "fees": {
+     "url": "https://www.interactivebrokers.com/en/accounts/fees/CME.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "80863348094f559f83e59fc7d91b5ce5a72189f009ad81064dbb4a6521a9cfd4"
+    },
+    "specifications": {
+     "url": "https://www.interactivebrokers.com/en/trading/margin-futures-fops.php",
+     "consulted": "2026-10-02",
+     "note": "multiplier and minimum tick read with the IBKR TWS API (reqContractDetails) on 2026-10-02"
+    }
+   },
+   "total_fee_per_side_usd": 2.24
+  },
+  "NQ": {
+   "type": "future",
+   "exchange": "CME",
+   "currency": "USD",
+   "multiplier": 20.0,
+   "tick_size": 0.25,
+   "ibkr_commission_per_side_usd": 0.85,
+   "exchange_fee_per_side_usd": 1.38,
+   "regulatory_fee_per_side_usd": 0.01,
+   "plan": "IBKR Pro Fixed (equal to Tiered up to 1,000 contracts per month)",
+   "sources": {
+    "commission": {
+     "url": "https://www.interactivebrokers.co.uk/en/pricing/commissions-futures.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "719e331b04a7387074588ddded60b8065df64d97a827aa940676010003a9fbd5"
+    },
+    "fees": {
+     "url": "https://www.interactivebrokers.com/en/accounts/fees/CME.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "80863348094f559f83e59fc7d91b5ce5a72189f009ad81064dbb4a6521a9cfd4"
+    },
+    "specifications": {
+     "url": "https://www.interactivebrokers.com/en/trading/margin-futures-fops.php",
+     "consulted": "2026-10-02",
+     "note": "multiplier and minimum tick read with the IBKR TWS API (reqContractDetails) on 2026-10-02"
+    }
+   },
+   "total_fee_per_side_usd": 2.24
+  },
+  "RTY": {
+   "type": "future",
+   "exchange": "CME",
+   "currency": "USD",
+   "multiplier": 50.0,
+   "tick_size": 0.1,
+   "ibkr_commission_per_side_usd": 0.85,
+   "exchange_fee_per_side_usd": 1.38,
+   "regulatory_fee_per_side_usd": 0.01,
+   "plan": "IBKR Pro Fixed (equal to Tiered up to 1,000 contracts per month)",
+   "sources": {
+    "commission": {
+     "url": "https://www.interactivebrokers.co.uk/en/pricing/commissions-futures.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "719e331b04a7387074588ddded60b8065df64d97a827aa940676010003a9fbd5"
+    },
+    "fees": {
+     "url": "https://www.interactivebrokers.com/en/accounts/fees/CME.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "80863348094f559f83e59fc7d91b5ce5a72189f009ad81064dbb4a6521a9cfd4"
+    },
+    "specifications": {
+     "url": "https://www.interactivebrokers.com/en/trading/margin-futures-fops.php",
+     "consulted": "2026-10-02",
+     "note": "multiplier and minimum tick read with the IBKR TWS API (reqContractDetails) on 2026-10-02"
+    }
+   },
+   "total_fee_per_side_usd": 2.24
+  },
+  "ZN": {
+   "type": "future",
+   "exchange": "CBOT",
+   "currency": "USD",
+   "multiplier": 1000.0,
+   "tick_size": 0.015625,
+   "ibkr_commission_per_side_usd": 0.85,
+   "exchange_fee_per_side_usd": 0.8,
+   "regulatory_fee_per_side_usd": 0.01,
+   "plan": "IBKR Pro Fixed (equal to Tiered up to 1,000 contracts per month)",
+   "sources": {
+    "commission": {
+     "url": "https://www.interactivebrokers.co.uk/en/pricing/commissions-futures.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "719e331b04a7387074588ddded60b8065df64d97a827aa940676010003a9fbd5"
+    },
+    "fees": {
+     "url": "https://www.interactivebrokers.com/en/accounts/fees/CBOT.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "d85ad25ece61796a1d91ef8a082e7d867d96ed3b06ade328e90da3bf0b54c6f6"
+    },
+    "specifications": {
+     "url": "https://www.interactivebrokers.com/en/trading/margin-futures-fops.php",
+     "consulted": "2026-10-02",
+     "note": "multiplier and minimum tick read with the IBKR TWS API (reqContractDetails) on 2026-10-02"
+    }
+   },
+   "total_fee_per_side_usd": 1.66
+  },
+  "ZB": {
+   "type": "future",
+   "exchange": "CBOT",
+   "currency": "USD",
+   "multiplier": 1000.0,
+   "tick_size": 0.03125,
+   "ibkr_commission_per_side_usd": 0.85,
+   "exchange_fee_per_side_usd": 0.87,
+   "regulatory_fee_per_side_usd": 0.01,
+   "plan": "IBKR Pro Fixed (equal to Tiered up to 1,000 contracts per month)",
+   "sources": {
+    "commission": {
+     "url": "https://www.interactivebrokers.co.uk/en/pricing/commissions-futures.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "719e331b04a7387074588ddded60b8065df64d97a827aa940676010003a9fbd5"
+    },
+    "fees": {
+     "url": "https://www.interactivebrokers.com/en/accounts/fees/CBOT.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "d85ad25ece61796a1d91ef8a082e7d867d96ed3b06ade328e90da3bf0b54c6f6"
+    },
+    "specifications": {
+     "url": "https://www.interactivebrokers.com/en/trading/margin-futures-fops.php",
+     "consulted": "2026-10-02",
+     "note": "multiplier and minimum tick read with the IBKR TWS API (reqContractDetails) on 2026-10-02"
+    }
+   },
+   "total_fee_per_side_usd": 1.73
+  },
+  "6E": {
+   "type": "future",
+   "exchange": "CME",
+   "currency": "USD",
+   "multiplier": 125000.0,
+   "tick_size": 5e-05,
+   "ibkr_commission_per_side_usd": 0.85,
+   "exchange_fee_per_side_usd": 1.6,
+   "regulatory_fee_per_side_usd": 0.01,
+   "plan": "IBKR Pro Fixed (equal to Tiered up to 1,000 contracts per month)",
+   "sources": {
+    "commission": {
+     "url": "https://www.interactivebrokers.co.uk/en/pricing/commissions-futures.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "719e331b04a7387074588ddded60b8065df64d97a827aa940676010003a9fbd5"
+    },
+    "fees": {
+     "url": "https://www.interactivebrokers.com/en/accounts/fees/CME.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "80863348094f559f83e59fc7d91b5ce5a72189f009ad81064dbb4a6521a9cfd4"
+    },
+    "specifications": {
+     "url": "https://www.interactivebrokers.com/en/trading/margin-futures-fops.php",
+     "consulted": "2026-10-02",
+     "note": "multiplier and minimum tick read with the IBKR TWS API (reqContractDetails) on 2026-10-02"
+    }
+   },
+   "total_fee_per_side_usd": 2.46
+  },
+  "6J": {
+   "type": "future",
+   "exchange": "CME",
+   "currency": "USD",
+   "multiplier": 12500000.0,
+   "tick_size": 5e-07,
+   "ibkr_commission_per_side_usd": 0.85,
+   "exchange_fee_per_side_usd": 1.6,
+   "regulatory_fee_per_side_usd": 0.01,
+   "plan": "IBKR Pro Fixed (equal to Tiered up to 1,000 contracts per month)",
+   "sources": {
+    "commission": {
+     "url": "https://www.interactivebrokers.co.uk/en/pricing/commissions-futures.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "719e331b04a7387074588ddded60b8065df64d97a827aa940676010003a9fbd5"
+    },
+    "fees": {
+     "url": "https://www.interactivebrokers.com/en/accounts/fees/CME.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "80863348094f559f83e59fc7d91b5ce5a72189f009ad81064dbb4a6521a9cfd4"
+    },
+    "specifications": {
+     "url": "https://www.interactivebrokers.com/en/trading/margin-futures-fops.php",
+     "consulted": "2026-10-02",
+     "note": "multiplier and minimum tick read with the IBKR TWS API (reqContractDetails) on 2026-10-02"
+    }
+   },
+   "total_fee_per_side_usd": 2.46
+  },
+  "6S": {
+   "type": "future",
+   "exchange": "CME",
+   "currency": "USD",
+   "multiplier": 125000.0,
+   "tick_size": 5e-05,
+   "ibkr_commission_per_side_usd": 0.85,
+   "exchange_fee_per_side_usd": 1.6,
+   "regulatory_fee_per_side_usd": 0.01,
+   "plan": "IBKR Pro Fixed (equal to Tiered up to 1,000 contracts per month)",
+   "sources": {
+    "commission": {
+     "url": "https://www.interactivebrokers.co.uk/en/pricing/commissions-futures.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "719e331b04a7387074588ddded60b8065df64d97a827aa940676010003a9fbd5"
+    },
+    "fees": {
+     "url": "https://www.interactivebrokers.com/en/accounts/fees/CME.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "80863348094f559f83e59fc7d91b5ce5a72189f009ad81064dbb4a6521a9cfd4"
+    },
+    "specifications": {
+     "url": "https://www.interactivebrokers.com/en/trading/margin-futures-fops.php",
+     "consulted": "2026-10-02",
+     "note": "multiplier and minimum tick read with the IBKR TWS API (reqContractDetails) on 2026-10-02"
+    }
+   },
+   "total_fee_per_side_usd": 2.46
+  },
+  "6B": {
+   "type": "future",
+   "exchange": "CME",
+   "currency": "USD",
+   "multiplier": 62500.0,
+   "tick_size": 0.0001,
+   "ibkr_commission_per_side_usd": 0.85,
+   "exchange_fee_per_side_usd": 1.6,
+   "regulatory_fee_per_side_usd": 0.01,
+   "plan": "IBKR Pro Fixed (equal to Tiered up to 1,000 contracts per month)",
+   "sources": {
+    "commission": {
+     "url": "https://www.interactivebrokers.co.uk/en/pricing/commissions-futures.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "719e331b04a7387074588ddded60b8065df64d97a827aa940676010003a9fbd5"
+    },
+    "fees": {
+     "url": "https://www.interactivebrokers.com/en/accounts/fees/CME.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "80863348094f559f83e59fc7d91b5ce5a72189f009ad81064dbb4a6521a9cfd4"
+    },
+    "specifications": {
+     "url": "https://www.interactivebrokers.com/en/trading/margin-futures-fops.php",
+     "consulted": "2026-10-02",
+     "note": "multiplier and minimum tick read with the IBKR TWS API (reqContractDetails) on 2026-10-02"
+    }
+   },
+   "total_fee_per_side_usd": 2.46
+  },
+  "ZC": {
+   "type": "future",
+   "exchange": "CBOT",
+   "currency": "USD",
+   "multiplier": 5000.0,
+   "tick_size": 0.0025,
+   "ibkr_commission_per_side_usd": 0.85,
+   "exchange_fee_per_side_usd": 2.15,
+   "regulatory_fee_per_side_usd": 0.01,
+   "plan": "IBKR Pro Fixed (equal to Tiered up to 1,000 contracts per month)",
+   "sources": {
+    "commission": {
+     "url": "https://www.interactivebrokers.co.uk/en/pricing/commissions-futures.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "719e331b04a7387074588ddded60b8065df64d97a827aa940676010003a9fbd5"
+    },
+    "fees": {
+     "url": "https://www.interactivebrokers.com/en/accounts/fees/CBOT.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "d85ad25ece61796a1d91ef8a082e7d867d96ed3b06ade328e90da3bf0b54c6f6"
+    },
+    "specifications": {
+     "url": "https://www.interactivebrokers.com/en/trading/margin-futures-fops.php",
+     "consulted": "2026-10-02",
+     "note": "multiplier and minimum tick read with the IBKR TWS API (reqContractDetails) on 2026-10-02"
+    }
+   },
+   "total_fee_per_side_usd": 3.01
+  },
+  "ZS": {
+   "type": "future",
+   "exchange": "CBOT",
+   "currency": "USD",
+   "multiplier": 5000.0,
+   "tick_size": 0.0025,
+   "ibkr_commission_per_side_usd": 0.85,
+   "exchange_fee_per_side_usd": 2.15,
+   "regulatory_fee_per_side_usd": 0.01,
+   "plan": "IBKR Pro Fixed (equal to Tiered up to 1,000 contracts per month)",
+   "sources": {
+    "commission": {
+     "url": "https://www.interactivebrokers.co.uk/en/pricing/commissions-futures.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "719e331b04a7387074588ddded60b8065df64d97a827aa940676010003a9fbd5"
+    },
+    "fees": {
+     "url": "https://www.interactivebrokers.com/en/accounts/fees/CBOT.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "d85ad25ece61796a1d91ef8a082e7d867d96ed3b06ade328e90da3bf0b54c6f6"
+    },
+    "specifications": {
+     "url": "https://www.interactivebrokers.com/en/trading/margin-futures-fops.php",
+     "consulted": "2026-10-02",
+     "note": "multiplier and minimum tick read with the IBKR TWS API (reqContractDetails) on 2026-10-02"
+    }
+   },
+   "total_fee_per_side_usd": 3.01
+  },
+  "ZW": {
+   "type": "future",
+   "exchange": "CBOT",
+   "currency": "USD",
+   "multiplier": 5000.0,
+   "tick_size": 0.0025,
+   "ibkr_commission_per_side_usd": 0.85,
+   "exchange_fee_per_side_usd": 2.15,
+   "regulatory_fee_per_side_usd": 0.01,
+   "plan": "IBKR Pro Fixed (equal to Tiered up to 1,000 contracts per month)",
+   "sources": {
+    "commission": {
+     "url": "https://www.interactivebrokers.co.uk/en/pricing/commissions-futures.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "719e331b04a7387074588ddded60b8065df64d97a827aa940676010003a9fbd5"
+    },
+    "fees": {
+     "url": "https://www.interactivebrokers.com/en/accounts/fees/CBOT.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "d85ad25ece61796a1d91ef8a082e7d867d96ed3b06ade328e90da3bf0b54c6f6"
+    },
+    "specifications": {
+     "url": "https://www.interactivebrokers.com/en/trading/margin-futures-fops.php",
+     "consulted": "2026-10-02",
+     "note": "multiplier and minimum tick read with the IBKR TWS API (reqContractDetails) on 2026-10-02"
+    }
+   },
+   "total_fee_per_side_usd": 3.01
+  },
+  "KE": {
+   "type": "future",
+   "exchange": "CBOT",
+   "currency": "USD",
+   "multiplier": 5000,
+   "tick_size": 0.0025,
+   "ibkr_commission_per_side_usd": 0.85,
+   "exchange_fee_per_side_usd": 2.15,
+   "regulatory_fee_per_side_usd": 0.01,
+   "plan": "IBKR Pro Fixed (equal to Tiered up to 1,000 contracts per month)",
+   "sources": {
+    "commission": {
+     "url": "https://www.interactivebrokers.co.uk/en/pricing/commissions-futures.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "719e331b04a7387074588ddded60b8065df64d97a827aa940676010003a9fbd5"
+    },
+    "fees": {
+     "url": "https://www.interactivebrokers.com/en/accounts/fees/CBOT.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "d85ad25ece61796a1d91ef8a082e7d867d96ed3b06ade328e90da3bf0b54c6f6"
+    },
+    "specifications": {
+     "url": "https://www.interactivebrokers.com/en/trading/margin-futures-fops.php",
+     "consulted": "2026-10-02",
+     "note": "multiplier and minimum tick read with the IBKR TWS API (reqContractDetails) on 2026-10-02"
+    }
+   },
+   "total_fee_per_side_usd": 3.01
+  },
+  "LE": {
+   "type": "future",
+   "exchange": "CME",
+   "currency": "USD",
+   "multiplier": 400,
+   "tick_size": 0.025,
+   "ibkr_commission_per_side_usd": 0.85,
+   "exchange_fee_per_side_usd": 2.1,
+   "regulatory_fee_per_side_usd": 0.01,
+   "plan": "IBKR Pro Fixed (equal to Tiered up to 1,000 contracts per month)",
+   "sources": {
+    "commission": {
+     "url": "https://www.interactivebrokers.co.uk/en/pricing/commissions-futures.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "719e331b04a7387074588ddded60b8065df64d97a827aa940676010003a9fbd5"
+    },
+    "fees": {
+     "url": "https://www.interactivebrokers.com/en/accounts/fees/CME.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "80863348094f559f83e59fc7d91b5ce5a72189f009ad81064dbb4a6521a9cfd4"
+    },
+    "specifications": {
+     "url": "https://www.interactivebrokers.com/en/trading/margin-futures-fops.php",
+     "consulted": "2026-10-02",
+     "note": "multiplier and minimum tick read with the IBKR TWS API (reqContractDetails) on 2026-10-02"
+    }
+   },
+   "total_fee_per_side_usd": 2.96
+  },
+  "HE": {
+   "type": "future",
+   "exchange": "CME",
+   "currency": "USD",
+   "multiplier": 400,
+   "tick_size": 0.025,
+   "ibkr_commission_per_side_usd": 0.85,
+   "exchange_fee_per_side_usd": 2.1,
+   "regulatory_fee_per_side_usd": 0.01,
+   "plan": "IBKR Pro Fixed (equal to Tiered up to 1,000 contracts per month)",
+   "sources": {
+    "commission": {
+     "url": "https://www.interactivebrokers.co.uk/en/pricing/commissions-futures.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "719e331b04a7387074588ddded60b8065df64d97a827aa940676010003a9fbd5"
+    },
+    "fees": {
+     "url": "https://www.interactivebrokers.com/en/accounts/fees/CME.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "80863348094f559f83e59fc7d91b5ce5a72189f009ad81064dbb4a6521a9cfd4"
+    },
+    "specifications": {
+     "url": "https://www.interactivebrokers.com/en/trading/margin-futures-fops.php",
+     "consulted": "2026-10-02",
+     "note": "multiplier and minimum tick read with the IBKR TWS API (reqContractDetails) on 2026-10-02"
+    }
+   },
+   "total_fee_per_side_usd": 2.96
+  },
+  "GF": {
+   "type": "future",
+   "exchange": "CME",
+   "currency": "USD",
+   "multiplier": 500,
+   "tick_size": 0.025,
+   "ibkr_commission_per_side_usd": 0.85,
+   "exchange_fee_per_side_usd": 2.1,
+   "regulatory_fee_per_side_usd": 0.01,
+   "plan": "IBKR Pro Fixed (equal to Tiered up to 1,000 contracts per month)",
+   "sources": {
+    "commission": {
+     "url": "https://www.interactivebrokers.co.uk/en/pricing/commissions-futures.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "719e331b04a7387074588ddded60b8065df64d97a827aa940676010003a9fbd5"
+    },
+    "fees": {
+     "url": "https://www.interactivebrokers.com/en/accounts/fees/CME.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "80863348094f559f83e59fc7d91b5ce5a72189f009ad81064dbb4a6521a9cfd4"
+    },
+    "specifications": {
+     "url": "https://www.interactivebrokers.com/en/trading/margin-futures-fops.php",
+     "consulted": "2026-10-02",
+     "note": "multiplier and minimum tick read with the IBKR TWS API (reqContractDetails) on 2026-10-02"
+    }
+   },
+   "total_fee_per_side_usd": 2.96
+  },
+  "MCL": {
+   "type": "future",
+   "exchange": "NYMEX",
+   "currency": "USD",
+   "multiplier": 100.0,
+   "tick_size": 0.01,
+   "ibkr_commission_per_side_usd": 0.25,
+   "exchange_fee_per_side_usd": 0.6,
+   "regulatory_fee_per_side_usd": 0.01,
+   "plan": "IBKR Pro Fixed (equal to Tiered up to 1,000 contracts per month)",
+   "sources": {
+    "commission": {
+     "url": "https://www.interactivebrokers.co.uk/en/pricing/commissions-futures.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "719e331b04a7387074588ddded60b8065df64d97a827aa940676010003a9fbd5"
+    },
+    "fees": {
+     "url": "https://www.interactivebrokers.com/en/accounts/fees/NYMEX.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "103da772af878dcc04797d66e75994883705155c9ce0c1b742facfafe4cd66e7"
+    },
+    "specifications": {
+     "url": "https://www.interactivebrokers.com/en/trading/margin-futures-fops.php",
+     "consulted": "2026-10-02",
+     "note": "multiplier and minimum tick read with the IBKR TWS API (reqContractDetails) on 2026-10-02"
+    }
+   },
+   "total_fee_per_side_usd": 0.86
+  },
+  "MNG": {
+   "type": "future",
+   "exchange": "NYMEX",
+   "currency": "USD",
+   "multiplier": 1000.0,
+   "tick_size": 0.001,
+   "ibkr_commission_per_side_usd": 0.25,
+   "exchange_fee_per_side_usd": 0.7,
+   "regulatory_fee_per_side_usd": 0.01,
+   "plan": "IBKR Pro Fixed (equal to Tiered up to 1,000 contracts per month)",
+   "sources": {
+    "commission": {
+     "url": "https://www.interactivebrokers.co.uk/en/pricing/commissions-futures.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "719e331b04a7387074588ddded60b8065df64d97a827aa940676010003a9fbd5"
+    },
+    "fees": {
+     "url": "https://www.interactivebrokers.com/en/accounts/fees/NYMEX.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "103da772af878dcc04797d66e75994883705155c9ce0c1b742facfafe4cd66e7"
+    },
+    "specifications": {
+     "url": "https://www.interactivebrokers.com/en/trading/margin-futures-fops.php",
+     "consulted": "2026-10-02",
+     "note": "multiplier and minimum tick read with the IBKR TWS API (reqContractDetails) on 2026-10-02"
+    }
+   },
+   "total_fee_per_side_usd": 0.96
+  },
+  "MGC": {
+   "type": "future",
+   "exchange": "COMEX",
+   "currency": "USD",
+   "multiplier": 10.0,
+   "tick_size": 0.1,
+   "ibkr_commission_per_side_usd": 0.25,
+   "exchange_fee_per_side_usd": 0.7,
+   "regulatory_fee_per_side_usd": 0.01,
+   "plan": "IBKR Pro Fixed (equal to Tiered up to 1,000 contracts per month)",
+   "sources": {
+    "commission": {
+     "url": "https://www.interactivebrokers.co.uk/en/pricing/commissions-futures.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "719e331b04a7387074588ddded60b8065df64d97a827aa940676010003a9fbd5"
+    },
+    "fees": {
+     "url": "https://www.interactivebrokers.com/en/accounts/fees/COMEX.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "231c0ceb93b6b1625ae24e013e1b9d1d9f790604ac8a6cf3ad0d39f753b99901"
+    },
+    "specifications": {
+     "url": "https://www.interactivebrokers.com/en/trading/margin-futures-fops.php",
+     "consulted": "2026-10-02",
+     "note": "multiplier and minimum tick read with the IBKR TWS API (reqContractDetails) on 2026-10-02"
+    }
+   },
+   "total_fee_per_side_usd": 0.96
+  },
+  "SIL": {
+   "type": "future",
+   "exchange": "COMEX",
+   "currency": "USD",
+   "multiplier": 1000.0,
+   "tick_size": 0.005,
+   "ibkr_commission_per_side_usd": 0.25,
+   "exchange_fee_per_side_usd": null,
+   "regulatory_fee_per_side_usd": 0.01,
+   "plan": "IBKR Pro Fixed (equal to Tiered up to 1,000 contracts per month)",
+   "sources": {
+    "commission": {
+     "url": "https://www.interactivebrokers.co.uk/en/pricing/commissions-futures.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "719e331b04a7387074588ddded60b8065df64d97a827aa940676010003a9fbd5"
+    },
+    "fees": {
+     "url": "https://www.interactivebrokers.com/en/accounts/fees/COMEX.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "231c0ceb93b6b1625ae24e013e1b9d1d9f790604ac8a6cf3ad0d39f753b99901"
+    },
+    "specifications": {
+     "url": "https://www.interactivebrokers.com/en/trading/margin-futures-fops.php",
+     "consulted": "2026-10-02",
+     "note": "multiplier and minimum tick read with the IBKR TWS API (reqContractDetails) on 2026-10-02"
+    }
+   },
+   "not_usable": "the SIL exchange fee is missing from the IBKR COMEX fee page read on 2026-10-09; no value is invented"
+  },
+  "MES": {
+   "type": "future",
+   "exchange": "CME",
+   "currency": "USD",
+   "multiplier": 5.0,
+   "tick_size": 0.25,
+   "ibkr_commission_per_side_usd": 0.25,
+   "exchange_fee_per_side_usd": 0.35,
+   "regulatory_fee_per_side_usd": 0.01,
+   "plan": "IBKR Pro Fixed (equal to Tiered up to 1,000 contracts per month)",
+   "sources": {
+    "commission": {
+     "url": "https://www.interactivebrokers.co.uk/en/pricing/commissions-futures.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "719e331b04a7387074588ddded60b8065df64d97a827aa940676010003a9fbd5"
+    },
+    "fees": {
+     "url": "https://www.interactivebrokers.com/en/accounts/fees/CME.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "80863348094f559f83e59fc7d91b5ce5a72189f009ad81064dbb4a6521a9cfd4"
+    },
+    "specifications": {
+     "url": "https://www.interactivebrokers.com/en/trading/margin-futures-fops.php",
+     "consulted": "2026-10-02",
+     "note": "multiplier and minimum tick read with the IBKR TWS API (reqContractDetails) on 2026-10-02"
+    }
+   },
+   "total_fee_per_side_usd": 0.61
+  },
+  "MNQ": {
+   "type": "future",
+   "exchange": "CME",
+   "currency": "USD",
+   "multiplier": 2.0,
+   "tick_size": 0.25,
+   "ibkr_commission_per_side_usd": 0.25,
+   "exchange_fee_per_side_usd": 0.35,
+   "regulatory_fee_per_side_usd": 0.01,
+   "plan": "IBKR Pro Fixed (equal to Tiered up to 1,000 contracts per month)",
+   "sources": {
+    "commission": {
+     "url": "https://www.interactivebrokers.co.uk/en/pricing/commissions-futures.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "719e331b04a7387074588ddded60b8065df64d97a827aa940676010003a9fbd5"
+    },
+    "fees": {
+     "url": "https://www.interactivebrokers.com/en/accounts/fees/CME.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "80863348094f559f83e59fc7d91b5ce5a72189f009ad81064dbb4a6521a9cfd4"
+    },
+    "specifications": {
+     "url": "https://www.interactivebrokers.com/en/trading/margin-futures-fops.php",
+     "consulted": "2026-10-02",
+     "note": "multiplier and minimum tick read with the IBKR TWS API (reqContractDetails) on 2026-10-02"
+    }
+   },
+   "total_fee_per_side_usd": 0.61
+  },
+  "M2K": {
+   "type": "future",
+   "exchange": "CME",
+   "currency": "USD",
+   "multiplier": 5.0,
+   "tick_size": 0.1,
+   "ibkr_commission_per_side_usd": 0.25,
+   "exchange_fee_per_side_usd": 0.35,
+   "regulatory_fee_per_side_usd": 0.01,
+   "plan": "IBKR Pro Fixed (equal to Tiered up to 1,000 contracts per month)",
+   "sources": {
+    "commission": {
+     "url": "https://www.interactivebrokers.co.uk/en/pricing/commissions-futures.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "719e331b04a7387074588ddded60b8065df64d97a827aa940676010003a9fbd5"
+    },
+    "fees": {
+     "url": "https://www.interactivebrokers.com/en/accounts/fees/CME.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "80863348094f559f83e59fc7d91b5ce5a72189f009ad81064dbb4a6521a9cfd4"
+    },
+    "specifications": {
+     "url": "https://www.interactivebrokers.com/en/trading/margin-futures-fops.php",
+     "consulted": "2026-10-02",
+     "note": "multiplier and minimum tick read with the IBKR TWS API (reqContractDetails) on 2026-10-02"
+    }
+   },
+   "total_fee_per_side_usd": 0.61
+  },
+  "MZC": {
+   "type": "future",
+   "exchange": "CBOT",
+   "currency": "USD",
+   "multiplier": 500.0,
+   "tick_size": 0.005,
+   "ibkr_commission_per_side_usd": 0.25,
+   "exchange_fee_per_side_usd": 0.5,
+   "regulatory_fee_per_side_usd": 0.01,
+   "plan": "IBKR Pro Fixed (equal to Tiered up to 1,000 contracts per month)",
+   "sources": {
+    "commission": {
+     "url": "https://www.interactivebrokers.co.uk/en/pricing/commissions-futures.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "719e331b04a7387074588ddded60b8065df64d97a827aa940676010003a9fbd5"
+    },
+    "fees": {
+     "url": "https://www.interactivebrokers.com/en/accounts/fees/CBOT.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "d85ad25ece61796a1d91ef8a082e7d867d96ed3b06ade328e90da3bf0b54c6f6"
+    },
+    "specifications": {
+     "url": "https://www.interactivebrokers.com/en/trading/margin-futures-fops.php",
+     "consulted": "2026-10-02",
+     "note": "multiplier and minimum tick read with the IBKR TWS API (reqContractDetails) on 2026-10-02"
+    }
+   },
+   "total_fee_per_side_usd": 0.76
+  },
+  "MZS": {
+   "type": "future",
+   "exchange": "CBOT",
+   "currency": "USD",
+   "multiplier": 500.0,
+   "tick_size": 0.005,
+   "ibkr_commission_per_side_usd": 0.25,
+   "exchange_fee_per_side_usd": 0.5,
+   "regulatory_fee_per_side_usd": 0.01,
+   "plan": "IBKR Pro Fixed (equal to Tiered up to 1,000 contracts per month)",
+   "sources": {
+    "commission": {
+     "url": "https://www.interactivebrokers.co.uk/en/pricing/commissions-futures.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "719e331b04a7387074588ddded60b8065df64d97a827aa940676010003a9fbd5"
+    },
+    "fees": {
+     "url": "https://www.interactivebrokers.com/en/accounts/fees/CBOT.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "d85ad25ece61796a1d91ef8a082e7d867d96ed3b06ade328e90da3bf0b54c6f6"
+    },
+    "specifications": {
+     "url": "https://www.interactivebrokers.com/en/trading/margin-futures-fops.php",
+     "consulted": "2026-10-02",
+     "note": "multiplier and minimum tick read with the IBKR TWS API (reqContractDetails) on 2026-10-02"
+    }
+   },
+   "total_fee_per_side_usd": 0.76
+  },
+  "MZW": {
+   "type": "future",
+   "exchange": "CBOT",
+   "currency": "USD",
+   "multiplier": 500.0,
+   "tick_size": 0.005,
+   "ibkr_commission_per_side_usd": 0.25,
+   "exchange_fee_per_side_usd": 0.5,
+   "regulatory_fee_per_side_usd": 0.01,
+   "plan": "IBKR Pro Fixed (equal to Tiered up to 1,000 contracts per month)",
+   "sources": {
+    "commission": {
+     "url": "https://www.interactivebrokers.co.uk/en/pricing/commissions-futures.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "719e331b04a7387074588ddded60b8065df64d97a827aa940676010003a9fbd5"
+    },
+    "fees": {
+     "url": "https://www.interactivebrokers.com/en/accounts/fees/CBOT.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "d85ad25ece61796a1d91ef8a082e7d867d96ed3b06ade328e90da3bf0b54c6f6"
+    },
+    "specifications": {
+     "url": "https://www.interactivebrokers.com/en/trading/margin-futures-fops.php",
+     "consulted": "2026-10-02",
+     "note": "multiplier and minimum tick read with the IBKR TWS API (reqContractDetails) on 2026-10-02"
+    }
+   },
+   "total_fee_per_side_usd": 0.76
+  },
+  "M6E": {
+   "type": "future",
+   "exchange": "CME",
+   "currency": "USD",
+   "multiplier": 12500.0,
+   "tick_size": 0.0001,
+   "ibkr_commission_per_side_usd": 0.15,
+   "exchange_fee_per_side_usd": 0.24,
+   "regulatory_fee_per_side_usd": 0.01,
+   "plan": "IBKR Pro Fixed (equal to Tiered up to 1,000 contracts per month)",
+   "sources": {
+    "commission": {
+     "url": "https://www.interactivebrokers.co.uk/en/pricing/commissions-futures.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "719e331b04a7387074588ddded60b8065df64d97a827aa940676010003a9fbd5"
+    },
+    "fees": {
+     "url": "https://www.interactivebrokers.com/en/accounts/fees/CME.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "80863348094f559f83e59fc7d91b5ce5a72189f009ad81064dbb4a6521a9cfd4"
+    },
+    "specifications": {
+     "url": "https://www.interactivebrokers.com/en/trading/margin-futures-fops.php",
+     "consulted": "2026-10-02",
+     "note": "multiplier and minimum tick read with the IBKR TWS API (reqContractDetails) on 2026-10-02"
+    }
+   },
+   "total_fee_per_side_usd": 0.4
+  },
+  "MJY": {
+   "type": "future",
+   "exchange": "CME",
+   "currency": "USD",
+   "multiplier": 1250000.0,
+   "tick_size": 1e-06,
+   "ibkr_commission_per_side_usd": 0.15,
+   "exchange_fee_per_side_usd": 0.24,
+   "regulatory_fee_per_side_usd": 0.01,
+   "plan": "IBKR Pro Fixed (equal to Tiered up to 1,000 contracts per month)",
+   "sources": {
+    "commission": {
+     "url": "https://www.interactivebrokers.co.uk/en/pricing/commissions-futures.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "719e331b04a7387074588ddded60b8065df64d97a827aa940676010003a9fbd5"
+    },
+    "fees": {
+     "url": "https://www.interactivebrokers.com/en/accounts/fees/CME.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "80863348094f559f83e59fc7d91b5ce5a72189f009ad81064dbb4a6521a9cfd4"
+    },
+    "specifications": {
+     "url": "https://www.interactivebrokers.com/en/trading/margin-futures-fops.php",
+     "consulted": "2026-10-02",
+     "note": "multiplier and minimum tick read with the IBKR TWS API (reqContractDetails) on 2026-10-02"
+    }
+   },
+   "total_fee_per_side_usd": 0.4
+  },
+  "MSF": {
+   "type": "future",
+   "exchange": "CME",
+   "currency": "USD",
+   "multiplier": 12500.0,
+   "tick_size": 0.0001,
+   "ibkr_commission_per_side_usd": 0.15,
+   "exchange_fee_per_side_usd": 0.24,
+   "regulatory_fee_per_side_usd": 0.01,
+   "plan": "IBKR Pro Fixed (equal to Tiered up to 1,000 contracts per month)",
+   "sources": {
+    "commission": {
+     "url": "https://www.interactivebrokers.co.uk/en/pricing/commissions-futures.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "719e331b04a7387074588ddded60b8065df64d97a827aa940676010003a9fbd5"
+    },
+    "fees": {
+     "url": "https://www.interactivebrokers.com/en/accounts/fees/CME.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "80863348094f559f83e59fc7d91b5ce5a72189f009ad81064dbb4a6521a9cfd4"
+    },
+    "specifications": {
+     "url": "https://www.interactivebrokers.com/en/trading/margin-futures-fops.php",
+     "consulted": "2026-10-02",
+     "note": "multiplier and minimum tick read with the IBKR TWS API (reqContractDetails) on 2026-10-02"
+    }
+   },
+   "total_fee_per_side_usd": 0.4
+  },
+  "M6B": {
+   "type": "future",
+   "exchange": "CME",
+   "currency": "USD",
+   "multiplier": 6250.0,
+   "tick_size": 0.0001,
+   "ibkr_commission_per_side_usd": 0.15,
+   "exchange_fee_per_side_usd": 0.24,
+   "regulatory_fee_per_side_usd": 0.01,
+   "plan": "IBKR Pro Fixed (equal to Tiered up to 1,000 contracts per month)",
+   "sources": {
+    "commission": {
+     "url": "https://www.interactivebrokers.co.uk/en/pricing/commissions-futures.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "719e331b04a7387074588ddded60b8065df64d97a827aa940676010003a9fbd5"
+    },
+    "fees": {
+     "url": "https://www.interactivebrokers.com/en/accounts/fees/CME.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "80863348094f559f83e59fc7d91b5ce5a72189f009ad81064dbb4a6521a9cfd4"
+    },
+    "specifications": {
+     "url": "https://www.interactivebrokers.com/en/trading/margin-futures-fops.php",
+     "consulted": "2026-10-02",
+     "note": "multiplier and minimum tick read with the IBKR TWS API (reqContractDetails) on 2026-10-02"
+    }
+   },
+   "total_fee_per_side_usd": 0.4
+  },
+  "BTC": {
+   "type": "future",
+   "exchange": "CME",
+   "currency": "USD",
+   "multiplier": 5.0,
+   "tick_size": 5.0,
+   "ibkr_commission_per_side_usd": 5.0,
+   "exchange_fee_per_side_usd": 7.5,
+   "regulatory_fee_per_side_usd": 0.01,
+   "plan": "IBKR Pro Fixed (equal to Tiered up to 1,000 contracts per month)",
+   "sources": {
+    "commission": {
+     "url": "https://www.interactivebrokers.co.uk/en/pricing/commissions-futures.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "719e331b04a7387074588ddded60b8065df64d97a827aa940676010003a9fbd5"
+    },
+    "fees": {
+     "url": "https://www.interactivebrokers.com/en/accounts/fees/CME.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "80863348094f559f83e59fc7d91b5ce5a72189f009ad81064dbb4a6521a9cfd4"
+    },
+    "specifications": {
+     "url": "https://www.interactivebrokers.com/en/trading/margin-futures-fops.php",
+     "consulted": "2026-10-02",
+     "note": "multiplier and minimum tick read with the IBKR TWS API (reqContractDetails) on 2026-10-02"
+    }
+   },
+   "total_fee_per_side_usd": 12.51
+  },
+  "MBT": {
+   "type": "future",
+   "exchange": "CME",
+   "currency": "USD",
+   "multiplier": 0.1,
+   "tick_size": 5.0,
+   "ibkr_commission_per_side_usd": 0.85,
+   "exchange_fee_per_side_usd": 1.15,
+   "regulatory_fee_per_side_usd": 0.01,
+   "plan": "IBKR Pro Fixed (equal to Tiered up to 1,000 contracts per month)",
+   "sources": {
+    "commission": {
+     "url": "https://www.interactivebrokers.co.uk/en/pricing/commissions-futures.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "719e331b04a7387074588ddded60b8065df64d97a827aa940676010003a9fbd5"
+    },
+    "fees": {
+     "url": "https://www.interactivebrokers.com/en/accounts/fees/CME.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "80863348094f559f83e59fc7d91b5ce5a72189f009ad81064dbb4a6521a9cfd4"
+    },
+    "specifications": {
+     "url": "https://www.interactivebrokers.com/en/trading/margin-futures-fops.php",
+     "consulted": "2026-10-02",
+     "note": "multiplier and minimum tick read with the IBKR TWS API (reqContractDetails) on 2026-10-02"
+    }
+   },
+   "total_fee_per_side_usd": 2.01
+  },
+  "ETH": {
+   "type": "future",
+   "exchange": "CME",
+   "currency": "USD",
+   "multiplier": 50.0,
+   "tick_size": 0.5,
+   "ibkr_commission_per_side_usd": 3.0,
+   "exchange_fee_per_side_usd": 5.5,
+   "regulatory_fee_per_side_usd": 0.01,
+   "plan": "IBKR Pro Fixed (equal to Tiered up to 1,000 contracts per month)",
+   "sources": {
+    "commission": {
+     "url": "https://www.interactivebrokers.co.uk/en/pricing/commissions-futures.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "719e331b04a7387074588ddded60b8065df64d97a827aa940676010003a9fbd5"
+    },
+    "fees": {
+     "url": "https://www.interactivebrokers.com/en/accounts/fees/CME.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "80863348094f559f83e59fc7d91b5ce5a72189f009ad81064dbb4a6521a9cfd4"
+    },
+    "specifications": {
+     "url": "https://www.interactivebrokers.com/en/trading/margin-futures-fops.php",
+     "consulted": "2026-10-02",
+     "note": "multiplier and minimum tick read with the IBKR TWS API (reqContractDetails) on 2026-10-02"
+    }
+   },
+   "total_fee_per_side_usd": 8.51
+  },
+  "MET": {
+   "type": "future",
+   "exchange": "CME",
+   "currency": "USD",
+   "multiplier": 0.1,
+   "tick_size": 0.5,
+   "ibkr_commission_per_side_usd": 0.2,
+   "exchange_fee_per_side_usd": 0.1,
+   "regulatory_fee_per_side_usd": 0.01,
+   "plan": "IBKR Pro Fixed (equal to Tiered up to 1,000 contracts per month)",
+   "sources": {
+    "commission": {
+     "url": "https://www.interactivebrokers.co.uk/en/pricing/commissions-futures.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "719e331b04a7387074588ddded60b8065df64d97a827aa940676010003a9fbd5"
+    },
+    "fees": {
+     "url": "https://www.interactivebrokers.com/en/accounts/fees/CME.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "80863348094f559f83e59fc7d91b5ce5a72189f009ad81064dbb4a6521a9cfd4"
+    },
+    "specifications": {
+     "url": "https://www.interactivebrokers.com/en/trading/margin-futures-fops.php",
+     "consulted": "2026-10-02",
+     "note": "multiplier and minimum tick read with the IBKR TWS API (reqContractDetails) on 2026-10-02"
+    }
+   },
+   "total_fee_per_side_usd": 0.31
+  },
+  "VX": {
+   "type": "future",
+   "exchange": "CFE",
+   "not_usable": "the IBKR CFE fee page (https://www.interactivebrokers.com/en/accounts/fees/CFE.php) returned 404 on 2026-10-09"
+  },
+  "ETF_US_IBKR_PRO_FIXED": {
+   "type": "etf",
+   "currency": "USD",
+   "commission": {
+    "mode": "per_share",
+    "per_share_usd": 0.005,
+    "minimum": 1.0,
+    "maximum_pct_of_value": 1.0
+   },
+   "note": "IBKR Pro Fixed, United States; exchange and regulatory fees included in Fixed except where the schedule says otherwise. US non-UCITS ETFs cannot be bought by IB UK retail clients (PRIIPs).",
+   "sources": {
+    "commission": {
+     "url": "https://www.interactivebrokers.com/en/pricing/commissions-stocks.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "e7ffb22031edbd43f4abd02004d6f92f87d19e2b1361ee2373332bc86a96eed1"
+    }
+   }
+  },
+  "ETF_LSE_USD_IBUK_FIXED": {
+   "type": "etf",
+   "currency": "USD",
+   "commission": {
+    "mode": "pct_of_value",
+    "pct_of_value": 0.05,
+    "minimum": 4.0
+   },
+   "note": "IB UK, United Kingdom USD denominated, Fixed, IB SmartRouting: 0.05 % of value, minimum USD 4.00",
+   "sources": {
+    "commission": {
+     "url": "https://www.interactivebrokers.co.uk/en/pricing/commissions-stocks.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "e5eb50a3934d0772369fa0776da42b9ddbb34220c50bba1debb754998e28308c"
+    }
+   }
+  },
+  "ETF_LSE_GBP_IBUK_FIXED": {
+   "type": "etf",
+   "currency": "GBP",
+   "commission": {
+    "mode": "pct_of_value",
+    "pct_of_value": 0.05,
+    "minimum": 3.0
+   },
+   "note": "IB UK, GBP denominated, Fixed, IB SmartRouting: 0.05 % of value, minimum GBP 3.00",
+   "sources": {
+    "commission": {
+     "url": "https://www.interactivebrokers.co.uk/en/pricing/commissions-stocks.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "e5eb50a3934d0772369fa0776da42b9ddbb34220c50bba1debb754998e28308c"
+    }
+   }
+  },
+  "PAXOS_CRIPTO_SPOT": {
+   "type": "crypto_spot",
+   "currency": "USD",
+   "commission": {
+    "mode": "pct_of_value",
+    "pct_of_value": 0.18,
+    "minimum": 1.75,
+    "minimum_note": "the minimum is capped at 1 % of the trade value"
+   },
+   "tiers": {
+    "<= 100,000 USD per month": 0.18,
+    "100,000 - 1,000,000 USD per month": 0.15,
+    "> 1,000,000 USD per month": 0.12
+   },
+   "note": "with 10,000 USD of capital the tier is 0.18 % per side (36 bps per round trip); 0.12 % is not reachable",
+   "sources": {
+    "commission": {
+     "url": "https://www.interactivebrokers.co.uk/en/pricing/commissions-cryptocurrencies.php",
+     "consulted": "2026-10-09",
+     "text_copy_sha256": "0630a3e74406b57ab018f9a3ca887c1e1402a15122b2fc8405688583b1fcf39e"
+    }
+   }
+  },
+  "SEDI_CRIPTO_NON_IBKR": {
+   "type": "other",
+   "not_usable": "Binance, Bybit, KuCoin, Deribit, Coinbase: not IBKR venues; rule 1 of the cost rule admits only IBKR. Their fee schedules are not collected in this file."
+  }
+ }
+}

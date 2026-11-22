@@ -1,0 +1,13 @@
+# Historical LSTM chain (phase1_lstm/), on top of ../requirements.txt. Versions found in the environment where the
+# chain was last imported (Python 3.12). Not needed for the staged pipeline or for the test suite.
+tensorflow==2.18.0
+keras==3.13.2
+tensorboard==2.18.0
+lightgbm==4.3.0
+optuna==3.5.0
+joblib==1.3.2
+pytz==2024.1
+requests==2.31.0
+tqdm==4.66.4
+# utils/determinism.py also seeds torch when it is installed (optional): torch==2.14.0+cpu
+# algorithm/features/feature_engineering.py tries TA-Lib and works without it (optional, not installed there)
