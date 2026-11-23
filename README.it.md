@@ -29,7 +29,7 @@ principali è un errore: nell'agosto 2026 un guadagno certificato internamente v
 secondi prima che esistesse l'informazione che lo sceglieva.
 
 > **Repository collegato.**
-> [`prereg-research-agents`](https://github.com/[DA COMPLETARE]/prereg-research-agents): lo strumento riusabile estratto
+> [`prereg-research-agents`](https://github.com/gallicchiod/prereg-research-agents): lo strumento riusabile estratto
 > da questo studio: piani sigillati, ipotesi nulle con riselezione, potenza, Holm cumulato su un registro, costi da un
 > solo file, controlli di causalità sui prezzi d'ingresso e d'uscita, e un plugin di Claude Code con sei skill e cinque
 > agenti a contesti separati. Due esempi completi che girano senza dati a pagamento.
@@ -150,6 +150,13 @@ Chicago, contro gare di latenza di 5-10 microsecondi (misurate sulle azioni del 
 margine di un micro. Con 15 000 franchi una linea di lavoro si è fermata per il capitale prima di leggere un rendimento (un
 portafoglio di tendenza sui micro: due classi di mercati delle tre necessarie), e il capitale esclude anche di tenere un
 micro su oro, S&P, Nasdaq, petrolio o argento a un orizzonte di giorni (rapporto, 5b, 8.8 e 11.7).
+
+![Quota di versi giusti necessaria per pagare un giro, per orizzonte di uscita](report/figure/pareggio_per_orizzonte.png)
+
+*La quota di versi giusti che serve solo per pagare un giro, per orizzonte di uscita («giorno» = una decisione per
+sessione). Sul Nasdaq con i costi del micro va dal 52,9 % a 15 minuti al 50,8 % a 240; sull'oro dal 58,7 % al 52,5 %.
+I modelli ad alberi sul verso dentro la giornata hanno misurato il 49-52 % (capitolo B sopra). Rapporto, sezione 5b; i
+valori del grafico sono in [`report/figure/pareggio_per_orizzonte.csv`](report/figure/pareggio_per_orizzonte.csv).*
 
 ## 8. Limiti e cose non provate
 

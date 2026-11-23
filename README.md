@@ -26,7 +26,7 @@ tried. One of its main lessons is an error: in August 2026 an internally certifi
 59 seconds before the information that chose it existed.
 
 > **Related repository.**
-> [`prereg-research-agents`](https://github.com/[DA COMPLETARE]/prereg-research-agents): the reusable toolkit
+> [`prereg-research-agents`](https://github.com/gallicchiod/prereg-research-agents): the reusable toolkit
 > extracted from this study: sealed plans, nulls with re-selection, power, cumulative Holm over a ledger, single-source
 > costs, causality checks on entry and exit prices, and a Claude Code plugin with six skills and five agents with
 > separated contexts. Two worked examples that run without paid data.
@@ -142,6 +142,14 @@ latency races of 5-10 microseconds (measured on FTSE 100 stocks); and a single f
 With 15 000 CHF one line of work stopped on capital before any return was read (a trend portfolio of micros: two
 asset classes of the three needed), and capital also rules out holding a micro on gold, S&P, Nasdaq, oil or silver at a
 horizon of days (report, 5b, 8.8 and 11.7).
+
+![Share of correct directions needed to pay one round trip, by exit horizon](report/figure/pareggio_per_orizzonte.png)
+
+*The share of correct directions needed just to pay one round trip, by exit horizon (labels in Italian: "versi giusti
+necessari per pareggiare" = correct directions needed to break even; "giorno" = one decision per session). On the
+Nasdaq with micro costs it goes from 52.9 % at 15 minutes to 50.8 % at 240; on gold from 58.7 % to 52.5 %. The
+tree models on intraday direction measured 49-52 % (chapter B above). Report, section 5b; the plotted values are in
+[`report/figure/pareggio_per_orizzonte.csv`](report/figure/pareggio_per_orizzonte.csv).*
 
 ## 8. Limitations and what was not tried
 

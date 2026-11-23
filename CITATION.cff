@@ -15,7 +15,7 @@ date-released: "2026-11-22"
 license:
   - CC-BY-4.0
   - Apache-2.0
-# repository-code: da aggiungere quando l'indirizzo GitHub è noto
+repository-code: "https://github.com/gallicchiod/retail-futures-edge-study"
 keywords:
   - pre-registration
   - futures
