@@ -24,7 +24,9 @@ riserve, e ha fallito la seconda (2022-2025). L'ultimo sistema completo dentro l
 e il 2023, ha perso 28 029 dollari netti (p 0,81, potenza 8 %): «non rilevato», non «assente». L'unica regola
 certificata, una posizione lunga scalata su una volatilità bersaglio, passa il suo criterio sull'S&P 500 e lo tocca
 sull'oro, ma rende meno del semplice restare lunghi. Lo studio non dimostra che un vantaggio non possa esistere: dice
-che cosa non è stato trovato, con quali dati, costi e capitale, e che cosa non è mai stato provato. Una delle lezioni
+che cosa non è stato trovato, con quali dati, costi e capitale, e che cosa non è mai stato provato. Gli alberi hanno
+sostituito la rete neurale perché catturavano la stessa informazione, soprattutto orologio e volatilità, a un costo
+più basso, non perché guadagnassero: nessuna delle due catene paga i suoi costi (sezione 4 sotto). Una delle lezioni
 principali è un errore: nell'agosto 2026 un guadagno certificato internamente veniva da un prezzo d'ingresso preso 59
 secondi prima che esistesse l'informazione che lo sceglieva.
 
@@ -34,8 +36,9 @@ secondi prima che esistesse l'informazione che lo sceglieva.
 > solo file, controlli di causalità sui prezzi d'ingresso e d'uscita, e un plugin di Claude Code con sei skill e cinque
 > agenti a contesti separati. Due esempi completi che girano senza dati a pagamento.
 
-Il rapporto completo è in italiano: [`report/RAPPORTO_DI_RICERCA.md`](report/RAPPORTO_DI_RICERCA.md). Questa pagina
-lo riassume; ogni numero qui sotto sta nel rapporto, con la sua etichetta di fonte. La versione inglese di questa pagina
+Il rapporto completo è [`report/RAPPORTO_DI_RICERCA.md`](report/RAPPORTO_DI_RICERCA.md), in italiano; la traduzione
+inglese è [`report/RESEARCH_REPORT.md`](report/RESEARCH_REPORT.md), e dove le due differiscono vale l'italiano. Questa
+pagina lo riassume; ogni numero qui sotto sta nel rapporto, con la sua etichetta di fonte. La versione inglese di questa pagina
 è [`README.md`](README.md).
 
 ---
@@ -85,11 +88,79 @@ scoperta, il 31/08/2026, dell'uso del futuro: il prezzo d'ingresso era preso pri
 sceglieva. Dopo la correzione e una rivalidazione con 14 tecniche non è stato confermato niente. La catena è tenuta come
 reperto, spenta; il README racconta la storia e che cosa è rimasto.
 
+```mermaid
+flowchart LR
+    A1["1 · Dati<br/>barre di un minuto<br/>micro oro (MGC),<br/>micro bitcoin (MBT)"]
+    A2["2 · Ingressi<br/>34 colonne scelte"]
+    A3["3 · LSTM<br/>rete a più uscite,<br/>addestrata un mese<br/>alla volta"]
+    A4["4 · Filtri<br/>catena di filtri<br/>sui segnali<br/>(P-ROLL)"]
+    A5["5 · Uscita<br/>uscita graduata con un<br/>modello ad alberi<br/>(GBM)"]
+    A6["6 · Rigioco con i costi<br/>certificati mensili<br/>(l'uso del futuro sul prezzo<br/>d'ingresso era qui)"]
+    A1 --> A2 --> A3 --> A4 --> A5 --> A6
+```
+
 **Fase 2: la pipeline a stadi con piani sigillati** ([`pipeline/`](pipeline/README.md)), chiamata internamente
 *goal_train*. Una sola pipeline a stadi, ognuno con manifest, schemi, sigilli e rigenerazione da zero identica al bit:
 dati (1), ingressi del modello (2), etichette (3), il modello del quando (4), verso e ampiezza (5). Lo stadio 6
 (selezione) è stato smentito; gli stadi 7-10 non sono mai stati raggiunti. Ogni stadio ha un README con ingressi,
 uscite, controlli e risultati.
+
+```mermaid
+flowchart TB
+    subgraph PIPE["Pipeline a stadi (goal_train)"]
+        direction TB
+        S1["1 · Dati<br/>barre di 1 minuto di Databento, serie continue<br/>corrette ai cambi di scadenza, controlli"]
+        S2["2 · Ingressi<br/>93 colonne causali<br/>con schema fisso"]
+        S3["3 · Etichette<br/>che cosa prevedere: quando,<br/>quanto, verso"]
+        S4["4 · Quando<br/>modello GBM: arriva<br/>un movimento grande?"]
+        S5["5 · Quanto e verso<br/>modelli GBM: quanto grande<br/>e da che parte"]
+        S6["6 · Selezione<br/>quali operazioni tenere<br/>(smentito)"]
+        S7["7 · Entrata e uscita<br/>(mai eseguito)"]
+        S8["8 · Dimensione della posizione<br/>(mai eseguito)"]
+        S9["9 · Adattività<br/>riaddestramento nel tempo<br/>(mai eseguito)"]
+        S10["10 · Giudizio<br/>soldi sul sistema intero,<br/>poi esame su dati chiusi<br/>(mai eseguito)"]
+        S1 --> S2 --> S3 --> S4 --> S5 --> S6 --> S7 --> S8 --> S9 --> S10
+    end
+    COSTI["Costi<br/>un solo file dai listini ufficiali<br/>controllo automatico in testa a ogni corsa"]
+    VAL["Validazione<br/>piano sigillato · canarini ·<br/>ricalcolo con codice separato · verdetto"]
+    REG["Registro delle prove<br/>una riga per prova ·<br/>correzione cumulata (Holm)"]
+    COSTI -.-> S1
+    COSTI -.-> S6
+    COSTI -.-> S10
+    S3 -.-> VAL
+    S4 -.-> VAL
+    S5 -.-> VAL
+    S6 -.-> VAL
+    VAL --> REG
+```
+
+Il secondo schema è quello del rapporto (sezione 2.2).
+
+### Le due catene a confronto
+
+| | fase 1: LSTM + GBM | fase 2: GBM + GBM | documenti |
+|---|---|---|---|
+| periodo (2026) | luglio-agosto, chiusa in settembre | dall'11/10 al 13/11 | rapporto [2.4](report/RAPPORTO_DI_RICERCA.md) |
+| mercati | micro oro (MGC), micro bitcoin (MBT) | ricerca su GC, ES, NQ; ogni operazione costata su MGC, MES, MNQ | [`phase1_lstm/`](phase1_lstm/README.md) · [`pipeline/`](pipeline/README.md) |
+| dati | barre di un minuto; le campagne più vecchie hanno usato barre storiche di IB UK, TwelveData, Binance e Coinbase | barre di un minuto del CME da Databento dal 2017-01-01, migliori quotazioni a un minuto dei micro per lo spread | rapporto 5.1 · [`docs/reproduce.md`](docs/reproduce.md) |
+| ingressi del modello | 34 colonne scelte | 93 colonne causali; il modello del quando ne usa 59 (volatilità, orologio, calendario) | [`pipeline/s02_ingressi/`](pipeline/s02_ingressi/README.md) |
+| primo modello | LSTM a più uscite, addestrata un mese alla volta | GBM per il quando (stadio 4) | [`pipeline/s04_quando/`](pipeline/s04_quando/README.md) · [sintesi](reports/2026-10_to_11/stage4_when.md) |
+| secondo modello | GBM per l'uscita graduata | GBM per il quanto e per il verso (stadio 5) | [`pipeline/s05_quanto_verso/`](pipeline/s05_quanto_verso/README.md) · [sintesi](reports/2026-10_to_11/stage5_quantity_direction.md) |
+| il quando | dopo un segnale il mercato si muoveva circa il 38 % più del normale, senza un verso | AUC 0,8642 (Nasdaq), 0,8527 (S&P 500), 0,8387 (oro), quasi tutto orologio e volatilità | rapporto 8.2, 9.4 |
+| il verso | AUC 0,490-0,494 su circa 2,3 milioni di barre; sotto 0,50 in 66 mesi-mercato su 70 | AUC 0,53-0,56 in 3 celle su 7, contro un pareggio al 52,1 % di versi giusti sul Nasdaq | rapporto 2.3, 8.2 |
+| soldi | +24,06 % certificato con l'uso del futuro; −21,84 % con l'ingresso causale, −14,22 % con un ordine limite | selezione: 0 celle ammissibili su 32; sistema completo su MNQ −28 029 USD (p 0,81, potenza 8 %) | rapporto 9.2, 8.6 · [sintesi](reports/2026-10_to_11/night_mnq_intraday_system.md) |
+| controlli | certificati interni; controllo di parità solo su minuto e lato | piano sigillato per stadio, canarini, validatore separato, rigenerazione identica al bit | rapporto 6, 9.3 |
+| esito | 14 tecniche rivalidate: 0 confermate, 9 smentite, 3 non decise, 2 non valide | stadio 6 smentito l'11/11; stadi 7-10 mai eseguiti | [sintesi](reports/2026-06_to_09/2026-09-08_lstm_chain_closure_and_revalidation.md) · [sintesi](reports/2026-10_to_11/stage6_selection.md) |
+
+**Gli alberi hanno battuto la rete?** Sui soldi no: nessuna delle due catene paga i suoi costi. Le due sono state
+confrontate direttamente il 13-14/10 ([sintesi](reports/2026-10_to_11/target_gbm_v2.md)): dall'11 % al 60 % degli
+istanti che l'LSTM metteva nel suo decile più alto non sta nel decile più alto del GBM, ma a parità di ora e di
+volatilità quegli istanti non valgono di più (rapporto 0,85-1,08 sull'oro). Su 342 prove di regole, 12 avevano un lordo
+con l'intervallo al 95 % sopra zero e ne restano 2 contro il lordo atteso alle stesse ore e volatilità, entrambe su
+bitcoin; sull'oro il lordo massimo degli istanti scelti dalla sola rete era +0,75 punti base contro un costo di circa
+2,2. Gli alberi hanno sostituito la rete perché l'informazione utile era soprattutto volatilità e orologio, e un modello
+tabellare la cattura altrettanto bene, costa meno e si legge colonna per colonna (rapporto, 2.3). I numeri sul verso
+della tabella vengono da impostazioni diverse e non sono un confronto alla pari.
 
 Le campagne successive (orizzonti lunghi, famiglie di mercati, informazioni nuove, ultimi dubbi, cripto) stanno nel
 rapporto e nel registro come risultati; il loro codice dipende da dati a pagamento e resta nell'archivio privato.
@@ -102,20 +173,20 @@ eseguita (una, il flusso degli ordini sui perpetui cripto, è stata eseguita ma 
 Raggruppate secondo la tabella dei lordi, le 112 campagne registrate fino al 14/11 formano 47 famiglie (rapporto,
 sezioni 1 e 8.8).
 
-| capitolo | domanda | mercati | periodo (2026) | esito |
-|---|---|---|---|---|
-| A · reti neurali | una LSTM su barre di un minuto prevede quando e da che parte? | micro oro, micro bitcoin | ago-set, 14/10 | guadagni ritirati; 0 confermate su 14 |
-| B · alberi sul verso dentro la giornata | un GBM prevede il verso a 1-480 minuti abbastanza da pagare i costi? | oro, bitcoin, Nasdaq, S&P | set-ott | 0 su 192, 0 su 200, 0 su 168; verso giusto 49-52 % contro il 51-59 % richiesto |
-| C · il quando e la pipeline a stadi | sapere quando arriva un movimento grande, e poi il verso, dà un sistema? | MNQ, MES, MGC | ott-nov | quando reale ma quasi tutto orologio e volatilità; selezione smentita; MNQ −28 029 dollari |
-| D · regole classiche | rotture, momentum, tendenza, stagionalità, ritorno alla media | più future e cripto | set-ott | 0 passano |
-| E · più mercati, tendenza, capitale | un paniere o un orizzonte più lungo cambiano la risposta? | fino a 49 future | set-nov | nessun mercato selezionabile; cancello del capitale non passato |
-| F · alta frequenza e quote | c'è un verso a 1-240 minuti o sul singolo scambio? | oro, MNQ | set-nov | 0 su 96; sbilanciamento al primo livello al livello del caso |
-| G · flusso degli ordini | gli scambi aggressivi sbilanciati anticipano il prezzo? | perpetui di Solana e Dogecoin | ott-nov | non passano o non esaminabili per potenza |
-| H · opzioni | comprare o vendere volatilità, o il quando con le opzioni, paga? | opzioni sull'oro, indici Cboe, XSP, scadenza in giornata | set-nov | premio di volatilità presente, non un vantaggio |
-| I · cripto, direzione | modelli di direzione su bitcoin e altre battono il restare lunghi? | BTC, ETH e altre | set-ott | 0 su 42, 0 su 84, 0 su 84 |
-| J · carry e tasso di finanziamento | incassare il tasso dei perpetui rende più del tasso senza rischio? | BTC, ETH, SOL | ott-nov | 12 varianti su 12 non passano il criterio di conto |
-| K · il sistema lento | una posizione lunga scalata sulla volatilità soddisfa un criterio d'investimento? | ES, oro | set-ott | ES passa, oro al limite; non un vantaggio |
-| L · informazioni diverse dal prezzo | posizioni CFTC, giorni degli annunci, aste, curva dei future | 127 coppie fonte-mercato | 19-20/11 | nessuna prova al 60 % di potenza |
+| capitolo | domanda | mercati | periodo (2026) | esito | documenti |
+|---|---|---|---|---|---|
+| A · reti neurali | una LSTM su barre di un minuto prevede quando e da che parte? | micro oro, micro bitcoin | ago-set, 14/10 | guadagni ritirati; 0 confermate su 14 | [phase1_lstm](phase1_lstm/README.md) · [rivalidazione LSTM](reports/2026-06_to_09/2026-09-08_lstm_chain_closure_and_revalidation.md) · [LSTM contro GBM](reports/2026-10_to_11/target_gbm_v2.md) |
+| B · alberi sul verso dentro la giornata | un GBM prevede il verso a 1-480 minuti abbastanza da pagare i costi? | oro, bitcoin, Nasdaq, S&P | set-ott | 0 su 192, 0 su 200, 0 su 168; verso giusto 49-52 % contro il 51-59 % richiesto | [modulo direzione](reports/2026-10_to_11/direction_module.md) · [mappa di pareggio](reports/2026-10_to_11/break_even_map.md) · [dal target al sistema](reports/2026-10_to_11/target_to_system_night.md) |
+| C · il quando e la pipeline a stadi | sapere quando arriva un movimento grande, e poi il verso, dà un sistema? | MNQ, MES, MGC | ott-nov | quando reale ma quasi tutto orologio e volatilità; selezione smentita; MNQ −28 029 dollari | [pipeline](pipeline/README.md) · [stadio 3](reports/2026-10_to_11/stage3_labels.md) · [4](reports/2026-10_to_11/stage4_when.md) · [5](reports/2026-10_to_11/stage5_quantity_direction.md) · [6](reports/2026-10_to_11/stage6_selection.md) · [MNQ](reports/2026-10_to_11/night_mnq_intraday_system.md) |
+| D · regole classiche | rotture, momentum, tendenza, stagionalità, ritorno alla media | più future e cripto | set-ott | 0 passano | [regole classiche](reports/2026-06_to_09/2026-09-10_phase1_phase1b_classic_rules_long_history.md) · [otto strategie](reports/2026-10_to_11/eight_strategies.md) · [tredici famiglie](reports/2026-10_to_11/thirteen_families.md) |
+| E · più mercati, tendenza, capitale | un paniere o un orizzonte più lungo cambiano la risposta? | fino a 49 future | set-nov | nessun mercato selezionabile; cancello del capitale non passato | [mappa dei margini](reports/2026-10_to_11/multi_asset_margin_map.md) · [una regola, molti mercati](reports/2026-10_to_11/multi_asset_rules_ma.md) · [cancello del capitale](reports/2026-10_to_11/micro_portfolio_trend_capital_gate.md) |
+| F · alta frequenza e quote | c'è un verso a 1-240 minuti o sul singolo scambio? | oro, MNQ | set-nov | 0 su 96; sbilanciamento al primo livello al livello del caso | [alta frequenza](reports/2026-10_to_11/high_frequency.md) |
+| G · flusso degli ordini | gli scambi aggressivi sbilanciati anticipano il prezzo? | perpetui di Solana e Dogecoin | ott-nov | non passano o non esaminabili per potenza | [ricerca intraday 21-23/10](reports/2026-10_to_11/intraday_research_21_23_oct.md) |
+| H · opzioni | comprare o vendere volatilità, o il quando con le opzioni, paga? | opzioni sull'oro, indici Cboe, XSP, scadenza in giornata | set-nov | premio di volatilità presente, non un vantaggio | [opzioni sull'oro](reports/2026-06_to_09/2026-09-10_gold_options_feasibility_straddle_at_signal.md) · [premio di volatilità](reports/2026-06_to_09/2026-09-10_p4_index_volatility_premium_characterisation.md) · [il quando con le opzioni](reports/2026-10_to_11/when_without_direction_options.md) |
+| I · cripto, direzione | modelli di direzione su bitcoin e altre battono il restare lunghi? | BTC, ETH e altre | set-ott | 0 su 42, 0 su 84, 0 su 84 | [direzione giornaliera](reports/2026-06_to_09/2026-09-29_direction_gbm_first_round_daily.md) · [esplorazione larga](reports/2026-10_to_11/wide_exploration.md) |
+| J · carry e tasso di finanziamento | incassare il tasso dei perpetui rende più del tasso senza rischio? | BTC, ETH, SOL | ott-nov | 12 varianti su 12 non passano il criterio di conto | [carry sugli exchange](reports/2026-10_to_11/exchange_carry.md) · [funding](reports/2026-10_to_11/final_b6_funding.md) |
+| K · il sistema lento | una posizione lunga scalata sulla volatilità soddisfa un criterio d'investimento? | ES, oro | set-ott | ES passa, oro al limite; non un vantaggio | [certificazione](reports/2026-06_to_09/2026-09-13_long_per_asset_certification_track_a.md) · [costi ufficiali](reports/2026-10_to_11/long_per_asset_ibkr_costs.md) |
+| L · informazioni diverse dal prezzo | posizioni CFTC, giorni degli annunci, aste, curva dei future | 127 coppie fonte-mercato | 19-20/11 | nessuna prova al 60 % di potenza | [tabella delle campagne](ledger/campaign_summary.md) |
 
 Dati: per la pipeline finale, barre di un minuto del CME da Databento dal 2017-01-01 e barre giornaliere dal 2010-06-06,
 più le migliori quote a un minuto dei micro per lo spread; altre campagne hanno usato oro a pronti, opzioni, indici di
@@ -141,6 +212,23 @@ pipeline non ha mai aperto l'esame 2024-2025, e i dati di conferma comprati dal 
   aver fallito un criterio in esplorazione, i suoi 49 mercati sono stati scelti nel 2026 (sopravvivenza), è chiusa per le regole
   sigillate e non è operabile sotto i 100 000 dollari. Gli altri casi vicini, e perché nessuno è un vantaggio, sono nel
   rapporto (8.7).
+
+### Risultati stadio per stadio (fase 2)
+
+| stadio | che cosa ha prodotto | esito | documenti |
+|---|---|---|---|
+| 1 · dati | serie continue a un minuto di GC, ES, NQ; prezzi negoziabili e costo per lato sui micro | ricostruito da zero, identico al bit alle corse di ricerca | [`s01_dati`](pipeline/s01_dati/README.md) |
+| 2 · ingressi | 93 colonne causali | verificato, con un conteggio indipendente | [`s02_ingressi`](pipeline/s02_ingressi/README.md) · [audit degli indicatori](reports/2026-10_to_11/indicator_audit_s1.md) |
+| 3 · etichette | etichette per il quando, il quanto e il verso | 20 celle su 36 confermate dalla regola sigillata; integrato il 02/11, 205 file di etichette su 205 identici | [`s03_etichette`](pipeline/s03_etichette/README.md) · [sintesi](reports/2026-10_to_11/stage3_labels.md) |
+| 4 · quando | GBM su 59 colonne di volatilità, orologio e calendario | AUC 0,8642 / 0,8527 / 0,8387 (Nasdaq / S&P 500 / oro); gli indicatori tecnici aggiungono da +0,001 a +0,0025, sotto il +0,015 scritto prima: smentito sugli indicatori | [`s04_quando`](pipeline/s04_quando/README.md) · [sintesi](reports/2026-10_to_11/stage4_when.md) |
+| 5 · quanto e verso | regressione GBM su tre mercati; verso su Nasdaq e oro | verso a 30 minuti confermato in 3 celle su 7, AUC 0,53-0,56, contro un pareggio al 52,1 % di versi giusti sul Nasdaq | [`s05_quanto_verso`](pipeline/s05_quanto_verso/README.md) · [sintesi](reports/2026-10_to_11/stage5_quantity_direction.md) |
+| 6 · selezione | quali operazioni tenere | 0 celle ammissibili su 32: smentito | [sintesi](reports/2026-10_to_11/stage6_selection.md) |
+| 7-10 | entrata e uscita, dimensione della posizione, adattività, giudizio finale | mai eseguiti | [chiusura](reports/2026-10_to_11/goal_train_closure_change_of_ground.md) |
+| sistema intero su MNQ | sistema intraday completo, 2020-2023 | −28 029 USD netti, p 0,81, potenza 8 % | [sintesi](reports/2026-10_to_11/night_mnq_intraday_system.md) |
+
+La stessa tabella per la fase 1 è nella sezione 4; la tabella di tutte le 119 campagne, con conteggi e verdetti, è
+[`ledger/campaign_summary.md`](ledger/campaign_summary.md), e l'indice delle sintesi delle campagne è
+[`reports/README.md`](reports/README.md). Le sintesi delle campagne sono in inglese.
 
 ## 7. Costi, velocità e capitale
 
@@ -185,7 +273,7 @@ secondo, il flusso degli ordini sui future del CME, gli stadi 7-10 della pipelin
 
 | cartella | contenuto |
 |---|---|
-| [`report/`](report/) | il rapporto di ricerca (italiano), i riferimenti verificati, le figure |
+| [`report/`](report/) | il rapporto di ricerca ([italiano, originale](report/RAPPORTO_DI_RICERCA.md); [traduzione inglese](report/RESEARCH_REPORT.md)), i [riferimenti verificati](report/RIFERIMENTI_VERIFICATI.md), le figure |
 | [`ledger/`](ledger/README.md) | il registro pubblico delle prove (7 311 righe), i riassunti delle campagne, la tabella di copertura del metodo, i costruttori |
 | [`errata/`](errata/ERRATA.it.md) | ogni errore trovato, numerato da 1 a 81, con il suo effetto sui numeri (inglese e italiano) |
 | [`phase1_lstm/`](phase1_lstm/README.md) | il codice della catena LSTM, spenta, con la storia dell'uso del futuro |

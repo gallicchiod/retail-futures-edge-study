@@ -22,7 +22,9 @@ confirmation on an unread period (1990-2009), with reservations, and failed the 
 power 8 %): "not detected", not "absent". The only certified rule, a long position sized to a volatility target,
 passes its criterion on the S&P 500 and touches it on gold, but earns less than simply staying long. The study does not
 show that an edge cannot exist; it says what was not found, with which data, costs and capital, and what was never
-tried. One of its main lessons is an error: in August 2026 an internally certified gain came from an entry price taken
+tried. The gradient-boosted trees replaced the neural network because they
+captured the same information, mostly clock and volatility, at a lower cost, not because they made money: neither
+chain pays its costs (section 4 below). One of its main lessons is an error: in August 2026 an internally certified gain came from an entry price taken
 59 seconds before the information that chose it existed.
 
 > **Related repository.**
@@ -31,8 +33,9 @@ tried. One of its main lessons is an error: in August 2026 an internally certifi
 > costs, causality checks on entry and exit prices, and a Claude Code plugin with six skills and five agents with
 > separated contexts. Two worked examples that run without paid data.
 
-The full report is in Italian: [`report/RAPPORTO_DI_RICERCA.md`](report/RAPPORTO_DI_RICERCA.md). This page summarises
-it in English; every number below is in the report, with its source label. An Italian version of this page is in
+The full report is [`report/RESEARCH_REPORT.md`](report/RESEARCH_REPORT.md), an English translation of the Italian
+original [`report/RAPPORTO_DI_RICERCA.md`](report/RAPPORTO_DI_RICERCA.md), which prevails where the two differ. This page
+summarises it; every number below is in the report, with its source label. An Italian version of this page is in
 [`README.it.md`](README.it.md).
 
 ---
@@ -81,10 +84,78 @@ look-ahead error of 31/08/2026 was found: the entry price was taken before the s
 correction and a re-validation with 14 techniques, nothing was confirmed. The chain is kept as a historical exhibit,
 switched off; the README tells the story and what was left.
 
+```mermaid
+flowchart LR
+    A1["1 · Data<br/>one-minute bars<br/>micro gold (MGC),<br/>micro bitcoin (MBT)"]
+    A2["2 · Inputs<br/>34 curated features"]
+    A3["3 · LSTM<br/>multitask network,<br/>trained one month<br/>at a time"]
+    A4["4 · Filters<br/>chain of filters<br/>on the signals<br/>(P-ROLL)"]
+    A5["5 · Exit<br/>graded exit with a<br/>gradient-boosting<br/>model (GBM)"]
+    A6["6 · Replay with costs<br/>monthly certificates<br/>(the look-ahead on the<br/>entry price was here)"]
+    A1 --> A2 --> A3 --> A4 --> A5 --> A6
+```
+
 **Phase 2: the staged pre-registered pipeline** ([`pipeline/`](pipeline/README.md)), internally called *goal_train*.
 One pipeline in stages, each with a manifest, schemas, seals and bit-identical regeneration from scratch: data (1),
 model inputs (2), labels (3), the "when" model (4), direction and size (5). Stage 6 (selection) was falsified;
 stages 7-10 were never reached. Each stage has its own README with inputs, outputs, checks and results.
+
+```mermaid
+flowchart TB
+    subgraph PIPE["Staged pipeline (goal_train)"]
+        direction TB
+        S1["1 · Data<br/>Databento one-minute bars, continuous series<br/>corrected at contract rolls, checks"]
+        S2["2 · Inputs<br/>93 causal columns<br/>with a fixed schema"]
+        S3["3 · Labels<br/>what to predict: when,<br/>how much, which way"]
+        S4["4 · When<br/>GBM model: is a<br/>large move coming?"]
+        S5["5 · How much and which way<br/>GBM models: how large<br/>and in which direction"]
+        S6["6 · Selection<br/>which trades to keep<br/>(falsified)"]
+        S7["7 · Entry and exit<br/>(never run)"]
+        S8["8 · Position size<br/>(never run)"]
+        S9["9 · Adaptivity<br/>retraining over time<br/>(never run)"]
+        S10["10 · Judgement<br/>money on the whole system,<br/>then the exam on closed data<br/>(never run)"]
+        S1 --> S2 --> S3 --> S4 --> S5 --> S6 --> S7 --> S8 --> S9 --> S10
+    end
+    COSTS["Costs<br/>one file from the official price lists<br/>automatic check before every run"]
+    VAL["Validation<br/>sealed plan · canaries ·<br/>recomputation with separate code · verdict"]
+    LED["Ledger of the trials<br/>one row per trial ·<br/>cumulative correction (Holm)"]
+    COSTS -.-> S1
+    COSTS -.-> S6
+    COSTS -.-> S10
+    S3 -.-> VAL
+    S4 -.-> VAL
+    S5 -.-> VAL
+    S6 -.-> VAL
+    VAL --> LED
+```
+
+The second diagram is the one of the report (section 2.2).
+
+### The two chains side by side
+
+| | phase 1: LSTM + GBM | phase 2: GBM + GBM | documents |
+|---|---|---|---|
+| period (2026) | July-August, closed in September | 11/10 to 13/11 | report [2.4](report/RESEARCH_REPORT.md) |
+| markets | micro gold (MGC), micro bitcoin (MBT) | research on GC, ES, NQ; every trade costed on MGC, MES, MNQ | [`phase1_lstm/`](phase1_lstm/README.md) · [`pipeline/`](pipeline/README.md) |
+| data | one-minute bars; the oldest campaigns used historical bars of IB UK, TwelveData, Binance and Coinbase | Databento CME one-minute bars from 2017-01-01, one-minute best quotes of the micros for the spread | report 5.1 · [`docs/reproduce.md`](docs/reproduce.md) |
+| model inputs | 34 curated features | 93 causal columns; the "when" model uses 59 (volatility, clock, calendar) | [`pipeline/s02_ingressi/`](pipeline/s02_ingressi/README.md) |
+| first model | multitask LSTM, trained one month at a time | GBM for "when" (stage 4) | [`pipeline/s04_quando/`](pipeline/s04_quando/README.md) · [summary](reports/2026-10_to_11/stage4_when.md) |
+| second model | GBM for the graded exit | GBM for "how much" and "which way" (stage 5) | [`pipeline/s05_quanto_verso/`](pipeline/s05_quanto_verso/README.md) · [summary](reports/2026-10_to_11/stage5_quantity_direction.md) |
+| "when" | after a signal the market moved about 38 % more than normal, without a direction | AUC 0.8642 (Nasdaq), 0.8527 (S&P 500), 0.8387 (gold), almost all clock and volatility | report 8.2, 9.4 |
+| direction | AUC 0.490-0.494 on about 2.3 million bars; below 0.50 in 66 market-months of 70 | AUC 0.53-0.56 in 3 cells of 7, against a break-even of 52.1 % correct directions on the Nasdaq | report 2.3, 8.2 |
+| money | certified +24.06 % with the look-ahead; −21.84 % with the causal entry, −14.22 % with a limit order | selection: 0 admissible cells of 32; complete system on MNQ −28 029 USD (p 0.81, power 8 %) | report 9.2, 8.6 · [summary](reports/2026-10_to_11/night_mnq_intraday_system.md) |
+| checks | internal certificates; parity check on minute and side only | sealed plan per stage, canaries, separate validator, bit-identical regeneration | report 6, 9.3 |
+| outcome | 14 techniques re-validated: 0 confirmed, 9 falsified, 3 undecided, 2 invalid | stage 6 falsified on 11/11; stages 7-10 never run | [summary](reports/2026-06_to_09/2026-09-08_lstm_chain_closure_and_revalidation.md) · [summary](reports/2026-10_to_11/stage6_selection.md) |
+
+**Did the trees beat the network?** Not on money: neither chain pays its costs. The two were compared directly on
+13-14/10 ([summary](reports/2026-10_to_11/target_gbm_v2.md)): 11 % to 60 % of the instants the LSTM ranked in its top
+decile are not in the GBM's top decile, but at equal hour and volatility those instants are worth no more (lift
+0.85-1.08 on gold). Of 342 rule trials, 12 had a gross gain with the 95 % interval above zero and 2 remained against
+the gross expected at the same hours and volatility, both on bitcoin; on gold the best gross of the instants chosen by
+the network alone was +0.75 basis points against a cost of about 2.2. The trees replaced the network because the useful
+information was mostly volatility and clock, and a tabular model captures it as well, costs less and can be read
+column by column (report, 2.3). The direction figures in the table come from different set-ups and are not a
+like-for-like comparison.
 
 Later campaigns (long horizons, market families, non-price information, "last doubts", crypto) are in the report and in
 the ledger as results; their code depends on paid data and stays in the private archive.
@@ -96,20 +167,20 @@ information, was added on 20/11 with 5 more lines. 52 distinct lines have at lea
 order flow on crypto perpetuals, ran but had no cell examinable for power). Grouped by the gross-return table, the 112
 campaigns registered by 14/11 form 47 families (report, sections 1 and 8.8).
 
-| chapter | question | markets | period (2026) | outcome |
-|---|---|---|---|---|
-| A · neural networks | does an LSTM on 1-minute bars predict when and which way? | micro gold, micro bitcoin | Aug-Sep, 14/10 | gains withdrawn; 0 of 14 confirmed |
-| B · trees on intraday direction | does a GBM predict direction at 1-480 minutes well enough to pay costs? | gold, bitcoin, Nasdaq, S&P | Sep-Oct | 0 of 192, 0 of 200, 0 of 168; right direction 49-52 % vs 51-59 % needed |
-| C · the "when" and the staged pipeline | does knowing when a large move comes, then its direction, give a system? | MNQ, MES, MGC | Oct-Nov | "when" real but mostly clock and volatility; selection falsified; MNQ −28 029 USD |
-| D · classic rules | breakouts, momentum, trend, seasonality, mean reversion | several futures and crypto | Sep-Oct | 0 pass |
-| E · more markets, trend, capital | does a basket or a longer horizon change the answer? | up to 49 futures | Sep-Nov | no market selectable; capital gate not passed |
-| F · high frequency and quotes | is there direction at 1-240 minutes or on single trades? | gold, MNQ | Sep-Nov | 0 of 96; first-level quote imbalance at chance |
-| G · order flow | do imbalanced aggressive trades anticipate price? | Solana and Dogecoin perpetuals | Oct-Nov | not passed or not examinable for power |
-| H · options | does buying or selling volatility, or "when" with options, pay? | gold options, Cboe indices, XSP, 0-DTE | Sep-Nov | volatility premium present, not an edge |
-| I · crypto direction | do direction models on bitcoin and others beat staying long? | BTC, ETH and others | Sep-Oct | 0 of 42, 0 of 84, 0 of 84 |
-| J · carry and funding rate | does collecting perpetual funding beat the risk-free rate? | BTC, ETH, SOL | Oct-Nov | 12 of 12 variants fail the account criterion |
-| K · the slow system | does a volatility-targeted long position meet an investment criterion? | ES, gold | Sep-Oct | ES passes, gold at the limit; not an edge |
-| L · non-price information | CFTC positions, announcement days, auctions, futures curve | 127 source-market pairs | 19-20/11 | no test reaches 60 % power |
+| chapter | question | markets | period (2026) | outcome | documents |
+|---|---|---|---|---|---|
+| A · neural networks | does an LSTM on 1-minute bars predict when and which way? | micro gold, micro bitcoin | Aug-Sep, 14/10 | gains withdrawn; 0 of 14 confirmed | [phase1_lstm](phase1_lstm/README.md) · [LSTM re-validation](reports/2026-06_to_09/2026-09-08_lstm_chain_closure_and_revalidation.md) · [LSTM vs GBM](reports/2026-10_to_11/target_gbm_v2.md) |
+| B · trees on intraday direction | does a GBM predict direction at 1-480 minutes well enough to pay costs? | gold, bitcoin, Nasdaq, S&P | Sep-Oct | 0 of 192, 0 of 200, 0 of 168; right direction 49-52 % vs 51-59 % needed | [direction module](reports/2026-10_to_11/direction_module.md) · [break-even map](reports/2026-10_to_11/break_even_map.md) · [target to system](reports/2026-10_to_11/target_to_system_night.md) |
+| C · the "when" and the staged pipeline | does knowing when a large move comes, then its direction, give a system? | MNQ, MES, MGC | Oct-Nov | "when" real but mostly clock and volatility; selection falsified; MNQ −28 029 USD | [pipeline](pipeline/README.md) · [stage 3](reports/2026-10_to_11/stage3_labels.md) · [4](reports/2026-10_to_11/stage4_when.md) · [5](reports/2026-10_to_11/stage5_quantity_direction.md) · [6](reports/2026-10_to_11/stage6_selection.md) · [MNQ](reports/2026-10_to_11/night_mnq_intraday_system.md) |
+| D · classic rules | breakouts, momentum, trend, seasonality, mean reversion | several futures and crypto | Sep-Oct | 0 pass | [classic rules](reports/2026-06_to_09/2026-09-10_phase1_phase1b_classic_rules_long_history.md) · [eight strategies](reports/2026-10_to_11/eight_strategies.md) · [thirteen families](reports/2026-10_to_11/thirteen_families.md) |
+| E · more markets, trend, capital | does a basket or a longer horizon change the answer? | up to 49 futures | Sep-Nov | no market selectable; capital gate not passed | [margin map](reports/2026-10_to_11/multi_asset_margin_map.md) · [one rule, many assets](reports/2026-10_to_11/multi_asset_rules_ma.md) · [capital gate](reports/2026-10_to_11/micro_portfolio_trend_capital_gate.md) |
+| F · high frequency and quotes | is there direction at 1-240 minutes or on single trades? | gold, MNQ | Sep-Nov | 0 of 96; first-level quote imbalance at chance | [high frequency](reports/2026-10_to_11/high_frequency.md) |
+| G · order flow | do imbalanced aggressive trades anticipate price? | Solana and Dogecoin perpetuals | Oct-Nov | not passed or not examinable for power | [intraday research 21-23/10](reports/2026-10_to_11/intraday_research_21_23_oct.md) |
+| H · options | does buying or selling volatility, or "when" with options, pay? | gold options, Cboe indices, XSP, 0-DTE | Sep-Nov | volatility premium present, not an edge | [gold options](reports/2026-06_to_09/2026-09-10_gold_options_feasibility_straddle_at_signal.md) · [volatility premium](reports/2026-06_to_09/2026-09-10_p4_index_volatility_premium_characterisation.md) · [when with options](reports/2026-10_to_11/when_without_direction_options.md) |
+| I · crypto direction | do direction models on bitcoin and others beat staying long? | BTC, ETH and others | Sep-Oct | 0 of 42, 0 of 84, 0 of 84 | [daily direction](reports/2026-06_to_09/2026-09-29_direction_gbm_first_round_daily.md) · [wide exploration](reports/2026-10_to_11/wide_exploration.md) |
+| J · carry and funding rate | does collecting perpetual funding beat the risk-free rate? | BTC, ETH, SOL | Oct-Nov | 12 of 12 variants fail the account criterion | [exchange carry](reports/2026-10_to_11/exchange_carry.md) · [funding](reports/2026-10_to_11/final_b6_funding.md) |
+| K · the slow system | does a volatility-targeted long position meet an investment criterion? | ES, gold | Sep-Oct | ES passes, gold at the limit; not an edge | [certification](reports/2026-06_to_09/2026-09-13_long_per_asset_certification_track_a.md) · [official costs](reports/2026-10_to_11/long_per_asset_ibkr_costs.md) |
+| L · non-price information | CFTC positions, announcement days, auctions, futures curve | 127 source-market pairs | 19-20/11 | no test reaches 60 % power | [campaign table](ledger/campaign_summary.md) |
 
 Data: for the final pipeline, Databento CME one-minute bars from 2017-01-01 and daily bars from 2010-06-06, and
 one-minute best quotes of the micros for the spread; other campaigns used spot gold, options, Cboe volatility indices,
@@ -134,6 +205,23 @@ data bought from 28/09/2025 was never read (report, 5.1-5.2).
   criterion, its 49 markets were chosen in 2026 (survivorship), it is closed under the sealed rules and not operable
   below 100 000 dollars. The other near cases, and why none is an edge, are in the report (8.7).
 
+### Results stage by stage (phase 2)
+
+| stage | what it produced | outcome | documents |
+|---|---|---|---|
+| 1 · data | continuous one-minute series of GC, ES, NQ; tradable prices and cost per side on the micros | rebuilt from scratch, bit-identical to the research runs | [`s01_dati`](pipeline/s01_dati/README.md) |
+| 2 · inputs | 93 causal columns | verified, with an independent count | [`s02_ingressi`](pipeline/s02_ingressi/README.md) · [indicator audit](reports/2026-10_to_11/indicator_audit_s1.md) |
+| 3 · labels | labels for "when", "how much" and "which way" | 20 of 36 cells confirmed by the sealed rule; integrated on 02/11, 205 of 205 label files identical | [`s03_etichette`](pipeline/s03_etichette/README.md) · [summary](reports/2026-10_to_11/stage3_labels.md) |
+| 4 · when | GBM on 59 columns of volatility, clock and calendar | AUC 0.8642 / 0.8527 / 0.8387 (Nasdaq / S&P 500 / gold); the technical indicators add +0.001 to +0.0025, below the +0.015 written in advance: falsified on the indicators | [`s04_quando`](pipeline/s04_quando/README.md) · [summary](reports/2026-10_to_11/stage4_when.md) |
+| 5 · how much, which way | GBM regression on three markets; direction on Nasdaq and gold | direction at 30 minutes confirmed in 3 cells of 7, AUC 0.53-0.56, against a break-even of 52.1 % correct directions on the Nasdaq | [`s05_quanto_verso`](pipeline/s05_quanto_verso/README.md) · [summary](reports/2026-10_to_11/stage5_quantity_direction.md) |
+| 6 · selection | which trades to keep | 0 admissible cells of 32: falsified | [summary](reports/2026-10_to_11/stage6_selection.md) |
+| 7-10 | entry and exit, position size, adaptivity, final judgement | never run | [closure](reports/2026-10_to_11/goal_train_closure_change_of_ground.md) |
+| whole system on MNQ | complete intraday system, 2020-2023 | −28 029 USD net, p 0.81, power 8 % | [summary](reports/2026-10_to_11/night_mnq_intraday_system.md) |
+
+The same table for phase 1 is in section 4; the table of all 119 campaigns, with counts and verdicts, is
+[`ledger/campaign_summary.md`](ledger/campaign_summary.md), and the index of the campaign summaries is
+[`reports/README.md`](reports/README.md).
+
 ## 7. Costs, speed and capital
 
 A retail client pays the non-member exchange fee (about four times the member fee on micro index futures), the first
@@ -143,10 +231,10 @@ With 15 000 CHF one line of work stopped on capital before any return was read (
 asset classes of the three needed), and capital also rules out holding a micro on gold, S&P, Nasdaq, oil or silver at a
 horizon of days (report, 5b, 8.8 and 11.7).
 
-![Share of correct directions needed to pay one round trip, by exit horizon](report/figure/pareggio_per_orizzonte.png)
+![Share of correct directions needed to pay one round trip, by exit horizon](report/figure/pareggio_per_orizzonte_en.png)
 
-*The share of correct directions needed just to pay one round trip, by exit horizon (labels in Italian: "versi giusti
-necessari per pareggiare" = correct directions needed to break even; "giorno" = one decision per session). On the
+*The share of correct directions needed just to pay one round trip, by exit horizon ("day" = one decision per
+session). On the
 Nasdaq with micro costs it goes from 52.9 % at 15 minutes to 50.8 % at 240; on gold from 58.7 % to 52.5 %. The
 tree models on intraday direction measured 49-52 % (chapter B above). Report, section 5b; the plotted values are in
 [`report/figure/pareggio_per_orizzonte.csv`](report/figure/pareggio_per_orizzonte.csv).*
@@ -177,7 +265,7 @@ option prices (report, 8.4 and the last column of 8.1).
 
 | folder | content |
 |---|---|
-| [`report/`](report/) | the research report (Italian), verified references, figures |
+| [`report/`](report/) | the research report ([English](report/RESEARCH_REPORT.md), [Italian original](report/RAPPORTO_DI_RICERCA.md)), [verified references](report/VERIFIED_REFERENCES.md), figures |
 | [`ledger/`](ledger/README.md) | the public ledger of the trials (7 311 rows), campaign summaries, method-coverage table, builders |
 | [`errata/`](errata/ERRATA.md) | every error found, numbered 1-81, with its effect on the numbers (English and Italian) |
 | [`phase1_lstm/`](phase1_lstm/README.md) | code of the LSTM chain, switched off, with the story of the look-ahead error |

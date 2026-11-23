@@ -193,6 +193,7 @@ File by file:
   `test_example_synthetic.py` are new. Three private tests were left out: two test conversion scripts of the
   confirmation data that are not part of the pipeline, one tests the private list of errata.
 - `docs/STRUTTURA_PIPELINE.md`: the internal structure document, in Italian, as it was; one personal path removed.
+  `docs/PIPELINE_STRUCTURE.md` is its English translation (the comments inside the folder tree stay in Italian).
 - `__init__.py`: the package docstring, which described the first version of the code, now describes this one.
 - Stage READMEs, this README, `tools/README.md` and `examples/`: new.
 
