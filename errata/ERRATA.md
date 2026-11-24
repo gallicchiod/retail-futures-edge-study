@@ -13,6 +13,7 @@ down; many changed no outcome but produced a working rule, and those rules are t
 - Entries 1-81 carry **the same numbering as the private list** (`pipeline_pulita/docs/pipeline_pulita/ERRATA.md`, 81
   entries as of 21/11/2026). The private list started on 11/10/2026 with the clean pipeline; earlier mistakes are in
   the documents of the campaigns of that time (see "Before the list").
+- Entry 82 exists only in this public list (correction of the report after its first draft).
 - Two parallel work branches used the same number 44: in the merged list the FOMC calendar entry is called **44-FI**.
   Entries 43 and 44 describe the same defect (the zigzag), written once on each branch; the reference number is 44.
   There is also an **unnumbered note** (DMI/ADX convention), placed after 44-FI.
@@ -1022,6 +1023,43 @@ are told in the private archive (`quadro_ricerca/docs/CAUSA_ERRORE_COSTI.md`) an
   expected, because the English paper is superseded and the ledger has grown from 7,280 to 7,311 rows.
 - **Correction.** Values moved to a JSON file read by the script.
 - **Lesson.** Even a check script reads its values from a file, not from hand-written numbers.
+
+---
+
+## Entry 82 — 24/11/2026 · report, version 1.1: the author's reading of the capital, comparisons left out
+
+- **What was wrong.** (a) Not an error of version 1.0, but a decision of reading by the author at the closure. The plan
+  and the mandates up to 17/11/2026 set the account of 10 000-15 000 Swiss francs as a condition (the plan: "the system
+  must have a positive and stable net result after the real costs of a capital of 10,000-15,000 francs"; mandate of
+  7/11: "real constraint"; capital gates before the returns on 15/11 and 17/11), and version 1.0 reported it so. From
+  17/11 the mandates ask for capital to be reported apart, without it excluding anything. On 24/11 the author specifies
+  that the figure was an example of a realistic account, not a ceiling: the aim was to find the technique with the best
+  signal and from there the capital it needs. Version 1.1 adds this reading with its date and keeps the condition as the
+  plan wrote it. (b) Section 2.3 said that the trees captured the useful information "as well" as the network and quoted
+  only the comparison of 13-14/10. Two direct comparisons on the "when" of 08-12/10 were not quoted: on gold the GBM is
+  ahead of the LSTM in every cell measured with the mean of the network's seeds (level in two cells with the ensemble of
+  the seeds); by the rule written on 09/10 the network was not eliminated, and the reading by market that adopts the
+  GBM on gold was chosen by the author after seeing the results. The move from the LSTM to the GBM dates from September
+  (chain switched off by 14/09, GBM in use at the end of September); those comparisons decided not to restore the
+  chain. The inputs of the second comparison had defects that use the future, measured only in part. (c) The first
+  phase was described as "trained one month at a time" without saying that each monthly run trained on a rolling window
+  of 120 days. (d) Two placeholders had been left in the text (start date of the work, author's declaration).
+- **Found by.** The author, rereading the published draft on 23-24/11.
+- **Effect on the numbers.** None changes. Numbers are added without labels, as an exception to the label rule declared
+  in section 2.3, from documents of the private archive: in the report from four (`gold_prediction`,
+  `docs/lstm_vs_gbm_20261008/LSTM_VS_GBM.md`; `quadro_ricerca/docs/CONFRONTO_GBM_LSTM.md`; the two errata on the inputs
+  of the definitive run, `gold_prediction`, `docs/quando_quanto_definitivo_20261008/ERRATA_DOPO_LA_CORSA.md`, and
+  `pipeline_pulita/docs/pipeline_pulita/ERRATA_CORSA_DEFINITIVA.md`); in [`docs/ANALYSES.md`](../docs/ANALYSES.md) from
+  about forty, each cited where it is used. The conclusion on money does not change: no net edge was found.
+- **Correction.** Report 1.1 (Italian original and English translation): summary, sections 2, 2.3, 2.4, 3.1, 8.8 and
+  10.5. New page [`docs/ANALYSES.md`](../docs/ANALYSES.md) with the analyses of the two phases step by step, each number
+  with its document. README of the repository (English and Italian) and of `phase1_lstm/` aligned; this entry in the
+  errata. In place of the start date, which stays uncertain, the first trace kept is given (a commit of 16/03/2025 that
+  captures a project already in existence); the author's declaration is stated as not written.
+- **Lesson.** A summary written from the last documents takes their framing, and a comparison made after a change of
+  technique can be read as its cause: the date and the reason of a change have to be looked for in the documents of the
+  days in which it was decided, and the comparisons that came later reported as later.
+- This entry exists only in the public list: the private list stops at 81.
 
 ---
 

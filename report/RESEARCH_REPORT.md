@@ -1,6 +1,6 @@
 # Is there a net edge for a retail trader in micro futures? A pre-registered study, 2025-2026
 
-*Version 1.0 of 22/11/2026, study closed. English translation of the Italian original, [`RAPPORTO_DI_RICERCA.md`](RAPPORTO_DI_RICERCA.md) ("Esiste un guadagno netto per un privato sui future micro? Uno studio con piani sigillati, 2025-2026"); where the two differ, the Italian text prevails. The ledger counts 7 311 trial rows [N1].*
+*Version 1.1 of 24/11/2026 (1.0 of 22/11/2026), study closed; what changes in 1.1 is in erratum 82. English translation of the Italian original, [`RAPPORTO_DI_RICERCA.md`](RAPPORTO_DI_RICERCA.md) ("Esiste un guadagno netto per un privato sui future micro? Uno studio con piani sigillati, 2025-2026"); where the two differ, the Italian text prevails. The ledger counts 7 311 trial rows [N1].*
 
 **Author:** Dennis Gallicchio
 
@@ -26,7 +26,10 @@ This study describes research carried out up to November 2026 (on the start date
 question: can a retail trader with a
 small account, around 10 000-15 000 Swiss francs, paying the real costs of a retail broker, find a systematic rule on
 futures that earns after costs in a stable way, and that holds up when it is verified on data not used to choose it
-[N35]? The main markets were the micro futures on the Nasdaq 100, the S&P 500 and gold, studied on the corresponding
+[N35]? The plan and the mandates up to 17/11/2026 set the account of 10 000-15 000 francs as a condition; from 17/11
+the mandates ask for capital to be reported apart, without it excluding anything. At the closure (24/11) the author
+specifies that the figure was an example of a realistic account, not a ceiling: the aim was to find the technique with
+the best signal and from there the capital it needs (sections 3.1 and 8.8; erratum 82). The main markets were the micro futures on the Nasdaq 100, the S&P 500 and gold, studied on the corresponding
 full-size contracts; in the course of the work the question widened to other futures, to crypto, to options and to
 information other than price.
 
@@ -63,8 +66,8 @@ means it was not found, and it says precisely what was not tried.
 
 ## 2. Introduction
 
-This work was carried out by a single person, a firmware engineer, part-time, between [TO BE COMPLETED: month year] and
-November 2026. At first development was assisted by GitHub Copilot. Later it moved to Claude, with a multi-agent
+This work was carried out by a single person, a firmware engineer, part-time, up to November 2026; the first trace
+kept is a commit of 16/03/2025 that captures a project already in existence (section 2.4). At first development was assisted by GitHub Copilot. Later it moved to Claude, with a multi-agent
 organisation with separate roles, as these tools changed during the project.
 
 ### 2.1 The starting question and how it widened
@@ -150,9 +153,38 @@ remain, on bitcoin, where by chance about 1-2 out of 54 were expected. On gold t
 by the network alone was +0.75 basis points (bps: hundredths of a percentage point of the contract value) against a
 cost of about 2.2 [N17].
 
+**Addition of version 1.1 (erratum 82).** The move from the LSTM to the GBM dates from September: the chain was already
+switched off on 14/09 and the GBM was in use at the end of September (next paragraph). Two direct comparisons on the
+"when" of 08-12/10, which version 1.0 did not report, then decided not to restore the chain. Their numbers are an
+exception to the label rule: they carry no label, they come from the documents named, in the private archive, and are
+given in full in [`docs/ANALYSES.md`](../docs/ANALYSES.md), section 3. In the first (08/10, sealed plan) the network of the
+first phase, as it was, loses against a GBM retrained every month on all 18 targets and on both markets, with every 95 %
+interval below zero, also on its own native target (a pivot within 35 bars, gold: AUC 0.774 against 0.840); a GBM
+trained only on the network's 120 days loses from 0.01 to 0.07 of AUC against the same GBM trained on three years, and
+this is the only measurement of how much history counts; adding the network's predictions to those of the GBM never
+beats the GBM alone (0 targets out of 36) (`gold_prediction`, `docs/lstm_vs_gbm_20261008/LSTM_VS_GBM.md`). In the second
+(run of 08-12/10) a network trained from scratch with the same scheme as the GBM, on the same training years and the
+same targets (with training rows sampled differently), tested on 2020-2025, is below the GBM in 6 cells out of 6 on gold
+with the mean of the seeds (on the "when": AUC 0.840 against 0.851 at 15 minutes, 0.818 against 0.834 at 60, 0.764
+against 0.778 at 240), while with the ensemble of the five seeds two gold cells are level; on bitcoin it is above in 3
+cells out of 6, level in 1, below in 2 (`quadro_ricerca/docs/CONFRONTO_GBM_LSTM.md`). By the rule written on 09/10,
+before the end of the third trial, the network is not eliminated for three reasons: the first trial is not a
+comparison, no target is common to the three trials, and in the three bitcoin cells the network is ahead; for the same
+three cells the GBM is not adopted as a general rule. On 12/10, after seeing the results, the author read the outcome by
+market, and the document declares it as a reading after the fact: on gold the GBM is adopted, the network stays
+archived. On gold, therefore, the trees do not capture the "when" "as well" as the network: they capture it better or
+equally, and retraining them costs about 10 minutes of computation a month against 12-15 hours. The inputs of the
+definitive run had three defects that use the future (daylight saving time in a session column, fabricated bars of ES
+and NQ, cross markets taken from filled minutes of a gap still open: `gold_prediction`,
+`docs/quando_quanto_definitivo_20261008/ERRATA_DOPO_LA_CORSA.md`;
+`pipeline_pulita/docs/pipeline_pulita/ERRATA_CORSA_DEFINITIVA.md`); on gold the GBM ALL moves by at most 0.0025 of AUC
+and 0.0041 of R², the rows on filled minutes are not measured, and on bitcoin and on the network there is no
+measurement. In money nothing changes: in that run no engine gave a net gain with the interval above zero (0 rows out
+of 405).
+
 The move to the GBM therefore came from an observation more than from a preference: if the useful information was
-mostly volatility and clock, a simpler, cheaper and more readable tabular model captured it just as well, and made it
-possible to measure precisely how much each group of columns added. The GBM was used for daily direction on crypto and
+mostly volatility and clock, a simpler, cheaper and more readable tabular model could capture it, and made it possible
+to measure precisely how much each group of columns added. The GBM was used for daily direction on crypto and
 on gold (end of September), for the detector of the "when" and of the "how much" (14/10), for the contests between
 labels (October) and, inside the clean pipeline, for the "when" model of stage 4 and for the direction and amplitude
 models of stage 5. The "when" model of stage 4 is a GBM on 59 columns of volatility, clock and calendar [N14].
@@ -160,13 +192,13 @@ models of stage 5. The "when" model of stage 4 is a GBM on 59 columns of volatil
 ### 2.4 The milestones
 
 The table summarises the chronology. The dates are those of the documents and of the verdicts; the start date of the
-work is a placeholder, because the sources disagree: the first commit of the main private repository is from
+work is uncertain, because the sources disagree: the first commit of the main private repository is from
 08/12/2025, while the ledger of the trials begins on 29/08/2026 [N133] [N2]; an older repository, kept as a copy, has
 its first commit on 16/03/2025 [N157].
 
 | when (2026, unless stated) | milestone | what changed |
 |---|---|---|
-| [TO BE COMPLETED: month year] | start of the work | system on gold, development assisted by GitHub Copilot |
+| 16/03/2025 [N157] | first trace kept: a commit that captures a project already in existence | system on gold, development assisted by GitHub Copilot (sections 2 and 2.1; not covered by the label) |
 | July-August | LSTM chain on micro gold and micro bitcoin; first written verdicts kept from 12/07 [N18] | results certified internally as positive, then withdrawn |
 | 31/08 | discovery of the look-ahead on the entry price [N19] | the causality rule extended to execution is born (section 9) |
 | 05/09 | live system (on a paper account) switched off [N20] | no live process after this date |
@@ -213,9 +245,14 @@ were not used to choose it [N35]? Every word counts.
 - **Stable**: not concentrated in a single year or quarter; the criteria translate this into conditions on positive
   years or quarters.
 - **Real costs**: taken from the official price lists for the exact instrument (section 5.2).
-- **Retail capital**: the rule must be executable with that capital, with the minimum sizes and the margins
-  required; one line closed here before any return, and for others the capital ruled out markets or
-  horizons (section 8.8).
+- **Retail capital**: the plan and the mandates up to 17/11/2026 set the account of 10 000-15 000 francs as a
+  condition (the plan: "the system must have a positive and stable net result after the real costs of a capital of
+  10,000-15,000 francs"; mandate of 7/11: "real constraint"; capital gates before the returns on 15/11 and 17/11): the
+  rule must be executable with that capital, with the minimum sizes and the margins required. One line closed here
+  before any return, and for others the capital ruled out markets or horizons (section 8.8). From 17/11 the mandates ask
+  for capital to be reported apart, without it excluding anything. At the closure (24/11) the author specifies that the
+  figure was an example of a realistic account, not a ceiling: the aim was to find the technique with the best signal
+  and from there the capital it needs (erratum 82).
 - **Data not used to choose it**: the deciding verification is done on a period kept closed, which is opened once.
 
 ### 3.2 How the question became measurable
@@ -1192,7 +1229,9 @@ own plan, except the first confirmation of the carry, which failed in the second
 
 ### 8.8 The capital each family requires
 
-The question was posed for an account of 10-15 thousand Swiss francs [N35]. Appendix G gives, for each of the 64 rows of
+The question was posed for an account of 10-15 thousand Swiss francs [N35], as a condition until 17/11 and reported
+apart from then on; at the closure the author reads it as an example of a realistic account, not as a ceiling
+(section 3.1). Appendix G gives, for each of the 64 rows of
 the coverage map and of the families added later, the minimum capital to trade the family, in the order of magnitude
 written in the project's documents, and whether an edge was found. In no row is there an edge [N150]. The map
 counts 58 rows, 57 lines of work in 11 chapters plus the one of the cells never run; 52 distinct rows have at least one
@@ -1337,8 +1376,8 @@ choices was delegated to them with the rule of the most prudent option. Section 
 and that the error was often found afterwards. The validator is not an external replication. The separation of roles
 is partly enforced by code and partly only by context. Some verdicts were issued on a fallback model. The documents
 record the author's mandates and decisions, but not what the author verified in person (code, numbers, literature);
-until this declaration is present, the reader does not know which part of the work was checked by a person
-[TO BE COMPLETED: author's declaration of what he verified personally].
+until this declaration is present, the reader does not know which part of the work was checked by a person.
+At the closure of 24/11/2026 this declaration has not been written.
 
 ### 10.6 Internal verifiability only
 

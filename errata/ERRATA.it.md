@@ -14,6 +14,7 @@ regole sono la parte più riusabile del progetto.
 - Le voci 1-81 hanno **la stessa numerazione dell'elenco privato** (`pipeline_pulita/docs/pipeline_pulita/ERRATA.md`,
   81 voci al 21/11/2026). L'elenco privato è cominciato l'11/10/2026 con la pipeline pulita; gli errori precedenti
   stanno nei documenti delle campagne di allora (vedi «Prima dell'elenco»).
+- La voce 82 esiste solo in questo elenco pubblico (correzione del rapporto dopo la prima bozza).
 - Due rami di lavoro paralleli hanno usato lo stesso numero 44: nell'elenco unito il calendario FOMC si chiama
   **44-FI**. Le voci 43 e 44 descrivono lo stesso difetto (lo zigzag), scritto una volta su ciascun ramo; il numero di
   riferimento è il 44. C'è anche una **nota senza numero** (convenzione del DMI/ADX), riportata dopo la 44-FI.
@@ -1043,6 +1044,44 @@ applicata a tutti) sono raccontati nell'archivio privato (`quadro_ricerca/docs/C
   attesi, perché il paper inglese è superato e il registro è cresciuto da 7 280 a 7 311 righe.
 - **Correzione.** Valori spostati in un file JSON letto dallo script.
 - **Lezione.** Anche uno script di controllo legge i suoi valori da un file, non da numeri scritti a mano.
+
+---
+
+## Voce 82 — 24/11/2026 · rapporto, versione 1.1: la lettura del capitale dell'autore, confronti lasciati fuori
+
+- **Che cosa era sbagliato.** (a) Non un errore della versione 1.0, ma una decisione di lettura dell'autore alla
+  chiusura. Il piano e i mandati fino al 17/11/2026 fissano il conto di 10 000-15 000 franchi come condizione (il piano:
+  «il sistema deve avere netto positivo e stabile dopo i costi reali di un capitale di 10.000-15.000 franchi»; delega
+  del 7/11: «Vincolo reale»; cancelli del capitale prima dei rendimenti il 15/11 e il 17/11), e la versione 1.0 lo
+  riportava così. Dal 17/11 i mandati chiedono di riportare il capitale a parte, senza che escluda niente. Il 24/11
+  l'autore precisa che quella cifra era un esempio di conto realistico, non un tetto: lo scopo era trovare la tecnica
+  col segnale migliore e da lì il capitale che serve. La versione 1.1 aggiunge questa lettura con la sua data e lascia
+  la condizione come il piano la scriveva. (b) La sezione 2.3 diceva che gli alberi catturavano l'informazione utile
+  «altrettanto bene» della rete e citava solo il confronto del 13-14/10. Due confronti diretti sul quando dell'08-12/10
+  non erano citati: sull'oro il GBM è avanti all'LSTM in ogni cella misurata con la media dei semi della rete (pari in
+  due celle con l'insieme dei semi); per la regola scritta il 09/10 la rete non era eliminata, e la lettura per mercato
+  che adotta il GBM sull'oro è stata scelta dall'autore dopo aver visto i risultati. Il passaggio dall'LSTM al GBM è di
+  settembre (catena spenta il 14/09, GBM in uso a fine settembre); quei confronti hanno deciso di non ripristinare la
+  catena. Gli ingressi del secondo confronto avevano difetti con uso del futuro, misurati solo in parte. (c) La prima
+  fase era descritta come «addestrata un mese alla volta» senza dire che ogni corsa mensile si addestrava su una
+  finestra mobile di 120 giorni. (d) Nel testo erano rimasti due segnaposto (data d'inizio del lavoro, dichiarazione
+  dell'autore).
+- **Trovato da.** L'autore, rileggendo la bozza pubblicata il 23-24/11.
+- **Effetto sui numeri.** Nessuno cambia. Si aggiungono numeri senza etichetta, come eccezione alla regola delle
+  etichette dichiarata nella sezione 2.3, da documenti dell'archivio privato: nel rapporto da quattro (`gold_prediction`,
+  `docs/lstm_vs_gbm_20261008/LSTM_VS_GBM.md`; `quadro_ricerca/docs/CONFRONTO_GBM_LSTM.md`; le due errata sugli ingressi
+  della corsa definitiva, `gold_prediction`, `docs/quando_quanto_definitivo_20261008/ERRATA_DOPO_LA_CORSA.md`, e
+  `pipeline_pulita/docs/pipeline_pulita/ERRATA_CORSA_DEFINITIVA.md`); in [`docs/ANALYSES.md`](../docs/ANALYSES.md) da
+  una quarantina, ognuno citato dove si usa. La conclusione sui soldi non cambia: non è stato trovato nessun vantaggio netto.
+- **Correzione.** Rapporto 1.1 (originale italiano e traduzione inglese): sommario, sezioni 2, 2.3, 2.4, 3.1, 8.8 e
+  10.5. Pagina nuova [`docs/ANALYSES.md`](../docs/ANALYSES.md) con le analisi delle due fasi passo per passo, ogni numero
+  col suo documento. README del repository (inglese e italiano) e di `phase1_lstm/` allineati; questa voce nelle errata.
+  Al posto della data d'inizio, che resta incerta, è data la prima traccia conservata (un commit del 16/03/2025 che
+  fotografa un progetto già esistente); la dichiarazione dell'autore è indicata come non scritta.
+- **Lezione.** Un riassunto scritto dagli ultimi documenti ne prende l'impostazione, e un confronto fatto dopo un cambio
+  di tecnica può essere letto come la sua causa: la data e il motivo di un cambio vanno cercati nei documenti dei giorni
+  in cui è stato deciso, e i confronti venuti dopo riportati come successivi.
+- Questa voce esiste solo nell'elenco pubblico: l'elenco privato si ferma alla 81.
 
 ---
 

@@ -1,6 +1,6 @@
 # Esiste un guadagno netto per un privato sui future micro? Uno studio con piani sigillati, 2025-2026
 
-*Versione 1.0 del 22/11/2026, studio chiuso. Titolo inglese: «Is there a net edge for a retail trader in micro futures? A pre-registered study, 2025-2026». Il registro conta 7 311 righe di prova [N1].*
+*Versione 1.1 del 24/11/2026 (1.0 del 22/11/2026), studio chiuso; che cosa cambia nella 1.1 è nell'errata 82. Titolo inglese: «Is there a net edge for a retail trader in micro futures? A pre-registered study, 2025-2026». Il registro conta 7 311 righe di prova [N1].*
 
 **Autore:** Dennis Gallicchio
 
@@ -25,7 +25,10 @@ Questo studio racconta una ricerca condotta fino al novembre 2026 (sulla data d'
 domanda pratica: un privato con un conto
 piccolo, intorno a 10 000-15 000 franchi svizzeri, che paga i costi reali di un broker al dettaglio, può trovare una
 regola sistematica sui future che guadagni dopo i costi in modo stabile, e che regga quando viene verificata su dati non
-usati per sceglierla [N35]? I mercati principali sono stati i micro future su Nasdaq 100, S&P 500 e oro, studiati sui
+usati per sceglierla [N35]? Il piano e i mandati fino al 17/11/2026 fissano il conto di 10 000-15 000 franchi come
+condizione; dal 17/11 i mandati chiedono di riportare il capitale a parte, senza che escluda niente. Alla chiusura
+(24/11) l'autore precisa che quella cifra era un esempio di conto realistico, non un tetto: lo scopo era trovare la
+tecnica col segnale migliore e da lì il capitale che serve (sezioni 3.1 e 8.8; errata 82). I mercati principali sono stati i micro future su Nasdaq 100, S&P 500 e oro, studiati sui
 contratti grandi corrispondenti; nel corso del lavoro la domanda si è allargata ad altri future, alle cripto, alle
 opzioni e a informazioni diverse dal prezzo.
 
@@ -61,7 +64,7 @@ mezzi non è stato trovato, e dice con precisione che cosa non è stato provato.
 
 ## 2. Introduzione
 
-Questo lavoro è stato svolto da una sola persona, un ingegnere firmware, a tempo parziale, tra [DA COMPLETARE: mese anno] e novembre 2026. All'inizio lo sviluppo era assistito da GitHub Copilot. In seguito è passato a Claude, con un'organizzazione a più agenti con ruoli separati, man mano che questi strumenti sono cambiati durante il progetto.
+Questo lavoro è stato svolto da una sola persona, un ingegnere firmware, a tempo parziale, fino a novembre 2026; la prima traccia conservata è un commit del 16/03/2025 che fotografa un progetto già esistente (sezione 2.4). All'inizio lo sviluppo era assistito da GitHub Copilot. In seguito è passato a Claude, con un'organizzazione a più agenti con ruoli separati, man mano che questi strumenti sono cambiati durante il progetto.
 
 ### 2.1 La domanda di partenza e come si è allargata
 
@@ -147,9 +150,36 @@ sopra zero; quasi tutte spariscono contro il lordo atteso alle stesse ore e vola
 per caso se ne attendevano circa 1-2 su 54. Sull'oro il lordo massimo degli istanti scelti dalla sola rete era +0,75
 punti base (bps: centesimi di punto percentuale del valore del contratto) contro un costo di circa 2,2 [N17].
 
+**Aggiunta della versione 1.1 (errata 82).** Il passaggio dall'LSTM al GBM è di settembre: la catena era già spenta il
+14/09 e il GBM era in uso a fine settembre (paragrafo seguente). Due confronti diretti sul «quando» dell'08-12/10, che
+la versione 1.0 non riportava, hanno poi deciso di non ripristinare la catena. I loro numeri fanno eccezione alla regola
+delle etichette: non hanno etichetta, vengono dai documenti indicati, nell'archivio privato, e sono riportati per intero
+in [`docs/ANALYSES.md`](../docs/ANALYSES.md), sezione 3. Nel primo (08/10, piano sigillato) la rete della prima fase,
+così com'era, perde contro un GBM riaddestrato ogni mese su tutti i 18 bersagli e su entrambi i mercati, con ogni
+intervallo al 95 % sotto zero, anche sul suo bersaglio nativo (un pivot entro 35 barre, oro: AUC 0,774 contro 0,840); un
+GBM addestrato sui soli 120 giorni della rete perde da 0,01 a 0,07 di AUC contro lo stesso GBM addestrato su tre anni, ed
+è l'unica misura di quanto conti la storia; unire le previsioni della rete a quelle del GBM non batte mai il GBM da solo
+(0 bersagli su 36) (`gold_prediction`, `docs/lstm_vs_gbm_20261008/LSTM_VS_GBM.md`). Nel secondo (corsa dell'08-12/10)
+una rete addestrata da zero con lo stesso schema del GBM, sugli stessi anni di addestramento e sugli stessi bersagli
+(con righe di addestramento campionate in modo diverso), con prova sul 2020-2025, sta sotto il GBM in 6 celle su 6
+sull'oro con la media dei semi (sul quando: AUC 0,840 contro 0,851 a 15 minuti, 0,818 contro 0,834 a 60, 0,764 contro
+0,778 a 240), mentre con l'insieme dei cinque semi due celle dell'oro sono pari; su bitcoin è sopra in 3 celle su 6, pari
+in 1, sotto in 2 (`quadro_ricerca/docs/CONFRONTO_GBM_LSTM.md`). Per la regola scritta il 09/10, prima della fine della
+terza prova, la rete non è eliminata per tre ragioni: la prima prova non è un confronto, nessun bersaglio è comune alle
+tre prove, e nelle tre celle di bitcoin la rete è avanti; per le stesse tre celle il GBM non è adottato come regola
+generale. Il 12/10, dopo aver visto i risultati, l'autore ha letto l'esito per mercato, e il documento lo dichiara come
+lettura a posteriori: sull'oro il GBM è adottato, la rete resta archiviata. Sull'oro, quindi, gli alberi non catturano il
+quando «altrettanto bene» della rete: lo catturano meglio o pari, e riaddestrarli costa circa 10 minuti di calcolo al
+mese contro 12-15 ore. Gli ingressi della corsa definitiva avevano tre difetti con uso del futuro (ora legale in una
+colonna di sessione, barre fabbricate di ES e NQ, mercati incrociati presi da minuti riempiti di un buco ancora aperto:
+`gold_prediction`, `docs/quando_quanto_definitivo_20261008/ERRATA_DOPO_LA_CORSA.md`;
+`pipeline_pulita/docs/pipeline_pulita/ERRATA_CORSA_DEFINITIVA.md`); sull'oro il GBM ALL si sposta al più di 0,0025 di
+AUC e 0,0041 di R², le righe sui minuti riempiti non sono misurate, e su bitcoin e sulla rete non c'è nessuna misura. In
+soldi non cambia niente: in quella corsa nessun motore ha dato un netto con l'intervallo sopra zero (0 righe su 405).
+
 Il passaggio al GBM è quindi nato da una constatazione più che da una preferenza: se l'informazione utile era
-soprattutto volatilità e orologio, un modello tabellare più semplice, più economico e più leggibile la catturava
-altrettanto bene, e permetteva di misurare con precisione quanto ogni gruppo di colonne aggiungesse. Il GBM è stato
+soprattutto volatilità e orologio, un modello tabellare più semplice, più economico e più leggibile poteva catturarla, e
+permetteva di misurare con precisione quanto ogni gruppo di colonne aggiungesse. Il GBM è stato
 usato per la direzione giornaliera sulle cripto e sull'oro (fine settembre), per il rilevatore del «quando» e del
 «quanto» (14/10), per le gare fra etichette (ottobre) e dentro la pipeline pulita per il modello del quando dello stadio
 4 e per i modelli del verso e dell'ampiezza dello stadio 5. Il modello del quando dello stadio 4 è un GBM su 59 colonne
@@ -157,14 +187,14 @@ di volatilità, orologio e calendario [N14].
 
 ### 2.4 Le tappe
 
-La tabella riassume la cronologia. Le date sono quelle dei documenti e dei verdetti; la data d'inizio del lavoro è un
-segnaposto, perché le fonti non concordano: il primo commit del repository privato principale è dell'08/12/2025, mentre
+La tabella riassume la cronologia. Le date sono quelle dei documenti e dei verdetti; la data d'inizio del lavoro è
+incerta, perché le fonti non concordano: il primo commit del repository privato principale è dell'08/12/2025, mentre
 il registro delle prove comincia il 29/08/2026 [N133] [N2]; un repository più vecchio, conservato come copia, ha il
 primo commit il 16/03/2025 [N157].
 
 | quando (2026, salvo dove detto) | tappa | che cosa è cambiato |
 |---|---|---|
-| [DA COMPLETARE: mese anno] | inizio del lavoro | sistema sull'oro, sviluppo assistito da GitHub Copilot |
+| 16/03/2025 [N157] | prima traccia conservata: un commit che fotografa un progetto già esistente | sistema sull'oro, sviluppo assistito da GitHub Copilot (sezioni 2 e 2.1; non coperto dall'etichetta) |
 | luglio-agosto | catena LSTM sul micro oro e sul micro bitcoin; primi verdetti scritti conservati dal 12/07 [N18] | risultati certificati internamente come positivi, poi ritirati |
 | 31/08 | scoperta dell'uso del futuro sul prezzo d'ingresso [N19] | nasce la regola di causalità anche sull'esecuzione (sezione 9) |
 | 05/09 | sistema dal vivo (su conto di prova) spento [N20] | nessun processo dal vivo dopo questa data |
@@ -211,9 +241,14 @@ stati usati per sceglierlo [N35]? Ogni parola conta.
 - **Stabile**: non concentrato in un solo anno o trimestre; i criteri lo traducono in condizioni sugli anni o sui
   trimestri positivi.
 - **Costi reali**: presi dai listini ufficiali per lo strumento esatto (sezione 5.2).
-- **Capitale da privato**: la regola deve essere eseguibile con quel capitale, con le taglie minime e le garanzie
-  richieste; una linea si è chiusa qui prima di ogni rendimento, e per altre il capitale escludeva mercati o
-  orizzonti (sezione 8.8).
+- **Capitale da privato**: il piano e i mandati fino al 17/11/2026 fissano il conto di 10 000-15 000 franchi come
+  condizione (il piano: «il sistema deve avere netto positivo e stabile dopo i costi reali di un capitale di
+  10.000-15.000 franchi»; delega del 7/11: «Vincolo reale»; cancelli del capitale prima dei rendimenti il 15/11 e il
+  17/11): la regola deve essere eseguibile con quel capitale, con le taglie minime e le garanzie richieste. Una linea si
+  è chiusa qui prima di ogni rendimento, e per altre il capitale escludeva mercati o orizzonti (sezione 8.8). Dal 17/11 i
+  mandati chiedono di riportare il capitale a parte, senza che escluda niente. Alla chiusura (24/11) l'autore precisa
+  che quella cifra era un esempio di conto realistico, non un tetto: lo scopo era trovare la tecnica col segnale
+  migliore e da lì il capitale che serve (errata 82).
 - **Dati non usati per sceglierlo**: la verifica che decide si fa su un periodo tenuto chiuso, che si apre una volta.
 
 ### 3.2 Come la domanda è diventata misurabile
@@ -1179,7 +1214,7 @@ proprio piano, salvo la prima conferma del carry, fallita nella seconda [N160].
 
 ### 8.8 Il capitale che ogni famiglia chiede
 
-La domanda era posta per un conto di 10-15 mila franchi [N35]. L'appendice G riporta, per ognuna delle 64 righe della
+La domanda era posta per un conto di 10-15 mila franchi [N35], come condizione fino al 17/11 e da allora riportato a parte; alla chiusura l'autore lo legge come esempio di conto realistico, non come tetto (sezione 3.1). L'appendice G riporta, per ognuna delle 64 righe della
 mappa di copertura e delle famiglie aggiunte dopo, il capitale minimo per operare la famiglia, nell'ordine di grandezza
 scritto nei documenti del progetto, e se è stato trovato un margine. In nessuna riga c'è un margine [N150]. La mappa
 conta 58 righe, 57 linee di lavoro in 11 capitoli più quella delle celle mai eseguite; 52 righe distinte hanno almeno una
@@ -1324,7 +1359,7 @@ sbagliato e che spesso l'errore è stato trovato dopo. Il validatore non è una 
 è in parte imposta dal codice e in parte solo dal contesto. Alcuni verdetti sono stati emessi su un modello di ripiego.
 I documenti registrano i mandati e le decisioni dell'autore, ma non che cosa l'autore abbia verificato di persona
 (codice, numeri, letteratura); finché manca questa dichiarazione, il lettore non sa quale parte del lavoro sia stata
-controllata da una persona [DA COMPLETARE: dichiarazione dell'autore su che cosa ha verificato personalmente].
+controllata da una persona. Alla chiusura del 24/11/2026 questa dichiarazione non è stata scritta.
 
 ### 10.6 Verificabilità solo interna
 

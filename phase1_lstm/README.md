@@ -11,8 +11,10 @@ of the chain in the private repository (`docs/archivio_lstm.md`). None is new.
 
 ## What it did
 
-- **Model**: a multitask LSTM on one-minute bars, 34 curated features (`config/lstm_feature_whitelist.json`), trained
-  one month at a time (`gold_train.py`, with `algorithm/lstm/`).
+- **Model**: a multitask LSTM on one-minute bars, 34 curated features (`config/lstm_feature_whitelist.json`), retrained
+  every month on a rolling window of 120 days, about four months, ending at the end of the previous month, and tested
+  on the following month (`gold_train.py`, `training.fetch_days`, with `algorithm/lstm/`). The steps of the chain and
+  what was swept at each one are in [`../docs/ANALYSES.md`](../docs/ANALYSES.md).
 - **Chain**: the network's signals went through a chain of filters ("P-ROLL") and a graded exit with a
   gradient-boosting model (`algorithm/engine/`, `algorithm/policy/`, `algorithm/sweep/`), then through a canonical
   replay with costs (`algorithm/engine/canonical_replay.py`) that produced the monthly certificates.

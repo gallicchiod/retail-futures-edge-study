@@ -3,9 +3,12 @@
 Ricerca sulla possibilità, per un privato con un conto piccolo, di trovare un guadagno netto e stabile sui future
 micro, svolta da Dennis Gallicchio, 2025-2026.
 
-**Che cosa è stato fatto.** Dal 2025 al novembre 2026 una persona ha cercato una regola di trading automatica che un
-cliente al dettaglio di un broker, con 10 000-15 000 franchi svizzeri e contratti micro, potesse usare con un guadagno
-netto dopo i costi reali, verificato su dati non usati per sceglierla. Il lavoro è passato da una catena di reti
+**Che cosa è stato fatto.** Dal 2025 al novembre 2026 una persona ha cercato la tecnica che dà il segnale di trading
+migliore (quando il mercato sta per muoversi, di quanto, da che parte) e il modo di trasformarlo in un guadagno netto
+dopo i costi reali, su più mercati, verificato su dati non usati per sceglierlo. Il piano e i mandati fino al 17/11/2026
+fissano come condizione il conto di un cliente al dettaglio di un broker, 10 000-15 000 franchi svizzeri e contratti
+micro; dal 17/11 il capitale si riporta a parte; alla chiusura l'autore precisa che quella cifra era un esempio di conto
+realistico, non un tetto (sezione 1). Il lavoro è passato da una catena di reti
 neurali sull'oro (fase 1) a una pipeline a stadi con piani sigillati e alberi a potenziamento del gradiente sui micro
 future di Nasdaq-100, S&P 500 e oro (fase 2), e poi ad altri future, alle cripto, alle opzioni e alle informazioni
 diverse dal prezzo. Il metodo è diventato più severo lungo il percorso: delle 112
@@ -25,8 +28,12 @@ e il 2023, ha perso 28 029 dollari netti (p 0,81, potenza 8 %): «non rilevato»
 certificata, una posizione lunga scalata su una volatilità bersaglio, passa il suo criterio sull'S&P 500 e lo tocca
 sull'oro, ma rende meno del semplice restare lunghi. Lo studio non dimostra che un vantaggio non possa esistere: dice
 che cosa non è stato trovato, con quali dati, costi e capitale, e che cosa non è mai stato provato. Gli alberi hanno
-sostituito la rete neurale perché catturavano la stessa informazione, soprattutto orologio e volatilità, a un costo
-più basso, non perché guadagnassero: nessuna delle due catene paga i suoi costi (sezione 4 sotto). Una delle lezioni
+preso il posto della rete neurale nel settembre 2026, dopo che la sua catena era stata spenta; due confronti
+dell'08-12/10 sul *quando* arriva un movimento grande hanno poi trovato gli alberi davanti alla rete sull'oro in ogni
+cella misurata con la media dei semi della rete (pari in due con l'insieme dei semi), a una piccola frazione del costo
+di calcolo, e la catena non è stata ripristinata. La regola scritta il 09/10 non eliminava la rete; la lettura per
+mercato che adotta gli alberi sull'oro è stata scelta dall'autore dopo aver visto i risultati. In soldi nessuna delle
+due catene paga i suoi costi (sezione 4 sotto). Una delle lezioni
 principali è un errore: nell'agosto 2026 un guadagno certificato internamente veniva da un prezzo d'ingresso preso 59
 secondi prima che esistesse l'informazione che lo sceglieva.
 
@@ -52,15 +59,22 @@ offre strategie da copiare.
 
 ## 1. Obiettivo
 
-Un sistema automatico, preferibilmente dentro la giornata sull'oro, con guadagno netto positivo e stabile dopo i costi
-reali, per un privato con 10 000-15 000 franchi e contratti micro, verificato su dati mai usati. «Costi reali» vuol
+Trovare la tecnica che dà il segnale migliore, farne un sistema automatico con guadagno netto positivo e stabile dopo i
+costi reali, verificato su dati mai usati, e da lì leggere il capitale che serve. Il lavoro è partito dentro la giornata
+sull'oro e si è allargato ad altri mercati. Il piano e i mandati fino al 17/11/2026 fissano il conto di 10 000-15 000
+franchi come condizione (il piano: «il sistema deve avere netto positivo e stabile dopo i costi reali di un capitale di
+10.000-15.000 franchi»; delega del 7/11: «Vincolo reale»; cancelli del capitale prima dei rendimenti il 15/11 e il
+17/11). Dal 17/11 i mandati chiedono di riportare il capitale a parte, senza che escluda niente. Alla chiusura (24/11)
+l'autore precisa che quella cifra era un esempio di conto realistico, non un tetto: lo scopo era trovare la tecnica col
+segnale migliore e da lì il capitale che serve (rapporto, sezione 3.1; che cosa misurano i documenti con più capitale è
+in [`docs/ANALYSES.md`](docs/ANALYSES.md#6-three-ideas-that-explain-the-result), in inglese). «Costi reali» vuol
 dire la commissione di IB UK (IBKR Pro), le tariffe di borsa e regolamentari dai listini ufficiali e uno spread misurato
 sulle quote del contratto esatto, con un pavimento di un tick (rapporto, sezioni 3 e 5).
 
 ## 2. Contesto
 
-Questo lavoro è stato svolto da una sola persona, un ingegnere firmware, a tempo parziale, tra [DA COMPLETARE: mese
-anno] e novembre 2026. All'inizio lo sviluppo era assistito da GitHub Copilot. In seguito è passato a Claude, con
+Questo lavoro è stato svolto da una sola persona, un ingegnere firmware, a tempo parziale, fino a novembre 2026; la
+prima traccia conservata è un commit del 16/03/2025 che fotografa un progetto già esistente. All'inizio lo sviluppo era assistito da GitHub Copilot. In seguito è passato a Claude, con
 un'organizzazione a più agenti con ruoli separati, man mano che questi strumenti sono cambiati durante il progetto.
 
 La data d'inizio è incerta (le fonti non concordano: rapporto, sezione 2.4). I piani sigillati e il sistema a tre
@@ -92,9 +106,9 @@ reperto, spenta; il README racconta la storia e che cosa è rimasto.
 flowchart LR
     A1["1 · Dati<br/>barre di un minuto<br/>micro oro (MGC),<br/>micro bitcoin (MBT)"]
     A2["2 · Ingressi<br/>34 colonne scelte"]
-    A3["3 · LSTM<br/>rete a più uscite,<br/>addestrata un mese<br/>alla volta"]
+    A3["3 · LSTM<br/>rete a più uscite,<br/>riaddestrata ogni mese<br/>su 120 giorni mobili"]
     A4["4 · Filtri<br/>catena di filtri<br/>sui segnali<br/>(P-ROLL)"]
-    A5["5 · Uscita<br/>uscita graduata con un<br/>modello ad alberi<br/>(GBM)"]
+    A5["5 · Uscita<br/>uscita graduata con un<br/>modello ad alberi<br/>(GBM), fino al 19/08"]
     A6["6 · Rigioco con i costi<br/>certificati mensili<br/>(l'uso del futuro sul prezzo<br/>d'ingresso era qui)"]
     A1 --> A2 --> A3 --> A4 --> A5 --> A6
 ```
@@ -144,23 +158,39 @@ Il secondo schema è quello del rapporto (sezione 2.2).
 | mercati | micro oro (MGC), micro bitcoin (MBT) | ricerca su GC, ES, NQ; ogni operazione costata su MGC, MES, MNQ | [`phase1_lstm/`](phase1_lstm/README.md) · [`pipeline/`](pipeline/README.md) |
 | dati | barre di un minuto; le campagne più vecchie hanno usato barre storiche di IB UK, TwelveData, Binance e Coinbase | barre di un minuto del CME da Databento dal 2017-01-01, migliori quotazioni a un minuto dei micro per lo spread | rapporto 5.1 · [`docs/reproduce.md`](docs/reproduce.md) |
 | ingressi del modello | 34 colonne scelte | 93 colonne causali; il modello del quando ne usa 59 (volatilità, orologio, calendario) | [`pipeline/s02_ingressi/`](pipeline/s02_ingressi/README.md) |
-| primo modello | LSTM a più uscite, addestrata un mese alla volta | GBM per il quando (stadio 4) | [`pipeline/s04_quando/`](pipeline/s04_quando/README.md) · [sintesi](reports/2026-10_to_11/stage4_when.md) |
-| secondo modello | GBM per l'uscita graduata | GBM per il quanto e per il verso (stadio 5) | [`pipeline/s05_quanto_verso/`](pipeline/s05_quanto_verso/README.md) · [sintesi](reports/2026-10_to_11/stage5_quantity_direction.md) |
+| primo modello | LSTM a più uscite, riaddestrata ogni mese su una finestra mobile di 120 giorni (circa quattro mesi) | GBM per il quando (stadio 4) | [`pipeline/s04_quando/`](pipeline/s04_quando/README.md) · [sintesi](reports/2026-10_to_11/stage4_when.md) |
+| addestramento | finestra mobile corta: nessun modello di produzione ha visto più di quattro mesi | storia lunga: ogni piega annuale si addestra su tutto dal 2017-01-01 | [`docs/ANALYSES.md`](docs/ANALYSES.md) (in inglese) |
+| secondo modello | GBM per l'uscita graduata, fino al 19/08 | GBM per il quanto e per il verso (stadio 5) | [`pipeline/s05_quanto_verso/`](pipeline/s05_quanto_verso/README.md) · [sintesi](reports/2026-10_to_11/stage5_quantity_direction.md) |
 | il quando | dopo un segnale il mercato si muoveva circa il 38 % più del normale, senza un verso | AUC 0,8642 (Nasdaq), 0,8527 (S&P 500), 0,8387 (oro), quasi tutto orologio e volatilità | rapporto 8.2, 9.4 |
-| il verso | AUC 0,490-0,494 su circa 2,3 milioni di barre; sotto 0,50 in 66 mesi-mercato su 70 | AUC 0,53-0,56 in 3 celle su 7, contro un pareggio al 52,1 % di versi giusti sul Nasdaq | rapporto 2.3, 8.2 |
+| il verso | AUC 0,490-0,494 su circa 2,3 milioni di barre; sotto 0,50 in 66 mesi-mercato su 70 | AUC 0,53-0,56 in 3 celle su 7; il pareggio è al 52,1 % di versi giusti sul Nasdaq (una quota, non un'AUC: misure diverse) | rapporto 2.3, 8.2 |
 | soldi | +24,06 % certificato con l'uso del futuro; −21,84 % con l'ingresso causale, −14,22 % con un ordine limite | selezione: 0 celle ammissibili su 32; sistema completo su MNQ −28 029 USD (p 0,81, potenza 8 %) | rapporto 9.2, 8.6 · [sintesi](reports/2026-10_to_11/night_mnq_intraday_system.md) |
 | controlli | certificati interni; controllo di parità solo su minuto e lato | piano sigillato per stadio, canarini, validatore separato, rigenerazione identica al bit | rapporto 6, 9.3 |
 | esito | 14 tecniche rivalidate: 0 confermate, 9 smentite, 3 non decise, 2 non valide | stadio 6 smentito l'11/11; stadi 7-10 mai eseguiti | [sintesi](reports/2026-06_to_09/2026-09-08_lstm_chain_closure_and_revalidation.md) · [sintesi](reports/2026-10_to_11/stage6_selection.md) |
 
-**Gli alberi hanno battuto la rete?** Sui soldi no: nessuna delle due catene paga i suoi costi. Le due sono state
-confrontate direttamente il 13-14/10 ([sintesi](reports/2026-10_to_11/target_gbm_v2.md)): dall'11 % al 60 % degli
-istanti che l'LSTM metteva nel suo decile più alto non sta nel decile più alto del GBM, ma a parità di ora e di
-volatilità quegli istanti non valgono di più (rapporto 0,85-1,08 sull'oro). Su 342 prove di regole, 12 avevano un lordo
-con l'intervallo al 95 % sopra zero e ne restano 2 contro il lordo atteso alle stesse ore e volatilità, entrambe su
-bitcoin; sull'oro il lordo massimo degli istanti scelti dalla sola rete era +0,75 punti base contro un costo di circa
-2,2. Gli alberi hanno sostituito la rete perché l'informazione utile era soprattutto volatilità e orologio, e un modello
-tabellare la cattura altrettanto bene, costa meno e si legge colonna per colonna (rapporto, 2.3). I numeri sul verso
-della tabella vengono da impostazioni diverse e non sono un confronto alla pari.
+**Gli alberi hanno battuto la rete?** Sul quando sì, sull'oro; in soldi nessuna delle due catene paga i suoi costi. Il
+passaggio agli alberi è di settembre (la catena era spenta il 14/09); due confronti diretti dell'08-12/10 hanno poi
+deciso di non ripristinare la catena ([tutti i numeri](docs/ANALYSES.md#3-the-network-against-the-trees-on-the-when), in
+inglese; vengono da documenti privati e non hanno etichetta del rapporto). La rete della fase 1, così com'era, perde
+contro un GBM riaddestrato ogni mese su tutti i 18 bersagli e su entrambi i mercati, anche sul bersaglio per cui era
+stata addestrata (un pivot entro 35 barre, oro: AUC 0,774 contro 0,840); unire le sue previsioni al GBM non ha mai
+battuto il GBM da solo (0 bersagli su 36). Una rete riaddestrata da zero con lo stesso schema del GBM, con prova sul
+2020-2025, sta dietro al GBM in 6 celle su 6 sull'oro con la media dei suoi semi (sul quando: AUC 0,840 contro 0,851 a
+15 minuti, 0,818 contro 0,834 a 60, 0,764 contro 0,778 a 240; con l'insieme dei semi due celle dell'oro sono pari), e su
+bitcoin davanti in 3 celle su 6, pari in 1, dietro in 2. Gli ingressi di quella corsa avevano difetti con uso del
+futuro: sull'oro il GBM si sposta al più di 0,0025 di AUC, le righe sui minuti riempiti non sono misurate, e su bitcoin e
+sulla rete non c'è nessuna misura ([dettagli](docs/ANALYSES.md#3-the-network-against-the-trees-on-the-when)).
+Riaddestrare costa circa 10 minuti di calcolo al mese per il GBM e 12-15 ore per la rete. Per la regola scritta il
+09/10, prima della fine della terza prova, la rete non era eliminata, per tre ragioni: la prima prova non è un
+confronto, nessun bersaglio è comune alle tre prove, e la rete è davanti in tre celle di bitcoin; la lettura per mercato
+(oro: GBM adottato; la rete resta archiviata) è stata scelta dall'autore il 12/10 dopo aver visto i risultati. Un terzo confronto, del 13-14/10
+([sintesi](reports/2026-10_to_11/target_gbm_v2.md)), chiedeva se gli istanti scelti dalla rete contengono occasioni che
+il GBM non vede: istanti sì, occasioni no (rapporto 0,85-1,08 sull'oro a parità di ora e volatilità; su 342 prove di
+regole ne restano 2, entrambe su bitcoin e sotto il costo del giro). I numeri sul verso della tabella vengono da
+impostazioni diverse e non sono un confronto alla pari.
+
+Tutto quello che è stato analizzato nelle due fasi, passo per passo (sweep delle etichette, sweep prima e dopo la rete,
+gli stadi col GBM, SHAP, i tentativi di trasformare il segnale in soldi, che cosa misurano i documenti con più capitale),
+è in [`docs/ANALYSES.md`](docs/ANALYSES.md), in inglese.
 
 Le campagne successive (orizzonti lunghi, famiglie di mercati, informazioni nuove, ultimi dubbi, cripto) stanno nel
 rapporto e nel registro come risultati; il loro codice dipende da dati a pagamento e resta nell'archivio privato.
@@ -221,7 +251,7 @@ pipeline non ha mai aperto l'esame 2024-2025, e i dati di conferma comprati dal 
 | 2 · ingressi | 93 colonne causali | verificato, con un conteggio indipendente | [`s02_ingressi`](pipeline/s02_ingressi/README.md) · [audit degli indicatori](reports/2026-10_to_11/indicator_audit_s1.md) |
 | 3 · etichette | etichette per il quando, il quanto e il verso | 20 celle su 36 confermate dalla regola sigillata; integrato il 02/11, 205 file di etichette su 205 identici | [`s03_etichette`](pipeline/s03_etichette/README.md) · [sintesi](reports/2026-10_to_11/stage3_labels.md) |
 | 4 · quando | GBM su 59 colonne di volatilità, orologio e calendario | AUC 0,8642 / 0,8527 / 0,8387 (Nasdaq / S&P 500 / oro); gli indicatori tecnici aggiungono da +0,001 a +0,0025, sotto il +0,015 scritto prima: smentito sugli indicatori | [`s04_quando`](pipeline/s04_quando/README.md) · [sintesi](reports/2026-10_to_11/stage4_when.md) |
-| 5 · quanto e verso | regressione GBM su tre mercati; verso su Nasdaq e oro | verso a 30 minuti confermato in 3 celle su 7, AUC 0,53-0,56, contro un pareggio al 52,1 % di versi giusti sul Nasdaq | [`s05_quanto_verso`](pipeline/s05_quanto_verso/README.md) · [sintesi](reports/2026-10_to_11/stage5_quantity_direction.md) |
+| 5 · quanto e verso | regressione GBM su tre mercati; verso su Nasdaq e oro | verso a 30 minuti confermato in 3 celle su 7, AUC 0,53-0,56; il pareggio è al 52,1 % di versi giusti sul Nasdaq (una quota, non un'AUC: misure diverse) | [`s05_quanto_verso`](pipeline/s05_quanto_verso/README.md) · [sintesi](reports/2026-10_to_11/stage5_quantity_direction.md) |
 | 6 · selezione | quali operazioni tenere | 0 celle ammissibili su 32: smentito | [sintesi](reports/2026-10_to_11/stage6_selection.md) |
 | 7-10 | entrata e uscita, dimensione della posizione, adattività, giudizio finale | mai eseguiti | [chiusura](reports/2026-10_to_11/goal_train_closure_change_of_ground.md) |
 | sistema intero su MNQ | sistema intraday completo, 2020-2023 | −28 029 USD netti, p 0,81, potenza 8 % | [sintesi](reports/2026-10_to_11/night_mnq_intraday_system.md) |
@@ -275,11 +305,12 @@ secondo, il flusso degli ordini sui future del CME, gli stadi 7-10 della pipelin
 |---|---|
 | [`report/`](report/) | il rapporto di ricerca ([italiano, originale](report/RAPPORTO_DI_RICERCA.md); [traduzione inglese](report/RESEARCH_REPORT.md)), i [riferimenti verificati](report/RIFERIMENTI_VERIFICATI.md), le figure |
 | [`ledger/`](ledger/README.md) | il registro pubblico delle prove (7 311 righe), i riassunti delle campagne, la tabella di copertura del metodo, i costruttori |
-| [`errata/`](errata/ERRATA.it.md) | ogni errore trovato, numerato da 1 a 81, con il suo effetto sui numeri (inglese e italiano) |
+| [`errata/`](errata/ERRATA.it.md) | ogni errore trovato, numerato da 1 a 82, con il suo effetto sui numeri (inglese e italiano) |
 | [`phase1_lstm/`](phase1_lstm/README.md) | il codice della catena LSTM, spenta, con la storia dell'uso del futuro |
 | [`pipeline/`](pipeline/README.md) | il codice della pipeline a stadi con piani sigillati, un README per stadio, un esempio sintetico |
 | [`reports/`](reports/README.md) | riassunti in inglese delle 112 campagne registrate fino al 14/11, scritti prima del 18/11 per una bozza precedente (alcuni hanno costi vecchi; prevalgono il rapporto e il registro) |
 | [`data/`](data/) | il file pubblico dei costi: tariffe ufficiali con indirizzo e data, senza spread misurati |
+| [`docs/ANALYSES.md`](docs/ANALYSES.md) | che cosa è stato analizzato, tecnica per tecnica: i passi delle due fasi, gli sweep, SHAP, la rete contro gli alberi, i tentativi di monetizzare il segnale, il capitale (in inglese) |
 | [`docs/reproduce.md`](docs/reproduce.md) | quali dati ricomprare, da chi, per quali simboli, schemi e date; l'ordine della pipeline e che cosa non si riproduce da questo repository da solo (in inglese) |
 | [`scripts/`](scripts/) | costruttori del file pubblico dei costi, della tabella di copertura del metodo e dell'indice dei riassunti |
 
