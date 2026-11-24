@@ -13,7 +13,8 @@ down; many changed no outcome but produced a working rule, and those rules are t
 - Entries 1-81 carry **the same numbering as the private list** (`pipeline_pulita/docs/pipeline_pulita/ERRATA.md`, 81
   entries as of 21/11/2026). The private list started on 11/10/2026 with the clean pipeline; earlier mistakes are in
   the documents of the campaigns of that time (see "Before the list").
-- Entry 82 exists only in this public list (correction of the report after its first draft).
+- Entry 82 exists only in this public list (correction of the report after its first draft), and so do entries 83 and
+  84 (exam trial of the "when", 24/11/2026).
 - Two parallel work branches used the same number 44: in the merged list the FOMC calendar entry is called **44-FI**.
   Entries 43 and 44 describe the same defect (the zigzag), written once on each branch; the reference number is 44.
   There is also an **unnumbered note** (DMI/ADX convention), placed after 44-FI.
@@ -1059,6 +1060,72 @@ are told in the private archive (`quadro_ricerca/docs/CAUSA_ERRORE_COSTI.md`) an
 - **Lesson.** A summary written from the last documents takes their framing, and a comparison made after a change of
   technique can be read as its cause: the date and the reason of a change have to be looked for in the documents of the
   days in which it was decided, and the comparisons that came later reported as later.
+- This entry exists only in the public list: the private list stops at 81.
+
+---
+
+## Entry 83 — 24/11/2026 · stage 4 "when" model: two partner columns used a filled minute of a gap still open
+
+- **What was wrong.** In the "when" model of stage 4, frozen at the closure of the stage, the two columns
+  `x_rv1380_<p>` (1 380-minute volatility of each of the two partner markets) took the partner's row with the last
+  timestamp not later than the decision instant on the partner's minute grid, which contains filled minutes. A filled
+  minute exists in real time only when the first real bar after the gap closes: when the row found was a filled minute
+  of a gap still open at the decision instant, the column used a value that did not yet exist. It happened in
+  0.14-1.07 % of the 2017-2023 decision rows, depending on the market and the partner (2 columns out of 59; the value
+  actually differs in 0.08-0.97 % of the rows). Of the other 57 columns, the `x_rv60` of the external markets were
+  recomputed with the causal rule and match bit for bit; the others read only the market's own series, and the code
+  reading found the same pattern in none of them.
+- **Found by.** The causal audit of the exam trial of the "when" (report, section 8.9), before the opening of the exam
+  period; no row from 2024-01-01 on had been read. The shift test of stage 4 (report, section 6.4) could not see it by
+  construction: it cuts the partners from the already-filled file.
+- **Effect on the numbers.** Measured on the years already read: with the causal columns the stage 4 AUCs change by at
+  most 2.6·10⁻⁴ per fold; the means over 2019-2023 are 0.864111, 0.852780 and 0.838706 (Nasdaq, S&P 500, gold) against
+  0.864193, 0.852708 and 0.838706 of the frozen model. Up to version 1.0 the report published the value of the frozen
+  model with four decimals (0.8642, 0.8527, 0.8387); from version 1.1 it publishes 0.864, 0.853 and 0.839 (section
+  8.2), the value of the model with the two causal columns, equal to the third decimal to the frozen one. The advantage
+  over the hour-plus-volatility rule changes by the same amount, and 13 market-years out of 15 stay below 0.01. The
+  downstream results (stages 5 and 6, "from the when to the system", complete system on MNQ) were computed with the
+  non-causal model, and there the effect of the correction is not measured.
+- **Correction.** Amendment 1 to the sealed plan of the exam trial, sealed before the opening: the partner's row is the
+  last one already available at the close of the decision bar, that is at the bar's timestamp plus one minute (the rule
+  stage 2 already used for the cross markets),
+  with a maximum age of 60 minutes; the model of the exam trial was retrained with the two causal columns, and the
+  validator recomputed them with its own code, bit for bit. The stage 4 outputs of the pipeline were not regenerated.
+- **Lesson.** A filled minute has two times, the minute it stands for and the moment it comes to exist: a column that
+  reads another market has to use the second one, as the cross-market columns already did.
+- This entry exists only in the public list: the private list stops at 81.
+
+## Entry 84 — 24/11/2026 · exam trial of the "when": canaries on the wrong scale, a check of one line, code reading not compliant
+
+- **What was wrong.** In the sealed plan of the exam trial: (a) three canaries were written with the wrong scale. CM-b
+  (null world) trained the models on permuted labels but measured them on the true labels, with the tolerance of a
+  score independent of those labels: a model trained on noise is still a function of informative columns, and its AUC
+  varies on a much larger scale; it did not pass on any market. CP-a and CP-c (planted effects) sized the planted
+  effect on the error of another quantity. CP-a used the error of the model-minus-rule pair, while the planted score is
+  much less correlated with the rule: in the short measurement the planted effect sat at 1.9-3.2 of its own deviations
+  instead of about 7, and CP-a could not pass. CP-c used the error of the model's AUC: the effect sat at 4.3-4.8
+  deviations, and on gold it would have failed about one time in four. (b) One canary, CC-e, could not be run without holding rows of the exam period in memory. (c) A start-up check
+  looked for the fingerprint of the commit of the study's tag instead of that of the tag object: an error of one line.
+  (d) The validator's first independent reading of the code said "not compliant": the access log did not write the
+  reads already done if the process stopped halfway (medium severity), plus five low-severity points.
+- **Found by.** (a) CM-b and (b)-(c) the executor in the short measurement before the opening, which stopped the run;
+  CP-a and CP-c the critical review of the amendment; (d) the validator.
+- **Effect on the numbers.** None on any verdict: everything was corrected before the opening of the exam period, and no
+  rule of the verdict changed (hypotheses, thresholds, minimum effect, seeds of the measurement, rules of the power, N).
+  The power numbers were recomputed with the causal scores and the same rules: H3 goes from 32.2 to 33.2 % on the
+  S&P 500 and from 62.6 to 62.2 % on the Nasdaq, and no maximum verdict changes. The amendment lists all 25 changes to
+  sealed criteria (report, section 8.9). CP-a
+  and CP-c were rewritten **after** the short measurement, and the amendment says so; the replacement of CC-e gives a
+  weaker guarantee than the sealed one, declared in the amendment. A second note, decided by the author, admitted three
+  machine fields into the bit-identical comparison (memory peak, duration of a test, fingerprint of a file of timings
+  only), with no effect on models, data, scores or canaries. At the opening the canaries were 59 out of 59 green.
+- **Correction.** Amendment 1 and its notes 1 and 2, each sealed before the opening; CM-b in a world without
+  information with the theoretical scale; CP-a and CP-c calibrated on the canary's own error with 2017-2023 data and new
+  seeds; CC-e replaced by a variant that reads no exam row; the check corrected; a log line written as soon as each read
+  returns; a second reading of the code, "compliant".
+- **Lesson.** A canary with a fixed threshold has to be calibrated on the error of the quantity it measures, not on
+  that of a nearby quantity; a short run before the real one finds this cheaply, and every change written after it has
+  to say what it had seen.
 - This entry exists only in the public list: the private list stops at 81.
 
 ---

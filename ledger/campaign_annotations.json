@@ -832,5 +832,12 @@
   "verdict": "chiusa per clausola con il metro sigillato (closed by the closing clause under the sealed yardstick): no test reaches 60 % power (highest: the composite, 19.6 %); none started",
   "verdict_source": "pipeline_pulita/docs/RAPPORTO_INFORMAZIONI_NUOVE.md",
   "public_summary": "none (no public report of this campaign yet)"
+ },
+ "pipeline_pulita · esame del quando 24/11 · CONFERMA di C1 (Stadio 4, Q_h30_k075) sull'esame 2024-01-01 → 2025-09-26": {
+  "gloss": "Exam of the Stage 4 'when' model on the closed 2024-2025 period, against two simple rules",
+  "what_was_tried": "Confirmation, one opening: the Stage 4 GBM (59 columns, two partner columns made causal by amendment 1) retrained once on 2017-2023 and measured on 2024-01-01 to 2025-09-26 on MNQ, MES, MGC; H1 AUC > 0.80, H2 beats hour+volatility rule R2, H3 beats hour table R1; session bootstrap B = 99 999, cumulative Holm",
+  "verdict": "NEGATIVO (negative outcome of the delegation): H1 CONFIRMED MNQ, MES, INCONCLUSIVE MGC; H2 FALSIFIED MNQ, MES (does not beat R2 by a useful margin), CONFIRMED MGC; H3 CONFIRMED MNQ, INCONCLUSIVE MES, MGC (power); validator on Opus (Fable out of credits)",
+  "verdict_source": "pipeline_pulita/research/esame_quando/VERDICT.md",
+  "public_summary": "none (results in report/RAPPORTO_DI_RICERCA.md, section 8.9)"
  }
 }

@@ -64,9 +64,13 @@ changed. `__main__.py` is the command line; `comune/` holds what every stage sha
   after read only those definitive outputs (report section 6.1 [N30]). The verifications 3v, 4v and 5v compare with
   the research runs, which is why they need those runs on disk (`RFES_OUTPUT_ROOT`, below).
 - **Causality, prices included.** No decision uses data that did not exist at the moment of the action: features,
-  labels and also the entry and exit prices (report section 6.4). The cut-off `taglio_utc` (2025-09-28) is enforced by
+  labels and also the entry and exit prices (report section 6.4). One defect got through: in stage 4 two partner
+  columns (`x_rv1380_<p>`) could read a filled minute of a gap still open at the decision instant, and the stage's
+  shift test could not see it, because it cuts the partners from the already-filled file; it was found after the
+  closure and is corrected only in the exam trial, not in the code here (erratum 83). The cut-off `taglio_utc` (2025-09-28) is enforced by
   `comune/taglio.py` on every read; stage 3 and later never see a row from `esame_dal` (2024-01-01) on, the closed
-  2024-2025 exam that was never opened; from `conferma.oscura_prezzi_dal` on no price is printed in a manifest or
+  2024-2025 exam that the pipeline never opened (a separate trial opened it once on 24/11 for the stage 4 model
+  only: report, section 8.9); from `conferma.oscura_prezzi_dal` on no price is printed in a manifest or
   an error message (the confirmation period).
 - **Costs from one file.** Fees come only from the official broker and exchange schedules, through one reader
   (`comune/costi.py`); spreads only from measured quotes of the exact traded contract, with a floor of one tick (report
@@ -81,8 +85,9 @@ Results are quoted from the study report, with its labels; nothing here is new.
 - The early steps reproduce to the bit from scratch on GC, ES and NQ (stage 0, confirmed by the validator; report
   section 6.1 [N30]).
 - The *when* is real but modest: the stage-4 model predicts whether a move of at least 0.75 typical ranges arrives in
-  the next 30 minutes with an AUC of 0.8642 on the Nasdaq, 0.8527 on the S&P 500 and 0.8387 on gold, mean of five test
-  years 2019-2023 [N14]. It is almost all clock and volatility: the technical indicators add +0.001 to +0.0025 of AUC,
+  the next 30 minutes with an AUC of 0.864 on the Nasdaq, 0.853 on the S&P 500 and 0.839 on gold, mean of five test
+  years 2019-2023 [N14] [N187]; to the third decimal it is the same for the frozen code and for the model with the two
+  partner columns made causal (erratum 83). It is almost all clock and volatility: the technical indicators add +0.001 to +0.0025 of AUC,
   below the +0.015 written in advance, so stage 4 on the indicators is falsified [N84] (report section 8.2).
 - The *which way* exists in places but does not pay the cost: stage 5 confirmed, on the same years, a direction at 30
   minutes in 3 cells out of 7 (Nasdaq and gold), with an AUC between 0.53 and 0.56 [N130], against a break-even of

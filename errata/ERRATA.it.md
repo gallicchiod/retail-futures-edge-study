@@ -14,7 +14,8 @@ regole sono la parte più riusabile del progetto.
 - Le voci 1-81 hanno **la stessa numerazione dell'elenco privato** (`pipeline_pulita/docs/pipeline_pulita/ERRATA.md`,
   81 voci al 21/11/2026). L'elenco privato è cominciato l'11/10/2026 con la pipeline pulita; gli errori precedenti
   stanno nei documenti delle campagne di allora (vedi «Prima dell'elenco»).
-- La voce 82 esiste solo in questo elenco pubblico (correzione del rapporto dopo la prima bozza).
+- La voce 82 esiste solo in questo elenco pubblico (correzione del rapporto dopo la prima bozza), e così le voci 83 e
+  84 (prova d'esame del quando, 24/11/2026).
 - Due rami di lavoro paralleli hanno usato lo stesso numero 44: nell'elenco unito il calendario FOMC si chiama
   **44-FI**. Le voci 43 e 44 descrivono lo stesso difetto (lo zigzag), scritto una volta su ciascun ramo; il numero di
   riferimento è il 44. C'è anche una **nota senza numero** (convenzione del DMI/ADX), riportata dopo la 44-FI.
@@ -1081,6 +1082,73 @@ applicata a tutti) sono raccontati nell'archivio privato (`quadro_ricerca/docs/C
 - **Lezione.** Un riassunto scritto dagli ultimi documenti ne prende l'impostazione, e un confronto fatto dopo un cambio
   di tecnica può essere letto come la sua causa: la data e il motivo di un cambio vanno cercati nei documenti dei giorni
   in cui è stato deciso, e i confronti venuti dopo riportati come successivi.
+- Questa voce esiste solo nell'elenco pubblico: l'elenco privato si ferma alla 81.
+
+---
+
+## Voce 83 — 24/11/2026 · modello del quando dello stadio 4: due colonne dei compagni usavano un minuto riempito di un buco ancora aperto
+
+- **Che cosa era sbagliato.** Nel modello del quando dello stadio 4, congelato alla chiusura dello stadio, le due colonne
+  `x_rv1380_<p>` (volatilità dei 1 380 minuti di ognuno dei due mercati compagni) prendevano la riga del compagno con
+  l'ultimo istante non successivo a quello della decisione sulla griglia dei minuti del compagno, che contiene i minuti
+  riempiti. Un minuto riempito esiste in tempo reale solo quando si chiude la prima barra vera dopo il buco: quando la
+  riga trovata era un minuto riempito di un buco ancora aperto all'istante della decisione, la colonna usava un valore
+  che non esisteva ancora. Accadeva nello 0,14-1,07 % delle righe di decisione 2017-2023, secondo il mercato e il
+  compagno (2 colonne su 59; il valore cambia davvero nello 0,08-0,97 % delle righe). Delle altre 57 colonne, le
+  `x_rv60` dei mercati esterni sono state ricalcolate con la regola causale e coincidono al bit; le altre leggono solo
+  la serie del mercato stesso, e la lettura del codice non vi ha trovato lo stesso schema.
+- **Chi l'ha trovato.** L'audit causale della prova d'esame del quando (rapporto, sezione 8.9), prima dell'apertura
+  dell'esame; nessuna riga dal 2024-01-01 in poi era stata letta. La prova dello spostamento dello stadio 4 (rapporto,
+  sezione 6.4) non poteva vederlo per costruzione: taglia i compagni dal file già riempito.
+- **Effetto sui numeri.** Misurato sugli anni già letti: con le colonne causali le AUC dello stadio 4 cambiano al più di
+  2,6·10⁻⁴ per piega; le medie sul 2019-2023 sono 0,864111, 0,852780 e 0,838706 (Nasdaq, S&P 500, oro) contro 0,864193,
+  0,852708 e 0,838706 del modello congelato. Fino alla versione 1.0 il rapporto pubblicava il valore del modello
+  congelato con quattro decimali (0,8642, 0,8527, 0,8387); dalla versione 1.1 pubblica 0,864, 0,853 e 0,839 (sezione
+  8.2), il valore del modello con le due colonne causali, uguale al terzo decimale a quello congelato. Il vantaggio
+  sulla regola orario più volatilità cambia della stessa quantità, e 13 anni-mercato su 15 restano sotto 0,01. I
+  risultati a valle (stadi 5 e 6, «dal quando al sistema», sistema completo su MNQ) sono stati calcolati col modello non
+  causale, e lì l'effetto della correzione non è misurato.
+- **Correzione.** Emendamento 1 al piano sigillato della prova d'esame, sigillato prima dell'apertura: la riga del
+  compagno è l'ultima già disponibile alla chiusura della barra della decisione, cioè all'istante della barra più un
+  minuto (la regola che lo stadio 2 usava già per i mercati incrociati), con un'età massima di 60 minuti; il modello della prova d'esame è stato riallenato con le due
+  colonne causali, e il validatore le ha ricalcolate con codice proprio, al bit. Le uscite dello stadio 4 della pipeline
+  non sono state rigenerate.
+- **Lezione.** Un minuto riempito ha due tempi, il minuto che rappresenta e il momento in cui comincia a esistere: una
+  colonna che legge un altro mercato deve usare il secondo, come facevano già le colonne dei mercati incrociati.
+- Questa voce esiste solo nell'elenco pubblico: l'elenco privato si ferma alla 81.
+
+## Voce 84 — 24/11/2026 · prova d'esame del quando: canarini sulla scala sbagliata, un controllo di una riga, lettura del codice non conforme
+
+- **Che cosa era sbagliato.** Nel piano sigillato della prova d'esame: (a) tre canarini erano scritti con la scala
+  sbagliata. CM-b (mondo nullo) allenava i modelli su etichette permutate ma li misurava sulle etichette vere, con la
+  tolleranza di un punteggio indipendente da quelle etichette: un modello allenato sul rumore resta una funzione di
+  colonne informative, e la sua AUC varia su una scala molto più grande; non passava su nessun mercato. CP-a e CP-c
+  (effetti piantati) dimensionavano l'effetto piantato sull'errore di un'altra quantità. CP-a usava l'errore della
+  coppia modello meno regola, mentre il punteggio piantato è molto meno correlato con la regola: nella misura corta
+  l'effetto piantato stava a 1,9-3,2 deviazioni proprie invece di circa 7, e CP-a non poteva passare. CP-c usava
+  l'errore dell'AUC del modello: l'effetto stava a 4,3-4,8 deviazioni, e sull'oro sarebbe fallito circa una volta su
+  quattro. (b) Un canarino, CC-e, non si poteva eseguire senza tenere in memoria righe dell'esame. (c) Un
+  controllo d'avvio cercava l'impronta del commit del tag dello studio invece di quella dell'oggetto tag: un errore di
+  una riga. (d) La prima lettura indipendente del codice, del validatore, ha detto «non conforme»: il registro d'accesso
+  non scriveva le letture già fatte se il processo si fermava a metà (gravità media), più cinque punti di gravità bassa.
+- **Chi l'ha trovato.** (a) CM-b e (b)-(c) l'esecutore nella misura corta prima dell'apertura, che ha fermato la corsa;
+  CP-a e CP-c la revisione critica dell'emendamento; (d) il validatore.
+- **Effetto sui numeri.** Nessuno su nessun verdetto: tutto è stato corretto prima dell'apertura dell'esame, e nessuna
+  regola del verdetto è cambiata (ipotesi, soglie, effetto minimo, semi della misura, regole della potenza, N). I numeri
+  della potenza sono stati rifatti con i punteggi causali e le stesse regole: H3 passa dal 32,2 al 33,2 % sull'S&P 500 e
+  dal 62,6 al 62,2 % sul Nasdaq, e nessun verdetto massimo cambia. L'emendamento elenca tutti i 25 cambi a criteri
+  sigillati (rapporto, sezione 8.9). CP-a e CP-c sono
+  stati riscritti **dopo** la misura corta, e l'emendamento lo dice; la sostituzione di CC-e dà una garanzia più debole di
+  quella sigillata, dichiarata nell'emendamento. Una seconda nota, decisa dall'autore, ha ammesso nel confronto al bit tre
+  campi di macchina (picco di memoria, durata di un test, impronta di un file di soli tempi), senza effetto su modelli,
+  dati, punteggi o canarini. All'apertura i canarini erano 59 su 59 verdi.
+- **Correzione.** Emendamento 1 e le sue note 1 e 2, ognuno sigillato prima dell'apertura; CM-b in un mondo senza
+  informazione con la scala teorica; CP-a e CP-c tarati sull'errore del canarino stesso con dati 2017-2023 e semi nuovi;
+  CC-e sostituito da una variante che non legge righe dell'esame; il controllo corretto; una riga di registro scritta
+  appena ogni lettura ritorna; una seconda lettura del codice, «conforme».
+- **Lezione.** Un canarino a soglia fissa va tarato sull'errore della quantità che misura, non su quello di una
+  quantità vicina; una corsa corta prima di quella vera lo scopre a poco prezzo, e ogni cambio scritto dopo deve dire che
+  cosa aveva visto.
 - Questa voce esiste solo nell'elenco pubblico: l'elenco privato si ferma alla 81.
 
 ---

@@ -1,6 +1,6 @@
 # Esiste un guadagno netto per un privato sui future micro? Uno studio con piani sigillati, 2025-2026
 
-*Versione 1.1 del 24/11/2026 (1.0 del 22/11/2026), studio chiuso; che cosa cambia nella 1.1 è nell'errata 82. Titolo inglese: «Is there a net edge for a retail trader in micro futures? A pre-registered study, 2025-2026». Il registro conta 7 311 righe di prova [N1].*
+*Versione 1.1 del 24/11/2026 (1.0 del 22/11/2026), studio chiuso; che cosa cambia nella 1.1 è nelle errata 82-84, e la 1.1 aggiunge la prova d'esame del «quando» sul 2024-2025 (sezione 8.9). Titolo inglese: «Is there a net edge for a retail trader in micro futures? A pre-registered study, 2025-2026». Il registro conta 7 320 righe di prova [N1].*
 
 **Autore:** Dennis Gallicchio
 
@@ -33,26 +33,32 @@ contratti grandi corrispondenti; nel corso del lavoro la domanda si è allargata
 opzioni e a informazioni diverse dal prezzo.
 
 La risposta, dentro il perimetro del progetto, è che **non è stato trovato nessun vantaggio netto**. Il registro delle
-prove conta 7 311 righe in 119 campagne, di cui 4 108 con un valore p, datate dal 29/08/2026 al 19/11/2026 [N1] [N2]. Le 112
+prove conta 7 320 righe in 120 campagne, di cui 4 117 con un valore p, datate dal 29/08/2026 al 24/11/2026 [N1] [N2]. Le 112
 campagne registrate fino al 14/11 si raggruppano in 47 famiglie (una famiglia riunisce le righe di una stessa linea di lavoro, come le raggruppa
 la tabella dei lordi del 19/11) [C239] e nei 12 capitoli della mappa di copertura (sezione 8.1). Nessuna regola
 direzionale ha passato il criterio di guadagno della propria campagna; alcune misure del verso sono state confermate
 come informazione, ma non pagavano i costi (sezione 8.7). Dopo la correzione per tutte le prove già fatte sugli stessi tre
-sottostanti principali (Holm sul registro cumulato) passano 14 righe, tutte misure della volatilità o del momento in cui
-arriva un movimento [N7]; ma il numero dice poco da solo: solo 16 righe su 4 108 hanno un p sotto 10⁻⁴ [N124], e in
-44 delle 46 campagne con un p il p più piccolo resta sopra la soglia cumulata, spesso per il pavimento che il numero di
-repliche delle ipotesi nulle mette al p (sezione 6.5) [N126]. Fra le prove di verso con 49 999 repliche il p più piccolo è 0,0052
+sottostanti principali (Holm sul registro cumulato) passano 22 righe, tutte misure della volatilità o del momento in cui
+arriva un movimento, 8 delle quali sono la prova d'esame del 24/11 (4 confermate, 2 smentite, 2 incerte) [N7] [N179]; ma il numero dice poco da solo: solo 25 righe su
+4 117 hanno un p sotto 10⁻⁴ [N124], e in 44 delle 47 campagne con un p il p più piccolo resta sopra la soglia cumulata,
+spesso per il pavimento che il numero di repliche delle ipotesi nulle mette al p (sezione 6.5) [N126]. Fra le prove di verso con 49 999 repliche il p più piccolo è 0,0052
 [N127]. L'ultima prova di un sistema completo dentro la giornata, sul micro Nasdaq fra il 2020 e il 2023, ha perso
 28 029 dollari netti, con p 0,81 e una potenza dell'8 % contro l'effetto cercato: il verdetto è «non rilevato», non
 «assente» (sezione 8.6) [N3]. L'unica regola certificata dal progetto, una posizione lunga con il rischio regolato sulla volatilità,
 passa il suo criterio sull'S&P 500 e lo tocca al limite sull'oro, ma rende meno del semplice restare sempre lunghi e non
-è un vantaggio sul mercato [N5] [N6].
+è un vantaggio sul mercato [N5] [N6]. Dopo la chiusura, il 24/11, il modello del quando è stato provato una volta sul
+periodo d'esame 2024-2025, tenuto chiuso fino ad allora. Sul Nasdaq e sull'S&P 500 regge su dati nuovi (AUC 0,886 e
+0,895; l'AUC è la probabilità che il modello dia un punteggio più alto a un momento con il movimento che a uno senza:
+0,5 è il caso, 1 la perfezione), sull'oro (0,815) la prova non decide; ma su Nasdaq e S&P 500 batte una regola semplice
+d'orario più volatilità di meno del margine utile, e l'esito della prova è negativo, come scritto prima dei dati. Il
+periodo d'esame era già stato toccato da prove vicine: i verdetti positivi restano ipotesi di ricerca (sezione 8.9)
+[N178] [N182].
 
 Il progetto lascia tre cose che possono servire ad altri: un registro delle prove, compresi i fallimenti e le celle
 dichiarate e mai eseguite, con le sue lacune dichiarate (sezione 10.4); un metodo (piani sigillati prima dei numeri,
 controlli con esito noto, controllo dell'uso del futuro anche sui prezzi d'ingresso e d'uscita, correzione cumulata per
 le prove multiple, potenza minima, ricalcolo interno con codice separato); e un elenco degli errori. Al 21/11/2026
-l'elenco privato ha 81 voci numerate [N10], e le errata pubbliche (`errata/ERRATA.md`, in inglese e in italiano) le riportano tutte; nel registro degli errori degli agenti, tenuto dal 16 al 18/09 con un'organizzazione dei ruoli precedente a quella
+l'elenco privato ha 81 voci numerate [N10], e le errata pubbliche (`errata/ERRATA.md`, in inglese e in italiano) le riportano tutte, più le voci 82-84 della versione 1.1; nel registro degli errori degli agenti, tenuto dal 16 al 18/09 con un'organizzazione dei ruoli precedente a quella
 descritta qui, 55 righe su 65 indicano come scopritore l'agente di validazione [N134]. Il caso più istruttivo è del 31/08/2026: un risultato certificato
 internamente come guadagno era prodotto da un prezzo d'ingresso preso 59 secondi prima che l'informazione che lo
 sceglieva esistesse [N100].
@@ -213,6 +219,7 @@ primo commit il 16/03/2025 [N157].
 | 16-18/11 | seconda chiusura dichiarata e preparazione della pubblicazione [N118] | articolo inglese, poi superato da questo rapporto |
 | 17-19/11 | orizzonti lunghi; famiglie di mercati; «ultimi dubbi» con regola di chiusura scritta prima [N33] | la regola di chiusura scatta il 19/11 |
 | 19-20/11 | informazioni diverse dal prezzo (posizioni CFTC, calendari, curve) [N34] | nessuna prova con potenza sufficiente; ricerca chiusa il 20/11 |
+| 24/11 | prova d'esame del quando sul 2024-2025, autorizzata dall'autore dopo la chiusura [N169] | su Nasdaq e S&P 500 il modello regge su dati nuovi, ma batte la regola orario più volatilità di meno del margine utile; sull'oro la prova non decide (sezione 8.9) |
 
 ### 2.5 I due repository pubblici
 
@@ -267,18 +274,21 @@ Il criterio è stato reso operativo con quattro strumenti, introdotti per gradi.
    sufficiente, insufficiente o non scritta.
 3. **Correzione per le prove multiple sul registro cumulato.** Ogni valore p si giudica contro tutte le prove già fatte
    sullo stesso sottostante, non solo contro quelle della sua campagna (sezione 6.5). Alla fine del progetto il
-   perimetro del Nasdaq conta 1 335 prove, quello dell'S&P 500 1 006 e quello dell'oro 2 343 [N8]; la soglia della
-   prima prova, al 5 %, scende così a 3,75·10⁻⁵, 4,97·10⁻⁵ e 2,13·10⁻⁵ [N9].
+   perimetro del Nasdaq conta 1 338 prove, quello dell'S&P 500 1 009 e quello dell'oro 2 346 [N8]; la soglia della
+   prima prova, al 5 %, scende così a 3,74·10⁻⁵, 4,96·10⁻⁵ e 2,13·10⁻⁵ [N9]. Alla chiusura del 22/11 i perimetri
+   erano 1 335, 1 006 e 2 343; le tre righe in più per perimetro sono la prova d'esame del 24/11.
 4. **Periodi chiusi.** Gli anni dal 2024-01-01 al 2025-09-26 erano riservati come esame finale, da aprire una sola volta
-   e solo dall'autore; i dati dal 28/09/2025 erano una seconda conferma [N40]. Nessuno dei due è stato aperto, perché
-   nessuna prova è arrivata fin lì; la sezione 10 spiega perché l'esame, comunque, non era più vergine.
+   e solo dall'autore; i dati dal 28/09/2025 erano una seconda conferma [N40]. Fino alla chiusura nessuno dei due è stato
+   aperto, perché nessuna prova è arrivata fin lì; il 24/11 l'autore ha aperto l'esame una volta, per il solo modello del
+   quando (sezione 8.9), e la conferma resta chiusa. La sezione 10 spiega perché l'esame, comunque, non era più vergine.
 
 Il metodo non è stato uniforme lungo il percorso, e lo studio lo dice. Sulle 112 campagne del registro al 14/11, un
 piano era sigillato prima dei numeri in 88; una potenza o un controllo positivo erano scritti nel piano prima della
 misura in 46 (in altre 7 c'era al suo posto un cancello con un segnale piantato, e in 13 l'effetto minimo rilevabile è
 stato calcolato insieme alla misura); un validatore separato ha emesso il verdetto in 24 e ne ha controllato una parte
-in 3 [N37]; in 46 nessuna potenza era scritta prima della misura [N129]. Le sette campagne aggiunte dopo il 14/11 non
-sono classificate. Contate per righe invece che per campagne, le quote cambiano: le 24 campagne con un validatore
+in 3 [N37]; in 46 nessuna potenza era scritta prima della misura [N129]. Le otto campagne aggiunte dopo il 14/11 non
+sono classificate (l'ultima, la prova d'esame del 24/11, ha piano sigillato, potenza scritta prima e verdetto del
+validatore: sezione 8.9). Contate per righe invece che per campagne, le quote cambiano: le 24 campagne con un validatore
 separato contengono 3 167 delle 7 280 righe classificate, le 88 con un piano sigillato 6 004 [N129]. Le regole si sono
 irrigidite col tempo, e le campagne più vecchie valgono meno delle più recenti.
 
@@ -459,7 +469,8 @@ La finestra di lavoro della pipeline va dal 2017-01-01 al 2025-09-26. I modelli 
 dal 2017 e si provano su cinque anni di calendario, dal 2019 al 2023, con 7 giorni di separazione fra addestramento e
 prova e una maschera che rifiuta ogni istante dal 2024-01-01 [N39]. Due periodi erano chiusi:
 
-- l'**esame 2024-2025** (dal 2024-01-01 al 2025-09-26), da aprire una volta allo stadio 10, mai aperto dalla pipeline;
+- l'**esame 2024-2025** (dal 2024-01-01 al 2025-09-26), da aprire una volta allo stadio 10, mai aperto dalla pipeline
+  fino alla chiusura; il 24/11 l'autore l'ha aperto una volta per il solo modello del quando dello stadio 4 (sezione 8.9);
 - la **conferma**, cioè i dati comprati dal 28/09/2025 in poi: 18 file su disco, mai convertiti né letti [N40].
 
 Per il sistema lento il periodo tenuto da parte cominciava il 2026-06-01 ed è stato letto una volta (sezione 8.3) [N47].
@@ -690,8 +701,8 @@ Ogni idea nuova parte da un piano scritto prima di guardare i dati: ipotesi, ipo
 universo e periodi, costi, numero esatto di valori p della famiglia, potenza contro l'effetto della letteratura, e il
 criterio che, se osservato, chiude l'ipotesi. Il piano si **sigilla**: se ne calcola l'impronta sha256, la si registra
 con l'ora in un file a parte e lo si mette sotto controllo di versione. Dopo il sigillo il piano non si tocca; una
-modifica è un emendamento sigillato, ammesso solo prima dei dati veri. Nel progetto ci sono 86 file di sigillo nella
-cartella dei sigilli della pipeline finale [N51]. Il sigillo non impedisce di sbagliare, ma rende visibile ogni
+modifica è un emendamento sigillato, ammesso solo prima dei dati veri. Nel progetto ci sono 90 file di sigillo nella
+cartella dei sigilli della pipeline finale, 86 alla chiusura del 22/11 più i 4 della prova d'esame [N51] [N185]. Il sigillo non impedisce di sbagliare, ma rende visibile ogni
 scostamento: le sezioni 7 e 10 ne riportano diversi.
 
 ### 6.3 Canarini
@@ -719,7 +730,9 @@ dichiarato prima, come un ordine limite a una soglia calcolata al segnale. Quatt
 
 Nella pipeline finale ogni stadio ha una «prova dello spostamento»: tutte le colonne vengono ricalcolate con i dati
 tagliati a un istante T e confrontate al bit con quelle calcolate sulla storia intera; se una colonna cambia, usava dati
-successivi a T. Il calendario degli annunci macro è un limite dichiarato: per il periodo di sviluppo è stato ricostruito
+successivi a T. La prova ha un punto cieco, trovato dopo la chiusura: quella dello stadio 4 taglia i mercati compagni
+dal file già riempito, e non poteva vedere due colonne che leggevano un minuto riempito di un buco ancora aperto
+all'istante della decisione (errata 83, sezione 8.9). Il calendario degli annunci macro è un limite dichiarato: per il periodo di sviluppo è stato ricostruito
 dopo i fatti e non porta, evento per evento, la data in cui era noto; un caso è documentato nell'elenco degli errori
 (voce 44-FI, la riunione della Fed di marzo 2020).
 
@@ -743,14 +756,18 @@ esplicito come «fuori dall'N cumulato» (misure che non sono prove, conti di po
 
 Con N così grandi e con queste soglie, un effetto piccolo misurato sugli anni 2019-2023, che ogni prova ha già usato,
 non passerebbe la correzione cumulata con la potenza di queste prove. Questo è voluto: è il prezzo di avere guardato
-tante volte gli stessi dati. Le righe che passano sul registro finale sono 14, tutte di volatilità o di «quando»,
-nessuna di verso [N7]. Il numero va letto con quattro cautele.
+tante volte gli stessi dati. Le righe che passano sul registro finale sono 22, tutte di volatilità o di «quando»,
+nessuna di verso; 14 passavano già alla chiusura del 22/11, e le altre 8 sono la prova d'esame del 24/11 (sezione 8.9)
+[N7]. Il numero va letto con quattro cautele.
 
-- **Il pavimento del p.** Un p ottenuto con R repliche di un'ipotesi nulla non scende sotto 1/(R+1). Delle 4 108 righe
-  con un p, solo 16 stanno sotto 10⁻⁴: 12 della prova «dal quando al sistema» del 12/11, tutte a 2·10⁻⁵, che è il
+- **Il pavimento del p.** Un p ottenuto con R repliche di un'ipotesi nulla non scende sotto 1/(R+1). Delle 4 117 righe
+  con un p, solo 25 stanno sotto 10⁻⁴: 12 della prova «dal quando al sistema» del 12/11, tutte a 2·10⁻⁵, che è il
   pavimento con 49 999 repliche; 3 dell'S&P 500 del 16/10, con un p asintotico unilaterale calcolato da media ed errore
-  standard; una a 6·10⁻⁵ [N124]. Le 14 che passano sono esattamente quelle con p fino a 5·10⁻⁵. In 44 delle 46
-  campagne che hanno almeno un p, il p più piccolo registrato sta sopra 4,97·10⁻⁵, la più alta delle tre soglie: per
+  standard; una a 6·10⁻⁵; le 9 della prova d'esame, 8 a 1·10⁻⁵ (il pavimento con 99 999 repliche) e una a 5·10⁻⁵ [N124].
+  Le 22 che passano sono quelle con p fino a 5·10⁻⁵, tranne una: la riga d'esame dell'oro a 5·10⁻⁵, sopra la soglia
+  dell'oro. In 44 delle 47
+  campagne che hanno almeno un p, il p più piccolo registrato sta sopra 4,97·10⁻⁵, la più alta delle tre soglie alla
+  chiusura del 22/11 (oggi 4,96·10⁻⁵, con lo stesso conto): per
   esempio 3,3·10⁻⁴ nella fase B dello stadio 3, 10⁻³ nelle tredici famiglie di regole, 0,005 nella fase B dello stadio 5
   e 0,01 nello sweep dello stadio 3 [N126]; in diverse di queste il limite era dato dal numero di repliche (0,005 negli
   stadi 4 e 5, 1/2 000 nello stadio 6) [N53]. Dove il pavimento sta sopra la soglia, la soglia cumulata era
@@ -759,11 +776,12 @@ nessuna di verso [N7]. Il numero va letto con quattro cautele.
   un'informazione. Prima del 12/11
   l'unica campagna con un p sotto 4,97·10⁻⁵ è la pre-analisi del 16/10, e solo su misure di volatilità [N124] [N126];
   fra le prove di verso con 49 999 repliche il p più piccolo è 0,0052 [N127]. Le 3 203 righe senza p entrano con p = 1 [N124].
-- **La sensibilità a N.** Gli N sono limiti inferiori (sezione 10.4). Con N più grande le righe che passano calano: le
-  quattro dell'oro e le quattro del Nasdaq passano solo finché N resta sotto 2 500, una delle sei dell'S&P 500 solo fino
-  a 1 023; con N una volta e mezza quello del registro passerebbero 9 righe, con N doppio 5 [N125].
+- **La sensibilità a N.** Gli N sono limiti inferiori (sezione 10.4). Con N più grande le righe che passano calano: sul
+  registro del 21/11 le quattro dell'oro e le quattro del Nasdaq passavano solo finché N restava sotto 2 500, una delle
+  sei dell'S&P 500 solo fino a 1 023; con N una volta e mezza quello del registro sarebbero passate 9 righe, con N doppio
+  5 [N125]. Il conto non è stato rifatto con le righe della prova d'esame.
 - **Tre perimetri soli.** La correzione cumulata è stata fatta sui tre sottostanti principali, che contengono almeno
-  4 672 delle 7 311 righe [N114]. Le prove sulle cripto, sugli altri future, sui fondi quotati e sulle opzioni non hanno
+  4 681 delle 7 320 righe [N114]. Le prove sulle cripto, sugli altri future, sui fondi quotati e sulle opzioni non hanno
   un perimetro cumulato, e qualcuna passa la correzione della propria campagna: per esempio il verso del bitcoin a
   orizzonti brevi nell'esplorazione larga (sezione 8.1, capitolo I) [N78].
 - **Un conto in parte retrospettivo.** Il cumulato per sottostante è un cancello solo dall'11/11 [N52]; per le prove
@@ -951,7 +969,7 @@ Altri errori mostrano i limiti del sistema, e in particolare che la procedura no
 - **Voce 48, emendamenti dopo l'apertura dei dati.** Nello stadio 3 l'unità dell'etichetta del quando è stata ridefinita
   dopo l'apertura dei dati e dopo aver visto i canarini, mentre il piano ammetteva emendamenti solo prima. La
   conseguenza è un limite che resta: il «quando» è stato confermato come riordino sugli stessi anni, non su dati nuovi
-  (sezione 8.3).
+  (sezione 8.2); la prova d'esame del 24/11 lo ha poi misurato su dati nuovi, con l'etichetta ridefinita (sezione 8.9).
 - **Voci 72-75, falsi positivi e rettifiche.** Il controllo automatico dei costi ha segnalato come costi scritti a mano sei
   tabelle che erano anni di storia e conteggi [N121]; invece di aggiungere eccezioni, l'autore ha deciso che il codice
   le leggesse da file. Nella stessa giornata un'impronta sbagliata è stata passata al validatore, che l'ha trovata.
@@ -968,8 +986,8 @@ prevenzione.
 I ruoli hanno girato su modelli diversi: i ruoli di progettazione e di controllo su modelli di fascia alta, l'esecuzione
 su un modello intermedio, e per i sigilli, i verdetti finali e le revisioni il modello più capace disponibile; quando
 quel modello non era disponibile per esaurimento dei crediti, il compito è stato rilanciato su un modello di ripiego e il
-ripiego è stato scritto nel rapporto. La colonna del modello nel registro è riempita solo dal 21/10 in poi, per 3 358
-righe [N112]: per le prove precedenti nessuna fonte lo registra. A titolo d'esempio, l'ultima campagna con prove di
+ripiego è stato scritto nel rapporto (così anche nella prova d'esame del 24/11, tutta su Opus 5.5: sezione 8.9). La
+colonna del modello nel registro è riempita solo dal 21/10 in poi, per 3 367 righe [N112]: per le prove precedenti nessuna fonte lo registra. A titolo d'esempio, l'ultima campagna con prove di
 strategia, del 19/11, ha consumato circa 6,33 milioni di token dei sottoagenti [N66]. Il tempo di lavoro e la spesa in
 denaro (dati, abbonamenti, uso dei modelli) non sono contabilizzati nel loro insieme: alcuni riassunti delle campagne
 riportano singoli acquisti di dati o tetti di spesa, ma non esiste un totale; il consumo in token è registrato solo per
@@ -990,7 +1008,7 @@ quella domanda, non è stato provato.
 |---|---|---|---|---|---|---|---|
 | **A · Reti neurali** (agosto-settembre, poi 14/10) [N70] | una rete LSTM su barre di un minuto prevede quando e da che parte? | catena LSTM con filtri e uscita ad alberi su oro e bitcoin; rivalidazione di 14 tecniche; istanti della rete contro istanti di un modello ad alberi | 27 righe per la catena (solo 29-31/08) e 36 per la rivalidazione; 342 nel confronto | guadagni pubblicati prima ritirati; 0 confermate su 14; lordo nullo | verso leggermente sotto il caso [N143]; l'«energia» prevista è la volatilità nota | non scritta nella mappa | reti su altri dati (libro degli ordini, scambi) |
 | **B · Modelli ad alberi sul verso dentro la giornata** (settembre-ottobre) [N71] | un GBM prevede il verso a 1-480 minuti abbastanza da pagare i costi? | barre di 1-5 minuti; verso nei momenti di un rilevatore; dieci bersagli; mappa di pareggio; nove famiglie di indicatori; diagnosi col contratto grande; gara di 168 bersagli | 192, 201, 443, 57, 312 righe e altre | 0 su 192, 0 su 200, 8 su 8 smentite, 0 su 168 ammessi | verso giusto 49-52 % contro il 51-59 % richiesto; lordo sotto i costi anche al costo più basso; nella gara dei bersagli il netto positivo lo danno anche etichette mescolate a caso [N144] | insufficiente nella mappa di pareggio da 240 minuti in su; per il resto non scritta nella mappa | modelli su informazione diversa da barre e quote |
-| **C · Il «quando» e la pipeline a stadi** (ottobre-novembre) [N72] | sapere quando arriva un movimento grande, e poi il verso, dà un sistema? | rilevatore; stadi 3-6; ritorno sullo stadio 5; dal quando al sistema a 60-240 minuti e alla chiusura; sistema completo su MNQ | 25, 484, 12, 526, 42, 6, 1 084, 227 righe | quando reale ma quasi tutto orologio e volatilità; selezione smentita, 0 su 32; nessun candidato; MNQ −28 029 dollari | il quando è orologio e volatilità; il verso, dove c'è, rende meno del costo | sufficiente per quattro no: indicatori nel quando, selezione, VIX, verso RVF e V su MES [N132]; insufficiente per 354 righe di verso su 372 della prova del 12/11 e per il sistema su MNQ (8 %) | stadi 7-10 (entrata e uscita, dimensione, adattività, giudizio); esame 2024-2025 |
+| **C · Il «quando» e la pipeline a stadi** (ottobre-novembre) [N72] | sapere quando arriva un movimento grande, e poi il verso, dà un sistema? | rilevatore; stadi 3-6; ritorno sullo stadio 5; dal quando al sistema a 60-240 minuti e alla chiusura; sistema completo su MNQ; il quando sull'esame 2024-2025 (24/11) | 25, 484, 12, 526, 42, 6, 1 084, 227, 9 righe | quando reale ma quasi tutto orologio e volatilità; selezione smentita, 0 su 32; nessun candidato; MNQ −28 029 dollari; sull'esame il quando regge su Nasdaq e S&P 500 ma batte la regola orario più volatilità di meno del margine utile (esito negativo) | il quando è orologio e volatilità; il verso, dove c'è, rende meno del costo | sufficiente per quattro no: indicatori nel quando, selezione, VIX, verso RVF e V su MES [N132]; insufficiente per 354 righe di verso su 372 della prova del 12/11 e per il sistema su MNQ (8 %) | stadi 7-10 (entrata e uscita, dimensione, adattività, giudizio); esame 2024-2025 per verso, ampiezza e sistema (il quando sull'esame: sezione 8.9) |
 | **D · Regole classiche** (settembre-ottobre) [N73] | rotture, momentum, tendenza, stagionalità, ritorno alla media e simili pagano i costi? | tredici famiglie di regole su più future e cripto; fabbrica di regole dentro la giornata; regole giornaliere; deriva notturna; 70 regole lungo/corto | 1 139, 30, 14, 11, 194 righe | 0 passano; finaliste non confermate | dove il lordo è positivo, il costo lo supera o il criterio statistico non passa (sezione 5b); la deriva notturna su SPY e QQQ ha il lordo sopra il costo ma cade su un criterio che la fonte non nomina [N138] | insufficiente in 854 celle su 1 127 delle tredici famiglie [N109]; per il resto non scritta nella mappa | varianti con costi da istituto |
 | **E · Più mercati, tendenza, capitale** (settembre-novembre) [N74] | un paniere di mercati o un orizzonte più lungo cambia la risposta? | panieri di micro; tendenza su 13-49 mercati; mappa dei margini su 7 future; ribilanciamento degli indici di materie prime; orizzonti lunghi; famiglie di materie prime; dimensione delle posizioni del sistema lento | 11, 7, 27, 577, 2, 27 righe; 0 eseguite negli orizzonti lunghi | nessun mercato selezionabile; tendenza non distinguibile dal restare lunghi; cancello del capitale non passato | NQ a 240 minuti: netto +3,4 punti base, p 0,06, che con altri metodi scende (sezione 8.7) | insufficiente: NQ a 240 minuti (servirebbero circa 18 anni di segnali), tendenza su micro (15-17 % [N96]), orizzonti lunghi (247 celle su 292 sotto il 60 %), materie prime (al più 36 % [N97]) | tendenza su 20-30 mercati (non operabile col capitale) |
 | **F · Alta frequenza e quote** (settembre-novembre) [N75] | a 1-240 minuti, o sul singolo scambio, c'è un verso? | reti convolutive, alberi, figure di prezzo; modello sul singolo scambio dell'oro; sbilanciamento delle quantità al primo livello delle quote; ordini limite | 96, 3, 1, 24 righe | 0 su 96; il primo livello delle quote al livello del caso: 50,11 % contro un pareggio del 52,9 % sul movimento realizzato, p 1,000 [C244] [N142] (la fonte scrive anche 50,86 % e p 0,985, sulla larghezza della barriera, la forma superata dopo l'errata 40) | verso giusto 48,5-52,5 %; nelle 84 prove sulla barriera, che lì è l'etichetta stessa (forma ammessa dall'errata 40), contro 51,6-56,1 % richiesti; nelle 12 prove sulle quote l'etichetta è il segno e le soglie, dal 56,1 al 73,5 %, sono sull'ampiezza attesa, la forma superata [N142] | insufficiente per gli ordini limite; per il resto non scritta nella mappa | libro completo, scambi al millisecondo |
@@ -1011,9 +1029,11 @@ rapporto riporta il numero del registro dove c'è e segnala la differenza nel fi
 
 Il principale risultato positivo del progetto è modesto. Il modello del quando dello stadio 4 prevede se
 nei 30 minuti successivi arriverà un movimento di almeno 0,75 volte l'ampiezza tipica, senza dire da che parte. La sua
-AUC è 0,8642 sul Nasdaq, 0,8527 sull'S&P 500 e 0,8387 sull'oro, come media di cinque anni di prova dal 2019 al 2023
-[N14]; nel 10 % dei momenti in cui è più sicuro il movimento grande arriva 91-97 volte su 100, contro il 42 % in media
-[N83].
+AUC è 0,864 sul Nasdaq, 0,853 sull'S&P 500 e 0,839 sull'oro, come media di cinque anni di prova dal 2019 al 2023
+[N14] [N187]: è il valore del modello con le due colonne dei mercati compagni rese causali (errata 83), uguale al terzo
+decimale a quello del modello congelato alla chiusura dello stadio; nel 10 % dei momenti in cui è più sicuro il movimento grande arriva 91-97 volte su 100, contro il 42 % in media
+[N83]. Sul periodo d'esame 2024-2025, provato una volta dopo la chiusura, l'AUC è 0,886 sul Nasdaq, 0,895 sull'S&P 500
+e 0,815 sull'oro (sezione 8.9) [N178].
 
 Quattro limiti ne riducono il valore.
 
@@ -1021,10 +1041,13 @@ Quattro limiti ne riducono il valore.
   degli ultimi 30 e 120 minuti e i minuti dall'apertura e alla chiusura. Gli indicatori tecnici aggiungono da +0,001 a
   +0,0025 di AUC: reale, ma piccolo, e sotto la soglia di +0,015 scritta prima, quindi lo stadio 4 sugli indicatori è
   smentito [N84].
-- **Manca un riferimento ingenuo.** Nessun documento del progetto misura l'AUC di un modello di sola ora del giorno;
-  l'unica misura dice che, sul movimento dei momenti scelti, il modello aggiunge il 5-13 % oltre l'ora [N85] [N147].
-  Nelle opzioni in scadenza in giornata il quando non batte «ora del giorno più volatilità dei 5 giorni»: +0,06 %
-  sull'S&P 500 (intervallo da −4,2 a +4,9, p 0,49), −2,4 % sul Nasdaq, −0,2 % sull'oro [N147].
+- **Il riferimento ingenuo è arrivato solo alla fine.** Fino alla chiusura nessun documento del progetto misurava l'AUC
+  di un modello di sola ora del giorno; l'unica misura diceva che, sul movimento dei momenti scelti, il modello aggiunge
+  il 5-13 % oltre l'ora [N85] [N147]. Nelle opzioni in scadenza in giornata il quando non batte «ora del giorno più
+  volatilità dei 5 giorni»: +0,06 % sull'S&P 500 (intervallo da −4,2 a +4,9, p 0,49), −2,4 % sul Nasdaq, −0,2 %
+  sull'oro [N147]. La prova d'esame del 24/11 ha misurato due riferimenti semplici sul 2024-2025: il modello batte la
+  sola tabella d'orario di 0,025-0,046 di AUC (H3 confermata solo sul Nasdaq; sugli altri due potenza sotto il 60 %), ma la regola orario più volatilità solo di +0,0029 sul Nasdaq e +0,0046
+  sull'S&P 500, sotto il vantaggio utile di 0,01, e di +0,0135 sull'oro (sezione 8.9) [N179].
 - **Il verso c'è, ma non paga il costo.** Lo stadio 5 ha confermato come scoperta, sugli stessi anni 2019-2023, un verso
   a 30 minuti in 3 celle su 7 (Nasdaq e oro), con AUC fra 0,53 e 0,56 e circa 1,3-2,1 punti in più di versi giusti sui
   movimenti grandi rispetto al verso più frequente [N130]. A 30 minuti il pareggio chiede il 52,1 % di versi giusti sul
@@ -1036,9 +1059,11 @@ Quattro limiti ne riducono il valore.
   (intervallo da 0,76 a 0,86) di quello stimato nel prezzo, contro un pareggio di 1,0155, con potenza realizzata del 27 %:
   la dicitura sigillata è «chiuso, senza margine», cioè nessun margine dimostrato con i dati gratuiti, non margine
   escluso [N87].
-- **Non è mai stato provato su dati nuovi.** L'unità della sua etichetta è stata ridefinita dopo l'apertura dei dati
-  (sezione 7.4), e la rimisura l'ha confermata solo come riordino sugli stessi anni. La prova vera sarebbe stata l'esame
-  2024-2025, mai aperto.
+- **Provato su dati nuovi solo dopo la chiusura.** L'unità della sua etichetta è stata ridefinita dopo l'apertura dei
+  dati (sezione 7.4), e la rimisura l'ha confermata solo come riordino sugli stessi anni. La prova su dati nuovi è venuta
+  il 24/11, sull'esame 2024-2025, con l'etichetta ridefinita: il modello regge (H1 confermata su Nasdaq e S&P 500,
+  incerta sull'oro), ma l'esito è negativo perché su Nasdaq e S&P 500 non batte di un margine utile la regola orario più
+  volatilità (sezione 8.9) [N179] [N182].
 
 ### 8.3 Il sistema lento certificato
 
@@ -1089,7 +1114,8 @@ La mappa dice anche dove il lavoro non è arrivato. Le voci principali:
   calcolata prima dei dati dava una probabilità di «sì» dello 0 % a ogni orizzonte, con un N cumulato di 1 351 e una
   soglia di 3,70·10⁻⁵ [N94]. L'N del pilota è il conto del suo piano: 1 336 righe già nel perimetro del Nasdaq, contate
   con due righe a più strumenti che il perimetro esatto esclude, più le 15 che il pilota avrebbe aggiunto; il pilota non è
-  partito e non ha aggiunto righe, e il perimetro finale, 1 335, comprende una riga entrata dopo [N94] [N8]. Una prova del flusso come verso dentro il ritorno sullo stadio 5 non è stata eseguita, con
+  partito e non ha aggiunto righe, e il perimetro alla chiusura del 22/11, 1 335, comprendeva una riga entrata dopo
+  (il perimetro finale, 1 338, comprende anche le tre righe della prova d'esame) [N94] [N8]. Una prova del flusso come verso dentro il ritorno sullo stadio 5 non è stata eseguita, con
   potenza del 54,8 % e del 6,4 % [N95]. A quella scala conterebbero anche la vicinanza fisica ai server della borsa e le
   tariffe da membro, fuori dalla portata di un privato.
 - **La tendenza su 20-30 mercati.** Con 15 000 franchi entrano 3 contratti in 2 classi di attività, e la potenza è del
@@ -1121,7 +1147,9 @@ La mappa dice anche dove il lavoro non è arrivato. Le voci principali:
 - **I rischi che il conto dell'incasso del tasso non vede.** Fallimento o blocco della borsa, perdita di ancoraggio della
   moneta stabile, chiusura forzata della gamba in guadagno, accesso dalla Svizzera e fisco, cambio franco/dollaro, costi
   una tantum, regole della borsa che cambiano: nessuno entra nel conto [N167].
-- **Gli stadi 7-10 della pipeline** e l'**esame 2024-2025**, mai raggiunti.
+- **Gli stadi 7-10 della pipeline**, mai raggiunti, e l'**esame 2024-2025** per tutto ciò che non è il quando: verso,
+  ampiezza, guadagno, costi e sistema sul periodo d'esame restano non provati. Il solo modello del quando è stato provato
+  sull'esame il 24/11, dopo la chiusura (sezione 8.9).
 
 ### 8.5 La regola di chiusura
 
@@ -1235,6 +1263,146 @@ l'8,1 % dei mesi resta senza contratti di MES, a 50 000 nessuno [N155]. I capita
 margini IBKR salvata il 16/10/2026; la pagina di IB UK letta il 22/11/2026 dà per alcuni contratti margini più bassi
 (MNQ, GC) e per altri più alti (ZN, ZB, M6E), e la tabella non li ricalcola [N156].
 
+### 8.9 Il «quando» sul periodo d'esame 2024-2025
+
+**Aggiunta della versione 1.1 (24/11/2026).** Dopo la chiusura l'autore ha autorizzato una sola prova nuova: il modello
+del quando dello stadio 4 (sezione 8.2) sul periodo d'esame tenuto chiuso, confrontato con due regole semplici. È una
+prova di conferma, non di scoperta, e la ricerca di un margine resta chiusa: la prova non misura verso, guadagno, costi
+né un sistema.
+
+**La domanda.** Il modello, congelato com'era alla chiusura dello stadio 4, regge su righe che la pipeline non ha mai
+letto, e fa meglio di una tabella d'orario e di una regola d'orario più volatilità? Le tre ipotesi, per ognuno dei tre
+mercati: **H1**, l'AUC del modello sull'esame supera 0,80; **H2**, il modello batte **R2**, una regressione logistica su
+tre variabili (la frequenza storica dell'etichetta all'ora del giorno, la volatilità dei 30 minuti precedenti e
+l'ampiezza degli ultimi 15 minuti); **H3**, il modello batte **R1**, la frequenza storica dell'etichetta per giorno della
+settimana e minuto di sessione. R1 e R2 sono stimate sugli stessi anni d'addestramento del modello, 2017-2023; la delega
+diceva «solo 2019-2023», e quella lettura alla lettera, misurata come informazione senza verdetto, dà vantaggi del
+modello su R2 di +0,0026, +0,0047 e +0,0129, dalla stessa parte di 0,01 della misura principale [N191]. Il modello si
+riallena una volta, con la procedura congelata, sul 2017-01-01 → 2023-12-25, e si misura sul 2024-01-01 → 2025-09-26
+(ultima barra disponibile) su MNQ, MES e MGC, con le serie di ricerca dei contratti grandi NQ, ES e GC: nove valori p, p
+dal bootstrap a sessioni intere con 99 999 repliche [N168] [N170].
+
+**L'autorizzazione, e che cosa è rimasto chiuso.** L'autore ha autorizzato l'apertura dell'esame solo per questa prova e
+solo per le colonne del quando, con due domande scritte la mattina del 24/11: le colonne di volatilità di bitcoin,
+petrolio, decennale USA ed euro e degli altri due mercati della terna che il modello usa, e il calcolo in memoria del «quanto» come ingrediente di una
+colonna, senza scriverlo né misurarlo («Sì, (a) e (b)»); le barre dei contratti grandi al posto dei micro e lo scarto,
+senza scriverli, dei sottoprodotti di direzione del calcolo delle etichette («Sì, entrambe») [N169]. Sono rimasti chiusi
+direzione, guadagno, costi e sistema sull'esame, le barre grezze degli strumenti esterni, i dati di conferma dal
+28/09/2025 (mai convertiti: per questo la finestra si ferma al 2025-09-26 e non al 31/12/2025 della delega), i file del
+broker del periodo chiuso, i dati delle aste del 2026 tenuti in quarantena [N168] [N169].
+
+**Il piano, sigillato prima dei dati.** Il piano fissa le soglie: H1 passa con il p sotto Holm e una stima di almeno
+0,81; H2 e H3 chiedono un vantaggio di almeno 0,01 di AUC; la prova è un successo solo se H1 e H2 sono confermate su
+almeno due mercati su tre; sotto il 60 % di potenza il verdetto massimo è INCONCLUSIVE [N170]. La potenza calcolata sugli
+anni 2019-2023, prima del sigillo, ha mostrato che con le regole della seconda bozza il successo era impossibile prima di
+cominciare: il vantaggio del modello su R2 era stato fra +0,004 e +0,009 di AUC su Nasdaq e S&P 500 e fra +0,006 e +0,014
+sull'oro, e la potenza di H1 contro l'anno più debole era circa 0 % sull'S&P 500 e 28 % sull'oro [N171]. L'autore ha
+deciso due regole, dopo aver visto le pieghe 2019-2023 e mai l'esame: la potenza di H1 si calcola contro l'AUC media
+delle pieghe (0,86, 0,85, 0,84), non contro la più debole; e H2 è **smentita** («non batte la regola semplice di un
+margine utile») se l'intervallo al 95 % del vantaggio sta tutto sotto 0,01, anche quando il vantaggio è sopra zero [N171].
+Senza la seconda regola l'esito sarebbe stato «incerto» in tutti e cinque gli anni 2019-2023, con una probabilità di
+successo stimata intorno allo 0,6 % [N171]. Il piano scrive in testa, prima del sigillo, l'esito atteso: sulle pieghe il
+vantaggio su R2 è stato sotto 0,01 in 13 anni-mercato su 15, quindi «il modello regge, ma batte la regola semplice di
+meno di 0,01», esito della delega NEGATIVO; e H3 ha verdetto massimo INCONCLUSIVE su MES e MGC per potenza [N172].
+
+**Lo stop prima dell'apertura e l'emendamento.** La prima esecuzione si è fermata prima di leggere una sola riga
+dell'esame, per quattro motivi [N173]. (1) L'audit causale ha trovato un uso del futuro in 2 delle 59 colonne del
+modello congelato, le volatilità dei 1 380 minuti dei due mercati compagni (`x_rv1380`): la riga del compagno poteva
+essere un minuto riempito di un buco ancora aperto all'istante della decisione, nello 0,14-1,07 % delle righe di
+decisione 2017-2023 (errata 83). (2) Un canarino a mondo nullo (CM-b) non passava su nessun mercato, perché misurato
+sulla scala sbagliata. (3) Un canarino (CC-e) non si poteva eseguire senza tenere in memoria righe dell'esame. (4) Un
+controllo d'avvio cercava l'impronta sbagliata del tag dello studio: un errore di una riga. L'autore ha scelto
+«emendamento e rilancio». Le due colonne sono state rese causali, il modello riallenato, e l'effetto misurato sugli anni
+già letti: le AUC dello stadio 4 cambiano al più di 2,6·10⁻⁴ per piega, con medie 0,864111, 0,852780 e 0,838706 contro
+0,864193, 0,852708 e 0,838706 del modello congelato; con tre decimali il numero della sezione 8.2 (0,864, 0,853, 0,839)
+è lo stesso per i due modelli [N174] [N187]. Una revisione critica dell'emendamento ha trovato che altri due canarini,
+CP-a e CP-c, erano scritti con una scala sbagliata. CP-a era dimensionato sull'errore della coppia modello meno regola:
+nella misura corta il suo effetto piantato stava a 1,9-3,2 deviazioni invece delle circa 7 previste, e non poteva
+passare [N175]. CP-c era dimensionato sull'errore dell'AUC del modello: stava a 4,3-4,8 deviazioni, e sull'oro sarebbe
+fallito circa una volta su quattro [N189]. Tutti e due sono stati riscritti dopo quella misura corta, dichiarandolo, e
+tarati sull'errore del canarino stesso con dati 2017-2023. L'emendamento elenca 25 cambi a criteri sigillati, e non
+tutti sono correzioni neutre: il criterio di stop sul cambio di contratto è stato allentato (la maschera dell'etichetta
+può dipendere dal cambio della mezz'ora dopo, purché le righe misurate siano le stesse per i tre punteggi); CC-e è stato
+sostituito da una variante con una garanzia più debole; CM-b è stato riscritto dopo la misura corta; due controlli
+d'integrità (CI-b-2 e CI-e) sono stati indeboliti, il primo senza il confronto delle probabilità calibrate, il secondo con
+un riferimento non indipendente; la potenza è stata rifatta con i punteggi causali; la piega 2024 è stata allenata due
+volte, e la prima, con le colonne congelate, è stata scartata prima di ogni lettura dell'esame [N193]. Sui numeri
+l'effetto è nullo: le righe toccate dal criterio del cambio di contratto sono 14, 14 e 0 sull'esame, nessuna misurata,
+e la potenza rifatta con le stesse regole (H3: dal 32,2 al 33,2 % sull'S&P 500, dal 62,6 al 62,2 % sul Nasdaq) non
+cambia nessun verdetto massimo [N188]. La prima lettura indipendente del codice, del validatore, ha detto «non conforme»
+(un difetto di gravità media: il registro d'accesso non scriveva le letture già fatte se il processo si fermava a metà;
+cinque bassi). Dopo una nota sigillata e un commit nuovo, il confronto al bit con la corsa precedente ha trovato tre
+campi di macchina fuori dall'elenco ammesso (picco di memoria, durata di un test, impronta di un file di soli tempi), e
+la prova si è fermata una seconda volta per l'autore; una seconda nota, decisa dall'autore, li ha ammessi, e solo dopo
+la seconda lettura del codice ha detto «conforme» [N176] [N193]. Emendamento e note sono sigillati prima dell'apertura;
+ipotesi, soglie, effetto minimo e N non sono cambiati; alla fine i canarini sono 59 su 59 verdi [N175] (errata 84).
+
+**L'apertura unica.** Il registro d'accesso ha una sola riga d'inizio, nessun rilancio e nessuna lettura fuori
+dall'elenco del piano; il massimo letto è il 2025-09-26 [N177]. Le righe misurate sono 40 171 sul Nasdaq, 40 116 sull'S&P
+500 e 39 879 sull'oro, in 450, 450 e 449 sessioni [N177].
+
+| mercato | AUC modello [IC95] | AUC R2 | AUC R1 | H1 | H2 (modello − R2) [IC95] | H2 | H3 (modello − R1) [IC95] | H3 |
+|---|---|---|---|---|---|---|---|---|
+| MNQ (Nasdaq) | 0,8858 [0,8803; 0,8911] | 0,8829 | 0,8610 | CONFIRMED | +0,0029 [0,0018; 0,0040] | FALSIFIED | +0,0248 [0,0214; 0,0282] | CONFIRMED |
+| MES (S&P 500) | 0,8951 [0,8895; 0,9005] | 0,8905 | 0,8657 | CONFIRMED | +0,0046 [0,0034; 0,0058] | FALSIFIED | +0,0294 [0,0258; 0,0331] | INCONCLUSIVE (potenza 33 %) |
+| MGC (oro) | 0,8146 [0,8075; 0,8216] | 0,8011 | 0,7686 | INCONCLUSIVE (p non passa Holm cumulato) | +0,0135 [0,0112; 0,0159] | CONFIRMED | +0,0461 [0,0409; 0,0514] | INCONCLUSIVE (potenza 56 %) |
+
+Fonti: [N178] [N179].
+
+**I verdetti del validatore.** Tutti i nove p stanno a 1·10⁻⁵ (nessun superamento in 99 999 repliche), salvo H1 sull'oro,
+5·10⁻⁵ (4 superamenti) [N179]. La correzione di Holm sul registro cumulato usa gli N dei tre perimetri con le nove righe
+nuove, 1 338, 1 009 e 2 346, con soglia della prima prova 3,74·10⁻⁵, 4,96·10⁻⁵ e 2,13·10⁻⁵ [N180]: passano otto celle su
+nove; H1 sull'oro no (p corretto 0,117), e la sua stima sta sopra 0,81, quindi la cella è INCONCLUSIVE [N179]. Con il seme
+del validatore la stessa cella avrebbe avuto 1 superamento, p 2·10⁻⁵ e sarebbe passata: il piano fa decidere il seme
+dell'esecutore e chiede di scrivere il disaccordo; l'esito non cambia [N181]. H3 su MES e MGC è INCONCLUSIVE solo per
+potenza (33,2 % e 56,4 %, sotto il 60 %); su MNQ la potenza sigillata è 62,2 %, 59,1 % con il valore critico effettivo
+del bootstrap [N179] [N181]. Il validatore ha ricalcolato con codice proprio etichette, colonne causali, AUC e bootstrap,
+ha ricavato i punteggi del modello dal modello e dal calibratore salvati e ha ristimato da capo R1 e R2: tutto è uguale
+al bit all'esecuzione, i punteggi di R1 e R2 entro 1·10⁻⁹ [N177].
+
+**L'esito.** Nessun mercato ha H1 e H2 entrambe confermate: l'esito della delega è **NEGATIVO**, come scritto prima [N182]
+[N172]. La causa non è un crollo del modello: **sul Nasdaq e sull'S&P 500 il modello regge su dati nuovi** (AUC 0,886 e
+0,895, sopra le medie 2019-2023; H1 confermata), mentre sull'oro (0,815, sotto la sua media di 0,839) la prova non
+decide [N178] [N187], **ma su Nasdaq e S&P 500 batte la regola orario più volatilità di meno del margine utile**: il
+vantaggio è sopra zero, ma l'intervallo al 95 % sta tutto sotto 0,01 [N178] [N179]. Sull'oro il vantaggio su R2 è
++0,0135 ed è confermato, ma lì è H1 a non passare la correzione cumulata. Contro la sola tabella d'orario R1 il modello
+è avanti di 0,025-0,046 di AUC su tutti e tre i mercati, ma H3 è confermata solo sul Nasdaq: sugli altri due la potenza
+sta sotto il 60 % [N179]. Per chi volesse usare il quando in un sistema, la lettura sigillata più severa indica **la
+regola semplice R2** sul Nasdaq e sull'S&P 500: lì è smentito un vantaggio utile del modello (almeno 0,01), anche se un
+vantaggio sopra zero c'è, e l'estremo inferiore dell'intervallo al 95 % dell'AUC di R2 sta sopra 0,80 (0,8773 sul
+Nasdaq, 0,8847 sull'S&P 500); sull'oro no (0,7933) [N182]. La lettura dice quale punteggio usare, non che un sistema
+guadagni: nessun guadagno è stato misurato. Fra le misure descrittive, senza verdetto, l'AUC del modello è più bassa nel
+2025 che nel 2024 su tutti e tre i mercati (sull'oro 0,8334 e 0,7865) [N183], e sul Nasdaq, nella fascia delle
+14:00-17:00 di New York, R2 sta sopra il modello (0,7438 contro 0,7419) [N192].
+
+**Limiti.**
+
+- **L'esame non è vergine.** Il modello congelato, le sue colonne e la sua etichetta sono nati con la maschera sul
+  2024-01-01, e su questo la prova è davvero fuori campione. Ma il piano elenca 15 lavori che avevano già toccato il
+  periodo su questi mercati (sezione 10.1): fra i più vicini, il rilevatore e i bersagli del GBM del 14/10 sull'oro, che
+  sul 2020-2025 misuravano un modello contro orologio e ampiezza tipica, e la mappa dei margini del 16/10 sulla storia
+  intera di NQ, ES e GC, con un rilevatore del quando [N186]. Un H2 positivo, come quello dell'oro, è quindi una conferma
+  del modello congelato su un periodo già guardato da prove vicine, non una conferma indipendente, e resta un'ipotesi di
+  ricerca [N182].
+- **Ripiego di modello.** Fable era senza crediti dalla mattina del 24/11 fino alle 21 (ora di Zurigo): piano, revisioni critiche,
+  esecuzione, letture del codice e verdetto sono stati fatti su Opus 5.5, e ogni file lo scrive [N184].
+- **Il codice della prova l'ha scritto l'esecutore**, su delega della sessione; lo controllano i test, la lettura
+  indipendente del validatore e il suo ricalcolo, fatti da un agente dello stesso progetto (sezione 10.5).
+- **La base della potenza di H1 è stata scelta dopo aver visto le pieghe 2019-2023**, come la regola che rende H2
+  smentibile con un vantaggio sopra zero; tutte e due le scelte sono dell'autore, scritte nel piano prima del sigillo,
+  senza dati dell'esame [N171]. Le scelte contano: contro l'anno più debole la potenza di H1 sull'S&P 500 sarebbe stata
+  dello 0,02 %, e la cella al più INCONCLUSIVE; contro un'AUC vera di 0,81 tutte e tre le H1 sarebbero state al più
+  INCONCLUSIVE (potenza 9,3-9,8 %) [N190]; senza la regola su H2 l'esito sarebbe stato «incerto» [N171].
+- **Una tabella statica contro un modello adattivo.** R1 è una tabella fissa stimata sull'addestramento, mentre il
+  modello ha colonne che si aggiornano con la storia recente dell'esame stesso; R2 lo fa solo con le sue due variabili
+  di volatilità. H3 misura quindi «modello con colonne adattive contro tabella d'orario statica»; H2 lo stesso, in misura
+  minore [N170].
+- **Un solo modello per 21 mesi.** Il modello non si riallena durante l'esame, come chiede la regola di un'apertura sola;
+  in una pipeline in uso lo si riallenerebbe, e il calo del 2025 potrebbe in parte dipendere da questo [N168] [N183].
+- **L'oggetto è cambiato di poco.** Non si è provato lo stadio 4 esattamente come chiuso, ma con le due colonne `x_rv1380`
+  rese causali; l'effetto della correzione sugli anni già letti è misurato sopra [N174].
+- Le nove righe della prova sono entrate nel registro (sezione 6.5 e appendice D) [N185].
+
 ---
 
 ## 9. Il caso dell'uso del futuro (31/08/2026)
@@ -1306,7 +1474,8 @@ pulita sarebbe arrivata due mesi dopo, con altri mezzi (sezione 8.2).
 
 Nessun risultato di questo studio è confermato su dati intatti: l'unico che ha passato una conferma su un periodo mai
 letto, il carry R3.4 sul 1990-2009, ha fallito la seconda sul 2022-2025 (sezione 8.7) [N159]. L'esame 2024-2025 non è stato aperto dalla pipeline
-finale, ma non è vergine: le campagne del 13-22/10 hanno usato il periodo 2020-01 → 2025-09 come prova; le verifiche al
+finale fino alla chiusura; il 24/11 è stato aperto una volta per il solo modello del quando (sezione 8.9), e i suoi
+verdetti positivi restano ipotesi di ricerca proprio perché l'esame non è vergine: le campagne del 13-22/10 hanno usato il periodo 2020-01 → 2025-09 come prova; le verifiche al
 bit leggono file che arrivano al 2025-09-26; due esposizioni accidentali (file del broker con righe del periodo chiuso,
 file di opzioni scaricati per errore) sono state scartate prima dell'uso [N40] [N108]; una terza, la data e il prezzo
 di una barra del 28/03/2024 stampati per nove file durante un controllo, è descritta nelle errata (voce 70). Gli anni 2019-2023 sono stati
@@ -1314,8 +1483,12 @@ guardati da ogni prova. I dati giornalieri dell'S&P 500 e dell'oro sono stati le
 lento, e la parte giugno-agosto del suo periodo tenuto da parte era già stata vista sull'oro e sul bitcoin da due analisi
 esterne di file della catena LSTM [N108]. Anche i costi della sezione 5b toccano quel periodo: sono mediane di quote del
 2024-09-27 → 2025-09-26, dentro l'esame 2024-2025 [C243]. Sono quote e tariffe, non rendimenti, ma va detto. Anche due
-delle 14 righe che passano la correzione cumulata misurano un periodo che entra nell'esame, dal 2023-01-01 al
-2024-06-30 [N128]. La conseguenza è che l'esame si potrebbe ancora usare, ma solo sapendo che non è vergine.
+delle 14 righe che passavano la correzione cumulata alla chiusura misurano un periodo che entra nell'esame, dal
+2023-01-01 al 2024-06-30 [N128]. Il piano della prova d'esame elenca 15 lavori che avevano già toccato il periodo sui
+suoi tre mercati, tre dei quali molto vicini al quando [N186]. La conseguenza era che l'esame si poteva ancora usare,
+ma solo sapendo che non era vergine; dopo la prova del 24/11 è aperto per il quando, e una prova nuova del quando su
+quegli anni non sarebbe più fuori campione. Verso, ampiezza, guadagno e sistema non vi sono mai stati misurati dalla
+pipeline.
 
 ### 10.2 Regole cambiate durante il percorso
 
@@ -1349,7 +1522,7 @@ campagne sono rimaste fuori (un «triangolo» di 20 celle e una prova del quando
 [N111] [N113]. Le 93 226 configurazioni cercate prima del registro non entrano in nessun N [N54]. Ne segue che gli N
 cumulati sono limiti inferiori: il numero vero di tentativi è più alto, e quindi le soglie vere sarebbero più severe. I
 conteggi per sottostante seguono i nomi esatti degli strumenti: le righe sui tre sottostanti principali sono almeno
-4 672 delle 7 311 [N114].
+4 681 delle 7 320 [N114].
 
 ### 10.5 Decisioni prese da agenti
 
@@ -1365,7 +1538,8 @@ controllata da una persona. Alla chiusura del 24/11/2026 questa dichiarazione no
 
 Quasi tutto ciò che regge i numeri di questo rapporto è privato: il codice delle campagne e dei validatori (pubblico è
 solo quello delle due fasi principali, che senza i dati non si riesegue), i dati di mercato, i piani sigillati, i file a cui rimandano le etichette. Da questo repository si ricalcolano solo i conteggi del
-registro (appendice E). I piani sigillati hanno 86 file di sigillo con l'impronta e l'ora [N51], ma il testimone della
+registro (appendice E). I piani sigillati hanno 90 file di sigillo con l'impronta e l'ora, 86 alla chiusura del 22/11
+più i 4 della prova d'esame [N51] [N185], ma il testimone della
 data è il commit git del repository privato: non c'è una marca temporale esterna. Un elenco pubblico completo dei sigilli
 non esiste: 53 dei 71 riassunti in `reports/` riportano l'impronta del piano sigillato, ma ogni file di sigillo nomina
 il percorso privato del piano che sigilla, e i piani non si pubblicano [N148]. Il
@@ -1584,6 +1758,10 @@ errori, un metodo riusabile e una mappa di ciò che resta da provare, con il mot
   criterio della campagna.
 - Ciò che i modelli imparano bene su queste barre è **quando** il mercato si muoverà, e questo è soprattutto orologio e
   volatilità recente. Il verso, dove si vede, è troppo piccolo per pagare i costi.
+- Sul periodo d'esame 2024-2025, aperto una volta dopo la chiusura, il modello del quando **regge su dati nuovi** sul
+  Nasdaq e sull'S&P 500 (sull'oro la prova non decide), ma lì **batte una regola semplice d'orario più volatilità di meno
+  del margine utile**: la lettura sigillata indica quella regola su Nasdaq e S&P 500, non sull'oro, e nessun guadagno è
+  stato misurato. Il periodo era già stato toccato da prove vicine: è un'ipotesi di ricerca (sezione 8.9).
 - Molti negativi sono **non rilevati con la potenza disponibile**, non falsi: con le soglie cumulate date dal numero di
   prove già fatte sugli stessi anni, un effetto piccolo su quei dati non passerebbe la correzione, con questi mezzi e
   questa potenza.
@@ -1599,6 +1777,8 @@ errori, un metodo riusabile e una mappa di ciò che resta da provare, con il mot
   millisecondo), altri strumenti, altri costi, altro capitale o altre informazioni la risposta può essere diversa.
 - Che le strade non esaminate per potenza siano chiuse dai dati: sono chiuse da una regola scritta.
 - Che il sistema lento funzionerà: i suoi numeri sono sulla storia su cui è stato scritto.
+- Che il quando sia confermato in modo indipendente: il periodo d'esame era già stato toccato da prove vicine, e i
+  verdetti positivi della prova restano ipotesi di ricerca (sezioni 8.9 e 10.1).
 - Che gli effetti della letteratura non esistano: questo studio non li ha replicati nelle sue condizioni, che non sono
   quelle dei lavori originali.
 
@@ -1692,11 +1872,13 @@ prezzi del fornitore (l'elenco delle chiavi tolte è nel README del registro), e
 delle righe restino identici. Il registro contiene solo statistiche: nessuna colonna di prezzo e nessun dato di mercato
 riga per riga.
 
-**Conteggi del registro unico** [N1] [N2]: 7 311 righe; 119 campagne distinte; 4 108 righe con un valore p; 283 righe
+**Conteggi del registro unico** [N1] [N2]: 7 320 righe; 120 campagne distinte; 4 117 righe con un valore p; 283 righe
 senza data (celle dichiarate e mai eseguite); 15 righe marcate «fuori dall'N cumulato»; date dal 29/08/2026 al
-19/11/2026. La copia pubblica `ledger/ledger.csv` ha lo stesso numero di righe, 7 311, con valori p e strumenti
+24/11/2026. La copia pubblica `ledger/ledger.csv` ha lo stesso numero di righe, 7 320, con valori p e strumenti
 identici riga per riga a quelli del registro privato; la sua impronta sha256 è
-`adef5f9a76209442563829a2ba7ac9ed6dac2370849c18a7764e70bbe66a3fea` [N122].
+`ab4f189291f423d0713c007e09531c47c7015d2615c199a6bf44a9318ea1800c` [N122]. Alla chiusura del 22/11 il registro aveva
+7 311 righe in 119 campagne; le 9 righe aggiunte il 24/11 sono la prova d'esame del quando (sezione 8.9), e le prime
+7 311 righe sono rimaste identiche.
 
 **Che cos'è una riga.** Una riga è una cella come la conta la campagna stessa: l'unità del suo «0 su N» (un bersaglio,
 una regola per orizzonte per strumento, una configurazione di modello, un confronto). Le celle dichiarate in un piano e
@@ -1735,7 +1917,8 @@ identificativi dei rapporti e dei piani.
 - **Carry**: rendimento che viene dalla differenza fra scadenze o dal tasso di finanziamento, non dal movimento del prezzo.
 - **CFTC**: l'autorità americana dei future; pubblica ogni settimana le posizioni per tipo di operatore (rapporto COT).
 - **CME**: Chicago Mercantile Exchange, la borsa dei future americani su indici, oro e altro.
-- **Esame 2024-2025 e conferma**: periodi tenuti chiusi per il giudizio finale, da aprire una volta.
+- **Esame 2024-2025 e conferma**: periodi tenuti chiusi per il giudizio finale, da aprire una volta. L'esame è stato
+  aperto una volta il 24/11, per il solo modello del quando (sezione 8.9); la conferma resta chiusa.
 - **ETF**: fondo quotato in borsa.
 - **Future; micro e grande**: contratto per comprare o vendere un'attività a una data futura; il micro (MGC, MES, MNQ) è la
   versione piccola del contratto grande (GC, ES, NQ).
@@ -1790,8 +1973,8 @@ sistema dal vivo.
 
 Una riga per campagna principale, in ordine di data, con il codice della mappa della sezione 8.1. Le prove sono righe del
 registro, salvo dove detto «rapporti». L'elenco completo, campagna per campagna, è nel riassunto delle campagne del
-repository (`ledger/campaign_summary.csv`, rigenerato sul registro di 7 311 righe: 119 campagne [N123]). Fonte delle righe:
-[N115].
+repository (`ledger/campaign_summary.csv`, rigenerato sul registro di 7 320 righe: 120 campagne [N123]). Fonte delle righe:
+[N115]; l'ultima riga, del 24/11: [N185].
 
 | date (2026) | codice | campagna | mercati | prove | esito |
 |---|---|---|---|---|---|
@@ -1847,6 +2030,7 @@ repository (`ledger/campaign_summary.csv`, rigenerato sul registro di 7 311 righ
 | 19/11 | G2 | flusso degli ordini sulle cripto | SOLUSDT, DOGEUSDT | 3 | 2 non passano, 1 non esaminata |
 | 19/11 | F3 | primo livello delle quote sul micro Nasdaq | MNQ | 1 (prova del 16/10, non rifatta) | al livello del caso |
 | 19-20/11 | L1-L5 | informazioni diverse dal prezzo | più mercati | 11 (fuori dall'N cumulato) | nessuna prova al 60 % |
+| 24/11 | — | il quando sull'esame 2024-2025, contro due regole semplici | MNQ, MES, MGC | 9 | esito negativo: su MNQ e MES regge, ma batte la regola orario più volatilità di meno del margine utile; su MGC la prova non decide |
 
 ### Appendice E. Etichette che si ricalcolano dal registro pubblico
 
@@ -1906,9 +2090,13 @@ V = [p(r["p_value"]) for r in R if p(r["p_value"]) is not None and (
 print("N127", len(V), min(V))
 ```
 
-Il comando stampa, sulla copia pubblica del 21/11/2026: `N1 7311 119 4108 283 15`; `N2 2026-08-29 2026-11-19`;
+Il comando stampa, sulla copia pubblica del 24/11/2026: `N1 7320 120 4117 283 15`; `N2 2026-08-29 2026-11-24`;
+`N7-N9 NQ 1338 3.74e-05 7`, `ES 1009 4.96e-05 9`, `GC 2346 2.13e-05 6`; `N112 3367`; `N114 4681`; `N122 ab4f1892…800c`;
+`N123 120`; `N124 25 23`; `N126 47 44`; `N127 492 0.0052`. Le righe che passano nei tre perimetri sono 22 distinte.
+Sulla copia del 21/11/2026, prima della prova d'esame, stampava `N1 7311 119 4108 283 15`; `N2 2026-08-29 2026-11-19`;
 `N7-N9 NQ 1335 3.75e-05 4`, `ES 1006 4.97e-05 6`, `GC 2343 2.13e-05 4`; `N112 3358`; `N114 4672`; `N122 adef5f9a…3fea`;
-`N123 119`; `N124 16 14`; `N126 46 44`; `N127 492 0.0052`. Le righe che passano nei tre perimetri sono 14 distinte.
+`N123 119`; `N124 16 14`; `N126 46 44`; `N127 492 0.0052` (14 righe distinte). [N126] usa la soglia di chiusura
+0,05/1 006, lasciata nel comando perché il conto non cambia con 0,05/1 009.
 
 ### Appendice F. Definizioni
 

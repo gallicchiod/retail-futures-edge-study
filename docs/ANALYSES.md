@@ -183,7 +183,7 @@ test with a rolling three-year training window.
 | 1 · data | continuous series, rolls, gaps, quotes of the traded micro, cost per side | nothing | rebuilt from scratch, bit-identical | [`s01_dati`](../pipeline/s01_dati/README.md) |
 | 2 · inputs | 93 causal columns: indicators, clock, calendar known in advance, CFTC positions, cross markets | **indicator audit**: 61 indicators reduce to 42 representatives | the indicators add +0.0017 to +0.0058 of AUC on validation | [`s02_ingressi`](../pipeline/s02_ingressi/README.md) · [audit](../reports/2026-10_to_11/indicator_audit_s1.md) |
 | 3 · labels | what to predict. "When" (Q): does a move of at least k typical ranges arrive within h minutes. "How much" (M): the largest excursion in units of the typical range. "Which way" (V): which of two barriers is touched first; alternatives: return over volatility (RVF), triple barrier (TB) | **label sweep**: 243 configurations in the first round (168 re-read from an earlier race plus 75 new), then a re-measurement on 36 cells, then a fine sweep around the centres at three levels (39, 81, 205 cells) | 20 of 36 cells confirmed; for "when" and "how much" the gain over volatility and clock is +0.002 to +0.007 of AUC; for direction the gain is the whole information (+0.02 to +0.03). The centres were chosen by the author on years already seen (the remeasurement is confirmed only as a re-ordering on the same years); the "plateau" rule of the fine sweep, which keeps a centre unless a neighbour beats it in 4 folds of 5 on every market, kept all five, V and TB with a slope profile ("PENDIO"): when = Q at 30 minutes and 0.75 ranges, how much = M at 30 minutes, which way = V at 30 minutes and 1.00 range | [`s03_etichette`](../pipeline/s03_etichette/README.md) · [summary](../reports/2026-10_to_11/stage3_labels.md) |
-| 4 · when | GBM on 59 columns of volatility, clock and calendar, calibrated | **model sweep**: 1, 16 or 86 cells (leaves, learning rate, trees, rows per leaf); within 0.002 of the best the simplest cell wins | AUC 0.8642 / 0.8527 / 0.8387 (Nasdaq / S&P 500 / gold). The 59 columns add about +0.013 over a base of 26; going to 101 columns adds +0.0012 to +0.0025, below the +0.015 written in advance. The 16-cell grid chose cells slightly worse than the simple one | [`s04_quando`](../pipeline/s04_quando/README.md) · [summary](../reports/2026-10_to_11/stage4_when.md) |
+| 4 · when | GBM on 59 columns of volatility, clock and calendar, calibrated | **model sweep**: 1, 16 or 86 cells (leaves, learning rate, trees, rows per leaf); within 0.002 of the best the simplest cell wins | AUC 0.864 / 0.853 / 0.839 (Nasdaq / S&P 500 / gold; the value of the model with the two partner columns made causal, equal to the third decimal to the frozen one, erratum 83). The 59 columns add about +0.013 over a base of 26; going to 101 columns adds +0.0012 to +0.0025, below the +0.015 written in advance. The 16-cell grid chose cells slightly worse than the simple one | [`s04_quando`](../pipeline/s04_quando/README.md) · [summary](../reports/2026-10_to_11/stage4_when.md) |
 | 5 · how much and which way | a second GBM: regression for the size on three markets, three classes for the direction on Nasdaq and gold; four architectures compared (separate, cascade, stacking, three classes) | the same levels 1 / 16 / 86 | direction at 30 minutes confirmed in 3 cells of 7, AUC 0.53-0.56; the extended sweep equals the complete one in 5 cases of 5 | [`s05_quanto_verso`](../pipeline/s05_quanto_verso/README.md) · [summary](../reports/2026-10_to_11/stage5_quantity_direction.md) |
 | 6 · selection | which trades to keep, at fixed thresholds | sealed grid, null with 1 999 draws | 0 admissible cells of 32: falsified | [summary](../reports/2026-10_to_11/stage6_selection.md) |
 | 7-10 | entry and exit, size, adaptivity, judgement on money | — | never run | [closure](../reports/2026-10_to_11/goal_train_closure_change_of_ground.md) |
@@ -203,6 +203,19 @@ and one "when" plan were stopped by their canaries before real data was opened);
 repeated inside every replica, and in stages 4 and 5 Bernoulli labels drawn from the base model
 ([stage 4](../reports/2026-10_to_11/stage4_when.md), [stage 5](../reports/2026-10_to_11/stage5_quantity_direction.md)); recomputation by a separate validator; regeneration from scratch, bit-identical (205
 label files of 205) (report, section 6).
+
+**The stage-4 model on the 2024-2025 exam period (24/11, after the closure).** The only trial that opened the exam
+period: the stage-4 model, trained on 2017-2023 with its two partner-volatility columns made causal (erratum 83; one
+model used on the exam, the 2024 fold trained twice and the first discarded before any exam read), measured on 2024-01-01 → 2025-09-26 against a time-of-day table (R1) and an hour-plus-volatility logistic rule
+(R2), with a sealed plan, amendments sealed before the opening (erratum 84) and the validator's recomputation. The model
+holds on new data on the Nasdaq and the S&P 500 (AUC 0.886 / 0.895; on gold 0.815, not decided) and beats R1 by
+0.025-0.046 (H3 confirmed only on the Nasdaq), but beats R2 only by +0.0029 and +0.0046 on the Nasdaq and the S&P 500,
+with the whole 95 % interval below the useful margin of 0.01 (H2 falsified); on gold +0.0135 (confirmed), but there the
+AUC test does not pass the cumulative Holm correction. Outcome NEGATIVE, as written before the data; the strictest
+sealed reading points to R2 on the Nasdaq and the S&P 500 (lower end of the 95 % interval of its AUC above 0.80), not on
+gold, and no gain was measured. Full account, numbers and
+limits (the exam period was not virgin; all agents on the fallback model): [report, section 8.9](../report/RESEARCH_REPORT.md)
+([Italian original](../report/RAPPORTO_DI_RICERCA.md)).
 
 ## 5. From the signal to money
 
@@ -270,7 +283,7 @@ rows of the 64 (report, section 8.8).
 ### An effect changes once it is known
 
 A rule found in historical data tends to weaken afterwards, for two reasons that add up. Part of it was never there:
-it was selected among many trials (the study counts its own: 7 311 rows, and 93 226 configurations in phase 1 alone).
+it was selected among many trials (the study counts its own: 7 320 rows, and 93 226 configurations in phase 1 alone).
 The rest is traded away by those who read about it. On 97 published stock-return predictors, returns are 26 % lower
 out of sample and 58 % lower after publication (McLean and Pontiff, 2016); the drift before Federal Reserve
 announcements largely disappeared after 2015 (Kurov, Wolfe and Gilbert, 2021). Almost all this evidence is on stocks;
@@ -292,5 +305,5 @@ ledger (report, section 10.4).
 | staged pipeline | gold, S&P 500, Nasdaq-100, with oil, 10-year note, euro and bitcoin as cross markets | [`pipeline/`](../pipeline/README.md) |
 | wide campaigns | 49 futures in six classes; commodities; crypto on exchanges; options on gold and on indices; stock and bond ETFs | [campaign table](../ledger/campaign_summary.md) |
 
-The ledger counts 2 343 trials on the gold perimeter, 1 335 on the Nasdaq and 1 006 on the S&P 500
-([`ledger/`](../ledger/README.md)).
+The ledger counts 2 346 trials on the gold perimeter, 1 338 on the Nasdaq and 1 009 on the S&P 500, the exam trial of
+24/11 included ([`ledger/`](../ledger/README.md)).

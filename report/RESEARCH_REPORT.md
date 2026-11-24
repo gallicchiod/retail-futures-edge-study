@@ -1,6 +1,6 @@
 # Is there a net edge for a retail trader in micro futures? A pre-registered study, 2025-2026
 
-*Version 1.1 of 24/11/2026 (1.0 of 22/11/2026), study closed; what changes in 1.1 is in erratum 82. English translation of the Italian original, [`RAPPORTO_DI_RICERCA.md`](RAPPORTO_DI_RICERCA.md) ("Esiste un guadagno netto per un privato sui future micro? Uno studio con piani sigillati, 2025-2026"); where the two differ, the Italian text prevails. The ledger counts 7 311 trial rows [N1].*
+*Version 1.1 of 24/11/2026 (1.0 of 22/11/2026), study closed; what changes in 1.1 is in errata 82-84, and 1.1 adds the exam trial of the "when" on 2024-2025 (section 8.9). English translation of the Italian original, [`RAPPORTO_DI_RICERCA.md`](RAPPORTO_DI_RICERCA.md) ("Esiste un guadagno netto per un privato sui future micro? Uno studio con piani sigillati, 2025-2026"); where the two differ, the Italian text prevails. The ledger counts 7 320 trial rows [N1].*
 
 **Author:** Dennis Gallicchio
 
@@ -34,26 +34,35 @@ full-size contracts; in the course of the work the question widened to other fut
 information other than price.
 
 The answer, within the scope of the project, is that **no net advantage was found**. The ledger of the trials counts
-7 311 rows in 119 campaigns, 4 108 of them with a p-value, dated from 29/08/2026 to 19/11/2026 [N1] [N2]. The 112
+7 320 rows in 120 campaigns, 4 117 of them with a p-value, dated from 29/08/2026 to 24/11/2026 [N1] [N2]. The 112
 campaigns registered up to 14/11 group into 47 families (a family brings together the rows of one line of work, as the
 table of gross returns of 19/11 groups them) [C239] and into the 12 chapters of the coverage map (section 8.1). No
 directional rule passed the gain criterion of its own campaign; some measurements of direction were confirmed as
 information, but did not pay the costs (section 8.7). After the correction for all the trials already run on the same
-three main underlyings (Holm over the cumulative ledger) 14 rows pass, all of them measurements of volatility or of the
-moment when a move arrives [N7]; but the number says little on its own: only 16 rows out of 4 108 have a p below 10⁻⁴
-[N124], and in 44 of the 46 campaigns with a p the smallest p stays above the cumulative threshold, often because of the
+three main underlyings (Holm over the cumulative ledger) 22 rows pass, all of them measurements of volatility or of the
+moment when a move arrives, 8 of which are the exam trial of 24/11 (4 confirmed, 2 refuted, 2 undecided) [N7] [N179];
+but the number says little on its own: only 25
+rows out of 4 117 have a p below 10⁻⁴ [N124], and in 44 of the 47 campaigns with a p the smallest p stays above the
+cumulative threshold, often because of the
 floor that the number of replicas of the null hypotheses puts on the p (section 6.5) [N126]. Among the direction trials
 with 49 999 replicas the smallest p is 0.0052 [N127]. The last trial of a complete intraday system, on the micro Nasdaq
 between 2020 and 2023, lost 28 029 dollars net, with p 0.81 and a power of 8 % against the effect sought: the verdict is
 "not detected", not "absent" (section 8.6) [N3]. The only rule certified by the project, a long position with risk
 scaled to volatility, passes its criterion on the S&P 500 and just touches it on gold, but earns less than simply
-staying long all the time and is not an edge over the market [N5] [N6].
+staying long all the time and is not an edge over the market [N5] [N6]. After the closure, on 24/11, the "when" model
+was tested once on the 2024-2025 exam period, kept closed until then. On the Nasdaq and the S&P 500 it holds on new
+data (AUC 0.886 and 0.895; the AUC is the probability that the model gives a higher score to a moment with the move
+than to one without: 0.5 is chance, 1 is perfect), on gold (0.815) the trial does not decide; but on the Nasdaq and the
+S&P 500 it beats a simple hour-plus-volatility rule by less than the useful margin, and the outcome of the trial is
+negative, as written before the data. The exam period had already been touched by nearby trials: the positive verdicts
+remain research hypotheses (section 8.9) [N178] [N182].
 
 The project leaves three things that may be of use to others: a ledger of the trials, including the failures and the
 cells declared and never run, with its declared gaps (section 10.4); a method (plans sealed before the numbers, checks
 with a known outcome, look-ahead checks also on entry and exit prices, cumulative correction for multiple trials,
 minimum power, internal recomputation with separate code); and a list of errors. At 21/11/2026 the private list has 81
-numbered entries [N10], and the public errata (`errata/ERRATA.md`, in English and in Italian) report all of them; in
+numbered entries [N10], and the public errata (`errata/ERRATA.md`, in English and in Italian) report all of them, plus
+entries 82-84 of version 1.1; in
 the agents' error log, kept from 16 to 18/09 with an organisation of roles earlier than the one described here, 55
 rows out of 65 name the validation agent as the discoverer [N134]. The most instructive case is from 31/08/2026: a
 result certified internally as a gain was produced by an entry price taken 59 seconds before the information that
@@ -217,6 +226,7 @@ its first commit on 16/03/2025 [N157].
 | 16-18/11 | second declared closure and preparation of the publication [N118] | English paper, later superseded by this report |
 | 17-19/11 | long horizons; market families; "last doubts" with a closing rule written beforehand [N33] | the closing rule triggers on 19/11 |
 | 19-20/11 | information other than price (CFTC positions, calendars, curves) [N34] | no trial with sufficient power; research closed on 20/11 |
+| 24/11 | exam trial of the "when" on 2024-2025, authorised by the author after the closure [N169] | on the Nasdaq and the S&P 500 the model holds on new data, but beats the hour-plus-volatility rule by less than the useful margin; on gold the trial does not decide (section 8.9) |
 
 ### 2.5 The two public repositories
 
@@ -271,18 +281,22 @@ The criterion was made operational with four tools, introduced step by step.
    written.
 3. **Correction for multiple trials over the cumulative ledger.** Every p-value is judged against all the trials already
    run on the same underlying, not only against those of its own campaign (section 6.5). At the end of the project the
-   Nasdaq perimeter counts 1 335 trials, the S&P 500 one 1 006 and the gold one 2 343 [N8]; the threshold of the first
-   trial, at 5 %, thus falls to 3.75·10⁻⁵, 4.97·10⁻⁵ and 2.13·10⁻⁵ [N9].
+   Nasdaq perimeter counts 1 338 trials, the S&P 500 one 1 009 and the gold one 2 346 [N8]; the threshold of the first
+   trial, at 5 %, thus falls to 3.74·10⁻⁵, 4.96·10⁻⁵ and 2.13·10⁻⁵ [N9]. At the closure of 22/11 the perimeters were
+   1 335, 1 006 and 2 343; the three extra rows per perimeter are the exam trial of 24/11.
 4. **Closed periods.** The years from 2024-01-01 to 2025-09-26 were reserved as the final exam, to be opened only once
-   and only by the author; the data from 28/09/2025 were a second confirmation [N40]. Neither was opened, because no
-   trial got that far; section 10 explains why the exam was, in any case, no longer untouched.
+   and only by the author; the data from 28/09/2025 were a second confirmation [N40]. Up to the closure neither was
+   opened, because no trial got that far; on 24/11 the author opened the exam period once, for the "when" model only
+   (section 8.9), and the confirmation stays closed. Section 10 explains why the exam was, in any case, no longer
+   untouched.
 
 The method was not uniform along the way, and the study says so. Of the 112 campaigns in the ledger at 14/11, a plan
 was sealed before the numbers in 88; a power calculation or a positive control was written in the plan before the
 measurement in 46 (in another 7 there was instead a gate with a planted signal, and in 13 the minimum detectable effect
 was computed together with the measurement); a separate validator issued the verdict in 24 and checked part of it in 3
-[N37]; in 46 no power was written before the measurement [N129]. The seven campaigns added after 14/11 are not
-classified. Counted by rows instead of by campaigns, the shares change: the 24 campaigns with a separate validator
+[N37]; in 46 no power was written before the measurement [N129]. The eight campaigns added after 14/11 are not
+classified (the last one, the exam trial of 24/11, has a sealed plan, power written beforehand and a validator verdict:
+section 8.9). Counted by rows instead of by campaigns, the shares change: the 24 campaigns with a separate validator
 contain 3 167 of the 7 280 classified rows, the 88 with a sealed plan 6 004 [N129]. The rules tightened over time, and
 the older campaigns are worth less than the more recent ones.
 
@@ -468,7 +482,7 @@ from 2017 and are tested on five calendar years, from 2019 to 2023, with 7 days 
 test and a mask that rejects every instant from 2024-01-01 [N39]. Two periods were closed:
 
 - the **2024-2025 exam period** (from 2024-01-01 to 2025-09-26), to be opened once at stage 10, never opened by the
-  pipeline;
+  pipeline up to the closure; on 24/11 the author opened it once for the stage 4 "when" model only (section 8.9);
 - the **confirmation**, that is the data bought from 28/09/2025 onwards: 18 files on disk, never converted or read
   [N40].
 
@@ -707,8 +721,8 @@ Every new idea starts from a plan written before looking at the data: hypothesis
 benchmark, universe and periods, costs, exact number of p-values in the family, power against the effect in the
 literature, and the criterion that, if observed, closes the hypothesis. The plan is **sealed**: its sha256 fingerprint
 is computed, recorded with the time in a separate file and placed under version control. After the seal the plan is
-not touched; a change is a sealed amendment, allowed only before the real data. In the project there are 86 seal files
-in the seal folder of the final pipeline [N51]. The seal does not prevent mistakes, but it makes every deviation
+not touched; a change is a sealed amendment, allowed only before the real data. In the project there are 90 seal files
+in the seal folder of the final pipeline, 86 at the closure of 22/11 plus the 4 of the exam trial [N51] [N185]. The seal does not prevent mistakes, but it makes every deviation
 visible: sections 7 and 10 report several.
 
 ### 6.3 Canaries
@@ -736,7 +750,10 @@ as a limit order at a threshold computed at the signal. Four corollaries:
   published.
 
 In the final pipeline every stage has a "shift test": all columns are recomputed with the data cut at an instant T and
-compared bit for bit with those computed on the whole history; if a column changes, it used data after T. The calendar
+compared bit for bit with those computed on the whole history; if a column changes, it used data after T. The test has
+a blind spot, found after the closure: the one of stage 4 cuts the partner markets from the already-filled file, and
+could not see two columns that read a filled minute of a gap still open at the decision instant (erratum 83, section
+8.9). The calendar
 of macro announcements is a declared limitation: for the development period it was reconstructed after the facts and
 does not carry, event by event, the date on which it was known; one case is documented in the list of errors (item
 44-FI, the Fed meeting of March 2020).
@@ -761,15 +778,18 @@ N" (measurements that are not trials, power calculations): in the final ledger t
 
 With N this large and with these thresholds, a small effect measured on the years 2019-2023, which every trial has
 already used, would not pass the cumulative correction with the power of these trials. This is intended: it is the
-price of having looked so many times at the same data. The rows that pass on the final ledger are 14, all of
-volatility or of the "when", none of direction [N7]. The number should be read with four caveats.
+price of having looked so many times at the same data. The rows that pass on the final ledger are 22, all of
+volatility or of the "when", none of direction; 14 already passed at the closure of 22/11, and the other 8 are the exam
+trial of 24/11 (section 8.9) [N7]. The number should be read with four caveats.
 
-- **The floor of p.** A p obtained with R replicas of a null hypothesis does not go below 1/(R+1). Of the 4 108 rows
-  with a p, only 16 are below 10⁻⁴: 12 from the "from the when to the system" trial of 12/11, all at 2·10⁻⁵, which is
+- **The floor of p.** A p obtained with R replicas of a null hypothesis does not go below 1/(R+1). Of the 4 117 rows
+  with a p, only 25 are below 10⁻⁴: 12 from the "from the when to the system" trial of 12/11, all at 2·10⁻⁵, which is
   the floor with 49 999 replicas; 3 from the S&P 500 of 16/10, with a one-sided asymptotic p computed from mean and
-  standard error; one at 6·10⁻⁵ [N124]. The 14 that pass are exactly those with p up to 5·10⁻⁵. In 44 of the 46
-  campaigns that have at least one p, the smallest recorded p is above 4.97·10⁻⁵, the highest of the three thresholds:
-  for example 3.3·10⁻⁴ in phase B of stage 3, 10⁻³ in the thirteen families of rules, 0.005 in phase B of stage 5 and
+  standard error; one at 6·10⁻⁵; the 9 of the exam trial, 8 at 1·10⁻⁵ (the floor with 99 999 replicas) and one at
+  5·10⁻⁵ [N124]. The 22 that pass are those with p up to 5·10⁻⁵, except one: the gold exam row at 5·10⁻⁵, above the
+  gold threshold. In 44 of the 47
+  campaigns that have at least one p, the smallest recorded p is above 4.97·10⁻⁵, the highest of the three thresholds
+  at the closure of 22/11 (4.96·10⁻⁵ today, with the same count): for example 3.3·10⁻⁴ in phase B of stage 3, 10⁻³ in the thirteen families of rules, 0.005 in phase B of stage 5 and
   0.01 in the sweep of stage 3 [N126]; in several of these the limit was set by the number of replicas (0.005 in
   stages 4 and 5, 1/2 000 in stage 6) [N53]. Where the floor is above the threshold, the cumulative threshold was
   unreachable by construction and the campaign's criterion applies; the cumulative count became a gate only from 11/11
@@ -778,11 +798,12 @@ volatility or of the "when", none of direction [N7]. The number should be read w
   the only campaign with a p below 4.97·10⁻⁵ is the pre-analysis of 16/10, and only on volatility measurements [N124]
   [N126]; among the direction trials with 49 999 replicas the smallest p is 0.0052 [N127]. The 3 203 rows without p
   enter with p = 1 [N124].
-- **The sensitivity to N.** The Ns are lower bounds (section 10.4). With a larger N the rows that pass decrease: the
-  four of gold and the four of the Nasdaq pass only as long as N stays below 2 500, one of the six of the S&P 500 only
-  up to 1 023; with N one and a half times that of the ledger 9 rows would pass, with N doubled 5 [N125].
+- **The sensitivity to N.** The Ns are lower bounds (section 10.4). With a larger N the rows that pass decrease: on the
+  ledger of 21/11 the four of gold and the four of the Nasdaq passed only as long as N stayed below 2 500, one of the six
+  of the S&P 500 only up to 1 023; with N one and a half times that of the ledger 9 rows would have passed, with N
+  doubled 5 [N125]. The count was not redone with the rows of the exam trial.
 - **Only three perimeters.** The cumulative correction was done on the three main underlyings, which contain at least
-  4 672 of the 7 311 rows [N114]. The trials on crypto, on the other futures, on exchange-traded funds and on options do
+  4 681 of the 7 320 rows [N114]. The trials on crypto, on the other futures, on exchange-traded funds and on options do
   not have a cumulative perimeter, and some pass the correction of their own campaign: for example the direction of
   bitcoin at short horizons in the broad exploration (section 8.1, chapter I) [N78].
 - **A count that is partly retrospective.** The cumulative count per underlying has been a gate only since 11/11
@@ -966,7 +987,8 @@ Other errors show the limits of the system, and in particular that the procedure
   reviewer found them, and the choices remained only as a descriptive reading.
 - **Entry 48, amendments after the data were opened.** In stage 3 the unit of the "when" label was redefined after the
   data were opened and after seeing the canaries, while the plan admitted amendments only before. The consequence is a
-  limit that remains: the "when" was confirmed as a reordering on the same years, not on new data (section 8.3).
+  limit that remains: the "when" was confirmed as a reordering on the same years, not on new data (section 8.2); the
+  exam trial of 24/11 later measured it on new data, with the redefined label (section 8.9).
 - **Entries 72-75, false positives and corrections.** The automatic cost check flagged as hand-written costs six
   tables that were years of history and counts [N121]; instead of adding exceptions, the author decided that the code
   should read them from files. On the same day a wrong hash was passed to the validator, which found it.
@@ -982,8 +1004,9 @@ prevention.
 
 The roles ran on different models: the design and control roles on top-tier models, execution on an intermediate
 model, and for seals, final verdicts and reviews the most capable model available; when that model was not available
-because credits had run out, the task was relaunched on a fallback model and the fallback was written in the report.
-The model column in the ledger is filled only from 21/10 onwards, for 3 358 rows [N112]: for the earlier trials no
+because credits had run out, the task was relaunched on a fallback model and the fallback was written in the report
+(so also in the exam trial of 24/11, entirely on Opus 5.5: section 8.9). The model column in the ledger is filled only
+from 21/10 onwards, for 3 367 rows [N112]: for the earlier trials no
 source records it. As an example, the last campaign with strategy trials, of 19/11, consumed about 6.33 million
 subagent tokens [N66]. Working time and money spent (data, subscriptions, model usage) are not accounted for as a
 whole: some campaign summaries report single data purchases or spending caps, but there is no total; token
@@ -1004,7 +1027,7 @@ tested.
 |---|---|---|---|---|---|---|---|
 | **A · Neural networks** (August-September, then 14/10) [N70] | does an LSTM network on one-minute bars predict when and which way? | LSTM chain with filters and a tree exit on gold and bitcoin; revalidation of 14 techniques; network instants against instants of a tree model | 27 rows for the chain (only 29-31/08) and 36 for the revalidation; 342 in the comparison | previously published gains withdrawn; 0 confirmed out of 14; null gross | direction slightly below chance [N143]; the predicted "energy" is known volatility | not written in the map | networks on other data (order book, trades) |
 | **B · Tree models on intraday direction** (September-October) [N71] | does a GBM predict direction at 1-480 minutes well enough to pay the costs? | 1-5 minute bars; direction at the moments of a detector; ten targets; break-even map; nine indicator families; diagnosis with the full-size contract; contest of 168 targets | 192, 201, 443, 57, 312 rows and others | 0 out of 192, 0 out of 200, 8 out of 8 refuted, 0 out of 168 admitted | correct direction 49-52 % against the 51-59 % required; gross below costs even at the lowest cost; in the target contest a positive net is also given by randomly shuffled labels [N144] | insufficient in the break-even map from 240 minutes up; otherwise not written in the map | models on information other than bars and quotes |
-| **C · The "when" and the staged pipeline** (October-November) [N72] | does knowing when a large move arrives, and then the direction, give a system? | detector; stages 3-6; return to stage 5; from the when to the system at 60-240 minutes and at the close; complete system on MNQ | 25, 484, 12, 526, 42, 6, 1 084, 227 rows | the "when" is real but almost all clock and volatility; selection refuted, 0 out of 32; no candidate; MNQ −28 029 dollars | the "when" is clock and volatility; the direction, where present, earns less than the cost | sufficient for four noes: indicators in the "when", selection, VIX, RVF and V direction on MES [N132]; insufficient for 354 direction rows out of 372 of the trial of 12/11 and for the system on MNQ (8 %) | stages 7-10 (entry and exit, size, adaptivity, judgement); the 2024-2025 exam period |
+| **C · The "when" and the staged pipeline** (October-November) [N72] | does knowing when a large move arrives, and then the direction, give a system? | detector; stages 3-6; return to stage 5; from the when to the system at 60-240 minutes and at the close; complete system on MNQ; the "when" on the 2024-2025 exam period (24/11) | 25, 484, 12, 526, 42, 6, 1 084, 227, 9 rows | the "when" is real but almost all clock and volatility; selection refuted, 0 out of 32; no candidate; MNQ −28 029 dollars; on the exam period the "when" holds on the Nasdaq and the S&P 500 but beats the hour-plus-volatility rule by less than the useful margin (outcome negative) | the "when" is clock and volatility; the direction, where present, earns less than the cost | sufficient for four noes: indicators in the "when", selection, VIX, RVF and V direction on MES [N132]; insufficient for 354 direction rows out of 372 of the trial of 12/11 and for the system on MNQ (8 %) | stages 7-10 (entry and exit, size, adaptivity, judgement); the 2024-2025 exam period for direction, amplitude and system (the "when" on the exam period: section 8.9) |
 | **D · Classic rules** (September-October) [N73] | do breakouts, momentum, trend, seasonality, mean reversion and the like pay the costs? | thirteen rule families on several futures and crypto; intraday rule factory; daily rules; overnight drift; 70 long/short rules | 1 139, 30, 14, 11, 194 rows | 0 pass; finalists not confirmed | where the gross is positive, the cost exceeds it or the statistical criterion does not pass (section 5b); the overnight drift on SPY and QQQ has gross above cost but falls on a criterion the source does not name [N138] | insufficient in 854 cells out of 1 127 of the thirteen families [N109]; otherwise not written in the map | variants with institutional costs |
 | **E · More markets, trend, capital** (September-November) [N74] | does a basket of markets or a longer horizon change the answer? | baskets of micros; trend on 13-49 markets; edge map on 7 futures; rebalancing of commodity indices; long horizons; commodity families; position sizing of the slow system | 11, 7, 27, 577, 2, 27 rows; 0 run in the long horizons | no selectable market; trend not distinguishable from staying long; capital gate not passed | NQ at 240 minutes: net +3.4 basis points, p 0.06, which falls with other methods (section 8.7) | insufficient: NQ at 240 minutes (about 18 years of signals would be needed), trend on micros (15-17 % [N96]), long horizons (247 cells out of 292 below 60 %), commodities (at most 36 % [N97]) | trend on 20-30 markets (not operable with the capital) |
 | **F · High frequency and quotes** (September-November) [N75] | at 1-240 minutes, or on the single trade, is there a direction? | convolutional networks, trees, price patterns; model on the single gold trade; size imbalance at the top level of the quotes; limit orders | 96, 3, 1, 24 rows | 0 out of 96; the top level of the quotes at chance level: 50.11 % against a break-even of 52.9 % on the realised move, p 1.000 [C244] [N142] (the source also writes 50.86 % and p 0.985, on the width of the barrier, the form superseded after erratum 40) | correct direction 48.5-52.5 %; in the 84 trials on the barrier, which there is the label itself (form admitted by erratum 40), against 51.6-56.1 % required; in the 12 trials on quotes the label is the sign and the thresholds, from 56.1 to 73.5 %, are on the expected amplitude, the superseded form [N142] | insufficient for limit orders; otherwise not written in the map | full book, millisecond trades |
@@ -1025,9 +1048,11 @@ the ledger number where there is one and flags the difference in the accompanyin
 
 The project's main positive result is modest. The "when" model of stage 4 predicts whether
 in the next 30 minutes a move of at least 0.75 times the typical amplitude will arrive, without saying which way. Its
-AUC is 0.8642 on the Nasdaq, 0.8527 on the S&P 500 and 0.8387 on gold, as the mean of five test years from 2019 to 2023
-[N14]; in the 10 % of moments in which it is most confident the large move arrives 91-97 times out of 100, against 42 %
-on average [N83].
+AUC is 0.864 on the Nasdaq, 0.853 on the S&P 500 and 0.839 on gold, as the mean of five test years from 2019 to 2023
+[N14] [N187]: it is the value of the model with the two partner-market columns made causal (erratum 83), equal to the
+third decimal to that of the model frozen at the closure of the stage; in the 10 % of moments in which it is most confident the large move arrives 91-97 times out of 100, against 42 %
+on average [N83]. On the 2024-2025 exam period, tested once after the closure, the AUC is 0.886 on the Nasdaq, 0.895 on
+the S&P 500 and 0.815 on gold (section 8.9) [N178].
 
 Four limits reduce its value.
 
@@ -1035,10 +1060,13 @@ Four limits reduce its value.
   volatility of the last 30 and 120 minutes and the minutes since the open and to the close. Technical indicators add
   from +0.001 to +0.0025 of AUC: real, but small, and below the threshold of +0.015 written beforehand, so stage 4 on
   indicators is refuted [N84].
-- **A naive benchmark is missing.** No project document measures the AUC of a time-of-day-only model;
-  the only measure says that, on the move of the chosen moments, the model adds 5-13 % beyond the hour [N85] [N147].
-  In same-day expiry options the "when" does not beat "time of day plus 5-day volatility": +0.06 %
-  on the S&P 500 (interval from −4.2 to +4.9, p 0.49), −2.4 % on the Nasdaq, −0.2 % on gold [N147].
+- **The naive benchmark came only at the end.** Up to the closure no project document measured the AUC of a
+  time-of-day-only model; the only measure said that, on the move of the chosen moments, the model adds 5-13 % beyond
+  the hour [N85] [N147]. In same-day expiry options the "when" does not beat "time of day plus 5-day volatility":
+  +0.06 % on the S&P 500 (interval from −4.2 to +4.9, p 0.49), −2.4 % on the Nasdaq, −0.2 % on gold [N147]. The exam
+  trial of 24/11 measured two simple benchmarks on 2024-2025: the model beats the time-of-day table alone by 0.025-0.046
+  of AUC (H3 confirmed only on the Nasdaq; on the other two power below 60 %), but the hour-plus-volatility rule only by +0.0029 on the Nasdaq and +0.0046 on the S&P 500, below the useful
+  margin of 0.01, and by +0.0135 on gold (section 8.9) [N179].
 - **The direction is there, but it does not pay the cost.** Stage 5 confirmed as discovery, on the same years
   2019-2023, a 30-minute direction in 3 cells out of 7 (Nasdaq and gold), with AUC between 0.53 and 0.56 and about
   1.3-2.1 points more correct directions on large moves than the most frequent direction [N130]. At 30 minutes
@@ -1051,9 +1079,11 @@ Four limits reduce its value.
   (interval from 0.76 to 0.86) of the one estimated in the price, against a break-even of 1.0155, with realised power of
   27 %: the sealed wording is "closed, without edge", that is no edge shown with the free data, not edge
   ruled out [N87].
-- **It was never tested on new data.** The unit of its label was redefined after the data were opened
-  (section 7.4), and the remeasurement confirmed it only as a reordering on the same years. The real test would have
-  been the 2024-2025 exam period, never opened.
+- **Tested on new data only after the closure.** The unit of its label was redefined after the data were opened
+  (section 7.4), and the remeasurement confirmed it only as a reordering on the same years. The test on new data came
+  on 24/11, on the 2024-2025 exam period, with the redefined label: the model holds (H1 confirmed on the Nasdaq and the
+  S&P 500, undecided on gold), but the outcome is negative because on the Nasdaq and the S&P 500 it does not beat the
+  hour-plus-volatility rule by a useful margin (section 8.9) [N179] [N182].
 
 ### 8.3 The certified slow system
 
@@ -1104,7 +1134,8 @@ The map also says where the work did not reach. The main items:
   computed before the data gave a probability of "yes" of 0 % at every horizon, with a cumulative N of 1 351 and a
   threshold of 3.70·10⁻⁵ [N94]. The pilot's N is the count of its plan: 1 336 rows already in the Nasdaq perimeter,
   counted with two multi-instrument rows that the exact perimeter excludes, plus the 15 the pilot would have added; the
-  pilot did not start and added no rows, and the final perimeter, 1 335, includes a row that entered later [N94] [N8]. A trial of flow as direction within the return to stage 5 was never run, with
+  pilot did not start and added no rows, and the perimeter at the closure of 22/11, 1 335, included a row that entered
+  later (the final perimeter, 1 338, also includes the three rows of the exam trial) [N94] [N8]. A trial of flow as direction within the return to stage 5 was never run, with
   power of 54.8 % and 6.4 % [N95]. At that scale physical proximity to the exchange servers and member fees would also
   count, out of reach for a retail trader.
 - **Trend on 20-30 markets.** With 15 000 Swiss francs 3 contracts in 2 asset classes fit, and power is
@@ -1136,7 +1167,9 @@ The map also says where the work did not reach. The main items:
 - **The risks that the account of collecting the rate does not see.** Failure or freezing of the exchange, de-pegging of
   the stablecoin, forced closing of the leg in profit, access from Switzerland and tax, franc/dollar exchange rate,
   one-off costs, exchange rules that change: none enters the account [N167].
-- **Stages 7-10 of the pipeline** and the **2024-2025 exam period**, never reached.
+- **Stages 7-10 of the pipeline**, never reached, and the **2024-2025 exam period** for everything that is not the
+  "when": direction, amplitude, gain, costs and system on the exam period remain untested. Only the "when" model was
+  tested on the exam period, on 24/11, after the closure (section 8.9).
 
 ### 8.5 The closing rule
 
@@ -1252,6 +1285,149 @@ dollars 8.1 % of months stay without MES contracts, at 50 000 none [N155]. The c
 margin page saved on 16/10/2026; the IB UK page read on 22/11/2026 gives lower margins for some contracts
 (MNQ, GC) and higher ones for others (ZN, ZB, M6E), and the table does not recompute them [N156].
 
+### 8.9 The "when" on the 2024-2025 exam period
+
+**Addition of version 1.1 (24/11/2026).** After the closure the author authorised one single new trial: the stage 4
+"when" model (section 8.2) on the exam period kept closed, compared with two simple rules. It is a confirmation trial,
+not a discovery trial, and the search for an edge stays closed: the trial does not measure direction, gain, costs or a
+system.
+
+**The question.** Does the model, frozen as it was at the closure of stage 4, hold on rows the pipeline has never read,
+and does it do better than a time-of-day table and than an hour-plus-volatility rule? The three hypotheses, for each of
+the three markets: **H1**, the AUC of the model on the exam period exceeds 0.80; **H2**, the model beats **R2**, a
+logistic regression on three variables (the historical frequency of the label at the time of day, the volatility of
+the previous 30 minutes and the amplitude of the last 15 minutes); **H3**, the model beats **R1**, the historical
+frequency of the label by day of the week and minute of the session. R1 and R2 are estimated on the same training years
+as the model, 2017-2023; the delegation said "only 2019-2023", and that literal reading, measured as information without
+a verdict, gives advantages of the model over R2 of +0.0026, +0.0047 and +0.0129, on the same side of 0.01 as the main
+measurement [N191]. The model is retrained once, with the frozen procedure, on 2017-01-01 → 2023-12-25, and is measured on
+2024-01-01 → 2025-09-26 (last available bar) on MNQ, MES and MGC, with the research series of the full-size contracts
+NQ, ES and GC: nine p-values, p from the bootstrap over whole sessions with 99 999 replicas [N168] [N170].
+
+**The authorisation, and what stayed closed.** The author authorised the opening of the exam period only for this trial
+and only for the columns of the "when", with two written questions on the morning of 24/11: the volatility columns of
+bitcoin, crude oil, the US ten-year note and the euro and of the other two markets of the trio that the model uses, and the in-memory computation of the "how
+much" as an ingredient of one column, without writing or measuring it ("Yes, (a) and (b)"); the bars of the full-size
+contracts instead of the micros, and the discarding, without writing them, of the direction by-products of the label
+computation ("Yes, both") [N169]. What stayed closed: direction, gain, costs and system on the exam period, the raw bars
+of the external instruments, the confirmation data from 28/09/2025 (never converted: this is why the window stops at
+2025-09-26 and not at the 31/12/2025 of the delegation), the broker files of the closed period, the 2026 auction data
+kept in quarantine [N168] [N169].
+
+**The plan, sealed before the data.** The plan fixes the thresholds: H1 passes with the p below Holm and an estimate of
+at least 0.81; H2 and H3 require an advantage of at least 0.01 of AUC; the trial is a success only if H1 and H2 are
+confirmed on at least two markets out of three; below 60 % power the maximum verdict is INCONCLUSIVE [N170]. The power
+computed on the years 2019-2023, before the seal, showed that with the rules of the second draft success was impossible
+before starting: the model's advantage over R2 had been between +0.004 and +0.009 of AUC on the Nasdaq and the S&P 500
+and between +0.006 and +0.014 on gold, and the power of H1 against the weakest year was about 0 % on the S&P 500 and
+28 % on gold [N171]. The author decided two rules, after seeing the 2019-2023 folds and never the exam period: the
+power of H1 is computed against the mean AUC of the folds (0.86, 0.85, 0.84), not against the weakest; and H2 is
+**refuted** ("does not beat the simple rule by a useful margin") if the 95 % interval of the advantage lies entirely
+below 0.01, even when the advantage is above zero [N171]. Without the second rule the outcome would have been
+"undecided" in all five years 2019-2023, with an estimated probability of success of about 0.6 % [N171]. The plan writes
+at its head, before the seal, the expected outcome: on the folds the advantage over R2 was below 0.01 in 13 market-years
+out of 15, hence "the model holds, but beats the simple rule by less than 0.01", outcome of the delegation NEGATIVE; and
+H3 has a maximum verdict of INCONCLUSIVE on MES and MGC for power [N172].
+
+**The stop before the opening and the amendment.** The first execution stopped before reading a single row of the exam
+period, for four reasons [N173]. (1) The causal audit found a look-ahead in 2 of the 59 columns of the frozen model,
+the 1 380-minute volatilities of the two partner markets (`x_rv1380`): the partner's row could be a filled minute of a
+gap still open at the decision instant, in 0.14-1.07 % of the 2017-2023 decision rows (erratum 83). (2) A null-world
+canary (CM-b) did not pass on any market, because it was measured on the wrong scale. (3) A canary (CC-e) could not be
+run without holding rows of the exam period in memory. (4) A start-up check looked for the wrong fingerprint of the
+study's tag: a one-line error. The author chose "amendment and rerun". The two columns were made causal, the model
+retrained, and the effect measured on the years already read: the stage 4 AUCs change by at most 2.6·10⁻⁴ per fold,
+with means 0.864111, 0.852780 and 0.838706 against 0.864193, 0.852708 and 0.838706 of the frozen model; to three
+decimals the number of section 8.2 (0.864, 0.853, 0.839) is the same for the two models [N174] [N187]. A critical
+review of the amendment found that two other canaries, CP-a and CP-c, were written with a wrong scale. CP-a was sized on
+the error of the model-minus-rule pair: in the short measurement its planted effect sat at 1.9-3.2 deviations instead
+of the about 7 expected, and it could not pass [N175]. CP-c was sized on the error of the model's AUC: it sat at 4.3-4.8
+deviations, and on gold it would have failed about one time in four [N189]. Both were rewritten after that short
+measurement, saying so, and calibrated on the canary's own error with 2017-2023 data. The amendment lists 25 changes to
+sealed criteria, and not all are neutral corrections: the stop criterion on the contract roll was relaxed (the label
+mask may depend on the roll in the following half hour, provided the measured rows are the same for the three scores);
+CC-e was replaced by a variant with a weaker guarantee; CM-b was rewritten after the short measurement; two integrity
+checks (CI-b-2 and CI-e) were weakened, the first without the comparison of the calibrated probabilities, the second
+with a reference that is not independent; the power was recomputed with the causal scores; the 2024 fold was trained
+twice, and the first, with the frozen columns, was discarded before any read of the exam period [N193]. On the numbers
+the effect is nil: the rows touched by the roll criterion are 14, 14 and 0 on the exam period, none measured, and the
+power recomputed with the same rules (H3: from 32.2 to 33.2 % on the S&P 500, from 62.6 to 62.2 % on the Nasdaq) changes
+no maximum verdict [N188]. The validator's first independent reading of the code said "not compliant" (one
+medium-severity defect: the access log did not write the reads already done if the process stopped halfway; five low
+ones). After a sealed note and a new commit, the bit-identical comparison with the previous run found three machine
+fields outside the admitted list (memory peak, duration of a test, fingerprint of a file of timings only), and the trial
+stopped a second time for the author; a second note, decided by the author, admitted them, and only then did the second
+reading of the code say "compliant" [N176] [N193]. Amendment and notes are sealed before the opening; hypotheses,
+thresholds, minimum effect and N did not change; in the end the canaries are 59 out of 59 green [N175] (erratum 84).
+
+**The single opening.** The access log has a single start line, no rerun and no read outside the plan's list; the
+latest timestamp read is 2025-09-26 [N177]. The rows measured are 40 171 on the Nasdaq, 40 116 on the S&P 500 and
+39 879 on gold, in 450, 450 and 449 sessions [N177].
+
+| market | model AUC [95 % CI] | R2 AUC | R1 AUC | H1 | H2 (model − R2) [95 % CI] | H2 | H3 (model − R1) [95 % CI] | H3 |
+|---|---|---|---|---|---|---|---|---|
+| MNQ (Nasdaq) | 0.8858 [0.8803; 0.8911] | 0.8829 | 0.8610 | CONFIRMED | +0.0029 [0.0018; 0.0040] | FALSIFIED | +0.0248 [0.0214; 0.0282] | CONFIRMED |
+| MES (S&P 500) | 0.8951 [0.8895; 0.9005] | 0.8905 | 0.8657 | CONFIRMED | +0.0046 [0.0034; 0.0058] | FALSIFIED | +0.0294 [0.0258; 0.0331] | INCONCLUSIVE (power 33 %) |
+| MGC (gold) | 0.8146 [0.8075; 0.8216] | 0.8011 | 0.7686 | INCONCLUSIVE (p does not pass the cumulative Holm) | +0.0135 [0.0112; 0.0159] | CONFIRMED | +0.0461 [0.0409; 0.0514] | INCONCLUSIVE (power 56 %) |
+
+Sources: [N178] [N179].
+
+**The validator's verdicts.** All nine p-values are at 1·10⁻⁵ (no exceedance in 99 999 replicas), except H1 on gold,
+5·10⁻⁵ (4 exceedances) [N179]. The Holm correction over the cumulative ledger uses the Ns of the three perimeters with
+the nine new rows, 1 338, 1 009 and 2 346, with a first-trial threshold of 3.74·10⁻⁵, 4.96·10⁻⁵ and 2.13·10⁻⁵ [N180]:
+eight cells out of nine pass; H1 on gold does not (corrected p 0.117), and its estimate is above 0.81, so the cell is
+INCONCLUSIVE [N179]. With the validator's seed the same cell would have had 1 exceedance, p 2·10⁻⁵, and would have
+passed: the plan lets the executor's seed decide and asks for the disagreement to be written; the outcome does not
+change [N181]. H3 on MES and MGC is INCONCLUSIVE only for power (33.2 % and 56.4 %, below 60 %); on MNQ the sealed power
+is 62.2 %, 59.1 % with the effective critical value of the bootstrap [N179] [N181]. The validator recomputed labels,
+causal columns, AUC and bootstrap with its own code, derived the model's scores from the saved model and calibrator and
+re-estimated R1 and R2 from scratch: everything is bit-identical to the execution, the scores of R1 and R2 within
+1·10⁻⁹ [N177].
+
+**The outcome.** No market has both H1 and H2 confirmed: the outcome of the delegation is **NEGATIVE**, as written
+beforehand [N182] [N172]. The cause is not a collapse of the model: **on the Nasdaq and the S&P 500 the model holds on
+new data** (AUC 0.886 and 0.895, above the 2019-2023 means; H1 confirmed), while on gold (0.815, below its mean of
+0.839) the trial does not decide [N178] [N187], **but on the Nasdaq and the S&P 500 it beats the hour-plus-volatility
+rule by less than the useful margin**: the advantage is above zero, but the 95 % interval lies entirely below 0.01
+[N178] [N179]. On gold the advantage over R2 is +0.0135 and is confirmed, but there it is H1 that does not pass the
+cumulative correction. Against the time-of-day table R1 alone the model is ahead by 0.025-0.046 of AUC on all three
+markets, but H3 is confirmed only on the Nasdaq: on the other two the power is below 60 % [N179]. For anyone who wanted
+to use the "when" in a system, the strictest sealed reading points to **the simple rule R2** on the Nasdaq and the S&P
+500: there a useful advantage of the model (at least 0.01) is refuted, although an advantage above zero exists, and the
+lower end of the 95 % interval of R2's AUC is above 0.80 (0.8773 on the Nasdaq, 0.8847 on the S&P 500); on gold it is
+not (0.7933) [N182]. The reading says which score to use, not that a system earns money: no gain was measured. Among
+the descriptive measures, without a verdict, the model's AUC is lower in 2025 than in 2024 on all three markets (on
+gold 0.8334 and 0.7865) [N183], and on the Nasdaq, in the 14:00-17:00 New York band, R2 is above the model (0.7438
+against 0.7419) [N192].
+
+**Limits.**
+
+- **The exam period is not virgin.** The frozen model, its columns and its label were born with the mask at 2024-01-01,
+  and in this sense the trial is truly out of sample. But the plan lists 15 pieces of work that had already touched the
+  period on these markets (section 10.1): among the closest, the detector and the GBM targets of 14/10 on gold, which on
+  2020-2025 measured a model against clock and typical amplitude, and the margin map of 16/10 on the whole history of
+  NQ, ES and GC, with a "when" detector [N186]. A positive H2, like that of gold, is therefore a confirmation of the
+  frozen model on a period already looked at by nearby trials, not an independent confirmation, and it remains a
+  research hypothesis [N182].
+- **Model fallback.** Fable was out of credits from the morning of 24/11 until 21 (Europe/Zurich time): plan, critical reviews,
+  execution, code readings and verdict were done on Opus 5.5, and every file says so [N184].
+- **The trial's code was written by the executor**, on the session's delegation; it is checked by the tests, by the
+  validator's independent reading and by its recomputation, done by an agent of the same project (section 10.5).
+- **The basis of the power of H1 was chosen after seeing the 2019-2023 folds**, like the rule that makes H2 refutable
+  with an advantage above zero; both choices are the author's, written in the plan before the seal, without exam data
+  [N171]. The choices matter: against the weakest year the power of H1 on the S&P 500 would have been 0.02 %, and the
+  cell at most INCONCLUSIVE; against a true AUC of 0.81 all three H1 would have been at most INCONCLUSIVE (power
+  9.3-9.8 %) [N190]; without the rule on H2 the outcome would have been "undecided" [N171].
+- **A static table against an adaptive model.** R1 is a fixed table estimated on the training data, while the model has
+  columns that update with the recent history of the exam period itself; R2 does so only through its two volatility
+  variables. H3 therefore measures "model with adaptive columns against a static time-of-day table"; H2 the same, to a
+  lesser degree [N170].
+- **One single model for 21 months.** The model is not retrained during the exam period, as the single-opening rule
+  requires; a pipeline in use would retrain it, and the drop of 2025 may in part depend on this [N168] [N183].
+- **The object changed slightly.** Stage 4 was not tested exactly as closed, but with the two `x_rv1380` columns made
+  causal; the effect of the correction on the years already read is measured above [N174].
+- The nine rows of the trial entered the ledger (section 6.5 and appendix D) [N185].
+
 ---
 
 ## 9. The look-ahead case (31/08/2026)
@@ -1323,7 +1499,8 @@ pipeline would reach two months later, by other means (section 8.2).
 
 No result of this study is confirmed on untouched data: the only one that passed a confirmation on a period never
 read, the R3.4 carry on 1990-2009, failed the second one on 2022-2025 (section 8.7) [N159]. The 2024-2025 exam period
-was not opened by the final pipeline, but it is not virgin: the campaigns of 13-22/10 used the period 2020-01 → 2025-09
+was not opened by the final pipeline up to the closure; on 24/11 it was opened once for the "when" model only (section
+8.9), and its positive verdicts remain research hypotheses precisely because the exam period is not virgin: the campaigns of 13-22/10 used the period 2020-01 → 2025-09
 as a trial; the bit-identical checks read files that run to 2025-09-26; two accidental exposures (broker files with
 rows from the closed period, options files downloaded by mistake) were discarded before use [N40] [N108]; a third, the
 date and price of a bar of 28/03/2024 printed for nine files during a check, is described in the errata (entry 70).
@@ -1331,9 +1508,12 @@ The years 2019-2023 were looked at by every trial. The daily data of the S&P 500
 04/09/2026 for the slow system, and the June-August part of its held-out period had already been seen on gold and on
 bitcoin by two external analyses of LSTM chain files [N108]. The costs of section 5b also touch that period: they are
 medians of quotes from 2024-09-27 → 2025-09-26, inside the 2024-2025 exam period [C243]. They are quotes and fees, not
-returns, but it must be said. Two of the 14 rows that pass the cumulative correction also measure a period that enters
-the exam period, from 2023-01-01 to 2024-06-30 [N128]. The consequence is that the exam period could still be used, but
-only knowing that it is not virgin.
+returns, but it must be said. Two of the 14 rows that passed the cumulative correction at the closure also measure a
+period that enters the exam period, from 2023-01-01 to 2024-06-30 [N128]. The plan of the exam trial lists 15 pieces of
+work that had already touched the period on its three markets, three of them very close to the "when" [N186]. The
+consequence was that the exam period could still be used, but only knowing that it was not virgin; after the trial of
+24/11 it is open for the "when", and a new trial of the "when" on those years would no longer be out of sample.
+Direction, amplitude, gain and system were never measured on it by the pipeline.
 
 ### 10.2 Rules changed along the way
 
@@ -1366,8 +1546,8 @@ complete: some trials are counted in a family but not listed one by one (434 sub
 campaigns were left out (a "triangle" of 20 cells and a trial of the "when" and the "how much" with 405 trials measured in money)
 [N111] [N113]. The 93 226 configurations searched before the ledger enter no N [N54]. It follows that the cumulative Ns
 are lower bounds: the true number of attempts is higher, and so the true thresholds would be stricter. The counts per
-underlying follow the exact names of the instruments: the rows on the three main underlyings are at least 4 672 of the
-7 311 [N114].
+underlying follow the exact names of the instruments: the rows on the three main underlyings are at least 4 681 of the
+7 320 [N114].
 
 ### 10.5 Decisions taken by agents
 
@@ -1384,7 +1564,8 @@ At the closure of 24/11/2026 this declaration has not been written.
 Almost everything that supports the numbers of this report is private: the code of the campaigns and of the validators
 (only that of the two main phases is public, and it cannot be rerun without the data), the market data, the sealed
 plans, the files that the labels point to. From this repository only the ledger counts can be recalculated (appendix
-E). The sealed plans have 86 seal files with fingerprint and time [N51], but the witness of the date is the git commit
+E). The sealed plans have 90 seal files with fingerprint and time, 86 at the closure of 22/11
+plus the 4 of the exam trial [N51] [N185], but the witness of the date is the git commit
 of the private repository: there is no external timestamp. A complete public list of the seals does not exist: 53 of
 the 71 summaries in `reports/` give the fingerprint of the sealed plan, but each seal file names the private path of
 the plan it seals, and the plans are not published [N148]. The validator recalculates with its own code, but it is an
@@ -1597,6 +1778,10 @@ reusable method and a map of what remains to be tried, with the reason why it wa
   campaign's criterion.
 - What the models learn well on these bars is **when** the market will move, and this is mostly clock and recent
   volatility. The direction, where it shows, is too small to pay the costs.
+- On the 2024-2025 exam period, opened once after the closure, the "when" model **holds on new data** on the Nasdaq
+  and the S&P 500 (on gold the trial does not decide), but there it **beats a simple hour-plus-volatility rule by less
+  than the useful margin**: the sealed reading points to that rule on the Nasdaq and the S&P 500, not on gold, and no
+  gain was measured. The period had already been touched by nearby trials: it is a research hypothesis (section 8.9).
 - Many negatives are **not detected with the power available**, not false: with the cumulative thresholds given by
   the number of trials already done on the same years, a small effect on those data would not pass the correction,
   with these means and this power.
@@ -1612,6 +1797,8 @@ reusable method and a map of what remains to be tried, with the reason why it wa
   instruments, other costs, other capital or other information the answer may be different.
 - That the paths not examined for lack of power are closed by the data: they are closed by a written rule.
 - That the slow system will work: its numbers are on the history on which it was written.
+- That the "when" is independently confirmed: the exam period had already been touched by nearby trials, and the
+  positive verdicts of the trial remain research hypotheses (sections 8.9 and 10.1).
 - That the effects in the literature do not exist: this study did not replicate them in its conditions, which are not
   those of the original works.
 
@@ -1705,11 +1892,13 @@ the vendor's prices could be traced back (the list of removed keys is in the led
 number and order of the rows stay identical. The ledger contains only statistics: no price column and no row-by-row
 market data.
 
-**Counts of the single ledger** [N1] [N2]: 7 311 rows; 119 distinct campaigns; 4 108 rows with a p-value; 283 rows
+**Counts of the single ledger** [N1] [N2]: 7 320 rows; 120 distinct campaigns; 4 117 rows with a p-value; 283 rows
 without a date (cells declared and never run); 15 rows marked "outside the cumulative N"; dates from 29/08/2026 to
-19/11/2026. The public copy `ledger/ledger.csv` has the same number of rows, 7 311, with p-values and instruments
+24/11/2026. The public copy `ledger/ledger.csv` has the same number of rows, 7 320, with p-values and instruments
 identical row by row to those of the private ledger; its sha256 fingerprint is
-`adef5f9a76209442563829a2ba7ac9ed6dac2370849c18a7764e70bbe66a3fea` [N122].
+`ab4f189291f423d0713c007e09531c47c7015d2615c199a6bf44a9318ea1800c` [N122]. At the closure of 22/11 the ledger had
+7 311 rows in 119 campaigns; the 9 rows added on 24/11 are the exam trial of the "when" (section 8.9), and the first
+7 311 rows stayed identical.
 
 **What a row is.** A row is a cell as the campaign itself counts it: the unit of its "0 out of N" (a target, a rule per
 horizon per instrument, a model configuration, a comparison). Cells declared in a plan and never run are rows too. A
@@ -1748,7 +1937,8 @@ are the identifiers of the reports and of the plans.
 - **Carry**: return that comes from the difference between expiries or from the funding rate, not from the price move.
 - **CFTC**: the US futures authority; every week it publishes positions by type of trader (COT report).
 - **CME**: Chicago Mercantile Exchange, the exchange of US futures on indices, gold and more.
-- **2024-2025 exam period and confirmation**: periods kept closed for the final judgement, to be opened once.
+- **2024-2025 exam period and confirmation**: periods kept closed for the final judgement, to be opened once. The exam
+  period was opened once on 24/11, for the "when" model only (section 8.9); the confirmation stays closed.
 - **ETF**: exchange-traded fund.
 - **Future; micro and full-size**: contract to buy or sell an asset at a future date; the micro (MGC, MES, MNQ) is the
   small version of the full-size contract (GC, ES, NQ).
@@ -1804,8 +1994,8 @@ What cannot be reproduced: no raw market data, no row-by-row derived series, no 
 
 One row per main campaign, in date order, with the code of the map of section 8.1. The trials are rows of the ledger,
 except where "reports" is stated. The full list, campaign by campaign, is in the repository's campaign summary
-(`ledger/campaign_summary.csv`, regenerated on the ledger of 7 311 rows: 119 campaigns [N123]). Source of the rows:
-[N115].
+(`ledger/campaign_summary.csv`, regenerated on the ledger of 7 320 rows: 120 campaigns [N123]). Source of the rows:
+[N115]; the last row, of 24/11: [N185].
 
 | dates (2026) | code | campaign | markets | trials | outcome |
 |---|---|---|---|---|---|
@@ -1861,6 +2051,7 @@ except where "reports" is stated. The full list, campaign by campaign, is in the
 | 19/11 | G2 | order flow on crypto | SOLUSDT, DOGEUSDT | 3 | 2 do not pass, 1 not examined |
 | 19/11 | F3 | top of book on the micro Nasdaq | MNQ | 1 (trial of 16/10, not redone) | at chance level |
 | 19-20/11 | L1-L5 | information other than price | several markets | 11 (outside the cumulative N) | no trial at 60 % |
+| 24/11 | — | the "when" on the 2024-2025 exam period, against two simple rules | MNQ, MES, MGC | 9 | negative outcome: on MNQ and MES it holds, but beats the hour-plus-volatility rule by less than the useful margin; on MGC the trial does not decide |
 
 ### Appendix E. Labels that can be recomputed from the public ledger
 
@@ -1920,10 +2111,13 @@ V = [p(r["p_value"]) for r in R if p(r["p_value"]) is not None and (
 print("N127", len(V), min(V))
 ```
 
-On the public copy of 21/11/2026 the command prints: `N1 7311 119 4108 283 15`; `N2 2026-08-29 2026-11-19`;
+On the public copy of 24/11/2026 the command prints: `N1 7320 120 4117 283 15`; `N2 2026-08-29 2026-11-24`;
+`N7-N9 NQ 1338 3.74e-05 7`, `ES 1009 4.96e-05 9`, `GC 2346 2.13e-05 6`; `N112 3367`; `N114 4681`; `N122 ab4f1892…800c`;
+`N123 120`; `N124 25 23`; `N126 47 44`; `N127 492 0.0052`. The rows that pass in the three perimeters are 22 distinct
+ones. On the copy of 21/11/2026, before the exam trial, it printed `N1 7311 119 4108 283 15`; `N2 2026-08-29 2026-11-19`;
 `N7-N9 NQ 1335 3.75e-05 4`, `ES 1006 4.97e-05 6`, `GC 2343 2.13e-05 4`; `N112 3358`; `N114 4672`; `N122 adef5f9a…3fea`;
-`N123 119`; `N124 16 14`; `N126 46 44`; `N127 492 0.0052`. The rows that pass in the three perimeters are 14 distinct
-ones.
+`N123 119`; `N124 16 14`; `N126 46 44`; `N127 492 0.0052` (14 distinct rows). [N126] uses the closure threshold
+0.05/1 006, left in the command because the count does not change with 0.05/1 009.
 
 ### Appendix F. Definitions
 
