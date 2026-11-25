@@ -10,15 +10,22 @@ down; many changed no outcome but produced a working rule, and those rules are t
 
 ## How they are numbered
 
-- Entries 1-81 carry **the same numbering as the private list** (`pipeline_pulita/docs/pipeline_pulita/ERRATA.md`, 81
-  entries as of 21/11/2026). The private list started on 11/10/2026 with the clean pipeline; earlier mistakes are in
+- Entries 1-85 carry **the same numbering as the private list** (`pipeline_pulita/docs/pipeline_pulita/ERRATA.md`, 85
+  entries as of 25/11/2026). The private list started on 11/10/2026 with the clean pipeline; earlier mistakes are in
   the documents of the campaigns of that time (see "Before the list").
-- Entry 82 exists only in this public list (correction of the report after its first draft), and so do entries 83 and
-  84 (exam trial of the "when", 24/11/2026).
+- Entries 82, 83 and 84 (24/11/2026) were first written only in this public list; on 25/11/2026 they were added to the
+  private list with the same numbers. The closing line of each ("exists only in the public list: the private list stops
+  at 81") was true on the day it was written and is left as it is, by the append-only rule.
+- Entry 85 concerns Project 2, the author's work after the closure of this study, and changes no number printed in
+  the report: here it has three lines; the full text is in the private list. Entry 83 has two dated additions at its
+  foot (25/11/2026), which leave the text above them unchanged.
+- In the entries, "published" means uploaded to the study's repository, which was private at the time: nothing had been
+  made public.
 - Two parallel work branches used the same number 44: in the merged list the FOMC calendar entry is called **44-FI**.
   Entries 43 and 44 describe the same defect (the zigzag), written once on each branch; the reference number is 44.
   There is also an **unnumbered note** (DMI/ADX convention), placed after 44-FI.
-- Number 70 was used by one branch and skipped by another (see entry 71): there are no gaps and no duplicates.
+- Number 70 was used by one branch and skipped by another (see entry 71): from 1 to 85 there are no gaps and no
+  duplicates.
 - At the end is the **agent error log** (since 16/09/2026), merged into the private list on 21/11/2026: its counts are
   given here.
 
@@ -1094,6 +1101,14 @@ are told in the private archive (`quadro_ricerca/docs/CAUSA_ERRORE_COSTI.md`) an
 - **Lesson.** A filled minute has two times, the minute it stands for and the moment it comes to exist: a column that
   reads another market has to use the second one, as the cross-market columns already did.
 - This entry exists only in the public list: the private list stops at 81.
+- **Addition of 25/11/2026.** Phase 0 of Project 2 (entry 85) measured the effect of this correction on the "how much"
+  model M59 of stage 5 only. The rest of stage 5, stage 6, "from the when to the system" and the complete system on MNQ
+  remain not measured.
+- **Addition of 25/11/2026: outcome of the check on M59.** The check compared the test R² of M59 (mean over the five
+  folds 2019-2023, tolerance ±0.002) with the causal columns and the grid rerun against the frozen outputs. MES and MGC:
+  equivalent, within ±0.002 on the mean. MNQ: not resolved within ±0.002. The gap of MNQ comes from the rerun grid, not
+  from the two columns: at the frozen cell of the grid the difference is −0.000012. No R² of M59 is printed in the report
+  or in the README; the rows of the M59 sweep in the public ledger stay those computed with the frozen columns.
 
 ## Entry 84 — 24/11/2026 · exam trial of the "when": canaries on the wrong scale, a check of one line, code reading not compliant
 
@@ -1127,6 +1142,14 @@ are told in the private archive (`quadro_ricerca/docs/CAUSA_ERRORE_COSTI.md`) an
   that of a nearby quantity; a short run before the real one finds this cheaply, and every change written after it has
   to say what it had seen.
 - This entry exists only in the public list: the private list stops at 81.
+
+## Entry 85 — 25/11/2026 · Project 2, phase 0: check of entry 83 on the "how much" model
+
+- It concerns Project 2 and changes no number of this study (full text: private list, entry 85).
+- In phase 0 of Project 2 the causal audit was written after the verdict and reread by the validator before the
+  closure; the author ratifies this as a deviation, not as a new rule.
+- **Addition of 25/11/2026.** No number printed in the report changes; the rows of the M59 sweep in the public ledger
+  are computed with the frozen columns (entry 83, addition on the outcome of the check).
 
 ---
 

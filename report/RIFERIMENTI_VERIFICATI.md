@@ -6,8 +6,10 @@ il 16/11/2026). Per ognuna sono indicati il riferimento completo, l'indirizzo ap
 
 **Livelli.** *testo completo*: l'articolo, o la versione degli autori indicata, è stato aperto e letto nel punto
 citato. *abstract*: è stata aperta una pagina con l'abstract (editore, IDEAS/RePEc, EconPapers, NBER, arXiv, archivio
-universitario, sito degli autori); la fonte si cita solo per ciò che l'abstract dice. Delle 50 voci, 41 sono al
-livello *abstract*; delle 9 al livello *testo completo*, 7 sono state lette solo nell'abstract o nella prima pagina.
+universitario, sito degli autori); la fonte si cita solo per ciò che l'abstract dice. Delle 50 voci riaperte il
+21/11/2026, 41 sono al livello *abstract*; delle 9 al livello *testo completo*, 7 sono state lette solo nell'abstract o
+nella prima pagina. Le due voci aggiunte il 22/11/2026 portano la bibliografia a 52: Holm (1979), *testo completo*, e
+Aquilina et al. (2022), *abstract*.
 
 **Copie di terzi.** Dove il testo è stato letto su una copia di un articolo protetto messa in rete da terzi, l'indirizzo
 di quella copia non si riporta: si dà il DOI (o l'identificativo JSTOR) dell'articolo pubblicato, con la data della
@@ -539,5 +541,5 @@ indicazioni qui sotto sono solo dove cercare, e non entrano nel rapporto finché
 
 | filone | perché serve al rapporto | candidati da cercare e aprire |
 |---|---|---|
-| prevedibilità della volatilità dentro la giornata (stagionalità oraria, persistenza) | il «quando» del progetto è quasi tutto orologio e volatilità recente (sezione 8.2): la letteratura su questo dice quanto di quel risultato sia già noto | lavori sulla periodicità intraday della volatilità e sulla sua persistenza, per esempio di T. G. Andersen e T. Bollerslev [DA VERIFICARE: riferimento esatto] |
-| controllo sequenziale delle prove multiple (test ripetuti nel tempo, p sempre validi) | il registro cumulato è una correzione che cresce prova dopo prova (sezione 6.5): i metodi sequenziali trattano proprio questo caso | analisi sequenziale e controllo del FDR o del FWER in linea (*online*) [DA VERIFICARE: riferimenti esatti] |
+| prevedibilità della volatilità dentro la giornata (stagionalità oraria, persistenza) | il «quando» del progetto è quasi tutto orologio e volatilità recente (sezione 8.2): la letteratura su questo dice quanto di quel risultato sia già noto | lavori sulla periodicità intraday della volatilità e sulla sua persistenza, per esempio Andersen, T. G. e Bollerslev, T. (1997), Intraday periodicity and volatility persistence in financial markets, *Journal of Empirical Finance* 4(2-3), 115-158, doi:10.1016/S0927-5398(97)00004-2 (dati bibliografici controllati sulla scheda Crossref del DOI, https://api.crossref.org/works/10.1016/S0927-5398(97)00004-2, 25/11/2026; il testo non è stato letto) |
+| controllo sequenziale delle prove multiple (test ripetuti nel tempo, p sempre validi) | il registro cumulato è una correzione che cresce prova dopo prova (sezione 6.5): i metodi sequenziali trattano proprio questo caso | analisi sequenziale e controllo del FDR o del FWER in linea (*online*), per esempio Foster, D. P. e Stine, R. A. (2008), α-investing: a procedure for sequential control of expected false discoveries, *Journal of the Royal Statistical Society Series B* 70(2), 429-444, doi:10.1111/j.1467-9868.2007.00643.x; Javanmard, A. e Montanari, A. (2018), Online rules for control of false discovery rate and false discovery exceedance, *The Annals of Statistics* 46(2), 526-554, doi:10.1214/17-AOS1559 (dati bibliografici controllati sulle schede Crossref dei due DOI, https://api.crossref.org/works/, 25/11/2026; i testi non sono stati letti) |

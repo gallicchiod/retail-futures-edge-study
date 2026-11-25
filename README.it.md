@@ -7,8 +7,10 @@ micro, svolta da Dennis Gallicchio, 2025-2026.
 migliore (quando il mercato sta per muoversi, di quanto, da che parte) e il modo di trasformarlo in un guadagno netto
 dopo i costi reali, su più mercati, verificato su dati non usati per sceglierlo. Il piano e i mandati fino al 17/11/2026
 fissano come condizione il conto di un cliente al dettaglio di un broker, 10 000-15 000 franchi svizzeri (CHF) e contratti
-micro; dal 17/11 il capitale si riporta a parte; alla chiusura l'autore precisa che quella cifra era un esempio di conto
-realistico, non un tetto (sezione 1). Il lavoro è passato da una catena di reti
+micro; dal 17/11 il capitale si riporta a parte; nella versione 1.1 dello studio (24/11) l'autore precisa che quella
+cifra era un esempio di conto realistico, non un tetto (sezione 1). La ricerca si è chiusa il 20/11/2026; la versione
+1.0 di questo studio è del 22/11, la 1.1 (la prova d'esame del quando) del 24/11 e la 1.2 (correzioni, nessun numero
+cambiato) del 25/11. Il lavoro è passato da una catena di reti
 neurali sull'oro (fase 1, una LSTM: rete a memoria lunga e breve, *long short-term memory*) a una pipeline a stadi con
 piani sigillati e alberi a potenziamento del gradiente (GBM, *gradient boosting machine*) sui micro future di
 Nasdaq-100, S&P 500 e oro (MNQ, MES, MGC), studiati sui contratti grandi corrispondenti (NQ, ES, GC) (fase 2), e poi ad
@@ -24,8 +26,8 @@ passato il criterio di guadagno della propria campagna, e l'ultimo sistema compl
 2020 e il 2023, ha perso 28 029 dollari netti (p 0,81, potenza 8 %: «non rilevato», non «assente»). L'unico risultato
 positivo è modesto: un GBM prevede *quando* arriva un movimento grande, non *dove*, con un'AUC (la probabilità che un
 momento con il movimento riceva un punteggio più alto di uno senza: 0,5 è il caso, 1 la perfezione) di 0,84-0,86, quasi
-tutta orologio e volatilità recente, e il verso che lo accompagna non paga il costo. Provato una volta dopo la chiusura
-sul periodo d'esame 2024-2025, tenuto chiuso fino ad allora, quel modello regge su dati nuovi sul Nasdaq e sull'S&P 500
+tutta orologio e volatilità recente, e il verso che lo accompagna non paga il costo. Provato una volta dopo la chiusura (il 24/11)
+sul periodo d'esame 2024-2025, tenuto chiuso dalla pipeline, quel modello regge su dati nuovi sul Nasdaq e sull'S&P 500
 (AUC 0,886-0,895; sull'oro la prova non decide), ma lì batte una regola semplice d'orario più volatilità di meno di un
 margine utile, e il periodo era stato toccato da prove vicine, quindi anche questo è un'ipotesi di ricerca. L'unica regola certificata, una posizione lunga scalata su una volatilità bersaglio,
 passa il suo criterio su ES e lo tocca sull'oro, ma rende meno del semplice restare lunghi. Lo studio non dimostra che
@@ -40,7 +42,7 @@ mai stato provato (dettagli nelle sezioni 4 e 6 sotto).
 
 Il rapporto completo è [`report/RAPPORTO_DI_RICERCA.md`](report/RAPPORTO_DI_RICERCA.md), in italiano; la traduzione
 inglese è [`report/RESEARCH_REPORT.md`](report/RESEARCH_REPORT.md), e dove le due differiscono vale l'italiano. Questa
-pagina lo riassume; ogni numero qui sotto sta nel rapporto, con la sua etichetta di fonte. La versione inglese di questa pagina
+pagina lo riassume; ogni numero qui sotto sta nel rapporto, con la sua etichetta di fonte, o nei documenti a cui rimanda. La versione inglese di questa pagina
 è [`README.md`](README.md).
 
 ---
@@ -59,8 +61,8 @@ costi reali, verificato su dati mai usati, e da lì leggere il capitale che serv
 sull'oro e si è allargato ad altri mercati. Il piano e i mandati fino al 17/11/2026 fissano il conto di 10 000-15 000
 franchi come condizione (il piano: «il sistema deve avere netto positivo e stabile dopo i costi reali di un capitale di
 10.000-15.000 franchi»; delega del 7/11: «Vincolo reale»; cancelli del capitale prima dei rendimenti il 15/11 e il
-17/11). Dal 17/11 i mandati chiedono di riportare il capitale a parte, senza che escluda niente. Alla chiusura (24/11)
-l'autore precisa che quella cifra era un esempio di conto realistico, non un tetto: lo scopo era trovare la tecnica col
+17/11). Dal 17/11 i mandati chiedono di riportare il capitale a parte, senza che escluda niente. Nella versione 1.1
+dello studio (24/11; la ricerca si era chiusa il 20/11) l'autore precisa che quella cifra era un esempio di conto realistico, non un tetto: lo scopo era trovare la tecnica col
 segnale migliore e da lì il capitale che serve (rapporto, sezione 3.1; che cosa misurano i documenti con più capitale è
 in [`docs/ANALYSES.md`](docs/ANALYSES.md#6-three-ideas-that-explain-the-result), in inglese). «Costi reali» vuol
 dire la commissione di Interactive Brokers UK (IB UK, IBKR Pro), le tariffe di borsa e regolamentari dai listini ufficiali e uno spread misurato
@@ -71,6 +73,8 @@ sulle quote del contratto esatto, con un pavimento di un tick (rapporto, sezioni
 Questo lavoro è stato svolto da una sola persona, un ingegnere firmware, a tempo parziale, fino a novembre 2026; la
 prima traccia conservata è un commit del 16/03/2025 che fotografa un progetto già esistente. All'inizio lo sviluppo era assistito da GitHub Copilot. In seguito è passato a Claude, con
 un'organizzazione a più agenti con ruoli separati, man mano che questi strumenti sono cambiati durante il progetto.
+
+Inizio del lavoro dichiarato dall'autore (mese e anno): [DA COMPLETARE].
 
 La data d'inizio è incerta (le fonti non concordano: rapporto, sezione 2.4). I piani sigillati e il sistema a tre
 ruoli esistono dal 10-11/09/2026; il lavoro precedente, senza di loro, è descritto nel rapporto e resta quasi tutto fuori
@@ -149,7 +153,7 @@ Il secondo schema è quello del rapporto (sezione 2.2).
 
 | | fase 1: LSTM + GBM | fase 2: GBM + GBM | documenti |
 |---|---|---|---|
-| periodo (2026) | luglio-agosto, chiusa in settembre | dall'11/10 al 13/11 | rapporto [2.4](report/RAPPORTO_DI_RICERCA.md) |
+| periodo (2026) | luglio-agosto, chiusa in settembre (verdetti scritti conservati dal 12/07; righe di registro dal 29/08) | dall'11/10 al 13/11 | rapporto [2.4](report/RAPPORTO_DI_RICERCA.md) |
 | mercati | micro oro (MGC), micro bitcoin (MBT) | ricerca su GC, ES, NQ; ogni operazione costata su MGC, MES, MNQ | [`phase1_lstm/`](phase1_lstm/README.md) · [`pipeline/`](pipeline/README.md) |
 | dati | barre di un minuto; le campagne più vecchie hanno usato barre storiche di IB UK, TwelveData, Binance e Coinbase | barre di un minuto del CME (Chicago Mercantile Exchange) da Databento dal 2017-01-01, migliori quotazioni a un minuto dei micro per lo spread | rapporto 5.1 · [`docs/reproduce.md`](docs/reproduce.md) |
 | ingressi del modello | 34 colonne scelte | 93 colonne causali; il modello del quando ne usa 59 (volatilità, orologio, calendario) | [`pipeline/s02_ingressi/`](pipeline/s02_ingressi/README.md) |
@@ -162,7 +166,7 @@ Il secondo schema è quello del rapporto (sezione 2.2).
 | controlli | certificati interni; controllo di parità solo su minuto e lato | piano sigillato per stadio, canarini, validatore separato, rigenerazione identica al bit | rapporto 6, 9.3 |
 | esito | 14 tecniche rivalidate: 0 confermate, 9 smentite, 3 non decise, 2 non valide | stadio 6 smentito l'11/11; stadi 7-10 mai eseguiti | [sintesi](reports/2026-06_to_09/2026-09-08_lstm_chain_closure_and_revalidation.md) · [sintesi](reports/2026-10_to_11/stage6_selection.md) |
 
-**Gli alberi hanno battuto la rete?** Sul quando sì, sull'oro; in soldi nessuna delle due catene paga i suoi costi. Il
+**Gli alberi hanno battuto la rete?** Sul quando, sull'oro meglio o pari (lettura a posteriori); in soldi nessuna delle due catene paga i suoi costi. Il
 passaggio agli alberi è di settembre (la catena era spenta il 14/09); due confronti diretti dell'08-12/10 hanno poi
 deciso di non ripristinare la catena ([tutti i numeri](docs/ANALYSES.md#3-the-network-against-the-trees-on-the-when), in
 inglese; vengono da documenti privati e non hanno etichetta del rapporto). La rete della fase 1, così com'era, perde
@@ -175,7 +179,7 @@ bitcoin davanti in 3 celle su 6, pari in 1, dietro in 2. Gli ingressi di quella 
 futuro: sull'oro il GBM si sposta al più di 0,0025 di AUC, le righe sui minuti riempiti non sono misurate, e su bitcoin e
 sulla rete non c'è nessuna misura ([dettagli](docs/ANALYSES.md#3-the-network-against-the-trees-on-the-when)).
 Riaddestrare costa circa 10 minuti di calcolo al mese per il GBM e 12-15 ore per la rete. Per la regola scritta il
-09/10, prima della fine della terza prova, la rete non era eliminata, per tre ragioni: la prima prova non è un
+09/10, prima della fine della terza prova, la rete non era eliminata, per tre ragioni: la prima prova (una rassegna del 7/10) non è un
 confronto, nessun bersaglio è comune alle tre prove, e la rete è davanti in tre celle di bitcoin; la lettura per mercato
 (oro: GBM adottato; la rete resta archiviata) è stata scelta dall'autore il 12/10 dopo aver visto i risultati. Un terzo confronto, del 13-14/10
 ([sintesi](reports/2026-10_to_11/target_gbm_v2.md)), chiedeva se gli istanti scelti dalla rete contengono occasioni che
@@ -188,7 +192,8 @@ gli stadi col GBM, SHAP (*SHapley Additive exPlanations*: il peso di ogni colonn
 è in [`docs/ANALYSES.md`](docs/ANALYSES.md), in inglese.
 
 Le campagne successive (orizzonti lunghi, famiglie di mercati, informazioni nuove, ultimi dubbi, cripto) stanno nel
-rapporto e nel registro come risultati; il loro codice dipende da dati a pagamento e resta nell'archivio privato.
+rapporto e nel registro come risultati; il loro codice non è stato ripulito per la pubblicazione, dipende dall'archivio
+privato e resta lì.
 
 ## 5. Lavoro fatto
 
@@ -202,7 +207,7 @@ sezioni 1 e 8.8).
 |---|---|---|---|---|---|
 | A · reti neurali | una LSTM su barre di un minuto prevede quando e da che parte? | micro oro, micro bitcoin | ago-set, 14/10 | guadagni ritirati; 0 confermate su 14 | [phase1_lstm](phase1_lstm/README.md) · [rivalidazione LSTM](reports/2026-06_to_09/2026-09-08_lstm_chain_closure_and_revalidation.md) · [LSTM contro GBM](reports/2026-10_to_11/target_gbm_v2.md) |
 | B · alberi sul verso dentro la giornata | un GBM prevede il verso a 1-480 minuti abbastanza da pagare i costi? | oro, bitcoin, Nasdaq, S&P | set-ott | 0 su 192, 0 su 200, 0 su 168; verso giusto 49-52 % contro il 51-59 % richiesto | [modulo direzione](reports/2026-10_to_11/direction_module.md) · [mappa di pareggio](reports/2026-10_to_11/break_even_map.md) · [dal target al sistema](reports/2026-10_to_11/target_to_system_night.md) |
-| C · il quando e la pipeline a stadi | sapere quando arriva un movimento grande, e poi il verso, dà un sistema? | MNQ, MES, MGC | ott-nov, esame 24/11 | quando reale ma quasi tutto orologio e volatilità; selezione smentita; MNQ −28 029 dollari; sul periodo d'esame 2024-2025 il quando regge su MNQ e MES (non deciso su MGC) ma lì batte una regola orario più volatilità di meno di un margine utile | [pipeline](pipeline/README.md) · [stadio 3](reports/2026-10_to_11/stage3_labels.md) · [4](reports/2026-10_to_11/stage4_when.md) · [5](reports/2026-10_to_11/stage5_quantity_direction.md) · [6](reports/2026-10_to_11/stage6_selection.md) · [MNQ](reports/2026-10_to_11/night_mnq_intraday_system.md) · [esame: rapporto 8.9](report/RAPPORTO_DI_RICERCA.md) |
+| C · il quando e la pipeline a stadi | sapere quando arriva un movimento grande, e poi il verso, dà un sistema? | MNQ, MES, MGC | ott-nov, esame 24/11 | quando misurato (AUC 0,84-0,86 sul 2019-2023), quasi tutto orologio e volatilità; selezione smentita; MNQ −28 029 dollari; sul periodo d'esame 2024-2025 il quando regge su MNQ e MES (non deciso su MGC) ma lì batte una regola orario più volatilità di meno di un margine utile | [pipeline](pipeline/README.md) · [stadio 3](reports/2026-10_to_11/stage3_labels.md) · [4](reports/2026-10_to_11/stage4_when.md) · [5](reports/2026-10_to_11/stage5_quantity_direction.md) · [6](reports/2026-10_to_11/stage6_selection.md) · [MNQ](reports/2026-10_to_11/night_mnq_intraday_system.md) · [esame: rapporto 8.9](report/RAPPORTO_DI_RICERCA.md) |
 | D · regole classiche | rotture, momentum, tendenza, stagionalità, ritorno alla media | più future e cripto | set-ott | 0 passano | [regole classiche](reports/2026-06_to_09/2026-09-10_phase1_phase1b_classic_rules_long_history.md) · [otto strategie](reports/2026-10_to_11/eight_strategies.md) · [tredici famiglie](reports/2026-10_to_11/thirteen_families.md) |
 | E · più mercati, tendenza, capitale | un paniere o un orizzonte più lungo cambiano la risposta? | fino a 49 future | set-nov | nessun mercato selezionabile; cancello del capitale non passato | [mappa dei margini](reports/2026-10_to_11/multi_asset_margin_map.md) · [una regola, molti mercati](reports/2026-10_to_11/multi_asset_rules_ma.md) · [cancello del capitale](reports/2026-10_to_11/micro_portfolio_trend_capital_gate.md) |
 | F · alta frequenza e quote | c'è un verso a 1-240 minuti o sul singolo scambio? | oro, MNQ | set-nov | 0 su 96; sbilanciamento al primo livello al livello del caso | [alta frequenza](reports/2026-10_to_11/high_frequency.md) |
@@ -223,7 +228,7 @@ dati di conferma comprati dal 28/09/2025 non sono mai stati letti (rapporto, 5.1
 
 ## 6. Risultati
 
-- **Nessun guadagno netto con i mezzi di un privato** (rapporto, 8.1 e 13).
+- **Con questi mezzi non è stato trovato nessun guadagno netto** (rapporto, 8.1 e 13).
 - **L'unico risultato positivo è il quando, non il dove, ed è modesto.** Il modello dello stadio 4 prevede se nei 30 minuti successivi arriverà un
   movimento di almeno 0,75 ampiezze tipiche, con un'AUC di 0,864 sul Nasdaq, 0,853 sull'S&P 500 e 0,839 sull'oro
   (2019-2023; il valore del modello con le due colonne dei compagni rese causali, uguale al terzo decimale a quello
@@ -233,18 +238,21 @@ dati di conferma comprati dal 28/09/2025 non sono mai stati letti (rapporto, 5.1
   (24/11).** Dopo la chiusura l'autore ha aperto una volta il periodo d'esame 2024-2025, per questo solo modello (niente
   verso, guadagno, costi o sistema). Con un piano sigillato, un solo modello allenato sul 2017-2023 (la piega 2024 è
   stata allenata due volte: la prima, con le colonne congelate, è stata scartata prima di ogni lettura dell'esame) e misurato sul 2024-01-01 → 2025-09-26 contro una tabella
-  d'orario (R1) e una regola logistica d'orario più volatilità (R2), i verdetti del validatore sono: H1 (AUC sopra 0,80)
-  confermata su MNQ (0,8858) e MES (0,8951), incerta su MGC (0,8146: il p non passa la correzione di Holm cumulata); H2
+  d'orario (R1) e una regola logistica d'orario più volatilità (R2), i verdetti del validatore sono: H1 (AUC sopra 0,80;
+  per il piano sigillato risponde a «il modello non crolla su dati nuovi», non a «il modello è bravo»: 0,80 sta
+  0,04-0,06 sotto le medie del 2019-2023) confermata su MNQ (0,8858) e MES (0,8951), INCONCLUSIVE su MGC (0,8146: il p non passa la correzione di Holm cumulata); H2
   (batte R2 di almeno 0,01) smentita su MNQ (+0,0029, intervallo al 95 % 0,0018-0,0040) e MES (+0,0046, 0,0034-0,0058),
-  confermata su MGC (+0,0135, 0,0112-0,0159); H3 (batte R1) confermata su MNQ, incerta per potenza su MES e MGC.
+  confermata su MGC (+0,0135, 0,0112-0,0159); H3 (batte R1) confermata su MNQ, INCONCLUSIVE per potenza su MES e MGC.
   L'esito è negativo, come il piano scriveva prima dei dati; la lettura sigillata più severa indica R2 su Nasdaq e
   S&P 500 (H2 smentita, estremo inferiore dell'intervallo al 95 % dell'AUC di R2 sopra 0,80), non sull'oro, e nessun
   guadagno è stato misurato. I verdetti confermati sono ipotesi di ricerca: il periodo era stato toccato da prove
   vicine. Prima dell'apertura la prova si è fermata due volte: la prima perché due delle 59 colonne del modello usavano
   un minuto riempito di un buco ancora aperto (0,14-1,07 % delle righe; effetto sull'AUC al più 2,6·10⁻⁴ per piega,
-  errata 83) e tre canarini erano scritti sulla scala sbagliata; la seconda perché un confronto al bit ha trovato tre
-  campi di macchina fuori dall'elenco ammesso (errata 84); tutto è stato risolto con un emendamento e note sigillati
-  prima dell'apertura unica (rapporto, 8.9).
+  errata 83), un canarino del mondo nullo (CM-b) era scritto sulla scala sbagliata, un altro (CC-e) non si poteva
+  eseguire senza righe dell'esame e un controllo d'avvio aveva un errore di una riga; la revisione critica
+  dell'emendamento ha poi trovato altri due canarini (CP-a, CP-c) tarati sulla scala sbagliata; la seconda fermata è
+  venuta perché un confronto al bit ha trovato tre campi di macchina fuori dall'elenco ammesso (errata 84); tutto è
+  stato risolto con un emendamento e note sigillati prima dell'apertura unica (rapporto, 8.9).
 - **L'errore più istruttivo.** Nell'agosto 2026 un guadagno della fase 1 certificato internamente veniva da un prezzo
   d'ingresso preso 59 secondi prima che esistesse l'informazione che lo sceglieva (rapporto, 9).
 - **Il sistema lento certificato non è un vantaggio.** Lungo su ES scalato sulla volatilità: +246,8 % netto contro
@@ -263,9 +271,9 @@ dati di conferma comprati dal 28/09/2025 non sono mai stati letti (rapporto, 5.1
 |---|---|---|---|
 | 1 · dati | serie continue a un minuto di GC, ES, NQ; prezzi negoziabili e costo per lato sui micro | ricostruito da zero, identico al bit alle corse di ricerca | [`s01_dati`](pipeline/s01_dati/README.md) |
 | 2 · ingressi | 93 colonne causali | verificato, con un conteggio indipendente | [`s02_ingressi`](pipeline/s02_ingressi/README.md) · [audit degli indicatori](reports/2026-10_to_11/indicator_audit_s1.md) |
-| 3 · etichette | etichette per il quando, il quanto e il verso | 20 celle su 36 confermate dalla regola sigillata; integrato il 02/11, 205 file di etichette su 205 identici | [`s03_etichette`](pipeline/s03_etichette/README.md) · [sintesi](reports/2026-10_to_11/stage3_labels.md) |
+| 3 · etichette | etichette per il quando, il quanto e il verso | 20 celle su 36 confermate dalla regola sigillata (come riordino su anni già visti; errata 48); integrato il 02/11, 205 file di etichette su 205 identici | [`s03_etichette`](pipeline/s03_etichette/README.md) · [sintesi](reports/2026-10_to_11/stage3_labels.md) |
 | 4 · quando | GBM su 59 colonne di volatilità, orologio e calendario | AUC 0,864 / 0,853 / 0,839 (Nasdaq / S&P 500 / oro; con le due colonne dei compagni rese causali, uguale al terzo decimale); gli indicatori tecnici aggiungono da +0,001 a +0,0025, sotto il +0,015 scritto prima: smentito sugli indicatori | [`s04_quando`](pipeline/s04_quando/README.md) · [sintesi](reports/2026-10_to_11/stage4_when.md) |
-| 5 · quanto e verso | regressione GBM su tre mercati; verso su Nasdaq e oro | verso a 30 minuti confermato in 3 celle su 7, AUC 0,53-0,56; il pareggio è al 52,1 % di versi giusti sul Nasdaq (una quota, non un'AUC: misure diverse) | [`s05_quanto_verso`](pipeline/s05_quanto_verso/README.md) · [sintesi](reports/2026-10_to_11/stage5_quantity_direction.md) |
+| 5 · quanto e verso | regressione GBM su tre mercati; verso su Nasdaq e oro | verso a 30 minuti confermato come scoperta sul 2019-2023 in 3 celle su 7, mai provato su dati nuovi, AUC 0,53-0,56; il pareggio è al 52,1 % di versi giusti sul Nasdaq (una quota, non un'AUC: misure diverse) | [`s05_quanto_verso`](pipeline/s05_quanto_verso/README.md) · [sintesi](reports/2026-10_to_11/stage5_quantity_direction.md) |
 | 4 · quando, esame 2024-2025 (24/11) | il modello dello stadio 4 allenato sul 2017-2023 (due colonne dei compagni rese causali; un solo modello usato sull'esame) e misurato sul 2024-01-01 → 2025-09-26 contro R1 e R2 | regge su Nasdaq e S&P 500 (AUC 0,8858 / 0,8951; sull'oro 0,8146, non deciso), ma lì batte R2 di meno di un margine utile (+0,0029, +0,0046); esito negativo | [rapporto 8.9](report/RAPPORTO_DI_RICERCA.md) · [errata 83-84](errata/ERRATA.it.md) |
 | 6 · selezione | quali operazioni tenere | 0 celle ammissibili su 32: smentito | [sintesi](reports/2026-10_to_11/stage6_selection.md) |
 | 7-10 | entrata e uscita, dimensione della posizione, adattività, giudizio finale | mai eseguiti | [chiusura](reports/2026-10_to_11/goal_train_closure_change_of_ground.md) |
@@ -279,7 +287,7 @@ La stessa tabella per la fase 1 è nella sezione 4; la tabella di tutte le 120 c
 
 Un cliente al dettaglio paga la tariffa di borsa da non membro (circa quattro volte quella da membro sui micro indici),
 il primo scaglione di commissione e lo spread; vede istantanee ogni 250 ms e sta a circa 113 ms di andata e ritorno da
-Chicago, contro gare di latenza di 5-10 microsecondi (misurate sulle azioni del FTSE 100); e un solo contratto grande sul Nasdaq chiede dieci volte il
+Chicago (misurati fra server da Zurigo), contro gare di latenza di 5-10 microsecondi (misurate sulle azioni del FTSE 100); e un solo contratto grande sul Nasdaq chiede dieci volte il
 margine di un micro. Con 15 000 franchi una linea di lavoro si è fermata per il capitale prima di leggere un rendimento (un
 portafoglio di tendenza sui micro: due classi di mercati delle tre necessarie), e il capitale esclude anche di tenere un
 micro su oro, S&P, Nasdaq, petrolio o argento a un orizzonte di giorni (rapporto, 5b, 8.8 e 11.7).
@@ -300,7 +308,10 @@ toccato da campagne vicine, quindi i suoi verdetti positivi sono ipotesi di rice
 suoi agenti hanno girato sul modello di ripiego (il modello previsto era senza crediti); la base della potenza di H1 è
 stata scelta dopo aver visto le pieghe 2019-2023, e così la regola che decide l'esito, «H2 smentita se l'intervallo al
 95 % del vantaggio sta tutto sotto 0,01» (senza, l'esito sarebbe stato incerto); R1 è una tabella statica contro un modello con colonne adattive; un solo modello è
-servito per 21 mesi senza riallenamento (rapporto, 8.9 e 10.1). Non provati: il libro completo e gli scambi al
+servito per 21 mesi senza riallenamento (rapporto, 8.9 e 10.1). I risultati a valle (stadi 5 e 6, la prova «dal quando
+al sistema», il sistema completo su MNQ) sono stati calcolati col modello del quando non causale, congelato con le due
+colonne dell'errata 83: su di essi l'effetto della correzione non è misurato (è stato misurato solo sul modello del
+«quanto» M59, errata 83 e 85). Non provati: il libro completo e gli scambi al
 millisecondo, l'esecuzione sotto il secondo, il flusso degli ordini sui future del CME, gli stadi 7-10 della pipeline,
 l'esame 2024-2025 per verso, ampiezza e sistema (sull'esame è stato provato solo il quando), la tendenza su
 20-30 mercati (non operabile con questo capitale), i prezzi veri delle opzioni (rapporto, 8.4 e ultima colonna della
@@ -326,13 +337,14 @@ l'esame 2024-2025 per verso, ampiezza e sistema (sull'esame è stato provato sol
 |---|---|
 | [`report/`](report/) | il rapporto di ricerca ([italiano, originale](report/RAPPORTO_DI_RICERCA.md); [traduzione inglese](report/RESEARCH_REPORT.md)), i [riferimenti verificati](report/RIFERIMENTI_VERIFICATI.md), le figure |
 | [`ledger/`](ledger/README.md) | il registro pubblico delle prove (7 320 righe), i riassunti delle campagne, la tabella di copertura del metodo, i costruttori |
-| [`errata/`](errata/ERRATA.it.md) | ogni errore trovato, numerato da 1 a 84, con il suo effetto sui numeri (inglese e italiano) |
+| [`errata/`](errata/ERRATA.it.md) | gli errori annotati dall'11/10/2026, numerati da 1 a 85, più il caso del 31/08 e i conteggi del registro degli errori degli agenti di settembre, con il loro effetto sui numeri (inglese e italiano) |
 | [`phase1_lstm/`](phase1_lstm/README.md) | il codice della catena LSTM, spenta, con la storia dell'uso del futuro |
 | [`pipeline/`](pipeline/README.md) | il codice della pipeline a stadi con piani sigillati, un README per stadio, un esempio sintetico |
 | [`reports/`](reports/README.md) | riassunti in inglese delle 112 campagne registrate fino al 14/11, scritti prima del 18/11 per una bozza precedente (alcuni hanno costi vecchi; prevalgono il rapporto e il registro) |
 | [`data/`](data/) | il file pubblico dei costi: tariffe ufficiali con indirizzo e data, senza spread misurati |
 | [`docs/ANALYSES.md`](docs/ANALYSES.md) | che cosa è stato analizzato, tecnica per tecnica: i passi delle due fasi, gli sweep, SHAP, la rete contro gli alberi, i tentativi di monetizzare il segnale, il capitale (in inglese) |
 | [`docs/reproduce.md`](docs/reproduce.md) | quali dati ricomprare, da chi, per quali simboli, schemi e date; l'ordine della pipeline e che cosa non si riproduce da questo repository da solo (in inglese) |
+| [`docs/PRICE_LIST_SOURCES.md`](docs/PRICE_LIST_SOURCES.md) | ogni cifra letta da una copia della Wayback Machine di una pagina CME o IBKR, con il link originale per controllarla nel browser (in inglese) |
 | [`scripts/`](scripts/) | costruttori del file pubblico dei costi, della tabella di copertura del metodo e dell'indice dei riassunti |
 
 **Si riproduce con il solo repository:** ogni conteggio del registro e la correzione di Holm cumulata (rapporto,

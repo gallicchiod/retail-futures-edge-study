@@ -84,7 +84,7 @@ Results are quoted from the study report, with its labels; nothing here is new.
 
 - The early steps reproduce to the bit from scratch on GC, ES and NQ (stage 0, confirmed by the validator; report
   section 6.1 [N30]).
-- The *when* is real but modest: the stage-4 model predicts whether a move of at least 0.75 typical ranges arrives in
+- The *when* is measured, but modest and almost all clock and volatility: the stage-4 model predicts whether a move of at least 0.75 typical ranges arrives in
   the next 30 minutes with an AUC of 0.864 on the Nasdaq, 0.853 on the S&P 500 and 0.839 on gold, mean of five test
   years 2019-2023 [N14] [N187]; to the third decimal it is the same for the frozen code and for the model with the two
   partner columns made causal (erratum 83). It is almost all clock and volatility: the technical indicators add +0.001 to +0.0025 of AUC,

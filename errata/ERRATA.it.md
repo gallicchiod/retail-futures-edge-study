@@ -11,15 +11,22 @@ regole sono la parte più riusabile del progetto.
 
 ## Come sono numerate
 
-- Le voci 1-81 hanno **la stessa numerazione dell'elenco privato** (`pipeline_pulita/docs/pipeline_pulita/ERRATA.md`,
-  81 voci al 21/11/2026). L'elenco privato è cominciato l'11/10/2026 con la pipeline pulita; gli errori precedenti
+- Le voci 1-85 hanno **la stessa numerazione dell'elenco privato** (`pipeline_pulita/docs/pipeline_pulita/ERRATA.md`,
+  85 voci al 25/11/2026). L'elenco privato è cominciato l'11/10/2026 con la pipeline pulita; gli errori precedenti
   stanno nei documenti delle campagne di allora (vedi «Prima dell'elenco»).
-- La voce 82 esiste solo in questo elenco pubblico (correzione del rapporto dopo la prima bozza), e così le voci 83 e
-  84 (prova d'esame del quando, 24/11/2026).
+- Le voci 82, 83 e 84 (24/11/2026) sono state scritte prima solo in questo elenco pubblico; il 25/11/2026 sono state
+  aggiunte all'elenco privato con gli stessi numeri. La riga finale di ognuna («esiste solo nell'elenco pubblico:
+  l'elenco privato si ferma alla 81») era vera il giorno in cui è stata scritta e resta com'è, per la regola append-only.
+- La voce 85 riguarda il Progetto 2, il lavoro dell'autore dopo la chiusura di questo studio, e non cambia nessun numero
+  stampato nel rapporto: qui ha tre righe; il testo completo sta nell'elenco privato. La voce 83 ha in fondo due aggiunte
+  datate (25/11/2026), che lasciano invariato il testo sopra.
+- Nelle voci, «pubblicato» vuol dire caricato nel repository dello studio, allora privato: niente era stato reso
+  pubblico.
 - Due rami di lavoro paralleli hanno usato lo stesso numero 44: nell'elenco unito il calendario FOMC si chiama
   **44-FI**. Le voci 43 e 44 descrivono lo stesso difetto (lo zigzag), scritto una volta su ciascun ramo; il numero di
   riferimento è il 44. C'è anche una **nota senza numero** (convenzione del DMI/ADX), riportata dopo la 44-FI.
-- Il numero 70 è stato usato da un ramo e saltato da un altro (vedi voce 71): non ci sono buchi né doppioni.
+- Il numero 70 è stato usato da un ramo e saltato da un altro (vedi voce 71): da 1 a 85 non ci sono buchi né
+  doppioni.
 - In coda c'è il **registro degli errori degli agenti** (dal 16/09/2026), unito all'elenco privato il 21/11/2026:
   qui ne riporto i conteggi.
 
@@ -1116,6 +1123,15 @@ applicata a tutti) sono raccontati nell'archivio privato (`quadro_ricerca/docs/C
 - **Lezione.** Un minuto riempito ha due tempi, il minuto che rappresenta e il momento in cui comincia a esistere: una
   colonna che legge un altro mercato deve usare il secondo, come facevano già le colonne dei mercati incrociati.
 - Questa voce esiste solo nell'elenco pubblico: l'elenco privato si ferma alla 81.
+- **Aggiunta del 25/11/2026.** La Fase 0 del Progetto 2 (voce 85) ha misurato l'effetto di questa correzione sul solo
+  modello del quanto M59 dello stadio 5. Restano non misurati il resto dello stadio 5, lo stadio 6, «dal quando al
+  sistema» e il sistema completo su MNQ.
+- **Aggiunta del 25/11/2026: esito del controllo su M59.** Il controllo ha confrontato l'R² di prova di M59 (media delle
+  cinque pieghe 2019-2023, tolleranza ±0,002) con le colonne causali e la griglia rifatta contro le uscite congelate. MES
+  e MGC: equivalenti, entro ±0,002 sulla media. MNQ: non risolto entro ±0,002. Lo scarto di MNQ nasce dalla griglia
+  rifatta, non dalle due colonne: alla cella congelata della griglia la differenza è −0,000012. Nessun R² di M59 è
+  stampato nel rapporto o nel README; le righe dello sweep di M59 nel registro pubblico restano quelle calcolate con le
+  colonne congelate.
 
 ## Voce 84 — 24/11/2026 · prova d'esame del quando: canarini sulla scala sbagliata, un controllo di una riga, lettura del codice non conforme
 
@@ -1150,6 +1166,14 @@ applicata a tutti) sono raccontati nell'archivio privato (`quadro_ricerca/docs/C
   quantità vicina; una corsa corta prima di quella vera lo scopre a poco prezzo, e ogni cambio scritto dopo deve dire che
   cosa aveva visto.
 - Questa voce esiste solo nell'elenco pubblico: l'elenco privato si ferma alla 81.
+
+## Voce 85 — 25/11/2026 · Progetto 2, Fase 0: controllo della voce 83 sul modello del quanto
+
+- Riguarda il Progetto 2, non cambia nessun numero di questo studio (testo completo: elenco privato, voce 85).
+- Nella Fase 0 del Progetto 2 l'audit sull'uso del futuro è stato scritto dopo il verdetto e riletto dal validatore
+  prima della chiusura; l'autore lo ratifica come deviazione, non come regola nuova.
+- **Aggiunta del 25/11/2026.** Nessun numero stampato nel rapporto cambia; le righe dello sweep di M59 nel registro
+  pubblico sono calcolate con le colonne congelate (voce 83, aggiunta sull'esito del controllo).
 
 ---
 

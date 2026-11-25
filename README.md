@@ -7,8 +7,9 @@ Dennis Gallicchio, 2025-2026.
 (when the market is about to move, by how much, which way) and for a way to turn it into a net gain after real costs,
 on several markets, verified on data not used to choose it. The plan and the mandates up to 17/11/2026 set the account
 of a retail client of a broker, 10 000-15 000 Swiss francs (CHF) and micro futures contracts, as a condition; from 17/11
-capital is reported apart; at the closure the author specifies that the figure was an example of a realistic account,
-not a ceiling (section 1). The work moved from a neural-network chain on gold (phase 1, an LSTM: long short-term memory
+capital is reported apart; in version 1.1 of the study (24/11) the author specifies that the figure was an example of a
+realistic account, not a ceiling (section 1). The research closed on 20/11/2026; version 1.0 of this study is of 22/11,
+version 1.1 (the exam trial of the "when") of 24/11 and version 1.2 (corrections, no number changed) of 25/11. The work moved from a neural-network chain on gold (phase 1, an LSTM: long short-term memory
 network) to a staged pre-registered pipeline with gradient-boosted trees (GBM: gradient boosting machine) on the
 Nasdaq-100, S&P 500 and gold micro futures (MNQ, MES, MGC), studied on the corresponding full-size contracts (NQ, ES,
 GC) (phase 2), and then to other futures, crypto, options and non-price information. The method grew stricter along the way: of the 112
@@ -23,7 +24,7 @@ campaign, and the last complete intraday system, on MNQ over 2020-2023, lost 28 
 "not detected", not "absent"). The one positive result is modest: a GBM predicts *when* a large move is coming (not
 *where*) with an AUC (the probability that a moment with the move gets a higher score than one without: 0.5 is chance,
 1 is perfect) of 0.84-0.86, almost all from clock and recent volatility, and the direction that comes with it does not
-pay the cost. Tested once after the closure on the 2024-2025 exam period, kept closed until then, that model holds on
+pay the cost. Tested once after the closure (on 24/11) on the 2024-2025 exam period, kept closed by the pipeline, that model holds on
 new data on the Nasdaq and the S&P 500 (AUC 0.886-0.895; on gold the trial does not decide), but there it beats a
 simple hour-plus-volatility rule by less than a useful margin, and the period had been touched by nearby trials, so
 even this is a research hypothesis. The only certified rule, a long
@@ -39,7 +40,7 @@ capital, and what was never tried (details in sections 4 and 6 below).
 
 The full report is [`report/RESEARCH_REPORT.md`](report/RESEARCH_REPORT.md), an English translation of the Italian
 original [`report/RAPPORTO_DI_RICERCA.md`](report/RAPPORTO_DI_RICERCA.md), which prevails where the two differ. This page
-summarises it; every number below is in the report, with its source label. An Italian version of this page is in
+summarises it; every number below is in the report, with its source label, or in the documents linked from it. An Italian version of this page is in
 [`README.it.md`](README.it.md).
 
 ---
@@ -58,8 +59,8 @@ after real costs, verified on data never used to build it, and from there read t
 intraday on gold and widened to other markets. The plan and the mandates up to 17/11/2026 set the account of 10 000-15 000
 Swiss francs as a condition (the plan: "the system must have a positive and stable net result after the real costs of
 a capital of 10,000-15,000 francs"; mandate of 7/11: "real constraint"; capital gates before the returns on 15/11 and
-17/11). From 17/11 the mandates ask for capital to be reported apart, without it excluding anything. At the closure
-(24/11) the author specifies that the figure was an example of a realistic account, not a ceiling: the aim was to find
+17/11). From 17/11 the mandates ask for capital to be reported apart, without it excluding anything. In version 1.1
+of the study (24/11; the research had closed on 20/11) the author specifies that the figure was an example of a realistic account, not a ceiling: the aim was to find
 the technique with the best signal and from there the capital it needs (report, section 3.1; what the documents measure
 with more capital is in [`docs/ANALYSES.md`](docs/ANALYSES.md#6-three-ideas-that-explain-the-result)). "Real costs" means the Interactive Brokers UK
 (IB UK, IBKR Pro) commission, the exchange and regulatory fees from the official price lists, and a spread measured on quotes
@@ -70,6 +71,8 @@ of the exact contract, with a floor of one tick (report, sections 3 and 5).
 This work was carried out by a single person, a firmware engineer, part-time, up to November 2026; the first trace
 kept is a commit of 16/03/2025 that captures a project already in existence. At first development was assisted by GitHub Copilot. Later it moved to Claude, with a multi-agent
 organisation with separate roles, as these tools changed during the project.
+
+Start of the work, as declared by the author (month and year): [DA COMPLETARE].
 
 The start date is uncertain (the sources disagree: report, section 2.4). Sealed plans and the three-role system
 exist from 10-11/09/2026; earlier work, without them, is described in the report and mostly falls outside the ledger.
@@ -146,7 +149,7 @@ The second diagram is the one of the report (section 2.2).
 
 | | phase 1: LSTM + GBM | phase 2: GBM + GBM | documents |
 |---|---|---|---|
-| period (2026) | July-August, closed in September | 11/10 to 13/11 | report [2.4](report/RESEARCH_REPORT.md) |
+| period (2026) | July-August, closed in September (written verdicts kept from 12/07; ledger rows from 29/08) | 11/10 to 13/11 | report [2.4](report/RESEARCH_REPORT.md) |
 | markets | micro gold (MGC), micro bitcoin (MBT) | research on GC, ES, NQ; every trade costed on MGC, MES, MNQ | [`phase1_lstm/`](phase1_lstm/README.md) · [`pipeline/`](pipeline/README.md) |
 | data | one-minute bars; the oldest campaigns used historical bars of IB UK, TwelveData, Binance and Coinbase | Databento one-minute bars of the CME (Chicago Mercantile Exchange) from 2017-01-01, one-minute best quotes of the micros for the spread | report 5.1 · [`docs/reproduce.md`](docs/reproduce.md) |
 | model inputs | 34 curated features | 93 causal columns; the "when" model uses 59 (volatility, clock, calendar) | [`pipeline/s02_ingressi/`](pipeline/s02_ingressi/README.md) |
@@ -159,7 +162,7 @@ The second diagram is the one of the report (section 2.2).
 | checks | internal certificates; parity check on minute and side only | sealed plan per stage, canaries, separate validator, bit-identical regeneration | report 6, 9.3 |
 | outcome | 14 techniques re-validated: 0 confirmed, 9 falsified, 3 undecided, 2 invalid | stage 6 falsified on 11/11; stages 7-10 never run | [summary](reports/2026-06_to_09/2026-09-08_lstm_chain_closure_and_revalidation.md) · [summary](reports/2026-10_to_11/stage6_selection.md) |
 
-**Did the trees beat the network?** On the "when", yes on gold; in money, neither chain pays its costs. The move to the
+**Did the trees beat the network?** On the "when", on gold they did better or as well (a reading after the fact); in money, neither chain pays its costs. The move to the
 trees dates from September (the chain was switched off by 14/09); two direct comparisons run on 08-12/10 then decided
 not to restore the chain ([all the numbers](docs/ANALYSES.md#3-the-network-against-the-trees-on-the-when); they come
 from private documents and carry no label of the report). The network of phase 1, as it was, loses against a GBM
@@ -172,7 +175,7 @@ network trained again from scratch with the same scheme as the GBM, tested on 20
 0.0025 of AUC, the rows on filled minutes are not measured, and on bitcoin and on the network there is no measurement
 ([details](docs/ANALYSES.md#3-the-network-against-the-trees-on-the-when)). Retraining costs about 10 minutes of CPU a
 month for the GBM and 12-15 hours for the network. By the rule written on 09/10, before the end of the third trial, the
-network was not eliminated, for three reasons: the first trial is not a comparison, no target is common to the three
+network was not eliminated, for three reasons: the first trial (a review of 7/10) is not a comparison, no target is common to the three
 trials, and the network is ahead in three bitcoin cells; the reading by market (gold: GBM adopted; the network stays
 archived) was chosen by the author on 12/10 after seeing the results. A third comparison, on 13-14/10
 ([summary](reports/2026-10_to_11/target_gbm_v2.md)), asked whether the instants chosen by the network hold opportunities
@@ -185,7 +188,7 @@ GBM stages, SHAP (SHapley Additive exPlanations: the weight of each column in a 
 [`docs/ANALYSES.md`](docs/ANALYSES.md).
 
 Later campaigns (long horizons, market families, non-price information, "last doubts", crypto) are in the report and in
-the ledger as results; their code depends on paid data and stays in the private archive.
+the ledger as results; their code was not cleaned up for publication, depends on the private archive and stays there.
 
 ## 5. Work done
 
@@ -198,7 +201,7 @@ campaigns registered by 14/11 form 47 families (report, sections 1 and 8.8).
 |---|---|---|---|---|---|
 | A · neural networks | does an LSTM on 1-minute bars predict when and which way? | micro gold, micro bitcoin | Aug-Sep, 14/10 | gains withdrawn; 0 of 14 confirmed | [phase1_lstm](phase1_lstm/README.md) · [LSTM re-validation](reports/2026-06_to_09/2026-09-08_lstm_chain_closure_and_revalidation.md) · [LSTM vs GBM](reports/2026-10_to_11/target_gbm_v2.md) |
 | B · trees on intraday direction | does a GBM predict direction at 1-480 minutes well enough to pay costs? | gold, bitcoin, Nasdaq, S&P | Sep-Oct | 0 of 192, 0 of 200, 0 of 168; right direction 49-52 % vs 51-59 % needed | [direction module](reports/2026-10_to_11/direction_module.md) · [break-even map](reports/2026-10_to_11/break_even_map.md) · [target to system](reports/2026-10_to_11/target_to_system_night.md) |
-| C · the "when" and the staged pipeline | does knowing when a large move comes, then its direction, give a system? | MNQ, MES, MGC | Oct-Nov, exam 24/11 | "when" real but mostly clock and volatility; selection falsified; MNQ −28 029 USD; on the 2024-2025 exam period the "when" holds on MNQ and MES (not decided on MGC) but beats an hour-plus-volatility rule there by less than a useful margin | [pipeline](pipeline/README.md) · [stage 3](reports/2026-10_to_11/stage3_labels.md) · [4](reports/2026-10_to_11/stage4_when.md) · [5](reports/2026-10_to_11/stage5_quantity_direction.md) · [6](reports/2026-10_to_11/stage6_selection.md) · [MNQ](reports/2026-10_to_11/night_mnq_intraday_system.md) · [exam: report 8.9](report/RESEARCH_REPORT.md) |
+| C · the "when" and the staged pipeline | does knowing when a large move comes, then its direction, give a system? | MNQ, MES, MGC | Oct-Nov, exam 24/11 | "when" measured (AUC 0.84-0.86 on 2019-2023), almost all clock and volatility; selection falsified; MNQ −28 029 USD; on the 2024-2025 exam period the "when" holds on MNQ and MES (not decided on MGC) but beats an hour-plus-volatility rule there by less than a useful margin | [pipeline](pipeline/README.md) · [stage 3](reports/2026-10_to_11/stage3_labels.md) · [4](reports/2026-10_to_11/stage4_when.md) · [5](reports/2026-10_to_11/stage5_quantity_direction.md) · [6](reports/2026-10_to_11/stage6_selection.md) · [MNQ](reports/2026-10_to_11/night_mnq_intraday_system.md) · [exam: report 8.9](report/RESEARCH_REPORT.md) |
 | D · classic rules | breakouts, momentum, trend, seasonality, mean reversion | several futures and crypto | Sep-Oct | 0 pass | [classic rules](reports/2026-06_to_09/2026-09-10_phase1_phase1b_classic_rules_long_history.md) · [eight strategies](reports/2026-10_to_11/eight_strategies.md) · [thirteen families](reports/2026-10_to_11/thirteen_families.md) |
 | E · more markets, trend, capital | does a basket or a longer horizon change the answer? | up to 49 futures | Sep-Nov | no market selectable; capital gate not passed | [margin map](reports/2026-10_to_11/multi_asset_margin_map.md) · [one rule, many assets](reports/2026-10_to_11/multi_asset_rules_ma.md) · [capital gate](reports/2026-10_to_11/micro_portfolio_trend_capital_gate.md) |
 | F · high frequency and quotes | is there direction at 1-240 minutes or on single trades? | gold, MNQ | Sep-Nov | 0 of 96; first-level quote imbalance at chance | [high frequency](reports/2026-10_to_11/high_frequency.md) |
@@ -219,7 +222,7 @@ the stage-4 "when" model only (report, 8.9). The confirmation data bought from 2
 
 ## 6. Results
 
-- **No net edge with a retail trader's means** (report, 8.1 and 13).
+- **No net edge was found with these means** (report, 8.1 and 13).
 - **The one positive result is "when", not "where", and it is modest.** The stage-4 model predicts whether a move of at least 0.75 typical ranges comes
   in the next 30 minutes, with an AUC of 0.864 on the Nasdaq, 0.853 on the S&P 500 and 0.839 on gold (2019-2023; the
   value of the model with the two partner columns made causal, equal to the third decimal to the frozen one); almost all of it is time of day and recent volatility; its label unit was redefined after the data were opened, and
@@ -228,7 +231,8 @@ the stage-4 "when" model only (report, 8.9). The confirmation data bought from 2
   (24/11).** After the closure the author opened the 2024-2025 exam period once, for this model only (no direction,
   gain, costs or system). With a sealed plan, one model trained on 2017-2023 (the 2024 fold was trained twice: the
   first, with the frozen columns, was discarded before any exam read) and measured on 2024-01-01 → 2025-09-26 against a time-of-day table (R1) and an
-  hour-plus-volatility logistic rule (R2), the validator's verdicts are: H1 (AUC above 0.80) confirmed on MNQ (0.8858)
+  hour-plus-volatility logistic rule (R2), the validator's verdicts are: H1 (AUC above 0.80; by the sealed plan it answers
+  "the model does not collapse on new data", not "the model is good": 0.80 is 0.04-0.06 below the 2019-2023 means) confirmed on MNQ (0.8858)
   and MES (0.8951), inconclusive on MGC (0.8146: the p does not pass the cumulative Holm correction); H2 (beats R2 by
   at least 0.01) falsified on MNQ (+0.0029, 95 % interval 0.0018-0.0040) and MES (+0.0046, 0.0034-0.0058), confirmed
   on MGC (+0.0135, 0.0112-0.0159); H3 (beats R1) confirmed on MNQ, inconclusive for power on MES and MGC. The outcome is
@@ -236,9 +240,11 @@ the stage-4 "when" model only (report, 8.9). The confirmation data bought from 2
   falsified, lower end of the 95 % interval of R2's AUC above 0.80), not on gold, and no gain was measured. The
   confirmed verdicts are research hypotheses: the period had been touched by nearby trials. Before the opening the
   trial stopped twice: first because two of the model's 59 columns used a filled minute of a gap still open (0.14-1.07 %
-  of the rows; effect on the AUC at most 2.6·10⁻⁴ per fold, erratum 83) and three canaries were written on the wrong
-  scale; then because a bit-identical comparison found three machine fields outside the admitted list (erratum 84); all
-  was settled by sealed amendment and notes before the single opening (report, 8.9).
+  of the rows; effect on the AUC at most 2.6·10⁻⁴ per fold, erratum 83), a null-world canary (CM-b) was written on the
+  wrong scale, another (CC-e) could not be run without exam rows and a start-up check had a one-line error; the critical
+  review of the amendment then found two more canaries (CP-a, CP-c) sized on the wrong scale; the second stop came
+  because a bit-identical comparison found three machine fields outside the admitted list (erratum 84); all was settled
+  by sealed amendment and notes before the single opening (report, 8.9).
 - **The most instructive error.** In August 2026 an internally certified gain of phase 1 came from an entry price
   taken 59 seconds before the information that chose it existed (report, 9).
 - **The certified slow system is not an edge.** Volatility-targeted long on ES: +246.8 % net vs +598.8 % for staying
@@ -256,9 +262,9 @@ the stage-4 "when" model only (report, 8.9). The confirmation data bought from 2
 |---|---|---|---|
 | 1 · data | continuous one-minute series of GC, ES, NQ; tradable prices and cost per side on the micros | rebuilt from scratch, bit-identical to the research runs | [`s01_dati`](pipeline/s01_dati/README.md) |
 | 2 · inputs | 93 causal columns | verified, with an independent count | [`s02_ingressi`](pipeline/s02_ingressi/README.md) · [indicator audit](reports/2026-10_to_11/indicator_audit_s1.md) |
-| 3 · labels | labels for "when", "how much" and "which way" | 20 of 36 cells confirmed by the sealed rule; integrated on 02/11, 205 of 205 label files identical | [`s03_etichette`](pipeline/s03_etichette/README.md) · [summary](reports/2026-10_to_11/stage3_labels.md) |
+| 3 · labels | labels for "when", "how much" and "which way" | 20 of 36 cells confirmed by the sealed rule (as a reordering on years already seen; erratum 48); integrated on 02/11, 205 of 205 label files identical | [`s03_etichette`](pipeline/s03_etichette/README.md) · [summary](reports/2026-10_to_11/stage3_labels.md) |
 | 4 · when | GBM on 59 columns of volatility, clock and calendar | AUC 0.864 / 0.853 / 0.839 (Nasdaq / S&P 500 / gold; with the two partner columns made causal, equal to the third decimal); the technical indicators add +0.001 to +0.0025, below the +0.015 written in advance: falsified on the indicators | [`s04_quando`](pipeline/s04_quando/README.md) · [summary](reports/2026-10_to_11/stage4_when.md) |
-| 5 · how much, which way | GBM regression on three markets; direction on Nasdaq and gold | direction at 30 minutes confirmed in 3 cells of 7, AUC 0.53-0.56; the break-even is 52.1 % correct directions on the Nasdaq (a share, not an AUC: different measures) | [`s05_quanto_verso`](pipeline/s05_quanto_verso/README.md) · [summary](reports/2026-10_to_11/stage5_quantity_direction.md) |
+| 5 · how much, which way | GBM regression on three markets; direction on Nasdaq and gold | direction at 30 minutes confirmed as a discovery on 2019-2023 in 3 cells of 7, never tested on new data, AUC 0.53-0.56; the break-even is 52.1 % correct directions on the Nasdaq (a share, not an AUC: different measures) | [`s05_quanto_verso`](pipeline/s05_quanto_verso/README.md) · [summary](reports/2026-10_to_11/stage5_quantity_direction.md) |
 | 4 · when, exam 2024-2025 (24/11) | the stage-4 model trained on 2017-2023 (two partner columns made causal; one model used on the exam) and measured on 2024-01-01 → 2025-09-26 against R1 and R2 | holds on Nasdaq and S&P 500 (AUC 0.8858 / 0.8951; on gold 0.8146, not decided), but beats R2 there by less than a useful margin (+0.0029, +0.0046); outcome negative | [report 8.9](report/RESEARCH_REPORT.md) · [errata 83-84](errata/ERRATA.md) |
 | 6 · selection | which trades to keep | 0 admissible cells of 32: falsified | [summary](reports/2026-10_to_11/stage6_selection.md) |
 | 7-10 | entry and exit, position size, adaptivity, final judgement | never run | [closure](reports/2026-10_to_11/goal_train_closure_change_of_ground.md) |
@@ -271,7 +277,7 @@ The same table for phase 1 is in section 4; the table of all 120 campaigns, with
 ## 7. Costs, speed and capital
 
 A retail client pays the non-member exchange fee (about four times the member fee on micro index futures), the first
-commission tier, and the spread; it sees snapshots every 250 ms and sits about 113 ms round-trip from Chicago, against
+commission tier, and the spread; it sees snapshots every 250 ms and sits about 113 ms round-trip from Chicago (measured between servers from Zurich), against
 latency races of 5-10 microseconds (measured on FTSE 100 stocks); and a single full-size Nasdaq contract needs ten times the margin of a micro.
 With 15 000 CHF one line of work stopped on capital before any return was read (a trend portfolio of micros: two
 asset classes of the three needed), and capital also rules out holding a micro on gold, S&P, Nasdaq, oil or silver at a
@@ -294,7 +300,9 @@ nearby campaigns, so its positive verdicts are research hypotheses, not independ
 on the fallback model (the planned model was out of credits); the basis of the power of H1 was chosen after seeing the
 2019-2023 folds, and so was the rule that decides the outcome, "H2 falsified when the whole 95 % interval of the
 advantage is below 0.01" (without it the outcome would have been undecided); R1 is a static table against a model with adaptive columns; one model served 21 months without retraining
-(report, 8.9 and 10.1). Not tried: the full order book and millisecond trades, execution below one second, CME order
+(report, 8.9 and 10.1). The downstream results (stages 5 and 6, the trial "from the when to the system", the complete
+system on MNQ) were computed with the non-causal "when" model, frozen with the two columns of erratum 83: the effect of
+the correction on them is not measured (it was measured only on the "how much" model M59, errata 83 and 85). Not tried: the full order book and millisecond trades, execution below one second, CME order
 flow, stages 7-10 of the pipeline, the 2024-2025 exam for direction, size and system (only the "when" was tested on it),
 trend on 20-30 markets (not operable with this capital), real option prices (report, 8.4 and the last column of 8.1).
 
@@ -318,13 +326,14 @@ trend on 20-30 markets (not operable with this capital), real option prices (rep
 |---|---|
 | [`report/`](report/) | the research report ([English](report/RESEARCH_REPORT.md), [Italian original](report/RAPPORTO_DI_RICERCA.md)), [verified references](report/VERIFIED_REFERENCES.md), figures |
 | [`ledger/`](ledger/README.md) | the public ledger of the trials (7 320 rows), campaign summaries, method-coverage table, builders |
-| [`errata/`](errata/ERRATA.md) | every error found, numbered 1-84, with its effect on the numbers (English and Italian) |
+| [`errata/`](errata/ERRATA.md) | the errors recorded from 11/10/2026, numbered 1-85, plus the case of 31/08 and the counts of the agent error log of September, with their effect on the numbers (English and Italian) |
 | [`phase1_lstm/`](phase1_lstm/README.md) | code of the LSTM chain, switched off, with the story of the look-ahead error |
 | [`pipeline/`](pipeline/README.md) | code of the staged pre-registered pipeline, one README per stage, a synthetic example |
 | [`reports/`](reports/README.md) | English summaries of the 112 campaigns registered by 14/11, written before 18/11 for an earlier draft (some carry older cost figures; the report and the ledger prevail) |
 | [`data/`](data/) | the public cost file: official fees with URL and date, no measured spreads |
 | [`docs/ANALYSES.md`](docs/ANALYSES.md) | what was analysed, technique by technique: the steps of the two phases, the sweeps, SHAP, the network against the trees, the attempts to monetise the signal, capital |
 | [`docs/reproduce.md`](docs/reproduce.md) | what data to buy again, from whom, for which symbols, schemas and dates; the order of the pipeline and what cannot be reproduced from this repository alone |
+| [`docs/PRICE_LIST_SOURCES.md`](docs/PRICE_LIST_SOURCES.md) | every figure read from a Wayback Machine copy of a CME or IBKR page, with the original link to check it in a browser |
 | [`scripts/`](scripts/) | builders of the public cost file, the method-coverage table and the campaign-summary index |
 
 **Reproducible from this repository alone:** every count of the ledger and the cumulative Holm correction (report,

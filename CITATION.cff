@@ -7,13 +7,17 @@ abstract: >-
   errata, and code of the two phases (an LSTM chain and a staged pre-registered pipeline with gradient-boosted trees),
   without market data. No net edge was found with these means. Version 1.1 adds the single exam trial of the "when"
   model on 2024-2025: on the Nasdaq and the S&P 500 it holds on new data but beats a simple hour-plus-volatility rule
-  by less than a useful margin; on gold the trial does not decide.
+  by less than a useful margin; on gold the trial does not decide. The outcome of the trial is negative, and the period
+  had already been touched by nearby trials, so its positive verdicts remain research hypotheses. Version 1.2 changes
+  no number: it completes the errata and the list of price-list sources.
 type: dataset
 authors:
   - given-names: Dennis
     family-names: Gallicchio
-version: "1.1"
-date-released: "2026-11-24"
+version: "1.2"
+date-released: "2026-11-25"
+# Start of the work as declared by the author (month and year): [DA COMPLETARE]
+# (CFF 1.2.0 has no field for the start of the work; the uncertain start is discussed in the report, section 2.4.)
 license:
   - CC-BY-4.0
   - Apache-2.0
@@ -33,3 +37,4 @@ references:
         family-names: Gallicchio
     year: 2026
     license: Apache-2.0
+    repository-code: "https://github.com/gallicchiod/prereg-research-agents"

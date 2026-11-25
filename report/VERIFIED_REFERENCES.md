@@ -9,8 +9,10 @@ are transcribed from the page opened.
 
 **Levels.** *full text*: the article, or the authors' version indicated, was opened and read at the point cited.
 *abstract*: a page with the abstract was opened (publisher, IDEAS/RePEc, EconPapers, NBER, arXiv, university
-repository, authors' website); the source is cited only for what the abstract says. Of the 50 entries, 41 are at the
-*abstract* level; of the 9 at the *full text* level, 7 were read only in the abstract or on the first page.
+repository, authors' website); the source is cited only for what the abstract says. Of the 50 entries reopened on
+21/11/2026, 41 are at the *abstract* level; of the 9 at the *full text* level, 7 were read only in the abstract or on the
+first page. The two entries added on 22/11/2026 bring the bibliography to 52: Holm (1979), *full text*, and Aquilina et
+al. (2022), *abstract*.
 
 **Third-party copies.** Where the text was read on a copy of a protected article put online by third parties, the
 address of that copy is not given: the DOI (or the JSTOR identifier) of the published article is given instead, with
@@ -542,5 +544,5 @@ indications below only say where to look, and they do not enter the report until
 
 | strand | why the report needs it | candidates to search for and open |
 |---|---|---|
-| predictability of volatility within the day (hourly seasonality, persistence) | the project's "when" is almost entirely clock and recent volatility (section 8.2): the literature on this says how much of that result is already known | work on the intraday periodicity of volatility and on its persistence, for example by T. G. Andersen and T. Bollerslev [TO BE VERIFIED: exact reference] |
-| sequential control of multiple testing (tests repeated over time, always-valid p-values) | the cumulative ledger is a correction that grows trial after trial (section 6.5): sequential methods deal with exactly this case | sequential analysis and *online* control of the FDR or the FWER [TO BE VERIFIED: exact references] |
+| predictability of volatility within the day (hourly seasonality, persistence) | the project's "when" is almost entirely clock and recent volatility (section 8.2): the literature on this says how much of that result is already known | work on the intraday periodicity of volatility and on its persistence, for example Andersen, T. G. and Bollerslev, T. (1997), Intraday periodicity and volatility persistence in financial markets, *Journal of Empirical Finance* 4(2-3), 115-158, doi:10.1016/S0927-5398(97)00004-2 (bibliographic data checked on the Crossref record of the DOI, https://api.crossref.org/works/10.1016/S0927-5398(97)00004-2, 25/11/2026; the text has not been read) |
+| sequential control of multiple testing (tests repeated over time, always-valid p-values) | the cumulative ledger is a correction that grows trial after trial (section 6.5): sequential methods deal with exactly this case | sequential analysis and *online* control of the FDR or the FWER, for example Foster, D. P. and Stine, R. A. (2008), α-investing: a procedure for sequential control of expected false discoveries, *Journal of the Royal Statistical Society Series B* 70(2), 429-444, doi:10.1111/j.1467-9868.2007.00643.x; Javanmard, A. and Montanari, A. (2018), Online rules for control of false discovery rate and false discovery exceedance, *The Annals of Statistics* 46(2), 526-554, doi:10.1214/17-AOS1559 (bibliographic data checked on the Crossref records of the two DOIs, https://api.crossref.org/works/, 25/11/2026; the texts have not been read) |
