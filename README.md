@@ -9,14 +9,14 @@ on several markets, verified on data not used to choose it. The plan and the man
 of a retail client of a broker, 10 000-15 000 Swiss francs (CHF) and micro futures contracts, as a condition; from 17/11
 capital is reported apart; in version 1.1 of the study (24/11) the author specifies that the figure was an example of a
 realistic account, not a ceiling (section 1). The research closed on 20/11/2026; version 1.0 of this study is of 22/11,
-version 1.1 (the exam trial of the "when") of 24/11 version 1.2 (corrections, no number changed) of 25/11 and version 1.2.1 (wording and order-of-magnitude costs after the final review, no result changed) of 26/11. The work moved from a neural-network chain on gold (phase 1, an LSTM: long short-term memory
+version 1.1 (the exam trial of the "when") of 24/11, version 1.2 (corrections, no number changed) of 25/11, version 1.2.1 (wording and order-of-magnitude costs after the final review, no result changed) of 26/11 and version 1.3.0 (the extension of 26/11, no trial run) of 26/11. The work moved from a neural-network chain on gold (phase 1, an LSTM: long short-term memory
 network) to a staged pre-registered pipeline with gradient-boosted trees (GBM: gradient boosting machine) on the
 Nasdaq-100, S&P 500 and gold micro futures (MNQ, MES, MGC), studied on the corresponding full-size contracts (NQ, ES,
 GC) (phase 2), and then to other futures, crypto, options and non-price information. The method grew stricter along the way: of the 112
 campaigns registered by 14/11/2026, 88 had a plan sealed before the numbers, 46 had a power calculation or a
 positive control written before the measurement, and a separate validator issued the verdict in 24; the full method
-was in force only from 11-12/11/2026. The trials are recorded in a ledger: 7 320 rows in 120 campaigns, 4 117 of them
-with a p-value, from 29/08/2026 to 24/11/2026, with known gaps. From 09/10/2026 futures costs come from one file of
+was in force only from 11-12/11/2026. The trials are recorded in a ledger: 7 356 rows in 127 campaigns, 4 117 of them
+with a p-value, from 29/08/2026 to 26/11/2026, with known gaps. From 09/10/2026 futures costs come from one file of
 official broker and exchange price lists.
 
 **Main conclusions.** No net edge was found with these means: no directional rule passed the gain criterion of its own
@@ -209,6 +209,7 @@ campaigns registered by 14/11 form 47 families (report, sections 1 and 8.8).
 | J · carry and funding rate | does collecting perpetual funding beat the risk-free rate? | BTC, ETH, SOL | Oct-Nov | 12 of 12 variants fail the account criterion | [exchange carry](reports/2026-10_to_11/exchange_carry.md) · [funding](reports/2026-10_to_11/final_b6_funding.md) |
 | K · the slow system | does a volatility-targeted long position meet an investment criterion? | ES, gold | Sep-Oct | ES passes, gold at the limit; not an edge | [certification](reports/2026-06_to_09/2026-09-13_long_per_asset_certification_track_a.md) · [official costs](reports/2026-10_to_11/long_per_asset_ibkr_costs.md) |
 | L · non-price information | CFTC (US Commodity Futures Trading Commission) positions, announcement days, auctions, futures curve | 127 source-market pairs | 19-20/11 | no test reaches 60 % power | [campaign table](ledger/campaign_summary.md) |
+| M · extension | do trade volumes, direction at days to months on long histories, or full-size contracts with more capital give an edge? | MNQ; French sectors and countries from 1926; NG, CL, NQ | 26/11 | no trial run: closed for power below 60 %, for the data budget (5-minute volumes) or with power not computable; closure clause triggered | [report, 8.10-8.11](report/RESEARCH_REPORT.md) |
 
 Data: for the final pipeline, Databento CME one-minute bars from 2017-01-01 and daily bars from 2010-06-06, and
 one-minute best quotes of the micros for the spread; other campaigns used spot gold, options, Cboe volatility indices,
@@ -254,6 +255,25 @@ the stage-4 "when" model only (report, 8.9). The confirmation data, from 28/09/2
   criterion, its 49 markets were chosen in 2026 (survivorship), it is closed under the sealed rules and not operable
   below 100 000 dollars. The other near cases, and why none is an edge, are in the report (8.7).
 
+### The extension of 26/11 and the closure clause (version 1.3.0)
+
+On 26/11 the author reopened the study on three lines left open: trade volumes on the micro Nasdaq (the imbalance
+between aggressive buying and selling), direction at days, weeks and months on long histories (the sector and country
+portfolios of the Kenneth French Data Library from 1926), and a final pass over the 35 lines of the coverage map still
+without a trial. Then came a last campaign with more capital: the full-size contracts NQ, ES and GC cost less than the
+micros in proportion to the notional, and a scenario on 1 424 gross results already recorded picked three candidates.
+**No trial was run.** The power was computed before the data, with rules written beforehand and checked by a
+validator with its own code. Almost every question was closed for power below 60 %: the 12-month trend at 1.2 %, the
+three candidates with the full-size contract between 0.07 % and 2.1 %. The 5-minute volumes reached 62 % for direction
+(not for paying the costs), but the data would have cost 30 to 60 times the budget and the following delegation
+excluded purchases, so that question was closed for the budget. For ADX and DMI (indicators of the strength and
+direction of a trend, computed from daily highs and lows) and for the weekly ETF flows the power could not be
+computed. Eighteen closed questions entered the
+ledger. A clause sealed before the last campaign triggered: **the search for an edge is closed for
+every capital up to 250 000 francs and for all the data already in house**, and it reopens only with a new datum never
+used or a documented change of costs, always with one question and a sealed plan. From about 62 000 francs one
+full-size S&P 500 fits, from about 88 000 gold, from about 115 000 the Nasdaq (report, 8.10 and 8.11).
+
 ### Results stage by stage (phase 2)
 
 | stage | what it produced | outcome | documents |
@@ -268,7 +288,7 @@ the stage-4 "when" model only (report, 8.9). The confirmation data, from 28/09/2
 | 7-10 | entry and exit, position size, adaptivity, final judgement | never run | [closure](reports/2026-10_to_11/goal_train_closure_change_of_ground.md) |
 | whole system on MNQ | complete intraday system, 2020-2023 | −28 029 USD net, p 0.81, power 8 % | [summary](reports/2026-10_to_11/night_mnq_intraday_system.md) |
 
-The same table for phase 1 is in section 4; the table of all 120 campaigns, with counts and verdicts, is
+The same table for phase 1 is in section 4; the table of all 127 campaigns, with counts and verdicts, is
 [`ledger/campaign_summary.md`](ledger/campaign_summary.md), and the index of the campaign summaries is
 [`reports/README.md`](reports/README.md).
 
@@ -323,8 +343,8 @@ trend on 20-30 markets (not operable with this capital), real option prices (rep
 | folder | content |
 |---|---|
 | [`report/`](report/) | the research report ([English](report/RESEARCH_REPORT.md), [Italian original](report/RAPPORTO_DI_RICERCA.md)), [verified references](report/VERIFIED_REFERENCES.md), figures |
-| [`ledger/`](ledger/README.md) | the public ledger of the trials (7 320 rows), campaign summaries, method-coverage table, builders |
-| [`errata/`](errata/ERRATA.md) | the errors recorded from 11/10/2026, numbered 1-85, plus the case of 31/08 and the counts of the agent error log of September, with their effect on the numbers (English and Italian) |
+| [`ledger/`](ledger/README.md) | the public ledger of the trials (7 356 rows), campaign summaries, method-coverage table, builders |
+| [`errata/`](errata/ERRATA.md) | the errors recorded from 11/10/2026, numbered 1-86, plus the case of 31/08 and the counts of the agent error log of September, with their effect on the numbers (English and Italian) |
 | [`phase1_lstm/`](phase1_lstm/README.md) | code of the LSTM chain, switched off, with the story of the look-ahead error |
 | [`pipeline/`](pipeline/README.md) | code of the staged pre-registered pipeline, one README per stage, a synthetic example |
 | [`reports/`](reports/README.md) | English summaries of the 112 campaigns registered by 14/11, written before 18/11 for an earlier draft (some carry older cost figures; the report and the ledger prevail) |

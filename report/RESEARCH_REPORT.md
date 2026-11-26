@@ -1,6 +1,6 @@
 # Is there a net edge for a retail trader in micro futures? A pre-registered study
 
-*Version 1.2.1 of 26/11/2026 (wording after the final review; three costs written as an order of magnitude; no result changed), 1.2 of 25/11/2026 (1.1 of 24/11/2026, 1.0 of 22/11/2026), study closed; what changes in 1.1 is in errata 82-84, and 1.1 adds the exam trial of the "when" on 2024-2025 (section 8.9); 1.2 changes no number: it completes the errata as one list 1-85 and adds the list of price-list sources (`docs/PRICE_LIST_SOURCES.md`). English translation of the Italian original, [`RAPPORTO_DI_RICERCA.md`](RAPPORTO_DI_RICERCA.md) ("Esiste un guadagno netto per un privato sui future micro? Uno studio con piani sigillati"); where the two differ, the Italian text prevails. The ledger counts 7 320 trial rows [N1].*
+*Version 1.3.0 of 26/11/2026 (adds the extension of 26/11: sections 8.10 and 8.11, new rows in the coverage map of section 8.1 and in appendix D; ledger counts updated with the 36 rows of 25-26/11; no earlier result changed), 1.2.1 of 26/11/2026 (wording after the final review; three costs written as an order of magnitude; no result changed), 1.2 of 25/11/2026 (1.1 of 24/11/2026, 1.0 of 22/11/2026), study closed; what changes in 1.1 is in errata 82-84, and 1.1 adds the exam trial of the "when" on 2024-2025 (section 8.9); 1.2 changes no number: it completes the errata as one list 1-85 and adds the list of price-list sources (`docs/PRICE_LIST_SOURCES.md`). English translation of the Italian original, [`RAPPORTO_DI_RICERCA.md`](RAPPORTO_DI_RICERCA.md) ("Esiste un guadagno netto per un privato sui future micro? Uno studio con piani sigillati"); where the two differ, the Italian text prevails. The ledger counts 7 356 trial rows [N1].*
 
 **Author:** Dennis Gallicchio
 
@@ -34,7 +34,7 @@ full-size contracts; in the course of the work the question widened to other fut
 information other than price.
 
 The answer, within the scope of the project, is that **no net advantage was found**. The ledger of the trials counts
-7 320 rows in 120 campaigns, 4 117 of them with a p-value, dated from 29/08/2026 to 24/11/2026 [N1] [N2]. The 112
+7 356 rows in 127 campaigns, 4 117 of them with a p-value, dated from 29/08/2026 to 26/11/2026 [N1] [N2]. The 112
 campaigns registered up to 14/11 group into 47 families (a family brings together the rows of one line of work, as the
 table of gross returns of 19/11 groups them) [C239] and into the 12 chapters of the coverage map (section 8.1). No
 directional rule passed the gain criterion of its own campaign; some measurements of direction were confirmed as
@@ -56,7 +56,12 @@ data (AUC 0.886 and 0.895; the AUC is the probability that the model gives a hig
 than to one without: 0.5 is chance, 1 is perfect), on gold (0.815) the trial does not decide; but on the Nasdaq and the
 S&P 500 it beats a simple hour-plus-volatility rule by less than the useful margin, and the outcome of the trial is
 negative, as written before the data. The exam period had already been touched by nearby trials: the positive verdicts
-remain research hypotheses (section 8.9) [N178] [N182].
+remain research hypotheses (section 8.9) [N178] [N182]. An extension of 26/11 (trade volumes on the micro Nasdaq,
+direction at days to months on a century of sector data, a final coverage pass, and a last campaign on full-size
+contracts with capital up to 250 000 francs) ran no trial: almost every question was closed for power below 60 %; the
+direction from 5-minute volumes reached 62 % but its data cost 30-60 times the budget, so it was closed for budget; for
+ADX, DMI and the ETF flows the power could not be computed; and the closure clause sealed beforehand triggered
+(sections 8.10 and 8.11) [N202] [N203].
 
 The project leaves three things that may be of use to others: a ledger of the trials, including the failures and the
 cells declared and never run, with its declared gaps (section 10.4); a method (plans sealed before the numbers, checks
@@ -64,7 +69,8 @@ with a known outcome, look-ahead checks also on entry and exit prices, cumulativ
 minimum power, internal recomputation with separate code); and a list of errors. At 21/11/2026 the private list has 81
 numbered entries [N10], and the public errata (`errata/ERRATA.md`, in English and in Italian) report all of them, plus
 entries 82-84 of version 1.1 and entry 85, which concerns only the follow-up project (Project 2) and changes no number
-printed in this report (the rows of the M59 sweep in the public ledger are computed with the frozen columns, entry 83); in
+printed in this report (the rows of the M59 sweep in the public ledger are computed with the frozen columns, entry 83), and entry 86 of the extension (section 8.10), which changes no published
+number; in
 the agents' error log, kept from 16 to 18/09 with an organisation of roles earlier than the one described here, 55
 rows out of 65 name the validation agent as the discoverer [N134]. The most instructive case is from 31/08/2026: a
 result certified internally as a gain was produced by an entry price taken 59 seconds before the information that
@@ -229,6 +235,7 @@ its first commit on 16/03/2025 [N157].
 | 17-19/11 | long horizons; market families; "last doubts" with a closing rule written beforehand [N33] | the closing rule triggers on 19/11 |
 | 19-20/11 | information other than price (CFTC positions, calendars, curves) [N34] | no trial with sufficient power; research closed on 20/11 |
 | 24/11 | exam trial of the "when" on 2024-2025, authorised by the author after the closure [N169] | on the Nasdaq and the S&P 500 the model holds on new data, but beats the hour-plus-volatility rule by less than the useful margin; on gold the trial does not decide (section 8.9) |
+| 26/11 | extension: trade volumes, direction at days to months, coverage pass, last campaign on full-size contracts and capital [N194] | no trial run: closed for power below 60 %, for the data budget (5-minute volumes) or because the power could not be computed; the closure clause triggers (sections 8.10 and 8.11) |
 
 ### 2.5 The two public repositories
 
@@ -283,9 +290,10 @@ The criterion was made operational with four tools, introduced step by step.
    written.
 3. **Correction for multiple trials over the cumulative ledger.** Every p-value is judged against all the trials already
    run on the same underlying, not only against those of its own campaign (section 6.5). At the end of the project the
-   Nasdaq perimeter counts 1 338 trials, the S&P 500 one 1 009 and the gold one 2 346 [N8]; the threshold of the first
-   trial, at 5 %, thus falls to 3.74·10⁻⁵, 4.96·10⁻⁵ and 2.13·10⁻⁵ [N9]. In version 1.0 of 22/11 the perimeters were
-   1 335, 1 006 and 2 343; the three extra rows per perimeter are the exam trial of 24/11.
+   Nasdaq perimeter counts 1 351 trials, the S&P 500 one 1 013 and the gold one 2 350 [N8]; the threshold of the first
+   trial, at 5 %, thus falls to 3.70·10⁻⁵, 4.94·10⁻⁵ and 2.13·10⁻⁵ [N9]. In version 1.0 of 22/11 the perimeters were
+   1 335, 1 006 and 2 343; the exam trial of 24/11 added three rows per perimeter (1 338, 1 009, 2 346), and in version
+   1.3.0 phase 0 of Project 2 (25/11) added four per perimeter and the extension of 26/11 nine on the Nasdaq.
 4. **Closed periods.** The years from 2024-01-01 to 2025-09-26 were reserved as the final exam, to be opened only once
    and only by the author; the data from 28/09/2025 were a second confirmation [N40]. Up to the closure neither was
    opened, because no trial got that far; on 24/11 the author opened the exam period once, for the "when" model only
@@ -724,8 +732,9 @@ Every new idea starts from a plan written before looking at the data: hypothesis
 benchmark, universe and periods, costs, exact number of p-values in the family, power against the effect in the
 literature, and the criterion that, if observed, closes the hypothesis. The plan is **sealed**: its sha256 fingerprint
 is computed, recorded with the time in a separate file and placed under version control. After the seal the plan is
-not touched; a change is a sealed amendment, allowed only before the real data. In the project there are 90 seal files
-in the seal folder of the final pipeline, 86 at the closure of 22/11 plus the 4 of the exam trial [N51] [N185]. The seal does not prevent mistakes, but it makes every deviation
+not touched; a change is a sealed amendment, allowed only before the real data. In the project there are 93 seal files
+in the seal folder of the final pipeline: 86 at the closure of 22/11, plus the 4 of the exam trial, the 2 of phase 0 of
+Project 2 (25/11) and the closure clause of the last campaign of the extension (26/11) [N51] [N185] [N199]. The seal does not prevent mistakes, but it makes every deviation
 visible: sections 7 and 10 report several.
 
 ### 6.3 Canaries
@@ -777,7 +786,7 @@ for the first time to a measurement [N52]. The final rule: N is the number of le
 underlying (for gold: GC, MGC and the names of the gold future used by the older campaigns; spot gold is a different
 instrument), and the rows without p, such as the cells counted by a plan and never run, enter with p = 1, so that N
 does not shrink to the measured cells only. A row leaves N only if it is explicitly marked as "outside the cumulative
-N" (measurements that are not trials, power calculations): in the final ledger there are 15 [N1].
+N" (measurements that are not trials, power calculations): in the final ledger there are 21 [N1].
 
 With N this large and with these thresholds, a small effect measured on the years 2019-2023, which every trial has
 already used, would not pass the cumulative correction with the power of these trials. This is intended: it is the
@@ -792,21 +801,21 @@ trial of 24/11 (section 8.9) [N7]. The number should be read with four caveats.
   5·10⁻⁵ [N124]. The 22 that pass are those with p up to 5·10⁻⁵, except one: the gold exam row at 5·10⁻⁵, above the
   gold threshold. In 44 of the 47
   campaigns that have at least one p, the smallest recorded p is above 4.97·10⁻⁵, the highest of the three thresholds
-  at the closure of 22/11 (4.96·10⁻⁵ today, with the same count): for example 3.3·10⁻⁴ in phase B of stage 3, 10⁻³ in the thirteen families of rules, 0.005 in phase B of stage 5 and
+  at the closure of 22/11 (4.94·10⁻⁵ today, with the same count): for example 3.3·10⁻⁴ in phase B of stage 3, 10⁻³ in the thirteen families of rules, 0.005 in phase B of stage 5 and
   0.01 in the sweep of stage 3 [N126]; in several of these the limit was set by the number of replicas (0.005 in
   stages 4 and 5, 1/2 000 in stage 6) [N53]. Where the floor is above the threshold, the cumulative threshold was
   unreachable by construction and the campaign's criterion applies; the cumulative count became a gate only from 11/11
   (the return on stage 5 and the "when" without direction had it among their conditions), before that it was
   information. Before 12/11
   the only campaign with a p below 4.97·10⁻⁵ is the pre-analysis of 16/10, and only on volatility measurements [N124]
-  [N126]; among the direction trials with 49 999 replicas the smallest p is 0.0052 [N127]. The 3 203 rows without p
+  [N126]; among the direction trials with 49 999 replicas the smallest p is 0.0052 [N127]. The 3 239 rows without p
   enter with p = 1 [N124].
 - **The sensitivity to N.** The Ns are lower bounds (section 10.4). With a larger N the rows that pass decrease: on the
   ledger of 21/11 the four of gold and the four of the Nasdaq passed only as long as N stayed below 2 500, one of the six
   of the S&P 500 only up to 1 023; with N one and a half times that of the ledger 9 rows would have passed, with N
   doubled 5 [N125]. The count was not redone with the rows of the exam trial.
 - **Only three perimeters.** The cumulative correction was done on the three main underlyings, which contain at least
-  4 681 of the 7 320 rows [N114]. The trials on crypto, on the other futures, on exchange-traded funds and on options do
+  4 708 of the 7 356 rows [N114]. The trials on crypto, on the other futures, on exchange-traded funds and on options do
   not have a cumulative perimeter, and some pass the correction of their own campaign: for example the direction of
   bitcoin at short horizons in the broad exploration (section 8.1, chapter I) [N78].
 - **A count that is partly retrospective.** The cumulative count per underlying has been a gate only since 11/11
@@ -1010,7 +1019,7 @@ The roles ran on different models: the design and control roles on top-tier mode
 model, and for seals, final verdicts and reviews the most capable model available; when that model was not available
 because credits had run out, the task was relaunched on a fallback model and the fallback was written in the report
 (so also in the exam trial of 24/11, entirely on Opus 5.5: section 8.9). The model column in the ledger is filled only
-from 21/10 onwards, for 3 367 rows [N112]: for the earlier trials no
+from 21/10 onwards, for 3 403 rows [N112]: for the earlier trials no
 source records it. As an example, the last campaign with strategy trials, of 19/11, consumed about 6.33 million
 subagent tokens [N66]. Working time and money spent (data, subscriptions, model usage) are not accounted for as a
 whole: some campaign summaries report single data purchases or spending caps, but there is no total; token
@@ -1041,9 +1050,14 @@ tested.
 | **J · Carry and funding rate** (October-November) [N79] | does collecting the funding rate of perpetuals earn more than the risk-free rate? | strategies on a crypto exchange (4/10); rate used in reverse; collecting the rate on BTC, ETH, SOL with twelve variants (19/11) | 6, 2, 12 rows | 12 variants out of 12 do not pass the account criterion; it is not a statistical refutation | two variants above the T-bill over two years but not after removing a quarter; the trial of 19/11 is a widened replica of the one of 4/10, with 20 months out of 24 in common, not a second independent no [N131] | insufficient at 1× leverage (at most 0.3 %); at 3× leverage 86 % only with the most favourable rate, 11 % with a rate close to the observed one [N131] | other exchanges, less frequent rebalancing, resting orders |
 | **K · The slow system** (September-October) [N80] | does a long position with regulated risk satisfy an investment criterion? | volatility target of 10 % a year with monthly rebalancing on ES and gold; portfolio of volatility-managed ETFs | 3, 17 rows | ES passes, gold at the limit, bitcoin withdrawn; the ETF portfolio does not beat the fixed 60/40 significantly | it is market exposure, not an advantage (section 8.3) | not computed: criterion without a null hypothesis | — |
 | **L · Information other than price** (19-20/11) [N81] | do CFTC positions, announcement days, auctions, the futures curve predict? | 1 087 rows already in the ledger reread by class; 127 source-market pairs mapped; power of ten trials with a sealed yardstick | 1 087 reread; 10 declared, 0 started | no trial at 60 % power | the outcome depends on the reduction of the published effect to 42 % | insufficient: no trial at 60 %; the highest, a composite, 19.6 % | 71 pairs without an estimate; the step with prices |
+| **M · Extension: trade volumes** (26/11) [N195] [N198] | does the imbalance of aggressive trades add direction on MNQ at 5-60 minutes, enough to pay the costs? | power only, before buying the trades: 12 cells in phase A, 8 questions in phase B | 8 rows, 0 run | closed for power; V-5 for the data budget | the effect at minutes is small; at 5 minutes the direction question reaches 62 %, but paying the costs has power 0 and the data cost 30-60 times the budget | insufficient: 62 % only for V-5 direction (closed by the author without purchase), the others at most 2.3 % | the trades themselves; MES; volumes on the exam period |
+| **M · Extension: days to months** (26/11) [N196] [N198] | is there a direction at days to months on long histories that beats staying long? | power only: trend, rotation of sectors and countries, ADX and DMI on the French data from 1926 and long indices | 7 rows, 0 run | closed for power; ADX, DMI and ETF flows not computable | 12 sectors with correlation 0.83: a century is worth 1.2-1.4 independent markets; effect reduced to 42 % | insufficient: G1 1.2 % (38.5 % without decay), the others at most 1.3 % | ADX and DMI with highs and lows (no free source); ETFs since the 1990s |
+| **M · Extension: coverage pass** (26/11) [N197] | which lines are left without a trial, and could any be run? | 35 lines reviewed: status, reason, what is needed, cost | 0 | no line at 60 % power; no trial proposed | data paid for, or power too low at the cumulative threshold | insufficient: the closest, weekly ETF flows, about 38 % only in the most optimistic case, and not causal | the 35 lines of the pass |
+| **M · Extension: full-size contracts and capital** (26/11) [N200] [N201] [N202] | with capital up to 250 000 francs and full-size contracts, does a rule already measured pay? | costs and capital per contract; scenario on 1 424 recorded gross results; power of 3 candidates | 3 rows, 0 run (the scenario is not a trial) | 313 rows of 1 349 with positive net at the point, none had passed its own criterion; 3 candidates not examinable; closure clause triggered | the full-size contract saves a fraction of a basis point on the indices; candidates' effects 2.8-5.6 times below what 60 % needs | insufficient: 0.07-2.1 % | the exam period 2024-2025 (block 4 not started) |
 | **Z · Never run** [N82] | — | cells declared in the plans and never run | 283 rows without a date, plus 1 sealed and never launched | they count in N with p = 1 | data not in house or no market selected | — | — |
 
-The rows are taken, in abbreviated form, from the project's coverage map and its addition of 20/11. In some places the
+The rows are taken, in abbreviated form, from the project's coverage map and its addition of 20/11; the four "M" rows
+are added in version 1.3.0 from the extension of 26/11 (section 8.10). In some places the
 sources do not agree on the count (for example the trial "from the when to the system" declares 506 trials, the ledger
 has 503 with a p on 1 072 rows, the verdict speaks of 494 rows with a p in the decisive blocks) [N4]; the report gives
 the ledger number where there is one and flags the difference in the accompanying file.
@@ -1146,7 +1160,7 @@ The map also says where the work did not reach. The main items:
   threshold of 3.70·10⁻⁵ [N94]. The pilot's N is the count of its plan: 1 336 rows already in the Nasdaq perimeter,
   counted with two multi-instrument rows that the exact perimeter excludes, plus the 15 the pilot would have added; the
   pilot did not start and added no rows, and the perimeter at the closure of 22/11, 1 335, included a row that entered
-  later (the final perimeter, 1 338, also includes the three rows of the exam trial) [N94] [N8]. A trial of flow as direction within the return to stage 5 was never run, with
+  later (the perimeter of 24/11, 1 338, also includes the three rows of the exam trial; with the rows of 25-26/11 it is 1 351) [N94] [N8]. A trial of flow as direction within the return to stage 5 was never run, with
   power of 54.8 % and 6.4 % [N95]. At that scale physical proximity to the exchange servers and member fees would also
   count, out of reach for a retail trader.
 - **Trend on 20-30 markets.** With 15 000 Swiss francs 3 contracts in 2 asset classes fit, and power is
@@ -1181,6 +1195,9 @@ The map also says where the work did not reach. The main items:
 - **Stages 7-10 of the pipeline**, never reached, and the **2024-2025 exam period** for everything that is not the
   "when": direction, amplitude, gain, costs and system on the exam period remain untested. Only the "when" model was
   tested on the exam period, on 24/11, after the closure of the research on 20/11 (section 8.9).
+- **The lines of the extension of 26/11**: the trades with their aggressive side on MNQ (never bought), direction at
+  days to months on a century of sector data, and the rules already measured with full-size contracts were examined
+  only for power, before any data; no trial was run (section 8.10).
 
 ### 8.5 The closing rule
 
@@ -1191,7 +1208,8 @@ coin, threshold, horizon, market or exchange. The condition occurred on 19/11 [N
 information other than price, with a similar clause, closed on 20/11 [N34]. It was not the first closure: the
 search had already been declared closed on 05-06/10 and on 16/11, and then reopened [N25] [N118]. This time the rule
 was written before the data. "Closed" remains a decision taken with a rule, not the proof that an edge does not
-exist.
+exist. A third clause, sealed before the last campaign of the extension on capital and full-size contracts, triggered
+on 26/11 and extends the closure to every capital up to 250 000 francs (sections 8.10 and 8.11) [N199].
 
 ### 8.6 The complete system on MNQ
 
@@ -1446,6 +1464,287 @@ against 0.7419) [N192].
   only on the "how much" model M59, errata 83 and 85).
 - The nine rows of the trial entered the ledger (section 6.5 and appendix D) [N185].
 
+### 8.10 Extension (November 2026)
+
+**Addition of version 1.3.0 (26/11/2026).** On 26/11 the author reopened the study, limited to three lines that had
+stayed open: the volumes of trades within the day (milestone 1), the direction at days, weeks and months on assets with
+a long history (milestone 2), and a final pass over the coverage map (milestone 3). All the other lines stayed closed
+[N194]. The rules were those of the rest of the study: the same ledger, and a cumulative correction that counts every
+trial already run, including chapters E, K and L; power computed before the data; a spending cap of 20 euros for data,
+with every purchase confirmed twice by the author; staying long only as the benchmark, never as the candidate;
+execution below one second and the full order book excluded. Each milestone began with a **phase A**: literature,
+draft plan and power computed before any data, by the proposer. On the same day, after the first answers, the author
+added a **phase B**, in which the power of phase A was recomputed with rules written beforehand and checked by
+validators with their own code, and a last campaign on capital and full-size contracts. Proposers, validators and
+executors ran on Opus 5.5; the final critical review of this chapter ran on Fable 5.2.
+
+**In one sentence.** No trial was run. Almost every question was closed for power: the power computed before the
+data stayed below the 60 % the method requires (section 6.7). The direction from the 5-minute volumes reached 62 %, but
+its data cost 30 to 60 times the budget and the following delegation excluded purchases, so it was closed for the data
+budget. For three questions (ADX, DMI and the weekly ETF flows) the power could not be computed. The closure clause
+written and sealed before the last campaign triggered (section 8.11) [N198] [N199] [N202].
+
+**Milestone 1: trade volumes on the micro Nasdaq.** The question: does the imbalance between aggressive buying and
+selling add direction beyond prices, from 5 to 60 minutes, enough to pay the costs? A trade is aggressive when it
+crosses the spread; the trade-by-trade data with this side (the `trades` schema of the vendor) had never been bought
+by the project. The expectation, written beforehand, was low: in the literature the imbalance explains the price at the
+same moment and predicts little afterwards. The plan was to buy only the MNQ trades of 2019-2023 and to compare a model
+with and without volumes. Power was computed before any purchase, from the one-minute bars already in house. In phase A the draft plan had
+three questions at four horizons, 12 cells: the direction AUC with and without volumes; the share of correct directions
+against the break-even that pays the costs; and whether the volumes improve the "when" over the hour-plus-volatility
+rule. Against the effect assumed in phase A all 12 cells were below 60 %, but only for the second question did that
+effect come from the literature: for the other two it was a hypothesis of the proposer without a source. At the
+project's useful margin of 0.01 of AUC two cells at 5 minutes passed 60 % (79.2 % for the first question, 99.9 % for
+the third), but fell to 27.6 % and 25.6 % in the prudent limit of the same draft [N195]. The data were
+estimated at 630-1 265 dollars (about 950 in the central case), 30 to 60 times the budget; 20 euros would have bought
+about one month, with power of at most 0.9 % [N195]. By the rule of the delegation (no purchase below 60 %), nothing
+was bought.
+
+**Milestone 2: direction at days, weeks and months on long histories.** The question: is there a predictable
+direction at days to months that, after costs, beats simply staying long or holds up against it, on many assets and
+with enough history to have power? The data were free and long: the sector and country portfolios of the Kenneth French
+Data Library, daily from 1926, and indices with a long history; the stretch from 2015 was kept as exam. The questions,
+declared beforehand: **G1**, the trend of the single asset (sign of the 12-month return, or price above its 10-month
+average); **G2**, rotation into the strongest of a group (G2a sectors on the 12-month return without the last month,
+G2b the strongest sectors, G2c the strongest countries); **G3**, direction with the ADX and DMI indicators; **G4**,
+an exit on the exhaustion of the trend. ADX (average directional index) measures how strong a trend is, and DMI
+(directional movement indicators, +DI and −DI) which way it goes; both are computed from daily highs and lows. The comparison was staying long and a null with the same exposure. Phase A
+power in the central scenario: G1 30.3 %, G2b 23.3 %, G2c 9.5 %, G2a 1.2 %, G3 2.1 %, G4 0.5 %: no question at 60 %
+[N196]. G3 and G4 cannot be run as written, because the French data have no daily highs and lows. The exam stretch from
+2015 had already been read by earlier campaigns for the US market, Japan, Germany, the United Kingdom and the ten-year
+bond; one annual 2025 row of the 12 US sectors was read by accident, and this is declared.
+
+**Milestone 3: the final coverage pass.** For every line still without a trial, one row: status, reason, what would be
+needed, estimated cost. There are 35 lines, 2 of them excluded by the delegation (full book and execution below one
+second). 13 can be done with free data or data in house, plus 2 in part. None has a plausible power of 60 % at the
+threshold of the cumulative Holm: the closest, the weekly aggregate flows of the ETFs, reaches about 38 % only in the
+most optimistic scenario, and its data are revised estimates without a publication date, so they are not causal
+[N197]. No trial was proposed.
+
+**Phase B: why the power was low, and the recomputation.** The author did not accept the powers of phase A without the
+calculation, and asked for two steps. The first was a table of the calculation of phase A. The second was a
+recomputation with rules written beforehand:
+
+- the main hypothesis is tested against a null with the same exposure and the same average direction; staying long
+  is the second comparison;
+- the cumulative Holm is taken per underlying and per data set, with the perimeter written and justified;
+- all the history is used except the exam, and 1926-1949 may be used to calibrate the correlations;
+- milestone 2 has at most four hypotheses;
+- the effect of the literature is reduced to 42 %, the decline after publication measured by McLean and Pontiff (2016);
+- the thresholds: at least 60 % → a plan; 40-60 % → the author decides; below 40 % → closed.
+
+Two proposers recomputed, and the validators checked with their own code [N198]. The third question of milestone 1,
+whether the volumes improve the "when", was dropped in phase B because there is no published effect for it, not for
+power. Phase A had no errors of
+computation: the validators differ by at most 0.5 points on the volumes and by 0.00 on G1. The power was low for two
+reasons. The effect per year is small, and the data are worth less than they look: the 12 US sectors have a
+correlation of 0.83 (measured on 1926-1949), so a century is worth about 1.2-1.4 independent markets. The input that
+weighed most was the minimum effect: G1 goes from 2 % to 89 % by changing only the effect, and from 30 % to 46 % by
+adding years. On the 5-minute volumes phase A had used an effect chosen without a source (0.005 of AUC); with the
+published effect reduced to 42 % the power rises.
+
+| question | phase A | phase B (rules written beforehand) | validator's check |
+|---|---|---|---|
+| V-5, volumes at 5 minutes, direction against the null with the same exposure | 4.6 % | **62.1 %** | 62.4 %, agrees |
+| V-5, paying the costs | 0 % | 0 % | 0 %, agrees |
+| V-15 / V-30 / V-60 | 0-3 % | 0.0-0.05 % | — |
+| V-alarm at 30 and 60 minutes (only at the alarm moments of the "when") | — | 0.0-0.05 % | 0.0 %, agrees |
+| V-day (imbalance of the day on the next day) | — | 0.16 % | — |
+| smaller purchase: one year (2023) / one quarter | — | 2.3 % / 0.2 % | — |
+| G1, 12-month trend / above the 10-month average | 30.3 % | **1.2 %** (38.5 % without decay) | 1.20 %, agrees |
+| G2b, strongest sectors | 23.3 % | 1.3 % (41.7 % without decay) | — |
+| G2c, strongest countries | 9.5 % | 0.4 % | — |
+| G2a, sectors 12-1 | 1.2 % | 0.1 % | — |
+| G3 and G4, ADX and DMI | 2.1 % / 0.5 % | not computable (effect nil in the US; no free source with highs and lows) | — |
+| weekly ETF flows | about 38 % (hypothetical correlation) | not computable: no published effect; revised data, not causal | — |
+
+Sources: [N195] [N196] [N198].
+
+The perimeters of the cumulative correction were: for the volumes, the trials within the day on the Nasdaq, N = 1 298
+(first-rank threshold 3.85·10⁻⁵); for days to months, the trials at a horizon of days or more on the same markets or on
+the same French data, N = 432 (threshold 1.16·10⁻⁴) [N198]. The effects come from Chordia, Roll and Subrahmanyam
+(2005), Lempérière et al. (2014), Arnott et al. (2018) and Asness, Moskowitz and Pedersen (2013), all reduced to 42 %.
+They are used only for the effect of the literature in the power calculation; their bibliographic data and the level at
+which each was read are in `VERIFIED_REFERENCES.md`.
+
+Three things to know about the table:
+
+- **The reduction to 42 % is prudent.** The trial years fall almost all inside the published samples, where the
+  decline is 26 % (× 0.74). With × 0.74, G1 is at 12 %; without any decay G1 is at 38.5 % and G2b at 41.7 %. G1 stays
+  below 40 % even so; G2b would pass 40 % only without decay, and choosing the rule after seeing the table is not
+  admitted.
+- **V-5 was at the edge.** Power 62 %, just above the threshold; with an effect 10 % smaller it falls to 46 %. The
+  effect comes from NYSE stocks of 2002, and on futures the literature says less. Even with a yes, paying the costs had
+  power 0: it would not have been a strategy, only the proof that volumes add direction. The data cost 30 to 60 times
+  the budget. In the delegation of the last campaign the author closed milestones 1 and 2 as "not examinable for
+  power", without purchases; for V-5 this is a decision of the author for the data budget, not a power below the threshold.
+- **A note for any future plan** (from the validator of G1): the null must shift the positions of all assets together,
+  not one by one; otherwise it breaks the correlation between sectors and becomes too generous.
+
+**The last campaign: more capital and full-size contracts.** The question: if the capital is enough to hold full-size
+contracts, which cost less in proportion to the notional, does a rule already measured pay? Only data in house, no
+purchase. Five blocks: (1) costs per contract and per capital level; (2) the scenario "full-size contract" on all the
+gross results already recorded; (3) the power of the candidates; (4) the exam period 2024-2025, only with the author's
+written authorisation and only for a candidate that passes block 3; (5) documentation and closure.
+
+*The clause, sealed before.* Before any work of the campaign, the closure clause was written and sealed (sha256
+starting with `73bc6759`, 26/11/2026 at 16:28:43 UTC), before any number of blocks 1-5 was computed or read [N199]. Its
+text is in section 8.11. The reading was fixed in the same file: "passes block 3" means a CONFIRMED verdict of the
+validator, with its own code, on the sealed plan of the candidate; INCONCLUSIVE, FALSIFIED, INVALID and "not
+examinable" (power below 60 %) do not pass; the clause triggers also if no candidate comes out of block 2, or if all are
+closed as not examinable.
+
+*Block 1, costs and capital.* The full-size contracts NQ, ES and GC were already in the cost file, with the official
+sources. On 2019-2023 a round trip with the full-size contract costs below 1 basis point of the notional on all three,
+against below 1 on MNQ, about 1 on MES and about 2 on MGC, with the spread of the full-size contracts at the floor of
+one tick, because their quotes are not in house: it is the most favourable case, and slippage beyond the spread is not
+measured, so every cost is a lower bound [N200]. The saving is real but small: a fraction of a basis point on the two
+indices, about one on gold. The capital is in the table of section 8.11.
+
+*Block 2, a scenario, not a trial.* Arithmetic on numbers already saved: no run, no model retrained, no new data
+read to measure direction or gain, and no entry in the cumulative count. The list has 1 424 rows of direction rules,
+each with the gross per trade written by its source; the scenario can be computed for 1 349 (the others are families
+without a written gross, crypto, grains whose price unit does not match the cost file, and three without a gross)
+[N201]. With the full-size contract the net is positive at the point estimate in 313 rows out of 1 349; 232 of them do
+not touch the exam period, and 302 have at least 100 trades. Only 7 also have the lower bound of the net above zero,
+and all 7 are measured on periods that enter 2024-2025. **None of the 1 349 rows had passed the statistical criterion
+of its own trial** [N201]. The filters for the candidates (at least 100 trades; the source writes that the rule beats
+staying long, at least at the point; not a long-only rule, not beaten by its own null; one per family; not an opposite
+rule never tested) were decided while looking at the sorted list, and this is declared. The first three by net that
+pass them:
+
+- the breakout of the range of the first 30 minutes, with the stop at the opposite end and a volume filter, on natural
+  gas (NG), from the thirteen rule families (chapter D, 2017-2021): about 430 trades, net with the full-size contract
+  about +15 bps; it is 1 of 13 variants on NG, where 11 of the 13 have a positive full-size net;
+- the continuation of the first 15 minutes after the weekly announcement of US oil stocks (EIA), with exit at the close,
+  on crude oil (CL), same families: about 210 trades, net about +10 bps; it is the best of 9 variants of a family whose
+  median full-size net on CL is negative;
+- the continuation of the opening gap to the end of the session on the Nasdaq (NQ), from the trial "from the when to
+  the system" (chapter C, 2019-2023): about 1 265 positions one at a time, net about +2 bps; 1 of 372 rows [N201].
+
+On NG and CL the floor of one tick is particularly optimistic: the source of the two families had put one to two ticks
+of slippage per side. The case of going against the move after the alarm of the "when" was also checked: being right
+less than 50 % of the time does not make the opposite rule profitable, because with exits at one typical range the
+gross stays close to zero; 16 opposite rules out of 72 have a positive full-size net, none with the lower bound above
+zero, and the breakout played in reverse had already been tested on 22/10 (section 8.7) [N201].
+
+*Block 3, power.* The rules of the power calculation were written and committed before the calculation. Proposer and
+validator computed in parallel, each with its own code and without reading the other; no plan was sealed, no candidate
+was run, and no data from 2024-01-01 were read (a filter on reading, checked in both codes) [N202].
+
+| candidate | effect: net with the full-size contract (bps) | trades | N of the cumulative Holm | power (proposer) | power (validator) | effect needed for 60 % (bps) | outcome |
+|---|---|---|---|---|---|---|---|
+| breakout of the first 30 minutes, NG | about +15 | about 430 | 109 | 2.07 % | 2.1 % | about 42 | not examinable |
+| EIA continuation of the first 15 minutes, CL | about +10 | about 210 | 103 | 0.67 % | 0.7 % | about 44 | not examinable |
+| gap continued to the close, NQ | about +2 | 1 265 | 1 337 | 0.07 % | 0.14 % | about 11-14 | not examinable |
+
+Sources: [N202].
+
+The Nasdaq has two perimeters in this chapter, on purpose: 1 298 in phase B counts only the trials within the day on
+the same data; 1 337 in block 3 (1 351 in the final ledger) counts all the NQ and MNQ rows.
+
+The two calculations differ by less than 0.1 points (the stop rule, at 10 points, does not trigger). The sensitivity
+checks do not decide: with the effect reduced to 42 % all three are below 0.3 %; with the standard deviation halved the
+highest is NG at 22 %; counting the trades from the signals, as the validator did (559 and 259), NG and CL rise to
+3.1 % and 0.9 %. An informative check was run on the breakout played in reverse on the Nasdaq at 30 minutes. It was
+not a candidate because its net was lower than that of the first three, and its measure enters 2024-2025. The proposer
+finds 3.5 % and the validator 33.5 %. With the same number of trades the gap is 2.3 against 33.5 % (or 3.5 against
+46.4 %): it comes from the standard deviation. The validator finds 8.2 % on the regular session only and 1.7 % in the
+top decile of volatility, which approximates the alarm moments where the rule enters; with the standard deviation
+halved it reaches 99.9 %. The realistic value is the low one, because it comes from the measured dispersion of the rule
+itself. The gap of more than 10 points between the two calculations was explained and did not stop the work, because
+the stop rule applied to the candidates; this is a decision of the session, written in the files [N202]. The validator also listed weak points of the rules (the unconditional standard deviation is
+generous when a rule enters at moving moments; halving it is arbitrary; for the gap, effect and trades come from
+different measures): none changes the outcome. The cumulative Holm tool, run to obtain N, printed the rows that pass on
+the Nasdaq perimeter, among them the p-values of the exam trial of 24/11 (already published in section 8.9): they were
+seen and not used, since the threshold depends only on N.
+
+*Block 4* did not start: no candidate passed block 3.
+
+**The outcome.** No trial was run. Eighteen questions were closed and entered the ledger with an empty p, inside the
+cumulative N: 8 of milestone 1, 7 of milestone 2 and 3 of block 3 [N203]. Fourteen were closed for power below 60 %;
+the 5-minute volumes for the data budget, with power at 62 %; ADX, DMI and the weekly ETF flows because their power
+could not be computed. **The
+closure clause triggered**: the search for an edge is closed for every capital up to 250 000 Swiss francs and for all
+the data in house, including the development years 2019-2023, the exam period 2024-2025 and the confirmation data
+(section 8.11). To the question "is there an edge with more capital?" the answer of the study is: with the data in
+house, no candidate could even be examined. The full-size contract lowers the cost by a fraction of a basis point on
+the indices, and none of the rules measured had passed its own criterion.
+
+**Declared deviations.**
+
+- **No critical review at the end of each milestone**: a single final review, on Fable 5.2.
+- **Block 3 without a sealed plan**: the rules of the power calculation were written and committed before the
+  calculation, but after the candidates had been seen.
+- **Block 2 wider than the delegation**: it includes rows of 2017-2021 and periods that touch the exam, and two of the
+  three candidates are on natural gas and crude oil.
+- **The rows of milestones 1 and 2 entered the ledger after the N of block 3 had been counted** (negligible effect).
+- **The filters of the candidates were decided while looking at the list**; the candidates are the best of a
+  selection, which makes "not examinable" more solid, not less.
+- **The outcome was almost determined beforehand**: at the thresholds of the cumulative Holm a candidate needed an
+  effect of 3.5-4.2 standard errors of its mean.
+
+**Limits.**
+
+- **The scenario of block 2 rests on numbers copied by hand** from the reports, with the gross derived by arithmetic in
+  four sources and the number of trades estimated in one; the costs of the full-size contracts are lower bounds (spread
+  at the floor, slippage zero).
+- **The powers depend on the assumed effect and standard deviation**; the validator found the rules generous in places,
+  so the true powers are, if anything, lower.
+- **V-5 was closed by the author's decision**, with power at 62 % for the direction question and a purchase 30-60
+  times the budget, not by a power below the threshold.
+- **Accidental readings of exam figures** (two accuracies per year on gold, three half-year nets of one gold cell, the
+  p-values already published in section 8.9) are declared and were not used; the average daily range of the last year,
+  used for the minimum capital, lies inside the exam window (volatility, not returns) (errata 86).
+- **The margins** come from the IBKR page saved on 16/10/2026 (on 26/11 the page answered with an error).
+
+### 8.11 Conditions for reopening
+
+**The clause** (sealed on 26/11/2026 before the last campaign; translated from the Italian, which prevails) [N199]:
+
+> If no rule passes blocks 3 and 4 of this delegation, the search for an edge is closed for all levels of capital up to
+> 250 000 francs and for all the data already in house. It reopens only with a new datum never used, or with a
+> documented change of costs, and always with a single question and a sealed plan.
+
+In practice a reopening needs either a datum never used in the project, or a change of costs documented with the
+official price list and its date; and in both cases one question and a sealed plan.
+
+**Costs per contract and capital** (block 1 of the last campaign) [N200]. Commissions and fees come from the official
+price lists in the cost file (version 2026-10-09); the cost in basis points is on the development years 2019-2023 and
+is given only as an order of magnitude, because it is computed at the vendor's prices (section 5.4). The minimum
+realistic capital follows the rule already used in the project: a stop at one average daily range (ATR) must not exceed
+5 % of the capital, and the overnight margin must not exceed 50 % of it. The range is the average of the last year,
+which lies inside the exam window (a volatility, not a return); the margins are those of the IBKR US table saved on
+16/10/2026 (section 8.8 also cites different margins from the IB UK page of 22/11); with these numbers the range rule
+always decides. Francs at the ECB rate of 26/11/2026.
+
+| contract | commission per round trip ($) | exchange and regulatory fees per round trip ($) | spread | cost per round trip, 2019-2023 (bps, order of magnitude) | minimum realistic capital (CHF) |
+|---|---|---|---|---|---|
+| MNQ (micro Nasdaq) | 0.50 | 0.72 | measured on the quotes (not published) | below 1 | about 11 500 |
+| **NQ** (full-size Nasdaq) | 1.70 | 2.78 | 1 tick (floor) | below 1 | **about 115 000** |
+| MES (micro S&P 500) | 0.50 | 0.72 | measured on the quotes (not published) | about 1 | about 6 000 |
+| **ES** (full-size S&P 500) | 1.70 | 2.78 | 1 tick (floor) | below 1 | **about 62 000** |
+| MGC (micro gold) | 0.50 | 1.42 | measured on the quotes (not published) | about 2 | about 9 000 |
+| **GC** (full-size gold) | 1.70 | 3.32 | 1 tick (floor) | below 1 | **about 88 000** |
+
+How many contracts fit, with the same rule:
+
+| capital (CHF) | NQ | MNQ | ES | MES | GC | MGC |
+|---|---|---|---|---|---|---|
+| 15 000 | 0 | 1 | 0 | 2 | 0 | 1 |
+| 50 000 | 0 | 4 | 0 | 8 | 0 | 5 |
+| 100 000 | 0 | 8 | **1** | 16 | **1** | 11 |
+| 250 000 | **2** | 21 | **4** | 40 | **2** | 28 |
+
+Sources: [N200].
+
+**From which capital something changes:** below about 62 000 francs no full-size contract fits; from about 62 000 the
+full-size S&P 500, from about 88 000 gold, from about 115 000 the Nasdaq (section 8.8, on an earlier calculation, gives
+62-114 thousand). A rule becomes profitable with the full-size contract only if its gross per trade lies between the
+cost of the full-size contract and that of the micro, a band of a fraction of a basis point on the indices; no rule
+measured by the project was found with a gross in that band that had passed its own criterion. A reopening on the side
+of costs would therefore need a documented change of the price lists, not more capital alone.
+
 ---
 
 ## 9. The look-ahead case (31/08/2026)
@@ -1564,8 +1863,8 @@ complete: some trials are counted in a family but not listed one by one (434 sub
 campaigns were left out (a "triangle" of 20 cells and a trial of the "when" and the "how much" with 405 trials measured in money)
 [N111] [N113]. The 93 226 configurations searched before the ledger enter no N [N54]. It follows that the cumulative Ns
 are lower bounds: the true number of attempts is higher, and so the true thresholds would be stricter. The counts per
-underlying follow the exact names of the instruments: the rows on the three main underlyings are at least 4 681 of the
-7 320 [N114].
+underlying follow the exact names of the instruments: the rows on the three main underlyings are at least 4 708 of the
+7 356 [N114].
 
 ### 10.5 Decisions taken by agents
 
@@ -1575,15 +1874,15 @@ and that the error was often found afterwards. The validator is not an external 
 is partly enforced by code and partly only by context. Some verdicts were issued on a fallback model. The documents
 record the author's mandates and decisions, but not what the author verified in person (code, numbers, literature);
 until this declaration is present, the reader does not know which part of the work was checked by a person.
-At version 1.2.1 of 26/11/2026 this declaration has not been written.
+At version 1.3.0 of 26/11/2026 this declaration has not been written.
 
 ### 10.6 Internal verifiability only
 
 Almost everything that supports the numbers of this report is private: the code of the campaigns and of the validators
 (only that of the two main phases is public, and it cannot be rerun without the data), the market data, the sealed
 plans, the files that the labels point to. From this repository only the ledger counts can be recalculated (appendix
-E). The sealed plans have 90 seal files with fingerprint and time, 86 at the closure of 22/11
-plus the 4 of the exam trial [N51] [N185], but the witness of the date is the git commit
+E). The sealed plans have 93 seal files with fingerprint and time, 86 at the closure of 22/11
+plus the 4 of the exam trial, the 2 of Project 2 and the clause of 26/11 [N51] [N185] [N199], but the witness of the date is the git commit
 of the private repository: there is no external timestamp. A complete public list of the seals does not exist: 53 of
 the 71 summaries in `reports/` give the fingerprint of the sealed plan, but each seal file names the private path of
 the plan it seals, and the plans are not published [N148]. The validator recalculates with its own code, but it is an
@@ -1805,6 +2104,10 @@ reusable method and a map of what remains to be tried, with the reason why it wa
   with these means and this power.
 - The only certified rule is a controlled form of market exposure, not an advantage, and with the starting capital it
   cannot be run as certified.
+- The extension of 26/11 ran no trial: trade volumes, direction at days to months on long histories and full-size
+  contracts with more capital were closed almost all for power below 60 %, the 5-minute volumes for the data budget
+  (power 62 %), and three questions because their power could not be computed; the clause sealed beforehand closes the search
+  for every capital up to 250 000 francs and for all the data in house (sections 8.10 and 8.11).
 - A strict method, applied with software agents, produces results that can be recalculated within the project and a
   ledger of the trials, with the gaps declared in section 10.4; verification from outside remains limited (section
   10.6), and the method does not by itself produce compliance with its own rules.
@@ -1824,8 +2127,9 @@ reusable method and a map of what remains to be tried, with the reason why it wa
 
 ## References
 
-The entries were reopened on 21/11/2026, mostly on the abstract page only (section 4), except where indicated; Holm (1979), Aquilina et al. (2022) and the price lists on 22/11/2026; addresses, level of verification and matching sentences are in [`VERIFIED_REFERENCES.md`](VERIFIED_REFERENCES.md).
+The entries were reopened on 21/11/2026, mostly on the abstract page only (section 4), except where indicated; Holm (1979), Aquilina et al. (2022) and the price lists on 22/11/2026; the three sources of the power calculation of section 8.10 (Arnott et al., Chordia, Roll and Subrahmanyam, Lempérière et al.) on 26/11/2026; addresses, level of verification and matching sentences are in [`VERIFIED_REFERENCES.md`](VERIFIED_REFERENCES.md).
 
+- **Arnott, R. D., Clements, M., Kalesnik, V., Linnainmaa, J. T. (2018).** Factor Momentum. Working paper, SSRN 3116974. doi:10.2139/ssrn.3116974. Published as Arnott, R. D., Kalesnik, V., Linnainmaa, J. T. (2023), Factor Momentum, *Review of Financial Studies* 36(8), 3034-3070, doi:10.1093/rfs/hhad006.
 - **Asness, C. S., Moskowitz, T. J., Pedersen, L. H. (2013).** Value and Momentum Everywhere. *Journal of Finance* 68(3), 929-985. doi:10.1111/jofi.12021.
 - **Aït-Sahalia, Y., Fan, J., Xue, L., Zhu, X. (2026).** How and When Are High-Frequency Stock Returns Predictable? *Management Science* 72(9), 7792-7815. doi:10.1287/mnsc.2022.02435. (The NBER working paper 30366, 2022, has Yifeng Zhou as fourth author; the published article, according to the Crossref record deposited by the publisher and the "Published Versions" entry of the NBER page, consulted on 22/11/2026, has Xiaonan Zhu.)
 - **Aquilina, M., Budish, E., O'Neill, P. (2022).** Quantifying the High-Frequency Trading "Arms Race". *Quarterly Journal of Economics* 137(1), 493-564. doi:10.1093/qje/qjab032.
@@ -1844,6 +2148,7 @@ The entries were reopened on 21/11/2026, mostly on the abstract page only (secti
 - **Chague, F., De-Losso, R., Giovannetti, B. (2020).** Day Trading for a Living? Textos para discussão 525, FGV EESP, Fundação Getulio Vargas (also SSRN 3423101, 2019). Working paper, not a journal article.
 - **Chen, A. Y., Velikov, M. (2023).** Zeroing In on the Expected Returns of Anomalies. *Journal of Financial and Quantitative Analysis* 58(3), 968-1004. doi:10.1017/S0022109022000874.
 - **Chordia, T., Goyal, A., Saretto, A. (2020).** Anomalies and False Rejections. *Review of Financial Studies* 33(5), 2134-2179. doi:10.1093/rfs/hhaa018.
+- **Chordia, T., Roll, R., Subrahmanyam, A. (2005).** Evidence on the Speed of Convergence to Market Efficiency. *Journal of Financial Economics* 76(2), 271-292. doi:10.1016/j.jfineco.2004.06.004.
 - **Chordia, T., Subrahmanyam, A., Tong, Q. (2014).** Have Capital Market Anomalies Attenuated in the Recent Era of High Liquidity and Trading Activity? *Journal of Accounting and Economics* 58(1), 41-58. doi:10.1016/j.jacceco.2014.06.001.
 - **Coval, J. D., Hirshleifer, D., Shumway, T. (2021).** Can Individual Investors Beat the Market? *Review of Asset Pricing Studies* 11(3), 552-579. doi:10.1093/rapstu/raab017.
 - **Fama, E. F., French, K. R. (2010).** Luck versus Skill in the Cross-Section of Mutual Fund Returns. *Journal of Finance* 65(5), 1915-1947. doi:10.1111/j.1540-6261.2010.01598.x.
@@ -1867,6 +2172,7 @@ The entries were reopened on 21/11/2026, mostly on the abstract page only (secti
 - **Koijen, R. S. J., Moskowitz, T. J., Pedersen, L. H., Vrugt, E. B. (2018).** Carry. *Journal of Financial Economics* 127(2), 197-225. doi:10.1016/j.jfineco.2017.11.002.
 - **Krauss, C., Do, X. A., Huck, N. (2017).** Deep Neural Networks, Gradient-Boosted Trees, Random Forests: Statistical Arbitrage on the S&P 500. *European Journal of Operational Research* 259(2), 689-702. doi:10.1016/j.ejor.2016.10.031.
 - **Kurov, A., Wolfe, M. H., Gilbert, T. (2021).** The Disappearing Pre-FOMC Announcement Drift. *Finance Research Letters* 40, 101781. doi:10.1016/j.frl.2020.101781.
+- **Lempérière, Y., Deremble, C., Seager, P., Potters, M., Bouchaud, J.-P. (2014).** Two Centuries of Trend Following. *Journal of Investment Strategies* 3(3), 41-61. doi:10.21314/JOIS.2014.043. arXiv:1404.3274.
 - **McLean, R. D., Pontiff, J. (2016).** Does Academic Research Destroy Stock Return Predictability? *Journal of Finance* 71(1), 5-32. doi:10.1111/jofi.12365.
 - **Menkveld, A. J. (2013).** High Frequency Trading and the New Market Makers. *Journal of Financial Markets* 16(4), 712-740. doi:10.1016/j.finmar.2013.06.006.
 - **Mesfin, M. (2026).** Sequential Structure in Intraday Futures Data: LSTM vs Gradient Boosting on MNQ. arXiv 2605.17724 (preprint, not peer-reviewed).
@@ -1911,13 +2217,15 @@ the vendor's prices could be traced back (the list of removed keys is in the led
 number and order of the rows stay identical. The ledger contains only statistics: no price column and no row-by-row
 market data.
 
-**Counts of the single ledger** [N1] [N2]: 7 320 rows; 120 distinct campaigns; 4 117 rows with a p-value; 283 rows
-without a date (cells declared and never run); 15 rows marked "outside the cumulative N"; dates from 29/08/2026 to
-24/11/2026. The public copy `ledger/ledger.csv` has the same number of rows, 7 320, with p-values and instruments
+**Counts of the single ledger** [N1] [N2]: 7 356 rows; 127 distinct campaigns; 4 117 rows with a p-value; 283 rows
+without a date (cells declared and never run); 21 rows marked "outside the cumulative N"; dates from 29/08/2026 to
+26/11/2026. The public copy `ledger/ledger.csv` has the same number of rows, 7 356, with p-values and instruments
 identical row by row to those of the private ledger; its sha256 fingerprint is
-`ab4f189291f423d0713c007e09531c47c7015d2615c199a6bf44a9318ea1800c` [N122]. At the closure of 22/11 the ledger had
-7 311 rows in 119 campaigns; the 9 rows added on 24/11 are the exam trial of the "when" (section 8.9), and the first
-7 311 rows stayed identical.
+`d59257f026aa56abc9ba76e576ecaf11f9ab6d2d4a8699124a53cad8ed3794d1` [N122]. At the closure of 22/11 the ledger had
+7 311 rows in 119 campaigns; the 9 rows added on 24/11 are the exam trial of the "when" (section 8.9); the 36 rows added
+in version 1.3.0 are phase 0 of Project 2 of 25/11 (18 rows in 4 campaigns, 6 of them controls outside the cumulative
+N; errata 85) and the extension of 26/11 (18 rows in 3 campaigns, section 8.10). Each time the earlier rows stayed
+identical.
 
 **What a row is.** A row is a cell as the campaign itself counts it: the unit of its "0 out of N" (a target, a rule per
 horizon per instrument, a model configuration, a comparison). Cells declared in a plan and never run are rows too. A
@@ -2013,8 +2321,8 @@ What cannot be reproduced: no raw market data, no row-by-row derived series, no 
 
 One row per main campaign, in date order, with the code of the map of section 8.1. The trials are rows of the ledger,
 except where "reports" is stated. The full list, campaign by campaign, is in the repository's campaign summary
-(`ledger/campaign_summary.csv`, regenerated on the ledger of 7 320 rows: 120 campaigns [N123]). Source of the rows:
-[N115]; the last row, of 24/11: [N185].
+(`ledger/campaign_summary.csv`, regenerated on the ledger of 7 356 rows: 127 campaigns [N123]). Source of the rows:
+[N115]; the row of 24/11: [N185]; the three rows of 26/11 (extension, section 8.10): [N203].
 
 | dates (2026) | code | campaign | markets | trials | outcome |
 |---|---|---|---|---|---|
@@ -2071,6 +2379,9 @@ except where "reports" is stated. The full list, campaign by campaign, is in the
 | 19/11 | F3 | top of book on the micro Nasdaq | MNQ | 1 (trial of 16/10, not redone) | at chance level |
 | 19-20/11 | L1-L5 | information other than price | several markets | 11 (outside the cumulative N) | no trial at 60 % |
 | 24/11 | — | the "when" on the 2024-2025 exam period, against two simple rules | MNQ, MES, MGC | 9 | negative outcome: on MNQ and MES it holds, but beats the hour-plus-volatility rule by less than the useful margin; on MGC the trial does not decide |
+| 26/11 | M | extension, milestone 1: trade volumes (power only, phases A and B) | MNQ | 8 (none run) | closed for power; V-5 for the data budget (power 62 %) |
+| 26/11 | M | extension, milestone 2: direction at days to months on long histories (power only) | French sectors and countries, long indices | 7 (none run) | closed for power; ADX, DMI and ETF flows not computable |
+| 26/11 | M | extension, last campaign: full-size contracts and capital (scenario, then power of 3 candidates) | NG, CL, NQ | 3 (none run) | not examinable for power; closure clause triggered |
 
 ### Appendix E. Labels that can be recomputed from the public ledger
 
@@ -2130,13 +2441,15 @@ V = [p(r["p_value"]) for r in R if p(r["p_value"]) is not None and (
 print("N127", len(V), min(V))
 ```
 
-On the public copy of 24/11/2026 the command prints: `N1 7320 120 4117 283 15`; `N2 2026-08-29 2026-11-24`;
+On the public copy of 26/11/2026 the command prints: `N1 7356 127 4117 283 21`; `N2 2026-08-29 2026-11-26`;
+`N7-N9 NQ 1351 3.7e-05 7`, `ES 1013 4.94e-05 9`, `GC 2350 2.13e-05 6`; `N112 3403`; `N114 4708`; `N122 d59257f0…94d1`;
+`N123 127`; `N124 25 23`; `N126 47 44`; `N127 492 0.0052`. The rows that pass in the three perimeters are 22 distinct
+ones. On the copy of 24/11/2026 it printed `N1 7320 120 4117 283 15`; `N2 2026-08-29 2026-11-24`;
 `N7-N9 NQ 1338 3.74e-05 7`, `ES 1009 4.96e-05 9`, `GC 2346 2.13e-05 6`; `N112 3367`; `N114 4681`; `N122 ab4f1892…800c`;
-`N123 120`; `N124 25 23`; `N126 47 44`; `N127 492 0.0052`. The rows that pass in the three perimeters are 22 distinct
-ones. On the copy of 21/11/2026, before the exam trial, it printed `N1 7311 119 4108 283 15`; `N2 2026-08-29 2026-11-19`;
+`N123 120`, with the same N124, N126, N127. On the copy of 21/11/2026, before the exam trial, it printed `N1 7311 119 4108 283 15`; `N2 2026-08-29 2026-11-19`;
 `N7-N9 NQ 1335 3.75e-05 4`, `ES 1006 4.97e-05 6`, `GC 2343 2.13e-05 4`; `N112 3358`; `N114 4672`; `N122 adef5f9a…3fea`;
 `N123 119`; `N124 16 14`; `N126 46 44`; `N127 492 0.0052` (14 distinct rows). [N126] uses the closure threshold
-0.05/1 006, left in the command because the count does not change with 0.05/1 009.
+0.05/1 006, left in the command because the count does not change with 0.05/1 013.
 
 ### Appendix F. Definitions
 

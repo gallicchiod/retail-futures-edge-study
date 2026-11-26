@@ -268,7 +268,7 @@ out silver, and capital is among the reasons why 16 families of the literature c
 | line of work | capital, as the documents measure it | and the signal? |
 |---|---|---|
 | intraday on one micro | one contract: about 6 000 CHF for MES, 9 000 for MGC, 11 000 for MNQ | direction 49-52 %: more contracts multiply the same loss |
-| full-size contracts (GC, ES, NQ) | 62 000-114 000 CHF for one contract, about ten times the micro | not measured better than on the micro |
+| full-size contracts (GC, ES, NQ) | 62 000-114 000 CHF for one contract, about ten times the micro; the extension of 26/11 recomputes about 62 000 (ES), 88 000 (GC) and 115 000 (NQ) | not measured better than on the micro; in the scenario of 26/11 with full-size costs no rule that had passed its own criterion, and the three best candidates had power of 0.07-2.1 % (report, sections 8.10 and 8.11) |
 | carry on 49 futures | at 10 000 USD, 2-4 instruments in 2 classes ("another rule"); at least 100 000 USD for a government-bond future to fit | net Sharpe 0.81 on 1990-2009, then 0.14 and three criteria failed on 2022-2025 |
 | trend on a portfolio of micros | at 15 000 CHF, 2 asset classes of the 3 needed: stopped at the capital gate; 3 classes from 30 000-40 000 CHF | with an expected Sharpe of 0.25, power never reaches 60 % up to 1 000 000 CHF |
 | horizons of days | at 15 000 CHF no micro on gold, S&P, Nasdaq, oil or silver can be held; silver about 70 000 USD | stopped on power |
@@ -283,7 +283,7 @@ rows of the 64 (report, section 8.8).
 ### An effect changes once it is known
 
 A rule found in historical data tends to weaken afterwards, for two reasons that add up. Part of it was never there:
-it was selected among many trials (the study counts its own: 7 320 rows, and 93 226 configurations in phase 1 alone).
+it was selected among many trials (the study counts its own: 7 356 rows, and 93 226 configurations in phase 1 alone).
 The rest is traded away by those who read about it. On 97 published stock-return predictors, returns are 26 % lower
 out of sample and 58 % lower after publication (McLean and Pontiff, 2016); the drift before Federal Reserve
 announcements largely disappeared after 2015 (Kurov, Wolfe and Gilbert, 2021). Almost all this evidence is on stocks;
@@ -305,5 +305,5 @@ ledger (report, section 10.4).
 | staged pipeline | gold, S&P 500, Nasdaq-100, with oil, 10-year note, euro and bitcoin as cross markets | [`pipeline/`](../pipeline/README.md) |
 | wide campaigns | 49 futures in six classes; commodities; crypto on exchanges; options on gold and on indices; stock and bond ETFs | [campaign table](../ledger/campaign_summary.md) |
 
-The ledger counts 2 346 trials on the gold perimeter, 1 338 on the Nasdaq and 1 009 on the S&P 500, the exam trial of
-24/11 included ([`ledger/`](../ledger/README.md)).
+The ledger counts 2 350 trials on the gold perimeter, 1 351 on the Nasdaq and 1 013 on the S&P 500 in the cumulative N,
+the exam trial of 24/11, phase 0 of Project 2 (25/11) and the extension of 26/11 included ([`ledger/`](../ledger/README.md)).

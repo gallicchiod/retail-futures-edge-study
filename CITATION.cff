@@ -3,18 +3,22 @@ message: "If you use this study, its ledger or its code, please cite it as below
 title: "Is there a net edge for a retail trader in micro futures? A pre-registered study"
 abstract: >-
   A single-author study, closed in November 2026, of whether a retail trader with 10 000-15 000 CHF and micro futures
-  can find a net, stable edge after real costs. Report (Italian original and English translation), ledger of the trials (7 320 rows in 120 campaigns),
+  can find a net, stable edge after real costs. Report (Italian original and English translation), ledger of the trials (7 356 rows in 127 campaigns),
   errata, and code of the two phases (an LSTM chain and a staged pre-registered pipeline with gradient-boosted trees),
   without market data. No net edge was found with these means. Version 1.1 adds the single exam trial of the "when"
   model on 2024-2025: on the Nasdaq and the S&P 500 it holds on new data but beats a simple hour-plus-volatility rule
   by less than a useful margin; on gold the trial does not decide. The outcome of the trial is negative, and the period
   had already been touched by nearby trials, so its positive verdicts remain research hypotheses. Version 1.2 changes
-  no number: it completes the errata and the list of price-list sources; 1.2.1 only adjusts wording.
+  no number: it completes the errata and the list of price-list sources; 1.2.1 only adjusts wording. Version 1.3.0
+  adds the extension of 26/11 (trade volumes, direction at days to months on long histories, a coverage pass, and
+  full-size contracts with capital up to 250 000 CHF): no trial was run; almost every question was closed for power
+  below 60 %, one (5-minute volumes, power 62 %) for the data budget, and three had a power that could not be computed;
+  the closure clause sealed beforehand triggered.
 type: dataset
 authors:
   - given-names: Dennis
     family-names: Gallicchio
-version: "1.2.1"
+version: "1.3.0"
 date-released: "2026-11-26"
 license:
   - CC-BY-4.0

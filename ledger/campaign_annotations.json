@@ -789,49 +789,49 @@
   "what_was_tried": "12 variants (3 coins × always in or in only when the 7-day funding beats the T-bill × short-leg leverage 1× or 3×), daily rebalance, window 2024-02-01..2026-01-31, criteria C1-C4 with Bonferroni 0.003125 (K = 16); declared widened replica of the 4/10 exchange test",
   "verdict": "FALSIFIED — la Parte C non passa (Part C does not pass): 12 of 12 variants FALSIFIED; validator CONFIRMED",
   "verdict_source": "pipeline_pulita/research/ultimi_dubbi/C_validator/VERDICT.md",
-  "public_summary": "none (no public report of this campaign yet)"
+  "public_summary": "(results in the study report)"
  },
  "ultimi dubbi 19/11 · Parte D · K di campagna 16, Bonferroni 0,003125; di scoperta, non di conferma": {
   "gloss": "Order-flow direction on Binance SOL and DOGE perpetuals",
   "what_was_tried": "D1 large-trade imbalance (exit after 15 minutes), D2 the same signal (exit after 60 minutes), D3 resting book depth within ±1 % of the mid (exit after 15 minutes); 2023-11..2026-01, six criteria, Bonferroni 0.003125 (K = 16)",
   "verdict": "D1 FALSIFIED · D3 FALSIFIED · D2 NON ESAMINATA (not examined: power below 60 %); validator CONFIRMED",
   "verdict_source": "pipeline_pulita/research/ultimi_dubbi/D_validator/VERDICT.md",
-  "public_summary": "none (no public report of this campaign yet)"
+  "public_summary": "(results in the study report)"
  },
  "ultimi dubbi 19/11 · Parte E · K di campagna 16, Bonferroni 0,003125; di scoperta, non di conferma": {
   "gloss": "Top-of-book size imbalance on MNQ at the 'when' moments (not redone)",
   "what_was_tried": "Declared cell E1 not run: on 19/11 Dennis decided it duplicates ledger row 364 (16/10, NQ model, MNQ quotes, 15 minutes); the 16/10 result is reported instead and E counts as not run, p = 1",
   "verdict": "non si rifà (not redone); the 16/10 cell: al livello del caso, sotto il pareggio (at chance, below break-even)",
   "verdict_source": "pipeline_pulita/research/ultimi_dubbi/E_ESITO.md",
-  "public_summary": "none (no public report of this campaign yet)"
+  "public_summary": "(results in the study report)"
  },
  "famiglie di mercati 17-19/11 (Delega 2) · B1 metalli": {
   "gloss": "Effective number of independent bets among gold, silver and copper",
   "what_was_tried": "Measure, not a test (outside the cumulative N): N_eff of GC, SI and HG at 1, 5 and 20 days on Databento 2010-2023, block bootstrap",
   "verdict": "trascurabile (negligible): N_eff about 1.5 at every horizon; validator CONFIRMED",
   "verdict_source": "pipeline_pulita/research/famiglie_mercati/RAPPORTO_FINALE.md",
-  "public_summary": "none (no public report of this campaign yet)"
+  "public_summary": "(results in the study report)"
  },
  "famiglie di mercati 17-19/11 (Delega 2) · B1E2 cancello di B2": {
   "gloss": "Gate of the commodity-panel phase: independent bets among 15 commodities",
   "what_was_tried": "Measure, not a test: lower 90 % bound of N_eff^B2 at 5 days for 15 commodities (pysystemtrade history joined to Databento from 2010-06-07) against the sealed threshold",
   "verdict": "il cancello di B2 non passa (the B2 gate does not pass): lower bound 2.56 against threshold 3.63; validator CONFIRMED",
   "verdict_source": "pipeline_pulita/research/famiglie_mercati/RAPPORTO_FINALE.md",
-  "public_summary": "none (no public report of this campaign yet)"
+  "public_summary": "(results in the study report)"
  },
  "famiglie di mercati 17-19/11 (Delega 2) · B2 (non partita)": {
   "gloss": "Direction models on the commodity panel (not started)",
   "what_was_tried": "Two declared tests, H_A (one GBM per market) and H_B (one pooled GBM with the market as a column), direction AUC over a retrained chance model; not run because the B2 gate did not pass",
   "verdict": "B2: non partita (not started): 0 strategy tests run",
   "verdict_source": "pipeline_pulita/research/famiglie_mercati/RAPPORTO_FINALE.md",
-  "public_summary": "none (no public report of this campaign yet)"
+  "public_summary": "(results in the study report)"
  },
  "informazioni nuove 19-20/11 · Fase B, passo B1 (cancello di potenza)": {
   "gloss": "Power gate for non-price information (CFTC positions, macro and Fed calendars, Treasury auctions, term structure)",
   "what_was_tried": "Measure, not a test: power of nine candidate groups and one composite, using the published effect after the sealed yardstick, with free sources up to 2023-12-31 and no prices downloaded",
   "verdict": "chiusa per clausola con il metro sigillato (closed by the closing clause under the sealed yardstick): no test reaches 60 % power (highest: the composite, 19.6 %); none started",
   "verdict_source": "pipeline_pulita/docs/RAPPORTO_INFORMAZIONI_NUOVE.md",
-  "public_summary": "none (no public report of this campaign yet)"
+  "public_summary": "(results in the study report)"
  },
  "pipeline_pulita · esame del quando 24/11 · CONFERMA di C1 (Stadio 4, Q_h30_k075) sull'esame 2024-01-01 → 2025-09-26": {
   "gloss": "Exam of the Stage 4 'when' model on the closed 2024-2025 period, against two simple rules",
@@ -839,5 +839,54 @@
   "verdict": "NEGATIVO (negative outcome of the delegation): H1 CONFIRMED MNQ, MES, INCONCLUSIVE MGC; H2 FALSIFIED MNQ, MES (does not beat R2 by a useful margin), CONFIRMED MGC; H3 CONFIRMED MNQ, INCONCLUSIVE MES, MGC (power); validator on Opus (Fable out of credits)",
   "verdict_source": "pipeline_pulita/research/esame_quando/VERDICT.md",
   "public_summary": "none (results in report/RAPPORTO_DI_RICERCA.md, section 8.9)"
+ },
+ "pipeline_pulita · Progetto 2 Fase 0 25/11 · tentativo 1 (base B26) fermato K1 al passo 7 · SCOPERTA: M59 causale dentro gli allarmi di R2 (ρ di rango parziale) · pieghe 2019-2023": {
+  "gloss": "Project 2, phase 0: a later project that reuses the stage 4 'when' on MNQ and MES; does the 'how much' model M59 add anything inside the alarms of the simple rule R2? No edge is sought (attempt 1)",
+  "what_was_tried": "Sealed plan, partial rank correlation of M59 within R2 alarms on the 2019-2023 folds, base B26; stopped at the canaries before any measurement of the hypothesis",
+  "verdict": "fermata K1 (stopped by K1): canary CQ-N1 red on MNQ and MES, no hypothesis measured; amendment 1 moves to base B56",
+  "verdict_source": "pipeline_pulita/research/p2_fase0/BLOCKED.md",
+  "public_summary": "none (follow-up project; errata 85)"
+ },
+ "pipeline_pulita · Progetto 2 Fase 0 25/11 · tentativo 1 (base B26) fermato K1 al passo 7 · P1 errata 83 sul quanto M59": {
+  "gloss": "Project 2, phase 0, attempt 1: check P1 of erratum 83 on the 'how much' model M59 (a control, not a trial)",
+  "what_was_tried": "Effect of the two partner columns made causal (erratum 83) on M59, per market; outside the cumulative N",
+  "verdict": "control, outside the cumulative N; superseded by attempt 2",
+  "verdict_source": "pipeline_pulita/research/p2_fase0/BLOCKED.md",
+  "public_summary": "none (follow-up project; errata 85)"
+ },
+ "pipeline_pulita · Progetto 2 Fase 0 25/11 · tentativo 2 (base B56, emendamento 1) · SCOPERTA: M59 causale dentro gli allarmi di R2 (ρ di rango parziale) · pieghe 2019-2023": {
+  "gloss": "Project 2, phase 0: a later project that reuses the stage 4 'when' on MNQ and MES; does the 'how much' model M59 add anything inside the alarms of the simple rule R2? No edge is sought (attempt 2)",
+  "what_was_tried": "Same question with base B56 after sealed amendment 1; canaries rerun before any measurement",
+  "verdict": "«M59 non si porta» (M59 is not carried over): CQ-N1 red again on MNQ and MES, cells stopped without a hypothesis verdict; phase 0 outcome: the 'how much' adds nothing measurable, only the 'when' is kept; no edge",
+  "verdict_source": "pipeline_pulita/research/p2_fase0/VERDICT.md",
+  "public_summary": "none (follow-up project; errata 85)"
+ },
+ "pipeline_pulita · Progetto 2 Fase 0 25/11 · tentativo 2 (base B56, emendamento 1) · P1 errata 83 sul quanto M59": {
+  "gloss": "Project 2, phase 0, attempt 2: check P1 of erratum 83 on the 'how much' model M59 (a control, not a trial)",
+  "what_was_tried": "Effect of the causal partner columns on M59 tables, SHAP and shares, per market and fold; outside the cumulative N",
+  "verdict": "control, outside the cumulative N: MNQ numbers of M59 to be corrected, MES and MGC with a note (errata 85)",
+  "verdict_source": "pipeline_pulita/research/p2_fase0/VERDICT.md",
+  "public_summary": "none (follow-up project; errata 85)"
+ },
+ "estensione 26/11 · M1 volumi · non esaminabile per potenza (fase B)": {
+  "gloss": "Extension, milestone 1: does the imbalance of aggressive trades add direction on MNQ at 5-60 minutes?",
+  "what_was_tried": "Power only, before buying the MNQ trades of 2019-2023: 12 cells in phase A, 8 questions recomputed in phase B with rules written beforehand; no data bought",
+  "verdict": "non esaminabile per potenza (not examinable for power); V-5 direction at 62 % closed by the author for the data budget (30-60 times the 20-euro cap)",
+  "verdict_source": "estensione/research/estensione/RAPPORTO_FASE_B.md",
+  "public_summary": "none (results in report/RAPPORTO_DI_RICERCA.md, section 8.10)"
+ },
+ "estensione 26/11 · M2 orizzonti lunghi · non esaminabile per potenza (fase B)": {
+  "gloss": "Extension, milestone 2: direction at days, weeks and months on long histories",
+  "what_was_tried": "Power only: trend (G1), rotation of sectors and countries (G2a-c), ADX and DMI (G3-G4), weekly ETF flows, on the French Data Library from 1926 and long indices; effect of the literature reduced to 42 %",
+  "verdict": "non esaminabile per potenza (not examinable for power): G1 1.2 %, others at most 1.3 %; G3, G4 and ETF flows not computable",
+  "verdict_source": "estensione/research/estensione/RAPPORTO_FASE_B.md",
+  "public_summary": "none (results in report/RAPPORTO_DI_RICERCA.md, section 8.10)"
+ },
+ "estensione 26/11 · ultima campagna capitale e costi · blocco 3 · non esaminabile per potenza": {
+  "gloss": "Extension, last campaign: full-size contracts and capital up to 250 000 CHF, power of three candidates",
+  "what_was_tried": "Scenario with full-size costs on 1 424 recorded gross results (not a trial), then power of the three best candidates (NG opening-range breakout, CL EIA continuation, NQ gap continuation) by proposer and validator with own code",
+  "verdict": "non esaminabile per potenza (not examinable for power): 0.07-2.1 %; block 4 not started; closure clause triggered",
+  "verdict_source": "estensione/research/estensione/ultima_campagna/B3_ESITO.md",
+  "public_summary": "none (results in report/RAPPORTO_DI_RICERCA.md, sections 8.10 and 8.11)"
  }
 }

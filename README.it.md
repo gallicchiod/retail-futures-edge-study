@@ -9,16 +9,17 @@ dopo i costi reali, su più mercati, verificato su dati non usati per sceglierlo
 fissano come condizione il conto di un cliente al dettaglio di un broker, 10 000-15 000 franchi svizzeri (CHF) e contratti
 micro; dal 17/11 il capitale si riporta a parte; nella versione 1.1 dello studio (24/11) l'autore precisa che quella
 cifra era un esempio di conto realistico, non un tetto (sezione 1). La ricerca si è chiusa il 20/11/2026; la versione
-1.0 di questo studio è del 22/11, la 1.1 (la prova d'esame del quando) del 24/11 e la 1.2 (correzioni, nessun numero
-cambiato) del 25/11. Il lavoro è passato da una catena di reti
+1.0 di questo studio è del 22/11, la 1.1 (la prova d'esame del quando) del 24/11, la 1.2 (correzioni, nessun numero
+cambiato) del 25/11, la 1.2.1 (formulazione e costi come ordine di grandezza dopo la revisione finale, nessun
+risultato cambiato) del 26/11 e la 1.3.0 (l'estensione del 26/11, nessuna prova eseguita) del 26/11. Il lavoro è passato da una catena di reti
 neurali sull'oro (fase 1, una LSTM: rete a memoria lunga e breve, *long short-term memory*) a una pipeline a stadi con
 piani sigillati e alberi a potenziamento del gradiente (GBM, *gradient boosting machine*) sui micro future di
 Nasdaq-100, S&P 500 e oro (MNQ, MES, MGC), studiati sui contratti grandi corrispondenti (NQ, ES, GC) (fase 2), e poi ad
 altri future, alle cripto, alle opzioni e alle informazioni diverse dal prezzo. Il metodo è diventato più severo lungo il percorso: delle 112
 campagne registrate fino al 14/11/2026, 88 avevano un piano sigillato prima dei numeri, 46 una potenza o un controllo
 positivo scritti prima della misura, e in 24 il verdetto l'ha dato un validatore separato; il metodo intero è in
-vigore solo dall'11-12/11/2026. Le prove sono annotate in un registro: 7 320 righe in 120 campagne, 4 117 con un valore
-p, dal 29/08/2026 al 24/11/2026, con lacune note. Dal 09/10/2026 i costi dei future vengono da un solo file con i
+vigore solo dall'11-12/11/2026. Le prove sono annotate in un registro: 7 356 righe in 127 campagne, 4 117 con un valore
+p, dal 29/08/2026 al 26/11/2026, con lacune note. Dal 09/10/2026 i costi dei future vengono da un solo file con i
 listini ufficiali del broker e della borsa.
 
 **Conclusioni principali.** Con questi mezzi non è stato trovato nessun guadagno netto: nessuna regola direzionale ha
@@ -215,6 +216,7 @@ sezioni 1 e 8.8).
 | J · carry e tasso di finanziamento | incassare il tasso dei perpetui rende più del tasso senza rischio? | BTC, ETH, SOL | ott-nov | 12 varianti su 12 non passano il criterio di conto | [carry sugli exchange](reports/2026-10_to_11/exchange_carry.md) · [funding](reports/2026-10_to_11/final_b6_funding.md) |
 | K · il sistema lento | una posizione lunga scalata sulla volatilità soddisfa un criterio d'investimento? | ES, oro | set-ott | ES passa, oro al limite; non un vantaggio | [certificazione](reports/2026-06_to_09/2026-09-13_long_per_asset_certification_track_a.md) · [costi ufficiali](reports/2026-10_to_11/long_per_asset_ibkr_costs.md) |
 | L · informazioni diverse dal prezzo | posizioni CFTC (Commodity Futures Trading Commission, l'autorità USA dei future), giorni degli annunci, aste, curva dei future | 127 coppie fonte-mercato | 19-20/11 | nessuna prova al 60 % di potenza | [tabella delle campagne](ledger/campaign_summary.md) |
+| M · estensione | volumi degli scambi, verso a giorni-mesi su storie lunghe, o contratti interi con più capitale danno un margine? | MNQ; settori e paesi French dal 1926; NG, CL, NQ | 26/11 | nessuna prova eseguita: chiuse per potenza sotto il 60 %, per il budget dei dati (volumi a 5 minuti) o con potenza non calcolabile; clausola di chiusura scattata | [rapporto, 8.10-8.11](report/RAPPORTO_DI_RICERCA.md) |
 
 Dati: per la pipeline finale, barre di un minuto del CME da Databento dal 2017-01-01 e barre giornaliere dal 2010-06-06,
 più le migliori quote a un minuto dei micro per lo spread; altre campagne hanno usato oro a pronti, opzioni, indici di
@@ -263,6 +265,25 @@ dati di conferma, dal 28/09/2025 in poi, sono stati comprati e mai letti (rappor
   sigillate e non è operabile sotto i 100 000 dollari. Gli altri casi vicini, e perché nessuno è un vantaggio, sono nel
   rapporto (8.7).
 
+### L'estensione del 26/11 e la clausola di chiusura (versione 1.3.0)
+
+Il 26/11 l'autore ha riaperto lo studio su tre linee rimaste aperte: i volumi degli scambi sul micro Nasdaq (lo
+squilibrio fra acquisti e vendite aggressivi), il verso a giorni, settimane e mesi su storie lunghe (i settori e i paesi
+della Kenneth French Data Library dal 1926), e un passaggio finale sulle 35 linee della mappa di copertura ancora senza
+prova. Poi è venuta un'ultima campagna con più capitale: i contratti interi NQ, ES e GC costano meno dei micro in
+proporzione al nozionale, e uno scenario su 1 424 lordi già registrati ha scelto tre candidate. **Nessuna prova è stata
+eseguita.** La potenza è stata calcolata prima dei dati, con regole scritte prima e controllata da un validator con
+codice proprio. Quasi tutte le domande sono state chiuse per potenza sotto il 60 %: la tendenza a 12 mesi all'1,2 %, le
+tre candidate col contratto intero fra lo 0,07 % e il 2,1 %. I volumi a 5 minuti arrivavano al 62 % per il verso (non
+per pagare i costi), ma i dati sarebbero costati da 30 a 60 volte il budget e la delega successiva escludeva gli
+acquisti, quindi quella domanda è stata chiusa per il budget. Per l'ADX e il DMI (indicatori della forza e della
+direzione di una tendenza, calcolati dai massimi e minimi giornalieri) e per i flussi settimanali degli ETF la potenza
+non si poteva calcolare. Diciotto domande chiuse sono entrate nel
+registro. Una clausola sigillata prima dell'ultima campagna è scattata: **la ricerca di un margine è chiusa per
+ogni capitale fino a 250 000 franchi e per tutti i dati già in casa**, e si riapre solo con un dato nuovo mai usato o
+con un cambiamento dei costi documentato, sempre con una domanda sola e un piano sigillato. Da circa 62 000 franchi si
+tiene un S&P 500 intero, da circa 88 000 l'oro, da circa 115 000 il Nasdaq (rapporto, 8.10 e 8.11).
+
 ### Risultati stadio per stadio (fase 2)
 
 | stadio | che cosa ha prodotto | esito | documenti |
@@ -277,7 +298,7 @@ dati di conferma, dal 28/09/2025 in poi, sono stati comprati e mai letti (rappor
 | 7-10 | entrata e uscita, dimensione della posizione, adattività, giudizio finale | mai eseguiti | [chiusura](reports/2026-10_to_11/goal_train_closure_change_of_ground.md) |
 | sistema intero su MNQ | sistema intraday completo, 2020-2023 | −28 029 USD netti, p 0,81, potenza 8 % | [sintesi](reports/2026-10_to_11/night_mnq_intraday_system.md) |
 
-La stessa tabella per la fase 1 è nella sezione 4; la tabella di tutte le 120 campagne, con conteggi e verdetti, è
+La stessa tabella per la fase 1 è nella sezione 4; la tabella di tutte le 127 campagne, con conteggi e verdetti, è
 [`ledger/campaign_summary.md`](ledger/campaign_summary.md), e l'indice delle sintesi delle campagne è
 [`reports/README.md`](reports/README.md). Le sintesi delle campagne sono in inglese.
 
@@ -334,8 +355,8 @@ l'esame 2024-2025 per verso, ampiezza e sistema (sull'esame è stato provato sol
 | cartella | contenuto |
 |---|---|
 | [`report/`](report/) | il rapporto di ricerca ([italiano, originale](report/RAPPORTO_DI_RICERCA.md); [traduzione inglese](report/RESEARCH_REPORT.md)), i [riferimenti verificati](report/RIFERIMENTI_VERIFICATI.md), le figure |
-| [`ledger/`](ledger/README.md) | il registro pubblico delle prove (7 320 righe), i riassunti delle campagne, la tabella di copertura del metodo, i costruttori |
-| [`errata/`](errata/ERRATA.it.md) | gli errori annotati dall'11/10/2026, numerati da 1 a 85, più il caso del 31/08 e i conteggi del registro degli errori degli agenti di settembre, con il loro effetto sui numeri (inglese e italiano) |
+| [`ledger/`](ledger/README.md) | il registro pubblico delle prove (7 356 righe), i riassunti delle campagne, la tabella di copertura del metodo, i costruttori |
+| [`errata/`](errata/ERRATA.it.md) | gli errori annotati dall'11/10/2026, numerati da 1 a 86, più il caso del 31/08 e i conteggi del registro degli errori degli agenti di settembre, con il loro effetto sui numeri (inglese e italiano) |
 | [`phase1_lstm/`](phase1_lstm/README.md) | il codice della catena LSTM, spenta, con la storia dell'uso del futuro |
 | [`pipeline/`](pipeline/README.md) | il codice della pipeline a stadi con piani sigillati, un README per stadio, un esempio sintetico |
 | [`reports/`](reports/README.md) | riassunti in inglese delle 112 campagne registrate fino al 14/11, scritti prima del 18/11 per una bozza precedente (alcuni hanno costi vecchi; prevalgono il rapporto e il registro) |

@@ -9,7 +9,8 @@ citato. *abstract*: è stata aperta una pagina con l'abstract (editore, IDEAS/Re
 universitario, sito degli autori); la fonte si cita solo per ciò che l'abstract dice. Delle 50 voci riaperte il
 21/11/2026, 41 sono al livello *abstract*; delle 9 al livello *testo completo*, 7 sono state lette solo nell'abstract o
 nella prima pagina. Le due voci aggiunte il 22/11/2026 portano la bibliografia a 52: Holm (1979), *testo completo*, e
-Aquilina et al. (2022), *abstract*.
+Aquilina et al. (2022), *abstract*. Le tre voci aggiunte il 26/11/2026 per il calcolo della potenza dell'estensione
+(sezione 8.10 del rapporto) la portano a 55.
 
 **Copie di terzi.** Dove il testo è stato letto su una copia di un articolo protetto messa in rete da terzi, l'indirizzo
 di quella copia non si riporta: si dà il DOI (o l'identificativo JSTOR) dell'articolo pubblicato, con la data della
@@ -520,6 +521,47 @@ Journal of Economics* 137(1), 493-564. doi:10.1093/qje/qjab032.
   of 97 ms in 2005 to a median of 7 ms in 2011» (ES contro SPY); «Microwave technology has further reduced round-trip
   transmission time, first to 10ms, then to 9ms, and most recently to 8.5ms.» Valori della versione di lavoro, non
   controllati nell'articolo pubblicato.
+
+## Sezione 8.10: effetti usati solo nel calcolo della potenza dell'estensione
+
+Aggiunte il 26/11/2026. Queste fonti servono **solo** per l'effetto della letteratura nel calcolo della potenza
+dell'estensione (sezione 8.10), sempre ridotto al 42 % secondo McLean e Pontiff (2016, sezione 4.2 sopra); non reggono
+nessun'altra affermazione del rapporto. Asness, Moskowitz e Pedersen (2013), usato anch'esso lì, è nella sezione 4.4
+sopra. I dati bibliografici sono stati controllati su Crossref (`api.crossref.org/works/<DOI>` e la sua ricerca
+bibliografica) e su arXiv il 26/11/2026.
+
+**Chordia, T., Roll, R., Subrahmanyam, A. (2005).** Evidence on the Speed of Convergence to Market Efficiency.
+*Journal of Financial Economics* 76(2), 271-292. doi:10.1016/j.jfineco.2004.06.004.
+- Verifica: record Crossref del DOI, 26/11/2026 (metadati); la pagina IDEAS
+  (https://ideas.repec.org/a/eee/jfinec/v76y2005i2p271-292.html) dice «No abstract is available for this item». La
+  versione di lavoro del 22/06/2004 (https://escholarship.org/uc/item/8wb6140g) è stata letta alla Tabella 2 dal
+  proposer dell'estensione il 26/11/2026; non è stata riaperta per questo elenco: livello *testo completo* della
+  versione di lavoro, alla tabella citata, come scritto nei file di potenza dell'estensione.
+- Usata per: le statistiche t dello squilibrio degli ordini sui rendimenti dei 5, 30 e 60 minuti successivi, azioni
+  NYSE, anno 2002 (milestone 1, l'effetto di V-5 e degli altri orizzonti).
+
+**Lempérière, Y., Deremble, C., Seager, P., Potters, M., Bouchaud, J.-P. (2014).** Two Centuries of Trend Following.
+*Journal of Investment Strategies* 3(3), 41-61. doi:10.21314/JOIS.2014.043. arXiv:1404.3274.
+- Verifica: https://arxiv.org/abs/1404.3274, 26/11/2026, abstract (restituito come parafrasi dallo strumento di
+  lettura); rivista, volume, numero, pagine e DOI dal record Crossref, 26/11/2026.
+- Regge (parafrasi dell'abstract): rendimenti in eccesso della tendenza su materie prime, valute, indici azionari e
+  obbligazioni, con future dal 1960 e dati pronti dal 1800; tolta la deriva al rialzo dei mercati, una statistica t di
+  circa 5 dal 1960 e di circa 10 dal 1800, stabile nel tempo e fra le classi. I valori usati nel calcolo della potenza
+  (Tabelle 2 e 8) vengono dal testo completo letto dal proposer dell'estensione, non riaperto qui.
+- Usata per: G1 (tendenza del singolo asset) nella milestone 2.
+
+**Arnott, R. D., Clements, M., Kalesnik, V., Linnainmaa, J. T. (2018).** Factor Momentum. Versione di lavoro, SSRN
+3116974. doi:10.2139/ssrn.3116974. Pubblicato come Arnott, R. D., Kalesnik, V., Linnainmaa, J. T. (2023), Factor
+Momentum, *Review of Financial Studies* 36(8), 3034-3070, doi:10.1093/rfs/hhad006 (M. Clements non è fra gli autori
+dell'articolo pubblicato).
+- Verifica: record Crossref dei due DOI, 26/11/2026; abstract dell'articolo pubblicato su IDEAS
+  (https://ideas.repec.org/a/oup/rfinst/v36y2023i8p3034-3070..html), 26/11/2026. I valori usati (Tabella 3, pannello A,
+  della versione di lavoro: 20 settori, 3 contro 3, un mese, 1963-2016) vengono dalla versione di lavoro letta dal
+  proposer dell'estensione (https://rodneywhitecenter.wharton.upenn.edu/wp-content/uploads/2018/03/Juhani.pdf), non
+  riaperta qui.
+- Regge: «Factors display strong cross-sectional momentum that subsumes momentum in industries and other portfolio
+  characteristics.»
+- Usata per: G2 (rotazione nei settori più forti) nella milestone 2.
 
 ## Fonti non verificate (non usate come prova)
 

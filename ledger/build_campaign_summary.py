@@ -116,6 +116,10 @@ def main() -> int:
         })
 
     perim = {k: sum(1 for r in rows if r["instrument"].strip() in v) for k, v in PERIMETERS.items()}
+    # Rows the source marks "fuori dall'N cumulato" (controls, measurements) are counted above but not by the
+    # cumulative Holm of appendix E of the report: the summary prints both numbers.
+    outside = lambda r: any("fuori dall'n cumulato" in (val or "").lower() for val in r.values())
+    perim_n = {k: sum(1 for r in rows if r["instrument"].strip() in v and not outside(r)) for k, v in PERIMETERS.items()}
     try:
         with args.out_csv.open("w", newline="", encoding="utf-8") as fh:
             w = csv.DictWriter(fh, fieldnames=header, lineterminator="\n")
@@ -130,8 +134,10 @@ def main() -> int:
             "",
             f"- Ledger rows: **{len(rows)}**; rows with a p-value: **{sum(t['n_with_p'] for t in table)}**; "
             f"campaigns: **{len(table)}**.",
-            f"- Cumulative N per perimeter (rows whose `instrument` is in the perimeter set; sets in the script): "
-            + ", ".join(f"{k} **{v}**" for k, v in perim.items()) + ".",
+            f"- Rows per perimeter (rows whose `instrument` is in the perimeter set; sets in the script): "
+            + ", ".join(f"{k} **{v}**" for k, v in perim.items())
+            + "; cumulative N, without the rows marked \"outside the cumulative N\": "
+            + ", ".join(f"{k} **{v}**" for k, v in perim_n.items()) + ".",
             "- `verdict` is written as the source writes it (Italian labels kept, English in brackets); "
             "`verdict_source` is a path in the private archive.",
             "- `period` is the first and last `date` of the campaign's rows in the ledger (when the rows were run or "
@@ -150,7 +156,8 @@ def main() -> int:
         sys.exit(f"cannot write output: {exc}")
 
     print(f"rows {len(rows)}, campaigns {len(table)}, with p {sum(t['n_with_p'] for t in table)}")
-    print("perimeters: " + ", ".join(f"{k}={v}" for k, v in perim.items()))
+    print("perimeters: " + ", ".join(f"{k}={v}" for k, v in perim.items())
+          + "; cumulative N: " + ", ".join(f"{k}={v}" for k, v in perim_n.items()))
     print(f"campaigns without a complete annotation: {len(missing)}")
     return 0
 

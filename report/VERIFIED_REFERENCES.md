@@ -12,7 +12,8 @@ are transcribed from the page opened.
 repository, authors' website); the source is cited only for what the abstract says. Of the 50 entries reopened on
 21/11/2026, 41 are at the *abstract* level; of the 9 at the *full text* level, 7 were read only in the abstract or on the
 first page. The two entries added on 22/11/2026 bring the bibliography to 52: Holm (1979), *full text*, and Aquilina et
-al. (2022), *abstract*.
+al. (2022), *abstract*. The three entries added on 26/11/2026 for the power calculation of the extension (section
+8.10 of the report) bring it to 55.
 
 **Third-party copies.** Where the text was read on a copy of a protected article put online by third parties, the
 address of that copy is not given: the DOI (or the JSTOR identifier) of the published article is given instead, with
@@ -523,6 +524,47 @@ Journal of Economics* 137(1), 493-564. doi:10.1093/qje/qjab032.
   of 97 ms in 2005 to a median of 7 ms in 2011" (ES against SPY); "Microwave technology has further reduced round-trip
   transmission time, first to 10ms, then to 9ms, and most recently to 8.5ms." Values of the working version, not
   checked in the published article.
+
+## Section 8.10: effects used only in the power calculation of the extension
+
+Added on 26/11/2026. These sources are used **only** for the effect of the literature in the power calculation of the
+extension (section 8.10), always reduced to 42 % following McLean and Pontiff (2016, section 4.2 above); they support no
+other claim of the report. Asness, Moskowitz and Pedersen (2013), also used there, is in section 4.4 above. The
+bibliographic data were checked on Crossref (`api.crossref.org/works/<DOI>` and its bibliographic search) and on arXiv
+on 26/11/2026.
+
+**Chordia, T., Roll, R., Subrahmanyam, A. (2005).** Evidence on the Speed of Convergence to Market Efficiency.
+*Journal of Financial Economics* 76(2), 271-292. doi:10.1016/j.jfineco.2004.06.004.
+- Verification: Crossref record of the DOI, 26/11/2026 (metadata); the IDEAS page
+  (https://ideas.repec.org/a/eee/jfinec/v76y2005i2p271-292.html) says "No abstract is available for this item". The
+  working version of 22/06/2004 (https://escholarship.org/uc/item/8wb6140g) was read at Table 2 by the proposer of the
+  extension on 26/11/2026; it was not reopened for this list: level *full text* of the working version, at the table
+  cited, as recorded in the power files of the extension.
+- Used for: the t-statistics of order imbalance on the returns of the following 5, 30 and 60 minutes, NYSE stocks, year
+  2002 (milestone 1, the effect of V-5 and of the other horizons).
+
+**Lempérière, Y., Deremble, C., Seager, P., Potters, M., Bouchaud, J.-P. (2014).** Two Centuries of Trend Following.
+*Journal of Investment Strategies* 3(3), 41-61. doi:10.21314/JOIS.2014.043. arXiv:1404.3274.
+- Verification: https://arxiv.org/abs/1404.3274, 26/11/2026, abstract (returned as a paraphrase by the reading tool);
+  journal, volume, issue, pages and DOI from the Crossref record, 26/11/2026.
+- Supports (paraphrase of the abstract): excess returns of trend following on commodities, currencies, stock indices and
+  bonds, with futures from 1960 and spot data from 1800; after removing the upward drift of the markets, a t-statistic
+  of about 5 since 1960 and about 10 since 1800, stable across time and asset classes. The values used in the power
+  calculation (Tables 2 and 8) come from the full text read by the proposer of the extension, not reopened here.
+- Used for: G1 (trend of the single asset) in milestone 2.
+
+**Arnott, R. D., Clements, M., Kalesnik, V., Linnainmaa, J. T. (2018).** Factor Momentum. Working paper, SSRN 3116974.
+doi:10.2139/ssrn.3116974. Published as Arnott, R. D., Kalesnik, V., Linnainmaa, J. T. (2023), Factor Momentum,
+*Review of Financial Studies* 36(8), 3034-3070, doi:10.1093/rfs/hhad006 (M. Clements is not among the authors of the
+published article).
+- Verification: Crossref records of the two DOIs, 26/11/2026; abstract of the published article on IDEAS
+  (https://ideas.repec.org/a/oup/rfinst/v36y2023i8p3034-3070..html), 26/11/2026. The values used (Table 3, panel A, of
+  the working version: 20 industries, 3 against 3, one month, 1963-2016) come from the working version read by the
+  proposer of the extension (https://rodneywhitecenter.wharton.upenn.edu/wp-content/uploads/2018/03/Juhani.pdf), not
+  reopened here.
+- Supports: "Factors display strong cross-sectional momentum that subsumes momentum in industries and other portfolio
+  characteristics."
+- Used for: G2 (rotation into the strongest sectors) in milestone 2.
 
 ## Unverified sources (not used as evidence)
 

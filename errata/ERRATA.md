@@ -19,12 +19,14 @@ down; many changed no outcome but produced a working rule, and those rules are t
 - Entry 85 concerns Project 2, the author's work after the closure of this study, and changes no number printed in
   the report: here it has three lines; the full text is in the private list. Entry 83 has two dated additions at its
   foot (25/11/2026), which leave the text above them unchanged.
+- Entry 86 (26/11/2026, extension of the study, version 1.3.0) changes no published number; the private list has an
+  entry 86 with the same content and the internal file names.
 - In the entries, "published" means uploaded to the study's repository, which was private at the time: nothing had been
   made public.
 - Two parallel work branches used the same number 44: in the merged list the FOMC calendar entry is called **44-FI**.
   Entries 43 and 44 describe the same defect (the zigzag), written once on each branch; the reference number is 44.
   There is also an **unnumbered note** (DMI/ADX convention), placed after 44-FI.
-- Number 70 was used by one branch and skipped by another (see entry 71): from 1 to 85 there are no gaps and no
+- Number 70 was used by one branch and skipped by another (see entry 71): from 1 to 86 there are no gaps and no
   duplicates.
 - At the end is the **agent error log** (since 16/09/2026), merged into the private list on 21/11/2026: its counts are
   given here.
@@ -1150,6 +1152,21 @@ are told in the private archive (`quadro_ricerca/docs/CAUSA_ERRORE_COSTI.md`) an
   closure; the author ratifies this as a deviation, not as a new rule.
 - **Addition of 25/11/2026.** No number printed in the report changes; the rows of the M59 sweep in the public ledger
   are computed with the frozen columns (entry 83, addition on the outcome of the check).
+
+---
+
+## Entry 86 — 26/11/2026 · extension: accidental readings of the exam period, four ledger rows rewritten
+
+- No published number changes.
+- (1) Accidental readings of the 2024-2025 exam period during the extension (report, section 8.10), none used: the
+  accuracies per year for 2024 and 2025 of one momentum cell on gold, and the nets per half-year from 2024-H1 to 2025-H1
+  of one gold cell at 15 minutes, both seen while building the cost scenario; the 2024-2025 p-values of the exam of the
+  "when", printed by the cumulative Holm tool (the threshold depends only on N); the average daily range of the last
+  year, used for the minimum capital, lies inside the exam window (volatility, not returns).
+- (2) Four of the 18 rows of the extension in the private ledger were rewritten on the same day, before publication:
+  the state of the 5-minute volumes (power 62 %, closed for the data budget, not for power) and of ADX, DMI and the ETF
+  flows (power not computable), and the prefix of the source paths.
+- Also in the private list, entry 86, written the same day.
 
 ---
 

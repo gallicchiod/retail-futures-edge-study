@@ -20,12 +20,14 @@ regole sono la parte più riusabile del progetto.
 - La voce 85 riguarda il Progetto 2, il lavoro dell'autore dopo la chiusura di questo studio, e non cambia nessun numero
   stampato nel rapporto: qui ha tre righe; il testo completo sta nell'elenco privato. La voce 83 ha in fondo due aggiunte
   datate (25/11/2026), che lasciano invariato il testo sopra.
+- La voce 86 (26/11/2026, estensione dello studio, versione 1.3.0) non cambia nessun numero pubblicato; l'elenco
+  privato ha una voce 86 con lo stesso contenuto e i nomi dei file interni.
 - Nelle voci, «pubblicato» vuol dire caricato nel repository dello studio, allora privato: niente era stato reso
   pubblico.
 - Due rami di lavoro paralleli hanno usato lo stesso numero 44: nell'elenco unito il calendario FOMC si chiama
   **44-FI**. Le voci 43 e 44 descrivono lo stesso difetto (lo zigzag), scritto una volta su ciascun ramo; il numero di
   riferimento è il 44. C'è anche una **nota senza numero** (convenzione del DMI/ADX), riportata dopo la 44-FI.
-- Il numero 70 è stato usato da un ramo e saltato da un altro (vedi voce 71): da 1 a 85 non ci sono buchi né
+- Il numero 70 è stato usato da un ramo e saltato da un altro (vedi voce 71): da 1 a 86 non ci sono buchi né
   doppioni.
 - In coda c'è il **registro degli errori degli agenti** (dal 16/09/2026), unito all'elenco privato il 21/11/2026:
   qui ne riporto i conteggi.
@@ -1174,6 +1176,21 @@ applicata a tutti) sono raccontati nell'archivio privato (`quadro_ricerca/docs/C
   prima della chiusura; l'autore lo ratifica come deviazione, non come regola nuova.
 - **Aggiunta del 25/11/2026.** Nessun numero stampato nel rapporto cambia; le righe dello sweep di M59 nel registro
   pubblico sono calcolate con le colonne congelate (voce 83, aggiunta sull'esito del controllo).
+
+---
+
+## Voce 86 — 26/11/2026 · estensione: letture accidentali del periodo d'esame, quattro righe del registro riscritte
+
+- Nessun numero pubblicato cambia.
+- (1) Letture accidentali del periodo d'esame 2024-2025 durante l'estensione (rapporto, sezione 8.10), nessuna usata:
+  le accuratezze per anno 2024 e 2025 di una cella del momentum sull'oro e i netti per semestre dal 2024-H1 al 2025-H1
+  di una cella dell'oro a 15 minuti, viste costruendo lo scenario dei costi; i p del 2024-2025 dell'esame del quando,
+  stampati dallo strumento dell'Holm cumulato (la soglia dipende solo da N); l'escursione media dell'ultimo anno, usata
+  per il capitale minimo, sta dentro la finestra d'esame (volatilità, non rendimenti).
+- (2) Quattro delle 18 righe dell'estensione nel registro privato sono state riscritte lo stesso giorno, prima della
+  pubblicazione: lo stato dei volumi a 5 minuti (potenza 62 %, chiusa per il budget dei dati, non per potenza) e di ADX,
+  DMI e flussi degli ETF (potenza non calcolabile), e il prefisso dei percorsi delle fonti.
+- Anche nell'elenco privato, voce 86, scritta lo stesso giorno.
 
 ---
 
