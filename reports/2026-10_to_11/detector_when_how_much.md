@@ -52,7 +52,7 @@ the daily targets (E_1d, M_bps_1d, E_5d, M_bps_5d), kept as a separate campaign 
   what remains is +0.011/+0.010/+0.009 AUC for E and 0.002-0.014 for the others (`RAPPORTO_R5.md:19-24`). E is below
   BASE in 2022 and 2023 and passes "4 of 6 years" at the limit (`RAPPORTO_R5.md:25-26`).
 - Move size: in the top decile the mean range over the next minutes is 22-29 bps at 15 minutes, 31-40 at 30, 43-51 at
-  60, against a median MGC round trip [omesso: costo calcolato su quote del fornitore; ordine di grandezza nel rapporto, sezione 5b] (`RAPPORTO_R5.md:38-40`).
+  60, against a median MGC round trip [omitted: cost computed on vendor quotes; order of magnitude in the report, section 5b] (`RAPPORTO_R5.md:38-40`).
 - Direction needed to break even with symmetric ±X·ATR60 exits and official cost: 57-60 % at 15 minutes, 55-57 % at
   30, 54-55 % at 60; direction measured so far on gold stays around 51 % (`RAPPORTO_R5.md:42-46`).
 - Signals: 9-14 per day at 15 minutes, 5-7 at 30, 2.6-4 at 60 (`RAPPORTO_R5.md:31-33`).

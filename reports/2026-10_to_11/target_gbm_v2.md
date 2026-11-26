@@ -61,11 +61,11 @@ The ledger has 10 rows for T1-T10 (6 with a p-value) and 108 + 234 = 342 rows fo
   trades in 24 active months, null p 0.006 (random entries) and 0.031 (random direction), Holm 0.31, −0.077 with
   doubled costs, positive in 1 year of 6 (`RAPPORTO_F.md:23-31`).
 - Buy-and-hold MGC over the same period: +0.661 (`RAPPORTO_F.md:28`, `:34`).
-- Gross edge per trade from −0.2 to +2.6 bps against average round-trip costs [omesso: costo calcolato su quote del fornitore; ordine di grandezza nel rapporto, sezione 5b] (`RAPPORTO_F.md:32-33`).
+- Gross edge per trade from −0.2 to +2.6 bps against average round-trip costs [omitted: cost computed on vendor quotes; order of magnitude in the report, section 5b] (`RAPPORTO_F.md:32-33`).
 - LSTM vs GBM: 11 % to 60 % of the LSTM top-decile instants are not in the GBM top decile, but at equal hour and
   volatility their lift on gold is 0.85-1.08, above 1 with the CI in 1 case of 48 (`RAPPORTO_LSTM_GBM.md:11-22`).
   Of 342 rule trials, 12 had a gross with 95 % CI above zero, and 2 stayed above the hour-and-volatility expectation,
-  both on bitcoin, about +2.1 to +2.2 bps, below the round trip [omesso: costo calcolato su quote del fornitore; ordine di grandezza nel rapporto, sezione 5b]; none on gold, whose best gross was
+  both on bitcoin, about +2.1 to +2.2 bps, below the round trip [omitted: cost computed on vendor quotes; order of magnitude in the report, section 5b]; none on gold, whose best gross was
   +0.75 bps, below the round trip (`RAPPORTO_LSTM_GBM.md:29-41`).
 
 ## Verdict and by whom

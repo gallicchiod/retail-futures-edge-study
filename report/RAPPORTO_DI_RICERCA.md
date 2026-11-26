@@ -1,6 +1,6 @@
-# Esiste un guadagno netto per un privato sui future micro? Uno studio con piani sigillati, 2025-2026
+# Esiste un guadagno netto per un privato sui future micro? Uno studio con piani sigillati
 
-*Versione 1.2 del 25/11/2026 (1.1 del 24/11/2026, 1.0 del 22/11/2026), studio chiuso; che cosa cambia nella 1.1 è nelle errata 82-84, e la 1.1 aggiunge la prova d'esame del «quando» sul 2024-2025 (sezione 8.9); la 1.2 non cambia nessun numero: completa le errata in un elenco unico 1-85 e aggiunge l'elenco delle fonti dei listini (`docs/PRICE_LIST_SOURCES.md`). Titolo inglese: «Is there a net edge for a retail trader in micro futures? A pre-registered study, 2025-2026». Il registro conta 7 320 righe di prova [N1].*
+*Versione 1.2.1 del 26/11/2026 (formulazione dopo la revisione finale; tre costi scritti come ordine di grandezza; nessun risultato cambiato), 1.2 del 25/11/2026 (1.1 del 24/11/2026, 1.0 del 22/11/2026), studio chiuso; che cosa cambia nella 1.1 è nelle errata 82-84, e la 1.1 aggiunge la prova d'esame del «quando» sul 2024-2025 (sezione 8.9); la 1.2 non cambia nessun numero: completa le errata in un elenco unico 1-85 e aggiunge l'elenco delle fonti dei listini (`docs/PRICE_LIST_SOURCES.md`). Titolo inglese: «Is there a net edge for a retail trader in micro futures? A pre-registered study». Il registro conta 7 320 righe di prova [N1].*
 
 **Autore:** Dennis Gallicchio
 
@@ -154,7 +154,7 @@ l'«energia» del movimento era la volatilità già nota [N16] [N143]. Un confro
 dalla rete e quelli scelti da un modello ad alberi ha trovato 12 prove su 342 con l'intervallo al 95 % del guadagno lordo
 sopra zero; quasi tutte spariscono contro il lordo atteso alle stesse ore e volatilità, e ne restano 2, su bitcoin, dove
 per caso se ne attendevano circa 1-2 su 54. Sull'oro il lordo massimo degli istanti scelti dalla sola rete era +0,75
-punti base (bps: centesimi di punto percentuale del valore del contratto) contro un costo di circa 2,2 [N17].
+punti base (bps: centesimi di punto percentuale del valore del contratto) contro un costo di circa 2 [N17].
 
 **Aggiunta della versione 1.1 (errata 82).** Il passaggio dall'LSTM al GBM è di settembre: la catena era già spenta il
 14/09 e il GBM era in uso a fine settembre (paragrafo seguente). Due confronti diretti sul «quando» dell'08-12/10, che
@@ -196,7 +196,7 @@ di volatilità, orologio e calendario [N14].
 La tabella riassume la cronologia. Le date sono quelle dei documenti e dei verdetti; la data d'inizio del lavoro è
 incerta, perché le fonti non concordano: il primo commit del repository privato principale è dell'08/12/2025, mentre
 il registro delle prove comincia il 29/08/2026 [N133] [N2]; un repository più vecchio, conservato come copia, ha il
-primo commit il 16/03/2025 [N157]. Inizio del lavoro dichiarato dall'autore (mese e anno): [DA COMPLETARE].
+primo commit il 16/03/2025 [N157].
 
 | quando (2026, salvo dove detto) | tappa | che cosa è cambiato |
 |---|---|---|
@@ -1014,9 +1014,9 @@ quella domanda, non è stato provato.
 | **D · Regole classiche** (settembre-ottobre) [N73] | rotture, momentum, tendenza, stagionalità, ritorno alla media e simili pagano i costi? | tredici famiglie di regole su più future e cripto; fabbrica di regole dentro la giornata; regole giornaliere; deriva notturna; 70 regole lungo/corto | 1 139, 30, 14, 11, 194 righe | 0 passano; finaliste non confermate | dove il lordo è positivo, il costo lo supera o il criterio statistico non passa (sezione 5b); la deriva notturna su SPY e QQQ ha il lordo sopra il costo ma cade su un criterio che la fonte non nomina [N138] | insufficiente in 854 celle su 1 127 delle tredici famiglie [N109]; per il resto non scritta nella mappa | varianti con costi da istituto |
 | **E · Più mercati, tendenza, capitale** (settembre-novembre) [N74] | un paniere di mercati o un orizzonte più lungo cambia la risposta? | panieri di micro; tendenza su 13-49 mercati; mappa dei margini su 7 future; ribilanciamento degli indici di materie prime; orizzonti lunghi; famiglie di materie prime; dimensione delle posizioni del sistema lento | 11, 7, 27, 577, 2, 27 righe; 0 eseguite negli orizzonti lunghi | nessun mercato selezionabile; tendenza non distinguibile dal restare lunghi; cancello del capitale non passato | NQ a 240 minuti: netto +3,4 punti base, p 0,06, che con altri metodi scende (sezione 8.7) | insufficiente: NQ a 240 minuti (servirebbero circa 18 anni di segnali), tendenza su micro (15-17 % [N96]), orizzonti lunghi (247 celle su 292 sotto il 60 %), materie prime (al più 36 % [N97]) | tendenza su 20-30 mercati (non operabile col capitale) |
 | **F · Alta frequenza e quote** (settembre-novembre) [N75] | a 1-240 minuti, o sul singolo scambio, c'è un verso? | reti convolutive, alberi, figure di prezzo; modello sul singolo scambio dell'oro; sbilanciamento delle quantità al primo livello delle quote; ordini limite | 96, 3, 1, 24 righe | 0 su 96; il primo livello delle quote al livello del caso: 50,11 % contro un pareggio del 52,9 % sul movimento realizzato, p 1,000 [C244] [N142] (la fonte scrive anche 50,86 % e p 0,985, sulla larghezza della barriera, la forma superata dopo l'errata 40) | verso giusto 48,5-52,5 %; nelle 84 prove sulla barriera, che lì è l'etichetta stessa (forma ammessa dall'errata 40), contro 51,6-56,1 % richiesti; nelle 12 prove sulle quote l'etichetta è il segno e le soglie, dal 56,1 al 73,5 %, sono sull'ampiezza attesa, la forma superata [N142] | insufficiente per gli ordini limite; per il resto non scritta nella mappa | libro completo, scambi al millisecondo |
-| **G · Flusso degli ordini** (ottobre-novembre) [N76] | gli scambi aggressivi sbilanciati anticipano il prezzo? | perpetui di Solana e Dogecoin su Binance; scambi grandi a 15 e 60 minuti; profondità entro ±1 % | 12 righe (0 esaminate); 3 celle il 19/11 | due celle non passano, una non esaminata | lordo −0,18 e +0,47 punti base contro circa 10,8 di costo | insufficiente: 9-28 % nei perpetui di ottobre, 48,5 % la cella a 60 minuti del 19/11 | flusso sui future del CME (sezione 8.4) |
+| **G · Flusso degli ordini** (ottobre-novembre) [N76] | gli scambi aggressivi sbilanciati anticipano il prezzo? | perpetui di Solana e Dogecoin su Binance; scambi grandi a 15 e 60 minuti; profondità entro ±1 % | 12 righe (0 esaminate); 3 celle il 19/11 | due celle non passano, una non esaminata | lordo −0,18 e +0,47 punti base contro circa 10 di costo | insufficiente: 9-28 % nei perpetui di ottobre, 48,5 % la cella a 60 minuti del 19/11 | flusso sui future del CME (sezione 8.4) |
 | **H · Opzioni** (settembre-novembre) [N77] | comprare o vendere volatilità, o usare il quando con le opzioni, paga? | opzioni sull'oro; premio di volatilità sugli indici Cboe; opzioni XSP e VIX; opzioni in scadenza in giornata nei momenti del quando | 12, 3, 21, 146 righe | premio di volatilità presente ma non un vantaggio; «chiuso, senza margine» | movimento realizzato 0,81 di quello prezzato contro un pareggio di 1,0155 | realizzata 27 % per il quando con le opzioni; per il resto non scritta nella mappa | prezzi veri delle opzioni (stimati dal VIX) |
-| **I · Cripto, direzione** (settembre-ottobre) [N78] | modelli di direzione su bitcoin, ether e altre monete battono il restare lunghi? | GBM e regressione logistica giornalieri; esplorazione larga; bersagli pesati sui soldi; mappa dei margini con i costi di Binance | 210, 96, 366, 44, 128 righe | 0 su 42, 0 su 84, 0 su 84; 0 in conferma | non battono il restare sempre lunghi; verso a orizzonti brevi presente, e passa la correzione della campagna, ma lordo +0,34 contro 2,65 punti base | non scritta nella mappa | dati delle catene di blocchi; future cripto da cliente professionale |
+| **I · Cripto, direzione** (settembre-ottobre) [N78] | modelli di direzione su bitcoin, ether e altre monete battono il restare lunghi? | GBM e regressione logistica giornalieri; esplorazione larga; bersagli pesati sui soldi; mappa dei margini con i costi di Binance | 210, 96, 366, 44, 128 righe | 0 su 42, 0 su 84, 0 su 84; 0 in conferma | non battono il restare sempre lunghi; verso a orizzonti brevi presente, e passa la correzione della campagna, ma lordo +0,34 contro circa 2-3 punti base di costo | non scritta nella mappa | dati delle catene di blocchi; future cripto da cliente professionale |
 | **J · Carry e tasso di finanziamento** (ottobre-novembre) [N79] | incassare il tasso di finanziamento dei perpetui rende più del tasso senza rischio? | strategie su una borsa cripto (4/10); tasso usato al contrario; incasso del tasso su BTC, ETH, SOL con dodici varianti (19/11) | 6, 2, 12 righe | 12 varianti su 12 non passano il criterio di conto; non è una smentita statistica | due varianti sopra il T-bill in due anni ma non dopo aver tolto un trimestre; la prova del 19/11 è una replica allargata di quella del 4/10, con 20 mesi su 24 in comune, non un secondo no indipendente [N131] | insufficiente a leva 1× (al più 0,3 %); a leva 3× 86 % solo con il tasso più favorevole, 11 % con un tasso vicino a quello osservato [N131] | altre borse, ribilanciamento meno frequente, ordini in attesa |
 | **K · Il sistema lento** (settembre-ottobre) [N80] | una posizione lunga col rischio regolato soddisfa un criterio d'investimento? | volatilità bersaglio del 10 % annuo con ribilancio mensile su ES e oro; portafoglio di ETF a volatilità gestita | 3, 17 righe | ES passa, oro al limite, bitcoin ritirato; il portafoglio di ETF non batte il 60/40 fisso in modo significativo | è esposizione al mercato, non un vantaggio (sezione 8.3) | non calcolata: criterio senza ipotesi nulla | — |
 | **L · Informazioni diverse dal prezzo** (19-20/11) [N81] | posizioni CFTC, giorni degli annunci, aste, curva dei future prevedono? | 1 087 righe già nel registro rilette per classe; 127 coppie fonte-mercato mappate; potenza di dieci prove con un metro sigillato | 1 087 rilette; 10 dichiarate, 0 partite | nessuna prova al 60 % di potenza | l'esito dipende dalla riduzione dell'effetto pubblicato al 42 % | insufficiente: nessuna prova al 60 %; la più alta, una composita, 19,6 % | 71 coppie senza stima; il passo con i prezzi |
@@ -1070,6 +1070,9 @@ Quattro limiti ne riducono il valore.
   il 24/11, sull'esame 2024-2025, con l'etichetta ridefinita: il modello regge (H1 confermata su Nasdaq e S&P 500,
   INCONCLUSIVE sull'oro), ma l'esito è negativo perché su Nasdaq e S&P 500 non batte di un margine utile la regola orario più
   volatilità (sezione 8.9) [N179] [N182].
+- **Letteratura non letta.** La letteratura sulla periodicità e sulla persistenza della volatilità nel giorno, che dice
+  quanto di questo risultato fosse già noto, non è stata letta: è elencata come lacuna nota in
+  [`RIFERIMENTI_VERIFICATI.md`](RIFERIMENTI_VERIFICATI.md), «Lacune note, non lette».
 
 ### 8.3 Il sistema lento certificato
 
@@ -1544,7 +1547,7 @@ sbagliato e che spesso l'errore è stato trovato dopo. Il validatore non è una 
 è in parte imposta dal codice e in parte solo dal contesto. Alcuni verdetti sono stati emessi su un modello di ripiego.
 I documenti registrano i mandati e le decisioni dell'autore, ma non che cosa l'autore abbia verificato di persona
 (codice, numeri, letteratura); finché manca questa dichiarazione, il lettore non sa quale parte del lavoro sia stata
-controllata da una persona. Alla versione 1.1 del 24/11/2026 questa dichiarazione non è stata scritta.
+controllata da una persona. Alla versione 1.2.1 del 26/11/2026 questa dichiarazione non è stata scritta.
 
 ### 10.6 Verificabilità solo interna
 

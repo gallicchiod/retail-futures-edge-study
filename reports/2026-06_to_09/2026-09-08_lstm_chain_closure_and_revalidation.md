@@ -50,7 +50,7 @@ in `EARLY_WORK_NOT_IN_LEDGER.md`. Two later steps were frozen before any number:
 
 - **Size of the look-ahead.** The defect was worth 0.020 % per trade against a net edge of 0.010 %; the 13-month
   gold certificate went from +24.06 to −14.22 with a causal limit entry (`gold_prediction/docs/archivio_lstm.md:134-135`).
-  Across namespaces it was 0.0176-0.0200 % per trade, larger than the round-trip cost [omesso: costo calcolato su quote del fornitore; ordine di grandezza nel rapporto, sezione 5b], in 16 of 18 namespaces
+  Across namespaces it was 0.0176-0.0200 % per trade, larger than the round-trip cost [omitted: cost computed on vendor quotes; order of magnitude in the report, section 5b], in 16 of 18 namespaces
   (`gold_prediction/docs/lstm_final/LSTM_COMPLETE_REVALIDATION.md:316`).
 - **Certificates.** Only 2 of 18 namespaces were reconstructible as causal evidence, and they are the two negatives:
   −40.5271 (gold) and −74.7160 (bitcoin); every positive total lives in a namespace without a declared entry mode

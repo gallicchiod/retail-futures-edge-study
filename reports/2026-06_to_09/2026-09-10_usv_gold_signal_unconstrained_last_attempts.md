@@ -71,7 +71,7 @@ Found by the 2026-09-08 audit (VERDICT_FAMILIES_SEP2026.md), none reported by th
 
 ## What it shows and what it does not
 On MGC 1-minute data over 13 months with one frozen model, no use of the signal passed the sealed criterion; the
-direction information that exists (AUC about 0.52) is real but smaller than the round-trip cost [omesso: costo calcolato su quote del fornitore; ordine di grandezza nel rapporto, sezione 5b], and the
+direction information that exists (AUC about 0.52) is real but smaller than the round-trip cost [omitted: cost computed on vendor quotes; order of magnitude in the report, section 5b], and the
 size forecast adds nothing over ATR. It does not show that the untested blocks fail (five hypotheses were never
 run), and with no single test able to pass the global BH the "zero survivors" is partly a property of the design.
 The end-of-day fade is marginal and unconfirmed, not falsified; its replication on bitcoin in RG was negative but

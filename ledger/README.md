@@ -2,7 +2,7 @@
 
 `ledger.csv` is the register of the trials (cells) of the project whose rows are dated from 2026-08-29 to
 2026-11-24: **7 320 rows, 120 campaigns, 4 117 rows with a p-value** (counts redone on this file on 2026-11-24; its
-gaps are listed below and in section 10.4 of `report/RAPPORTO_DI_RICERCA.md`). The date of a row is the date of its source record
+gaps are listed below and in section 10.4 of `report/RESEARCH_REPORT.md`, Italian original `report/RAPPORTO_DI_RICERCA.md`). The date of a row is the date of its source record
 (run manifest, first commit of a result file, last update of a registry entry, task date of the research-office
 database: `pipeline_pulita/research/ledger_riconciliazione.md:178-180, :393, :395-396`), not a registration date; the
 ledger file itself was first built on 2026-10-16, with 2 943 rows, from those earlier registers (first commit of
@@ -129,7 +129,7 @@ cell without such keys is unchanged byte for byte. The rules are in `build_publi
 
 Kept although the name matches: `lordo_*` (gross), `sigma_bps`, `mde80_bps` (volatility and power), the p-values of
 the hypothetical-cost scenarios `ipotetico_2bps`, `ipotetico_4bps`, `ipotetico_6bps`, the counts
-`anni_netti_positivi_su5` and `quota_righe_con_costo`, and the sha256 of the cost files (`sha256_COSTI_IBKR`, ...).
+`anni_netti_positivi_su5` and `quota_righe_con_costo`, the Sharpe ratios `sharpe_netto` and `sharpe_eccesso` (kept by the `sha` prefix rule; the cost cannot be recovered from them without the volatility, which is not published per row), and the sha256 of the cost files (`sha256_COSTI_IBKR`, ...).
 Rows, campaigns, dates, instruments, p-values and the N per perimeter are unchanged (7 320 rows, 120 campaigns, 4 117
 rows with a p; NQ 1 338, ES 1 009, GC 2 346), and so are `campaign_summary.csv` and `campaign_summary.md`, rebuilt
 with `--strict` on the redacted file. The removed values stay in the private ledger.

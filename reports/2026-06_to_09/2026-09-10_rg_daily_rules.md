@@ -65,7 +65,7 @@ Found by the 2026-09-08 audit (VERDICT_FAMILIES_SEP2026.md):
 - The bitcoin replication arm of F1 had 9-15 % power to see the gold effect, so "does not generalise" was not
   measured (:380-395).
 - The verdict's "costs are no longer the problem (5-10 % of gross)" does not hold for the one BH survivor, where the
-  cost is a large share of gross [omesso: costo calcolato su quote del fornitore; ordine di grandezza nel rapporto, sezione 5b] (:372-374).
+  cost is a large share of gross [omitted: cost computed on vendor quotes; order of magnitude in the report, section 5b] (:372-374).
 - Costs: 0.47 USD per side book; "unchanged by construction" in the cost recheck of 2026-10-09
   (quadro_ricerca/docs/RICONTROLLO_VERDETTI_COSTI.md:66).
 - No entry of pipeline_pulita/docs/pipeline_pulita/ERRATA.md concerns this campaign.

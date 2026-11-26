@@ -58,7 +58,7 @@ S7 (mergers) were not tested by the author's decision, S8 (short leveraged ETFs)
   not an edge over the market" (`S1_RAPPORTO.md:3-5`).
 - **S2**: 0 of 21. Monthly XSP put spreads −6 % to −29 %/year; weeklies −17 % to +0.5 %; short VIX futures +1 % to
   +7 %/year but IC95 always containing zero (`DECISIONE_2.md:15`).
-- **S3**: 0 of 11. SPY/QQQ overnight gross +4 bps per night, below the costs at 10 000 USD [omesso: costo calcolato su quote del fornitore; ordine di grandezza nel rapporto, sezione 5b], no variant passes all
+- **S3**: 0 of 11. SPY/QQQ overnight gross +4 bps per night, below the costs at 10 000 USD [omitted: cost computed on vendor quotes; order of magnitude in the report, section 5b], no variant passes all
   criteria; MES/MNQ NON RILEVABILE or negative (`DECISIONE_2.md:16`).
 - **S6**: 0 of 24. Limit orders miss 3-27 % of orders and the missed ones are the best trades (S6.01: filled +14 bps
   gross, missed +42 bps); all NON RILEVABILI for power (`DECISIONE_2.md:19`).

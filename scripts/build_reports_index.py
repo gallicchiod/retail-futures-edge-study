@@ -81,6 +81,10 @@ def build() -> str:
         "the one written in the summary's front matter; the per-campaign table with counts is "
         "[`../ledger/campaign_summary.md`](../ledger/campaign_summary.md).",
         "- `period` is the period of the work as the summary states it, not necessarily the market period studied.",
+        "- The summaries were written before 18/11/2026 and do not carry errata 82-85; where a number of a summary is "
+        "touched by an erratum (for example the AUC of the frozen \"when\" model, erratum 83), the study report and "
+        "[`../errata/ERRATA.md`](../errata/ERRATA.md) prevail. `[omitted]` marks a cost value removed for the data "
+        "licence.",
         "",
         "| summary | period | ledger campaigns | verdict |",
         "|---|---|---|---|",

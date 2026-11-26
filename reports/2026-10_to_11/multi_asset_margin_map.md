@@ -47,7 +47,7 @@ Three sealed plans, in sequence.
   (`RAPPORTO_X2.md:19-29`). Phase 3 not opened because no root was selected (`RAPPORTO_X3.md:3-6`).
 - PIANO_Y phase 2: steps 1-3 on 2017-01-01 to 2025-09-26 for ES and NQ, test months 2020-01 to 2025-09; MES/MNQ fee
   0.61 USD per side plus half the measured spread with a one-tick floor; 73 % of rows have a cost (micro quotes exist
-  from May 2019) (`RAPPORTO_Y2.md:14-19`). Median round trip on MES and MNQ [omesso: costo calcolato su quote del fornitore; ordine di grandezza nel rapporto, sezione 5b] (`RAPPORTO_Y2.md:19-20`).
+  from May 2019) (`RAPPORTO_Y2.md:14-19`). Median round trip on MES and MNQ [omitted: cost computed on vendor quotes; order of magnitude in the report, section 5b] (`RAPPORTO_Y2.md:19-20`).
 - PIANO_Y phase 3: bitcoin on CME prices with Binance costs; the Binance klines pass was not run (time) and its 64 cells
   stay in N as not run (`RAPPORTO_Y3.md:3-11`).
 - PIANO_Z: 18 jobs of 18 on 16/10, 18:36 to 22:19 UTC (`RAPPORTO_Z.md:3-4`).
@@ -62,7 +62,7 @@ Three sealed plans, in sequence.
   daily ATR = 6.9 % of capital against a 5 % limit); ES missed by 0.8 points (`RAPPORTO_X2.md:12-15`,
   `RAPPORTO_X3.md:14-15`).
 - **PIANO_Y, closest market NQ/MNQ at 240 minutes**: GBM direction 54.4 % [51.7; 56.8], above the share required on the
-  realised amplitude [omesso: costo calcolato su quote del fornitore; ordine di grandezza nel rapporto, sezione 5b]; in money +3.4 bps per signal [−1.0; +7.7], p 0.06, 0.9 signals per day; Holm not passed
+  realised amplitude [omitted: cost computed on vendor quotes; order of magnitude in the report, section 5b]; in money +3.4 bps per signal [−1.0; +7.7], p 0.06, 0.9 signals per day; Holm not passed
   (adjusted p 1.0) (`MAPPA_MARGINI.md:7-10`). ES/MES 0.2-3.5 points below break-even at every horizon; gold, CL, ZN, 6E,
   NG and bitcoin 2 to 30 points below (`MAPPA_MARGINI.md:12-14`).
 - **Bitcoin with Binance costs**: a perpetual round trip costs 10-11 bps (spot 20), many times the micro futures; GBM

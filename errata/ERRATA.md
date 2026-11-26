@@ -51,7 +51,7 @@ named is the author, Dennis Gallicchio ("Dennis"), who takes the decisions.
 
 ## Where to read the rest
 
-The research report, `report/RAPPORTO_DI_RICERCA.md`: **section 7.3** (mistakes found by another agent), **section 9**
+The research report, `report/RAPPORTO_DI_RICERCA.md` (English translation: `report/RESEARCH_REPORT.md`): **section 7.3** (mistakes found by another agent), **section 9**
 (the look-ahead case of 31/08/2026) and **section 10** (threats to validity).
 
 ---

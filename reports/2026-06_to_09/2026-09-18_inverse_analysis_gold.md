@@ -44,7 +44,7 @@ A2 (…:25-35):
 - 88.6 % of 15-minute trades are profitable from one of the two sides, so "good vs rest" is about 90 % a direction
   classifier.
 - Top decile of the walk-forward "good" classifier at 15 minutes: net per trade negative on both sides, with the 95 % CI
-  below zero, about minus the cost [omesso: costo calcolato su quote del fornitore; ordine di grandezza nel rapporto, sezione 5b]; hit 0.499 / 0.485 against acc* 0.549; power against
+  below zero, about minus the cost [omitted: cost computed on vendor quotes; order of magnitude in the report, section 5b]; hit 0.499 / 0.485 against acc* 0.549; power against
   the cost 0.88 / 0.94 -> FALSIFIED at 15 minutes; 1 hour INCONCLUSIVE (power 0.23-0.28); 4 hours not measured (n 123).
 - Feature side: "good from either side" = clock + volatility (AUC 0.61-0.64); at 15 minutes four highly correlated
   mean-reversion features change sign between long and short -- the same 15-minute mean reversion already falsified

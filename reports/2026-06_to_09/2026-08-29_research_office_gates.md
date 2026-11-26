@@ -37,11 +37,11 @@ Counts by script on `state.db#gates`: 10 gates, 3 PASS, 7 FAIL.
 - The self-sufficient label candidate (`lsrc`) failed its data gate twice and passed a guard fix (gates 3, 4, 10).
 - On bitcoin, the hour/day null for the E5 ensemble book failed (gate 5); a sell-only variant passed an
   assignment null (gates 6-7) but failed both regime-robustness checks (gates 8-9) and was REJECTED.
-- Bitcoin was parked on 2026-08-30 by decision of the author: costs at most of the gross [omesso: costo calcolato su quote del fornitore; ordine di grandezza nel rapporto, sezione 5b], a flat book without sizing,
+- Bitcoin was parked on 2026-08-30 by decision of the author: costs at most of the gross [omitted: cost computed on vendor quotes; order of magnitude in the report, section 5b], a flat book without sizing,
   hours/days killed at the null, sell-only failing the regime check
   (`gold_prediction/research_office/archive/btc/20260830_parcheggio_decisione.md:3-15`).
 - Silver was declared NO_GO on 2026-08-31: the cost share measured from bid/ask ticks exceeded the gross per
-  trade [omesso: costo calcolato su quote del fornitore; ordine di grandezza nel rapporto, sezione 5b], against a pre-registered kill of 60 % (`gold_prediction/research_office/state.db#assets`, asset_id `sil`;
+  trade [omitted: cost computed on vendor quotes; order of magnitude in the report, section 5b], against a pre-registered kill of 60 % (`gold_prediction/research_office/state.db#assets`, asset_id `sil`;
   `#tasks`, task_id T-C002).
 - Historical candidates: 1 PROMOTED (the gold E5 ensemble), the others ARCHIVED, several with the reason recorded
   (`state.db#candidates`).

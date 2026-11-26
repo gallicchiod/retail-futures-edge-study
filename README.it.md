@@ -1,9 +1,9 @@
-# Esiste un guadagno netto per un privato sui future micro? Uno studio con piani sigillati, 2025-2026
+# Esiste un guadagno netto per un privato sui future micro? Uno studio con piani sigillati
 
 Ricerca sulla possibilità, per un privato con un conto piccolo, di trovare un guadagno netto e stabile sui future
-micro, svolta da Dennis Gallicchio, 2025-2026.
+micro, svolta da Dennis Gallicchio, chiusa nel novembre 2026.
 
-**Che cosa è stato fatto.** Dal 2025 al novembre 2026 una persona ha cercato la tecnica che dà il segnale di trading
+**Che cosa è stato fatto.** Fino al novembre 2026 una persona ha cercato la tecnica che dà il segnale di trading
 migliore (quando il mercato sta per muoversi, di quanto, da che parte) e il modo di trasformarlo in un guadagno netto
 dopo i costi reali, su più mercati, verificato su dati non usati per sceglierlo. Il piano e i mandati fino al 17/11/2026
 fissano come condizione il conto di un cliente al dettaglio di un broker, 10 000-15 000 franchi svizzeri (CHF) e contratti
@@ -73,8 +73,6 @@ sulle quote del contratto esatto, con un pavimento di un tick (rapporto, sezioni
 Questo lavoro è stato svolto da una sola persona, un ingegnere firmware, a tempo parziale, fino a novembre 2026; la
 prima traccia conservata è un commit del 16/03/2025 che fotografa un progetto già esistente. All'inizio lo sviluppo era assistito da GitHub Copilot. In seguito è passato a Claude, con
 un'organizzazione a più agenti con ruoli separati, man mano che questi strumenti sono cambiati durante il progetto.
-
-Inizio del lavoro dichiarato dall'autore (mese e anno): [DA COMPLETARE].
 
 La data d'inizio è incerta (le fonti non concordano: rapporto, sezione 2.4). I piani sigillati e il sistema a tre
 ruoli esistono dal 10-11/09/2026; il lavoro precedente, senza di loro, è descritto nel rapporto e resta quasi tutto fuori
@@ -224,7 +222,7 @@ volatilità del Cboe, fondi quotati (ETF), un pannello giornaliero di future su 
 Binance e fonti gratuite di informazioni diverse dal prezzo (CFTC, calendari macro e della Fed, aste del Tesoro,
 l'agenzia USA dell'energia e il dipartimento USA dell'agricoltura). Fino alla chiusura la pipeline non ha mai aperto
 l'esame 2024-2025; il 24/11 è stato aperto una volta, per il solo modello del quando dello stadio 4 (rapporto, 8.9). I
-dati di conferma comprati dal 28/09/2025 non sono mai stati letti (rapporto, 5.1-5.2).
+dati di conferma, dal 28/09/2025 in poi, sono stati comprati e mai letti (rapporto, 5.1-5.2).
 
 ## 6. Risultati
 
@@ -355,7 +353,7 @@ privati sono etichettati nel rapporto e si possono controllare solo con l'archiv
 
 ## Licenza e citazione
 
-Testi, rapporto, registro e figure: CC BY 4.0 ([`LICENSE`](LICENSE)). Codice: Apache-2.0
+© 2026 Dennis Gallicchio. Testi, rapporto, registro, tabelle di dati e figure: CC BY 4.0 ([`LICENSE`](LICENSE)). Codice: Apache-2.0
 ([`LICENSE-CODE`](LICENSE-CODE)). Per citare questo lavoro: [`CITATION.cff`](CITATION.cff).
 
 Questa è ricerca, non un consiglio d'investimento.

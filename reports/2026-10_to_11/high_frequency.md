@@ -69,7 +69,7 @@ in phase 0 and shared code. Not stated to change any result.
 
 With the power declared, it shows that on GC 1-minute bars 2020-2025, at the detector's moments, these 96 price- and
 quote-based trials do not reach break-even direction after MGC retail costs; at 1-5 minutes the required accuracy
-(61-73 %) rises because the expected move falls under 10 bps while the round trip stays the same [omesso: costo calcolato su quote del fornitore; ordine di grandezza nel rapporto, sezione 5b]
+(61-73 %) rises because the expected move falls under 10 bps while the round trip stays the same [omitted: cost computed on vendor quotes; order of magnitude in the report, section 5b]
 (`ALTA_FREQUENZA.md:5`). It does not measure trade flow (aggressor side), which was the one data source not read; the
 report estimates that a year of it would detect a margin of about 2 points against a gap of 5-22
 (`ALTA_FREQUENZA.md:7`). The test years include 2024-2025.

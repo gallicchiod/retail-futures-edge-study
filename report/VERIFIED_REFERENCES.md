@@ -537,7 +537,7 @@ Journal of Economics* 137(1), 493-564. doi:10.1093/qje/qjab032.
 | Official Globex latencies in co-location | not found; a forum page gives "200-500 microseconds" without a source | Not cited. |
 | COMEX member fee for MGC | the COMEX price list is not in the archive | Not cited; the non-member fee for MGC (section 5.3) has not been rechecked on the price list. |
 
-## To be added after verification (not cited in the text)
+## Known gaps, not read
 
 Two strands that the academic review of 21/11/2026 (point 12) flags as missing. No entry has been opened: the
 indications below only say where to look, and they do not enter the report until they have been read at the source.

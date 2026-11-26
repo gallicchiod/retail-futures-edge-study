@@ -1,15 +1,15 @@
-# Is there a net edge for a retail trader in micro futures? A pre-registered study, 2025-2026
+# Is there a net edge for a retail trader in micro futures? A pre-registered study
 
 Research on whether a retail trader with a small account can find a net, stable edge in micro futures, carried out by
-Dennis Gallicchio, 2025-2026.
+Dennis Gallicchio, closed in November 2026.
 
-**What was done.** From 2025 to November 2026, one person looked for the technique that gives the best trading signal
+**What was done.** Up to November 2026, one person looked for the technique that gives the best trading signal
 (when the market is about to move, by how much, which way) and for a way to turn it into a net gain after real costs,
 on several markets, verified on data not used to choose it. The plan and the mandates up to 17/11/2026 set the account
 of a retail client of a broker, 10 000-15 000 Swiss francs (CHF) and micro futures contracts, as a condition; from 17/11
 capital is reported apart; in version 1.1 of the study (24/11) the author specifies that the figure was an example of a
 realistic account, not a ceiling (section 1). The research closed on 20/11/2026; version 1.0 of this study is of 22/11,
-version 1.1 (the exam trial of the "when") of 24/11 and version 1.2 (corrections, no number changed) of 25/11. The work moved from a neural-network chain on gold (phase 1, an LSTM: long short-term memory
+version 1.1 (the exam trial of the "when") of 24/11 version 1.2 (corrections, no number changed) of 25/11 and version 1.2.1 (wording and order-of-magnitude costs after the final review, no result changed) of 26/11. The work moved from a neural-network chain on gold (phase 1, an LSTM: long short-term memory
 network) to a staged pre-registered pipeline with gradient-boosted trees (GBM: gradient boosting machine) on the
 Nasdaq-100, S&P 500 and gold micro futures (MNQ, MES, MGC), studied on the corresponding full-size contracts (NQ, ES,
 GC) (phase 2), and then to other futures, crypto, options and non-price information. The method grew stricter along the way: of the 112
@@ -71,8 +71,6 @@ of the exact contract, with a floor of one tick (report, sections 3 and 5).
 This work was carried out by a single person, a firmware engineer, part-time, up to November 2026; the first trace
 kept is a commit of 16/03/2025 that captures a project already in existence. At first development was assisted by GitHub Copilot. Later it moved to Claude, with a multi-agent
 organisation with separate roles, as these tools changed during the project.
-
-Start of the work, as declared by the author (month and year): [DA COMPLETARE].
 
 The start date is uncertain (the sources disagree: report, section 2.4). Sealed plans and the three-role system
 exist from 10-11/09/2026; earlier work, without them, is described in the report and mostly falls outside the ledger.
@@ -217,7 +215,7 @@ one-minute best quotes of the micros for the spread; other campaigns used spot g
 exchange-traded funds (ETFs), a daily multi-asset futures panel, the free Binance archive and free non-price sources
 (CFTC, macro and Fed calendars, Treasury auctions, the US Energy Information Administration and Department of
 Agriculture). Up to the closure the pipeline never opened the 2024-2025 exam period; on 24/11 it was opened once, for
-the stage-4 "when" model only (report, 8.9). The confirmation data bought from 28/09/2025 was never read (report,
+the stage-4 "when" model only (report, 8.9). The confirmation data, from 28/09/2025 onwards, was bought and never read (report,
 5.1-5.2).
 
 ## 6. Results
@@ -289,7 +287,7 @@ horizon of days (report, 5b, 8.8 and 11.7).
 session). On the
 Nasdaq with micro costs it goes from 52.9 % at 15 minutes to 50.8 % at 240; on gold from 58.7 % to 52.5 %. The
 tree models on intraday direction measured 49-52 % (chapter B above). Report, section 5b; the plotted values are in
-[`report/figure/pareggio_per_orizzonte.csv`](report/figure/pareggio_per_orizzonte.csv).*
+[`report/figure/pareggio_per_orizzonte.csv`](report/figure/pareggio_per_orizzonte.csv) (Italian column names).*
 
 ## 8. Limitations and what was not tried
 
@@ -344,7 +342,7 @@ labelled in the report and can be checked only with the private archive (report,
 
 ## Licence and citation
 
-Text, report, ledger and figures: CC BY 4.0 ([`LICENSE`](LICENSE)). Code: Apache-2.0
+© 2026 Dennis Gallicchio. Text, report, ledger, data tables and figures: CC BY 4.0 ([`LICENSE`](LICENSE)). Code: Apache-2.0
 ([`LICENSE-CODE`](LICENSE-CODE)). To cite this work, see [`CITATION.cff`](CITATION.cff).
 
 This is research, not investment advice.

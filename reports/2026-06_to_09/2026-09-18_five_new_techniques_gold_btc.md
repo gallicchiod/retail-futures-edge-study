@@ -44,7 +44,7 @@ Gold (…SINTESI_5_TECNICHE_ORO_20260918.md:14-20):
   0.563, net < 0 with CI) and fall without the 3 calendar columns.
 - T2: tail probability is predictable (AUC 0.71-0.80, i.e. sigma and clock), but the direction of true tails has AUC
   0.507 [0.492; 0.521] at 15 minutes.
-- T3: linear policy gross +29 %, net negative after costs [omesso: costo calcolato su quote del fornitore; ordine di grandezza nel rapporto, sezione 5b]; the apparent gross timing residual was the best of
+- T3: linear policy gross +29 %, net negative after costs [omitted: cost computed on vendor quotes; order of magnitude in the report, section 5b]; the apparent gross timing residual was the best of
   4 seeds (3 new seeds negative). Power only against Sharpe >= 2.
 - T4: the three learned representations sit below the hand-made 70 features at 15 minutes (CI90 < 0).
 - T5: does not beat the GBM at any horizon (delta +0.002 / -0.005 / +0.016, CI includes 0).
@@ -54,7 +54,7 @@ Bitcoin (…SINTESI_5_TECNICHE_BTC_20260918.md:10-16):
 - T1 0/216, T2 0/216, T4 0/162 surviving; T3 policy -136 % over 8 months (gross negative as well); T5 learned poorly
   (train AUC 0.55-0.80, test 0.45-0.52).
 - 720 readings, 0 candidates; project total 5 058 readings, 0 surviving.
-- Round-trip cost [omesso: costo calcolato su quote del fornitore; ordine di grandezza nel rapporto, sezione 5b]; acc* 0.58 / 0.54 / 0.52 at 15 minutes / 1 hour / 4 hours (…BTC:6).
+- Round-trip cost [omitted: cost computed on vendor quotes; order of magnitude in the report, section 5b]; acc* 0.58 / 0.54 / 0.52 at 15 minutes / 1 hour / 4 hours (…BTC:6).
 
 The one convergent fact: five structurally different selectors land on the same 15-minute microstructure reversal on
 gold, hit 0.515-0.541, while the cost wall at 15 minutes is 0.56-0.57; as an entry-timing tweak to the long system it

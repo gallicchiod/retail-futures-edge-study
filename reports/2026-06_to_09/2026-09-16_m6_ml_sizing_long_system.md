@@ -35,7 +35,7 @@ data of micro gold (MGC) and micro bitcoin (MBT) futures, long and short.
     timing and side are destroyed (gold_prediction/research/proposals/20260915_m6_ml_signed_oro_btc.md:100-106).
   - Primary cells: one per asset, 15-minute bars, both sides; FDR family of 2 p-values, BH q 0.10; 1-hour cells
     exploratory and per-side cells diagnostic, all outside the family (gold_prediction/research/proposals/20260915_m6_ml_signed_oro_btc.md:64, :108, :110).
-  - Economic threshold: effect sought = 2x the measured round-trip cost [omesso: costo calcolato su quote del fornitore; ordine di grandezza nel rapporto, sezione 5b]
+  - Economic threshold: effect sought = 2x the measured round-trip cost [omitted: cost computed on vendor quotes; order of magnitude in the report, section 5b]
     (gold_prediction/research/proposals/20260915_m6_ml_signed_oro_btc.md:66).
   - Declared power: 99.99 % at the effect sought for the weakest primary cell, MDE80 0.0111 % per trade
     (gold_prediction/research/proposals/20260915_m6_ml_signed_oro_btc.md:68-70).
@@ -64,9 +64,9 @@ Primary cells (development window):
 
 Source: gold_prediction/storage/research/20260915_m6_ml_signed_oro_btc/VERDICT.md:16-17, :25, :29.
 
-- Gross mean per trade: gold +0.0003 %, bitcoin -0.0072 %; mean cost [omesso: costo calcolato su quote del fornitore; ordine di grandezza nel rapporto, sezione 5b] (gold_prediction/storage/research/20260915_m6_ml_signed_oro_btc/VERDICT.md:16-17).
+- Gross mean per trade: gold +0.0003 %, bitcoin -0.0072 %; mean cost [omitted: cost computed on vendor quotes; order of magnitude in the report, section 5b] (gold_prediction/storage/research/20260915_m6_ml_signed_oro_btc/VERDICT.md:16-17).
 - In both assets the model's net mean is *below* the null mean (values omitted: with the gross above they give the cost
-  [omesso: costo calcolato su quote del fornitore; ordine di grandezza nel rapporto, sezione 5b]) (gold_prediction/storage/research/20260915_m6_ml_signed_oro_btc/VERDICT.md:19).
+  [omitted: cost computed on vendor quotes; order of magnitude in the report, section 5b]) (gold_prediction/storage/research/20260915_m6_ml_signed_oro_btc/VERDICT.md:19).
 - Nested selection chose the no-information `constant` model in 8 of 22 gold refits and 5 of 17 bitcoin refits; the
   plain GBM requested by the delegation was never chosen at 15 minutes (gold_prediction/storage/research/20260915_m6_ml_signed_oro_btc/VERDICT.md:47, :49, :52).
 - Static exposure explains 2.1 % (gold) and 0.1 % (bitcoin) of gross P&L (gold_prediction/storage/research/20260915_m6_ml_signed_oro_btc/VERDICT.md:19).
@@ -99,7 +99,7 @@ cosmetic aggregation in `results.json` (power of the weakest cell next to MDE80 
 
 - Shows: with these 28 price/volume bar features, at 15 minutes and 1 hour, on MGC and MBT over 19-24 months, a
   learned side-and-size model does not beat entries at random with the same exposure, and the design could detect an
-  effect smaller than the round-trip cost itself (MDE80 0.0089 % on gold, about the cost [omesso: costo calcolato su quote del fornitore; ordine di grandezza nel rapporto, sezione 5b]) -- so this is a measured
+  effect smaller than the round-trip cost itself (MDE80 0.0089 % on gold, about the cost [omitted: cost computed on vendor quotes; order of magnitude in the report, section 5b]) -- so this is a measured
   absence at this size, not a power failure (gold_prediction/docs/VERDETTO_SIZING_GBM_ML_SIGNED_20260916.md:16-19).
 - Shows: the daily version of the question (ML multiplier on the long system) was never tested; it was stopped before
   sealing for lack of power (43-51 %).

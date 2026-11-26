@@ -52,7 +52,7 @@ Plan v3 (`A_PIANO.md`, opening lines 56-72): drafted by the proposer on Opus 5.5
 ## What was run
 
 Executor on Sonnet 5.5 (medium); MNQ 22.7 minutes of wall clock, then MES and MGC 9.6 minutes in parallel; 0 relaunches,
-0 failed units (`RAPPORTO_NOTTE.md:32-33`). Cost per round trip measured on the trades [omesso: costo calcolato su quote del fornitore; ordine di grandezza nel rapporto, sezione 5b]
+0 failed units (`RAPPORTO_NOTTE.md:32-33`). Cost per round trip measured on the trades [omitted: cost computed on vendor quotes; order of magnitude in the report, section 5b]
 (`B_validator/VERDICT.md`, cost header). No row from 2024-01-01 was read (`RAPPORTO_NOTTE.md:17`).
 
 ## Result
@@ -66,7 +66,7 @@ All four conditions are false (`B_validator/VERDICT.md`, header table, recompute
 | C-LUNGO | −28 028.55 vs. always-long on the same trades S_L = +3 674.76 USD | same |
 | C-CASO | p_S = 0.80794, p_T = 0.72582 (R = 49 999) | same |
 
-- 5 183 trades; share of correct sides 50.13 %, below break-even [omesso: costo calcolato su quote del fornitore; ordine di grandezza nel rapporto, sezione 5b] (`RAPPORTO_NOTTE.md:43`).
+- 5 183 trades; share of correct sides 50.13 %, below break-even [omitted: cost computed on vendor quotes; order of magnitude in the report, section 5b] (`RAPPORTO_NOTTE.md:43`).
 - Maximum drawdown 29 137 USD for one micro per strategy, larger than the whole 10 000-15 000 CHF capital
   (`RAPPORTO_NOTTE.md:50`, from `N_RISULTATI/nsm_aggrega_MNQ/rischio.json`).
 - **Descriptive decomposition** (R = 999, read after the numbers): holding the end-2019 choice fixed for 48 months would

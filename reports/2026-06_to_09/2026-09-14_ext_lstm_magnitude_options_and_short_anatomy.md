@@ -58,7 +58,7 @@ Track B (same file):
 - BTC: -37.1 % over 453 short days; a pattern (young bear positive, old bear strongly negative) on only three
   episodes, not shared by ES and GC (lines 90-96).
 - Intraday: zero short-state days on gold in the 1-minute window; on bitcoin the downside concentrated in 13-20 UTC
-  (-5.7 bp per day gross) while opening and closing a daily MBT short costs more [omesso: costo calcolato su quote del fornitore; ordine di grandezza nel rapporto, sezione 5b] (lines 99-104).
+  (-5.7 bp per day gross) while opening and closing a daily MBT short costs more [omitted: cost computed on vendor quotes; order of magnitude in the report, section 5b] (lines 99-104).
 
 ## Verdict
 

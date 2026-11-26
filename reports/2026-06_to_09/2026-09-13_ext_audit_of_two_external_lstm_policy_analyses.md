@@ -24,7 +24,7 @@ Not pre-registered: this is a verification of published claims. Conventions decl
 DEV 2025-07 to 2026-05 (11 months); TEST 2026-06 to 2026-08, the project holdout, already "burned" by both external
 agents and used here only to verify their figures; PRE 2024-06 to 2025-06 (13 months of certified 1-minute MGC)
 never seen by either analysis, the only virgin out-of-sample block (lines 9-12). Costs: measured half-spread per UTC
-hour plus the per-leg fee [omesso: costo calcolato su quote del fornitore; ordine di grandezza nel rapporto, sezione 5b] (line 13). Results are sums of
+hour plus the per-leg fee [omitted: cost computed on vendor quotes; order of magnitude in the report, section 5b] (line 13). Results are sums of
 per-trade returns at size 1 (line 14). The re-selection null: 500 weekly-block permutations of the gate, re-running
 all 48 cells of the family and taking the maximum (lines 60-66).
 

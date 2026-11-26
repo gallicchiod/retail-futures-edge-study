@@ -12,7 +12,7 @@ each stage was planned and sealed before its numbers were read, and the whole pi
 > built from them. What you can run without them: the unit tests (synthetic data) and the synthetic example in
 > `examples/synthetic/`, which only shows that the code runs.
 
-The research question, the method and the results are in the study report (`RAPPORTO_DI_RICERCA.md` of the study
+The research question, the method and the results are in the study report (`RESEARCH_REPORT.md`, Italian original `RAPPORTO_DI_RICERCA.md`, of the study
 repository; section numbers below refer to it). This README describes the code.
 
 ## What the stages do

@@ -60,7 +60,7 @@ number, and enter the ledger as exploratory rows without p-values (counted with 
 - **Costs per round trip**: the diagnosis measured the median round trip of the last year for the micro and for the
   full-size contracts (per-instrument figures not republished); the full-size contracts are cheaper in basis points but
   need 62 000-114 000 CHF of capital under the PIANO_X rule (diagnosis report, lines 37-52).
-- **rev2 cells on validation**: gross between 0 and +0.5 bps; micro net negative in every cell [omesso: costo calcolato su quote del fornitore; ordine di grandezza nel rapporto, sezione 5b]; 0/12 positive semesters
+- **rev2 cells on validation**: gross between 0 and +0.5 bps; micro net negative in every cell [omitted: cost computed on vendor quotes; order of magnitude in the report, section 5b]; 0/12 positive semesters
   with micro costs in every cell; all 8 "non passa" even with full-size costs (diagnosis report, lines 64-78).
 - **Fade the breakout**: **0 of 39 cells pass** (line 104). The two nearest cells are false friends: NQ 240 minutes
   (net positive with lower bound above zero) is beaten by "always long" at the same moments and has 8 positive semesters,
@@ -73,7 +73,7 @@ number, and enter the ledger as exploratory rows without p-values (counted with 
   42 executed ledger cells had used the broken zigzag (night report, lines 7-8, 85-89). Power for wide moves remains
   insufficient: about 28 % at 2 ATR60, 9 % at 3 ATR60 (lines 105-112).
 - **Night cells**: 2 not examined for power (C8 S&P 500 VWAP, 19 %; C10 LBMA auction, 39 %); 8 measured, **0
-  candidates**: gross between −0.50 and +0.46 bps per trade, micro net negative in every cell [omesso: costo calcolato su quote del fornitore; ordine di grandezza nel rapporto, sezione 5b] (night report, lines
+  candidates**: gross between −0.50 and +0.46 bps per trade, micro net negative in every cell [omitted: cost computed on vendor quotes; order of magnitude in the report, section 5b] (night report, lines
   18-33). With the corrected zigzag, pivot columns do enter the models (1 to 4 in the top 15 at every reselection for
   C2) but do not move the gross (lines 165-168).
 - **Margin ranking**: cost/move at 15 minutes is lowest for MNQ (0.037), MES (0.081) and M2K (0.120); MGC is fourth

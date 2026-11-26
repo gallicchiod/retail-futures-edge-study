@@ -1,12 +1,12 @@
-# Is there a net edge for a retail trader in micro futures? A pre-registered study, 2025-2026
+# Is there a net edge for a retail trader in micro futures? A pre-registered study
 
-*Version 1.2 of 25/11/2026 (1.1 of 24/11/2026, 1.0 of 22/11/2026), study closed; what changes in 1.1 is in errata 82-84, and 1.1 adds the exam trial of the "when" on 2024-2025 (section 8.9); 1.2 changes no number: it completes the errata as one list 1-85 and adds the list of price-list sources (`docs/PRICE_LIST_SOURCES.md`). English translation of the Italian original, [`RAPPORTO_DI_RICERCA.md`](RAPPORTO_DI_RICERCA.md) ("Esiste un guadagno netto per un privato sui future micro? Uno studio con piani sigillati, 2025-2026"); where the two differ, the Italian text prevails. The ledger counts 7 320 trial rows [N1].*
+*Version 1.2.1 of 26/11/2026 (wording after the final review; three costs written as an order of magnitude; no result changed), 1.2 of 25/11/2026 (1.1 of 24/11/2026, 1.0 of 22/11/2026), study closed; what changes in 1.1 is in errata 82-84, and 1.1 adds the exam trial of the "when" on 2024-2025 (section 8.9); 1.2 changes no number: it completes the errata as one list 1-85 and adds the list of price-list sources (`docs/PRICE_LIST_SOURCES.md`). English translation of the Italian original, [`RAPPORTO_DI_RICERCA.md`](RAPPORTO_DI_RICERCA.md) ("Esiste un guadagno netto per un privato sui future micro? Uno studio con piani sigillati"); where the two differ, the Italian text prevails. The ledger counts 7 320 trial rows [N1].*
 
 **Author:** Dennis Gallicchio
 
 > **How to read the labels.**
 > Every number that comes from a result of the project carries a label in square brackets, for example [N12]. The
-> companion file, kept separately, says for each label what the number is, which private file it comes from (with the
+> companion file, kept separately and not published, says for each label what the number is, which private file it comes from (with the
 > row or the key) and which command recomputes it. A number without a label is not a result of the project: it is a
 > calendar date, a definition or a parameter chosen beforehand. Where a source is missing or has not been reread, the
 > text writes "[TO BE VERIFIED]".
@@ -162,7 +162,7 @@ instants chosen by the network and those chosen by a tree model found 12 trials 
 the gross gain above zero; almost all of them vanish against the gross expected at the same hours and volatility, and 2
 remain, on bitcoin, where by chance about 1-2 out of 54 were expected. On gold the maximum gross of the instants chosen
 by the network alone was +0.75 basis points (bps: hundredths of a percentage point of the contract value) against a
-cost of about 2.2 [N17].
+cost of about 2 [N17].
 
 **Addition of version 1.1 (erratum 82).** The move from the LSTM to the GBM dates from September: the chain was already
 switched off on 14/09 and the GBM was in use at the end of September (next paragraph). Two direct comparisons on the
@@ -205,7 +205,7 @@ models of stage 5. The "when" model of stage 4 is a GBM on 59 columns of volatil
 The table summarises the chronology. The dates are those of the documents and of the verdicts; the start date of the
 work is uncertain, because the sources disagree: the first commit of the main private repository is from
 08/12/2025, while the ledger of the trials begins on 29/08/2026 [N133] [N2]; an older repository, kept as a copy, has
-its first commit on 16/03/2025 [N157]. Start of the work as declared by the author (month and year): [DA COMPLETARE].
+its first commit on 16/03/2025 [N157].
 
 | when (2026, unless stated) | milestone | what changed |
 |---|---|---|
@@ -1035,9 +1035,9 @@ tested.
 | **D · Classic rules** (September-October) [N73] | do breakouts, momentum, trend, seasonality, mean reversion and the like pay the costs? | thirteen rule families on several futures and crypto; intraday rule factory; daily rules; overnight drift; 70 long/short rules | 1 139, 30, 14, 11, 194 rows | 0 pass; finalists not confirmed | where the gross is positive, the cost exceeds it or the statistical criterion does not pass (section 5b); the overnight drift on SPY and QQQ has gross above cost but falls on a criterion the source does not name [N138] | insufficient in 854 cells out of 1 127 of the thirteen families [N109]; otherwise not written in the map | variants with institutional costs |
 | **E · More markets, trend, capital** (September-November) [N74] | does a basket of markets or a longer horizon change the answer? | baskets of micros; trend on 13-49 markets; edge map on 7 futures; rebalancing of commodity indices; long horizons; commodity families; position sizing of the slow system | 11, 7, 27, 577, 2, 27 rows; 0 run in the long horizons | no selectable market; trend not distinguishable from staying long; capital gate not passed | NQ at 240 minutes: net +3.4 basis points, p 0.06, which falls with other methods (section 8.7) | insufficient: NQ at 240 minutes (about 18 years of signals would be needed), trend on micros (15-17 % [N96]), long horizons (247 cells out of 292 below 60 %), commodities (at most 36 % [N97]) | trend on 20-30 markets (not operable with the capital) |
 | **F · High frequency and quotes** (September-November) [N75] | at 1-240 minutes, or on the single trade, is there a direction? | convolutional networks, trees, price patterns; model on the single gold trade; size imbalance at the top level of the quotes; limit orders | 96, 3, 1, 24 rows | 0 out of 96; the top level of the quotes at chance level: 50.11 % against a break-even of 52.9 % on the realised move, p 1.000 [C244] [N142] (the source also writes 50.86 % and p 0.985, on the width of the barrier, the form superseded after erratum 40) | correct direction 48.5-52.5 %; in the 84 trials on the barrier, which there is the label itself (form admitted by erratum 40), against 51.6-56.1 % required; in the 12 trials on quotes the label is the sign and the thresholds, from 56.1 to 73.5 %, are on the expected amplitude, the superseded form [N142] | insufficient for limit orders; otherwise not written in the map | full book, millisecond trades |
-| **G · Order flow** (October-November) [N76] | do imbalanced aggressive trades anticipate the price? | Solana and Dogecoin perpetuals on Binance; large trades at 15 and 60 minutes; depth within ±1 % | 12 rows (0 examined); 3 cells on 19/11 | two cells do not pass, one not examined | gross −0.18 and +0.47 basis points against about 10.8 of cost | insufficient: 9-28 % in the October perpetuals, 48.5 % the 60-minute cell of 19/11 | flow on CME futures (section 8.4) |
+| **G · Order flow** (October-November) [N76] | do imbalanced aggressive trades anticipate the price? | Solana and Dogecoin perpetuals on Binance; large trades at 15 and 60 minutes; depth within ±1 % | 12 rows (0 examined); 3 cells on 19/11 | two cells do not pass, one not examined | gross −0.18 and +0.47 basis points against about 10 of cost | insufficient: 9-28 % in the October perpetuals, 48.5 % the 60-minute cell of 19/11 | flow on CME futures (section 8.4) |
 | **H · Options** (September-November) [N77] | does buying or selling volatility, or using the "when" with options, pay? | options on gold; volatility premium on Cboe indices; XSP and VIX options; same-day expiry options at the moments of the "when" | 12, 3, 21, 146 rows | volatility premium present but not an advantage; "closed, without edge" | realised move 0.81 of the priced one against a break-even of 1.0155 | realised 27 % for the "when" with options; otherwise not written in the map | real option prices (estimated from the VIX) |
-| **I · Crypto, direction** (September-October) [N78] | do direction models on bitcoin, ether and other coins beat staying long? | daily GBM and logistic regression; wide exploration; money-weighted targets; edge map with Binance costs | 210, 96, 366, 44, 128 rows | 0 out of 42, 0 out of 84, 0 out of 84; 0 in confirmation | they do not beat always staying long; direction at short horizons present, and it passes the campaign's correction, but gross +0.34 against 2.65 basis points | not written in the map | blockchain data; crypto futures as a professional client |
+| **I · Crypto, direction** (September-October) [N78] | do direction models on bitcoin, ether and other coins beat staying long? | daily GBM and logistic regression; wide exploration; money-weighted targets; edge map with Binance costs | 210, 96, 366, 44, 128 rows | 0 out of 42, 0 out of 84, 0 out of 84; 0 in confirmation | they do not beat always staying long; direction at short horizons present, and it passes the campaign's correction, but gross +0.34 against about 2-3 basis points of cost | not written in the map | blockchain data; crypto futures as a professional client |
 | **J · Carry and funding rate** (October-November) [N79] | does collecting the funding rate of perpetuals earn more than the risk-free rate? | strategies on a crypto exchange (4/10); rate used in reverse; collecting the rate on BTC, ETH, SOL with twelve variants (19/11) | 6, 2, 12 rows | 12 variants out of 12 do not pass the account criterion; it is not a statistical refutation | two variants above the T-bill over two years but not after removing a quarter; the trial of 19/11 is a widened replica of the one of 4/10, with 20 months out of 24 in common, not a second independent no [N131] | insufficient at 1× leverage (at most 0.3 %); at 3× leverage 86 % only with the most favourable rate, 11 % with a rate close to the observed one [N131] | other exchanges, less frequent rebalancing, resting orders |
 | **K · The slow system** (September-October) [N80] | does a long position with regulated risk satisfy an investment criterion? | volatility target of 10 % a year with monthly rebalancing on ES and gold; portfolio of volatility-managed ETFs | 3, 17 rows | ES passes, gold at the limit, bitcoin withdrawn; the ETF portfolio does not beat the fixed 60/40 significantly | it is market exposure, not an advantage (section 8.3) | not computed: criterion without a null hypothesis | — |
 | **L · Information other than price** (19-20/11) [N81] | do CFTC positions, announcement days, auctions, the futures curve predict? | 1 087 rows already in the ledger reread by class; 127 source-market pairs mapped; power of ten trials with a sealed yardstick | 1 087 reread; 10 declared, 0 started | no trial at 60 % power | the outcome depends on the reduction of the published effect to 42 % | insufficient: no trial at 60 %; the highest, a composite, 19.6 % | 71 pairs without an estimate; the step with prices |
@@ -1092,6 +1092,9 @@ Four limits reduce its value.
   on 24/11, on the 2024-2025 exam period, with the redefined label: the model holds (H1 confirmed on the Nasdaq and the
   S&P 500, INCONCLUSIVE on gold), but the outcome is negative because on the Nasdaq and the S&P 500 it does not beat the
   hour-plus-volatility rule by a useful margin (section 8.9) [N179] [N182].
+- **Literature not read.** The literature on the intraday periodicity and persistence of volatility, which says how
+  much of this result was already known, has not been read: it is listed as a known gap in
+  [`VERIFIED_REFERENCES.md`](VERIFIED_REFERENCES.md), "Known gaps, not read".
 
 ### 8.3 The certified slow system
 
@@ -1572,7 +1575,7 @@ and that the error was often found afterwards. The validator is not an external 
 is partly enforced by code and partly only by context. Some verdicts were issued on a fallback model. The documents
 record the author's mandates and decisions, but not what the author verified in person (code, numbers, literature);
 until this declaration is present, the reader does not know which part of the work was checked by a person.
-At version 1.1 of 24/11/2026 this declaration has not been written.
+At version 1.2.1 of 26/11/2026 this declaration has not been written.
 
 ### 10.6 Internal verifiability only
 

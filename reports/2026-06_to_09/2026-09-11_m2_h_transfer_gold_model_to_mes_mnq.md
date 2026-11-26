@@ -47,7 +47,7 @@ against `atr_pct` exactly 0.0 on 859 non-overlapping windows (gold_prediction/st
 Revision 2 (validator recomputation, gold_prediction/storage/research/20260911_m2_h_trasferimento_mes_mnq_rev2/VERDICT.md:14-16):
 
 - declared canary z on MES -4.55 against |z| < 4 (gold_prediction/storage/research/20260911_m2_h_trasferimento_mes_mnq_rev2/VERDICT.md:30);
-- on MES the mean measured round-trip cost [omesso: costo calcolato su quote del fornitore; ordine di grandezza nel rapporto, sezione 5b] is a
+- on MES the mean measured round-trip cost [omitted: cost computed on vendor quotes; order of magnitude in the report, section 5b] is a
   fixed share of the gross P&L standard deviation per window; over n = 10 951 windows cost alone produces z = -5.4154 under any signal, so the
   two-sided gate could not pass for n above 5 975 (gold_prediction/storage/research/20260911_m2_h_trasferimento_mes_mnq_rev2/VERDICT.md:14);
 - gross alignment is clean: causal z +0.7310743031 on MES and -0.5759123 on MNQ; sensitive side +75.41 (MES) and

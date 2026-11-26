@@ -51,7 +51,7 @@ that the in-house prior was against the hypothesis (same file, section 1).
 
 One discovery run, 2026-10-21, 3 h 38 min wall clock, one process
 (`pipeline_pulita/docs/research_reports/RAPPORTO_FAMIGLIE_INTRADAY_SCOPERTA_20261021.md:24`). Costs from the single cost
-file, cost check passing; per-row MGC cost book [omesso: costo calcolato su quote del fornitore; ordine di grandezza nel rapporto, sezione 5b] over 2020-2025, commissions,
+file, cost check passing; per-row MGC cost book [omitted: cost computed on vendor quotes; order of magnitude in the report, section 5b] over 2020-2025, commissions,
 fees and measured spread together; the spread was measured on vendor quotes and its share is not republished (same
 report, lines 10-13). No data with a session on or after 2025-09-29
 was opened (report, line 25; validator, `VERDICT.md:33`).
@@ -71,7 +71,7 @@ From the validator table (`pipeline_pulita/research/runs/20261017_m3_famiglie_in
 | C7_piv60_vol60 | 8 791 | [omesso] | −0.375 | 0.9230 / 0.9230 | 1.0 |
 | C8_fase60_vol60 | 10 338 | [omesso] | −0.236 | 0.8738 / 0.8731 | 1.0 |
 
-¹ Net per signal negative in all 8 cells; the values are omitted because next to the gross they give the cost [omesso: costo calcolato su quote del fornitore; ordine di grandezza nel rapporto, sezione 5b].
+¹ Net per signal negative in all 8 cells; the values are omitted because next to the gross they give the cost [omitted: cost computed on vendor quotes; order of magnitude in the report, section 5b].
 
 - Condition (a) fails in all 8 cells; (b), (d), (e) fail in all; (c) passes only for C4 and C5; power 99.9-100 %
   (`VERDICT.md:27`).
@@ -109,7 +109,7 @@ strata-2-3 variants not run (p = 1) (`pipeline_pulita/research/ledger_riconcilia
 
 - It shows that, on GC bars with MGC retail costs and these eight pre-registered entry rules, the nine families do not
   produce a positive net mean per signal in 2020-01 → 2025-09: gross per trade is near zero while a round trip costs
-  more [omesso: costo calcolato su quote del fornitore; ordine di grandezza nel rapporto, sezione 5b]. With power above 99.9 % against +2 bps, this is a falsification, not a lack of data.
+  more [omitted: cost computed on vendor quotes; order of magnitude in the report, section 5b]. With power above 99.9 % against +2 bps, this is a falsification, not a lack of data.
 - It does not test other horizons, other exits (stops, targets), other instruments or order-flow data. The confirmation
   period was not opened: the plan sends only candidates to confirmation and there were none (report, lines 64-65). The
   report also records that the data preparation for the new period was stopped before the conversion of the Databento

@@ -61,7 +61,7 @@ at the main-session open instead of the evening reopen and added one equal-weigh
   (`RAPPORTO_PUNTI_1_4.md:52-72`). Example: family A trend portfolio −9.1 % a year at the evening execution, +0.1 % at
   the main-session open, Holm p 1.00 in both (`RAPPORTO_PUNTI_1_4.md:56`).
 - Gross margin exists in the opening-range breakout family (positive gross per trade almost everywhere, below cost);
-  the best NQ cell had +4.2 bps gross and a positive net per trade [omesso: costo calcolato su quote del fornitore; ordine di grandezza nel rapporto, sezione 5b] (`quadro_ricerca/risultati/famiglie_20261002/RAPPORTO_FINALE.md:45-55`;
+  the best NQ cell had +4.2 bps gross and a positive net per trade [omitted: cost computed on vendor quotes; order of magnitude in the report, section 5b] (`quadro_ricerca/risultati/famiglie_20261002/RAPPORTO_FINALE.md:45-55`;
   these per-trade figures come from the earlier cost version).
 
 ## Verdict and by whom

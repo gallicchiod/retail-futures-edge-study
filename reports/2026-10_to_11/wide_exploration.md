@@ -46,7 +46,7 @@ branches of the same delegation have no rows: L (hourly LSTM, gate not passed) a
   0 PASSA, 8 INCONCLUSIVA, 10 NON PASSA; criterion (a) passes in 8 cells, (c) in 0 (`H.md:30-33`). BTC 1h hits the
   direction 54.51 % of the time vs a base of 50.34 % on 23 574 non-overlapping observations, Holm p 0.00000, yet the
   net is negative: the model is right on small bars and wrong on large ones (mean |r| 43.70 bps when right vs 51.62 when
-  wrong), giving +0.34 bps gross per round trip, below the cost [omesso: costo calcolato su quote del fornitore; ordine di grandezza nel rapporto, sezione 5b] (`H.md:52-82`). In the largest-|r| quartile
+  wrong), giving +0.34 bps gross per round trip, below the cost [omitted: cost computed on vendor quotes; order of magnitude in the report, section 5b] (`H.md:52-82`). In the largest-|r| quartile
   accuracy is below base (0.4946 vs 0.5034) (`H.md:73-74`).
 - **P2 (six-coin panel).** 0 of 36 cells pass; not even (a) passes; lowest Holm p 0.152 (`P2.md:21-31`). Funding
   ablation shows no sign in either direction (`P2.md:64-78`). Open interest could not be measured (short window ends

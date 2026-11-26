@@ -52,7 +52,7 @@ gold_prediction/docs/VERDETTO_ESPLORAZIONE_QUANDO_DOVE_BITCOIN_20260917.md:19-21
   (…ORO_20260916.md:35).
 - Gold MDE80 on the most powerful cell: hit >= 0.558; at 240 min no cell reaches 300 observations (max 136): direction
   there is **not measured**, not absent (…ORO_20260916.md:47-51).
-- Bitcoin round-trip cost [omesso: costo calcolato su quote del fornitore; ordine di grandezza nel rapporto, sezione 5b]; acc* 0.546 / 0.533 / 0.524 / 0.513; power at the Stage C effect 99 % /
+- Bitcoin round-trip cost [omitted: cost computed on vendor quotes; order of magnitude in the report, section 5b]; acc* 0.546 / 0.533 / 0.524 / 0.513; power at the Stage C effect 99 % /
   65 % / 28 % / 9 % at 15/30/60/240 min (…BITCOIN_20260917.md:25-28).
 - Bitcoin: one reading with positive direct net per trade (60-minute reversal) against about 11 expected under H0,
   42 % of the net from one month, power 28 % -- declared "not evidence" (…BITCOIN_20260917.md:35).

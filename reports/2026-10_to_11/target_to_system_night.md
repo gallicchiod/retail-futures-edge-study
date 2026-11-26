@@ -42,7 +42,7 @@ Rules were committed before the first run (`FASE0_PROGETTO.md`, commits 8b9f37ba
 ## What was run
 
 Phase 1 race, run `fase1_b84abef6`, 03:32 → 05:54 UTC; 168 configurations plus 1 512 shuffled controls (not ledger
-rows) (report, lines 7, 78, 193). Median round-trip cost per market [omesso: costo calcolato su quote del fornitore; ordine di grandezza nel rapporto, sezione 5b];
+rows) (report, lines 7, 78, 193). Median round-trip cost per market [omitted: cost computed on vendor quotes; order of magnitude in the report, section 5b];
 taker decides the gates, maker (fee only, every order filled) is an optimistic bound (report, lines 53-58).
 
 ## Result

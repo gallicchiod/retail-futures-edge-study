@@ -76,7 +76,7 @@ advantage is small (AUC 0.53-0.56) and declining: 2023 is the weakest year on bo
 - T1 order flow: P0 power of the whole test **54.84 %** (2019-2023) and **6.38 %** (2021-2023) against the required 80 %
   → not run, no data bought, no call to the data vendor; counts as failed. Order flow was therefore **not measured**.
 - T3 VIX: Δ/σ **0.6381** against 3.90; p **0.25883** against 0.016667 (family) and 7.112·10⁻⁵ (cumulative, 0.05/703);
-  fails all three controls; the VIX addition does not pay one round trip (Ē 0.0411 in a₁ units, below the cost [omesso: costo calcolato su quote del fornitore; ordine di grandezza nel rapporto, sezione 5b]).
+  fails all three controls; the VIX addition does not pay one round trip (Ē 0.0411 in a₁ units, below the cost [omitted: cost computed on vendor quotes; order of magnitude in the report, section 5b]).
 - T2: the executor's 5-minute returns were computed with the wrong logarithm (ERRATA 64); on the validator's recomputation
   Θ −0.348, IC95 [−0.422, −0.108]: "not detectable with 5 years".
 - By rule 7.6 the **30-minute direction on the Nasdaq is closed**, with no further variants.

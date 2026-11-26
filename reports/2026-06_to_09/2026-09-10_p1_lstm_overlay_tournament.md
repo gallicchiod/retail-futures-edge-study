@@ -40,7 +40,7 @@ Family A on MGC, 202505-202605 (279 trading days); family B on MGC and MES, 2024
 - The F_skip rate was 62 % on the opening-range strategy and 46 % on the 09:30 ET entry instead of the expected
   20 %: the score is high mostly around the US open (gold_prediction/docs/VERDETTO_P1_TOURNAMENT_20260905.md:39-43).
 - Family B: no base passed BH; the overnight long was the only positive arm on both instruments (MGC +48.62 %,
-  p 0.044; MES +18.83 %, p 0.096); the two 1-minute strategies lost mostly to costs (cost share of the loss [omesso: costo calcolato su quote del fornitore; ordine di grandezza nel rapporto, sezione 5b]) (gold_prediction/docs/VERDETTO_P1_TOURNAMENT_20260905.md:51, :57, :62-63). The report attributes the overnight
+  p 0.044; MES +18.83 %, p 0.096); the two 1-minute strategies lost mostly to costs (cost share of the loss [omitted: cost computed on vendor quotes; order of magnitude in the report, section 5b]) (gold_prediction/docs/VERDETTO_P1_TOURNAMENT_20260905.md:51, :57, :62-63). The report attributes the overnight
   gain to the drift of the underlying (MGC overnight takes 0.73 of the drift with 0.72 of the trading hours)
   (same file, :72-74).
 

@@ -51,7 +51,7 @@ Plan v3 (`A_PIANO.md`, opening lines 72-89), written by the proposer before any 
 
 Executor on Sonnet 5.5 (medium), 27 units, 10 short canaries, R = 49 999 on all three markets; two technical
 relaunches, one each (`RAPPORTO_MILESTONE.md:100-102`). Costs from the single cost file, check green; mean taker
-round-trip cost measured on the S20 rows at 60' per market [omesso: costo calcolato su quote del fornitore; ordine di grandezza nel rapporto, sezione 5b] (validator,
+round-trip cost measured on the S20 rows at 60' per market [omitted: cost computed on vendor quotes; order of magnitude in the report, section 5b] (validator,
 `B_validator/VERDICT.md:6`; `RAPPORTO_MILESTONE.md:6-7`).
 No call to the data vendor, nothing after 2023-12-29 (`RAPPORTO_MILESTONE.md:102`).
 
@@ -67,12 +67,12 @@ No call to the data vendor, nothing after 2023-12-29 (`RAPPORTO_MILESTONE.md:102
   MES 52.6 % → 51.4 %, MGC 55.3 % → 53.0 %; the current direction model d2 obtains 48.7-49.7 % (`RAPPORTO_MILESTONE.md:52-54`).
   Only "always long" controls at 240' and CH on MNQ and MES sit above break-even: the 2019-2023 market drift.
 - **B3, 372 direction rows**: none passes. Best row: MNQ 60', continuation after a strong 60-minute move, 2 670 signals,
-  53.4 % correct, above its break-even [omesso: costo calcolato su quote del fornitore; ordine di grandezza nel rapporto, sezione 5b], raw p 0.0052, does not beat the constant side (`RAPPORTO_MILESTONE.md:60`).
+  53.4 % correct, above its break-even [omitted: cost computed on vendor quotes; order of magnitude in the report, section 5b], raw p 0.0052, does not beat the constant side (`RAPPORTO_MILESTONE.md:60`).
   Of the 372 rows, 184 have a positive gross and in 133 of those it all comes from the market, mostly from being long in
   2019-2023 (`RAPPORTO_MILESTONE.md:77-78`). 354 of 372 direction rows have insufficient power (`RAPPORTO_MILESTONE.md:29`).
 - **B4, exits** move the distance from break-even without creating evidence; one row (stop 1, target 2 on the best MNQ
   row) beats the constant side in its uncorrected interval, with p 0.017 (`RAPPORTO_MILESTONE.md:70-72`).
-- **B5, limit orders**: filled on 56-95 % of signals; effective cost per signal about zero [omesso: costo calcolato su quote del fornitore; ordine di grandezza nel rapporto, sezione 5b]:
+- **B5, limit orders**: filled on 56-95 % of signals; effective cost per signal about zero [omitted: cost computed on vendor quotes; order of magnitude in the report, section 5b]:
   no better than market orders (`RAPPORTO_MILESTONE.md:74-75`).
 - **Max-T check**: under chance the rank-1 T of MNQ has median 2.24 and 95th percentile 3.19; the best MNQ direction
   (T 2.57) sits inside that distribution, max-T p 0.27 (`B_validator/VERDICT.md`, section 2).

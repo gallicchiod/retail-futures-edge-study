@@ -64,7 +64,7 @@ Certified window, `vol_target`, after ERRATA 2 (`VERDETTO_LONG_PER_ASSET_2026091
 | ES full window (2010-06 → 2026-05) | +246.76 % | 7.86 % | 0.696 | 66.7 % | [omesso] |
 | GC full window (2010-06 → 2026-05) | +108.16 % | 4.56 % | 0.450 | 50.0 % | [omesso] |
 
-¹ [omesso: costo calcolato su quote del fornitore; ordine di grandezza nel rapporto, sezione 5b].
+¹ [omitted: cost computed on vendor quotes; order of magnitude in the report, section 5b].
 
 - **ES passes** (66.7 % of months positive). **GC is at the limit**: exactly 50.0 % of months positive, the criterion
   "≥ 50 %" is touched, not exceeded with margin, and is not to be presented as "passes"

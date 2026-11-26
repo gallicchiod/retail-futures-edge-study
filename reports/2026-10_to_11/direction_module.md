@@ -45,7 +45,7 @@ a p-value (the p against a*, family F1; the p against 50 % is in `metrics.p_vs_5
   [50.2; 52.6] at 60 (label A); above 50 % in 6 of 6 years at 15 and 30 minutes; it passes Holm against 50 % (F2) at 15
   minutes and at 30 for some variants, not at 60 (`RAPPORTO_D3.md:12-16`).
 - It stays far from break-even: 0 cells of 192 find direction; 7.6-8.1 points missing at 15 minutes, 5.2-5.8 at 30,
-  3.9-5.1 at 60; net −1.8 to −2.1 bps per signal against a round trip [omesso: costo calcolato su quote del fornitore; ordine di grandezza nel rapporto, sezione 5b], the same as random direction and
+  3.9-5.1 at 60; net −1.8 to −2.1 bps per signal against a round trip [omitted: cost computed on vendor quotes; order of magnitude in the report, section 5b], the same as random direction and
   always-long (`RAPPORTO_D3.md:17-18`).
 - Cross-market guide (ES/ZN/6E/CL returns): 50.1 / 50.5 / 48.8 %; pivot features: 50.4 / 49.7 / 49.9 %
   (`RAPPORTO_D3.md:19-20`). Concordance adds nothing to the GBM (`RAPPORTO_D3.md:21-24`).

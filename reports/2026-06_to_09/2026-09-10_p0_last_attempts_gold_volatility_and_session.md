@@ -23,7 +23,7 @@ by **selling** the volatility premium where it is over-priced, or by model-free 
   6 p. The naked short straddle is a reference "without right to a verdict"
   (ULTIMI_TENTATIVI_20260905.md:19-43).
 - H2: mean return by UTC hour and weekday on MGC 1-minute, discovery on the first 60 % of days and confirmation on
-  the last 40 %; gate = mean > 2 x cost [omesso: costo calcolato su quote del fornitore; ordine di grandezza nel rapporto, sezione 5b] in both, BH 10 % on 29 p
+  the last 40 %; gate = mean > 2 x cost [omitted: cost computed on vendor quotes; order of magnitude in the report, section 5b] in both, BH 10 % on 29 p
   (ULTIMI_TENTATIVI_20260905.md:45-53). H3: combination, only if H1 or H2 survives (same file, :55-60).
 - Addendum 2 (sealed before measuring): H4 calendar spread, H5 butterfly with wings at about 1 sigma, H6 1-minute
   lead-lag silver/bitcoin to gold, H7 passive limit orders at events; separate family of 10 p, BH 10 %
@@ -32,7 +32,7 @@ by **selling** the volatility premium where it is over-priced, or by model-free 
 
 ## What was run
 All of H1, H2, H4-H7 on the 13-month selection window of the causal LSTM event bench; H3 not applicable.
-Databento option quotes (bbo); about 110 USD of credits in total (gold_prediction/docs/VERDETTO_ULTIMI_TENTATIVI_20260905.md:129).
+Databento option quotes (bbo).
 
 ## Result
 (per contract = 100 oz; aggregated means only)
@@ -43,10 +43,10 @@ Databento option quotes (bbo); about 110 USD of credits in total (gold_predictio
   (gold_prediction/docs/VERDETTO_ULTIMI_TENTATIVI_20260905.md:32-35).
 - H2: 29 cells, minimum p 0.020 against a BH threshold of 0.0034: none survived; signs reversed in confirmation
   (gold_prediction/docs/VERDETTO_ULTIMI_TENTATIVI_20260905.md:50-53).
-- H4 calendar: -1 914 USD/contract after the four legs' spread, p 1.000; positive at mid (values omitted: with the figure after the spread they give the spread [omesso: costo calcolato su quote del fornitore; ordine di grandezza nel rapporto, sezione 5b]),
+- H4 calendar: -1 914 USD/contract after the four legs' spread, p 1.000; positive at mid (values omitted: with the figure after the spread they give the spread [omitted: cost computed on vendor quotes; order of magnitude in the report, section 5b]),
   10/13 months (gold_prediction/docs/VERDETTO_ULTIMI_TENTATIVI_20260905.md:90-95).
 - H6 lead-lag: silver to gold nothing; bitcoin to gold real but small (+0.0022 % at k = 5 in confirmation,
-  p 0.032), below the round-trip cost [omesso: costo calcolato su quote del fornitore; ordine di grandezza nel rapporto, sezione 5b] (gold_prediction/docs/VERDETTO_ULTIMI_TENTATIVI_20260905.md:97-103).
+  p 0.032), below the round-trip cost [omitted: cost computed on vendor quotes; order of magnitude in the report, section 5b] (gold_prediction/docs/VERDETTO_ULTIMI_TENTATIVI_20260905.md:97-103).
 - H7 passive quoting: p = 1.000, -16.7 and -14.8 USD/contract at k = 2 and 4 ticks
   (gold_prediction/docs/VERDETTO_ULTIMI_TENTATIVI_20260905.md:105-112).
 - H5 1-sigma butterfly: -567 USD/contract at expiry [-762, -372], null -477, p 0.850

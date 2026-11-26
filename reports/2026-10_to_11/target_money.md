@@ -50,7 +50,7 @@ ledger has 40 exploration rows (stage 2 inside `metrics`) and 4 confirmation row
   | 95 % CI, confirmation | contains zero ¹ | contains zero ¹ |
   | net > 0 / beats null / 2 of 3 thirds | no / no / yes | no / no / yes |
 
-  ¹ Values in bps omitted: next to the gross per trade of the ledger they give the cost [omesso: costo calcolato su quote del fornitore; ordine di grandezza nel rapporto, sezione 5b].
+  ¹ Values in bps omitted: next to the gross per trade of the ledger they give the cost [omitted: cost computed on vendor quotes; order of magnitude in the report, section 5b].
 
   The net falls by about 90 % out of sample; the break-even in confirmation falls inside the 1-6 bps band, so by the
   pre-written rule no strategy is declared (`CONFERMA.md:37-49`).

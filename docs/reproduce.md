@@ -1,7 +1,7 @@
 # How to reproduce
 
 > Updated on 2026-11-22 to this repository as published. The numbers of the study are in
-> [`report/RAPPORTO_DI_RICERCA.md`](../report/RAPPORTO_DI_RICERCA.md); this page lists the data and the steps.
+> [`report/RAPPORTO_DI_RICERCA.md`](../report/RAPPORTO_DI_RICERCA.md) (English: [`report/RESEARCH_REPORT.md`](../report/RESEARCH_REPORT.md)); this page lists the data and the steps.
 
 This repository contains **no market data**, raw or derived. The code of the two main phases is public: the first
 phase in `phase1_lstm/` and the staged pre-registered pipeline (goal_train) in `pipeline/`, with its configuration in
