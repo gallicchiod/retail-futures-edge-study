@@ -1,0 +1,11 @@
+{
+  "_note": "Expected values recomputed by number_check.py from the public files (ledger/ledger.csv, ledger/coverage_map.csv, errata/ERRATA.md). They are counts and statistical thresholds, not costs.",
+  "ledger": {"rows": 7394, "campaigns": 133, "with_p": 4117, "undated": 283, "first_date": "2026-08-29", "last_date": "2026-11-27",
+             "outside_n": 21, "model_rows": 3441, "union_rows": 4740, "below_1e-4": 25, "campaigns_with_p": 47,
+             "campaigns_min_p_above_threshold": 44, "min_p_direction_49999": 0.0052},
+  "perimeters": {"NQ": {"n": 1362, "threshold": "3.67e-05", "passing": 7},
+                 "ES": {"n": 1021, "threshold": "4.9e-05", "passing": 9},
+                 "GC": {"n": 2363, "threshold": "2.12e-05", "passing": 6}},
+  "map": {"lines": 112, "proved": 54, "not examinable": 40, "out of reach": 18},
+  "errata": {"last": 89}
+}

@@ -1,0 +1,75 @@
+id,numbers_as_written,what_it_is,source_file,locator,check
+P1,7 394 ; 133 ; 29/08/2026 ; 27/11/2026,"rows, campaigns and date range of the public trial ledger",report/RESEARCH_REPORT.md,1,text+ledger
+P2,54 ; 40 ; 18 ; 112,lines of the coverage map by state,report/RESEARCH_REPORT.md,8.12,text+map
+P3,11.4 % ; 17.9 %,"Barber and Odean (2000), annual return of the most active households against the market",report/RESEARCH_REPORT.md,4.1,text
+P4,3.8 percentage points,"Barber, Lee, Liu and Odean (2009), annual penalty of retail investors",report/RESEARCH_REPORT.md,4.1,text
+P5,97 % ; 300 days ; less than 1 %,"day-trader studies (Barber et al. 2014, 2020; Chague et al. 2020)",report/RESEARCH_REPORT.md,4.1,text
+P6,97 variables ; 26 % ; 58 %,McLean and Pontiff (2016),report/RESEARCH_REPORT.md,4.2,text
+P7,4 basis points,Chen and Velikov (2023),report/RESEARCH_REPORT.md,4.2,text
+P8,18 files,confirmation data files never converted or read,report/RESEARCH_REPORT.md,5.2,text
+P9,11.4 times,cost inflation from the ETF notional error,report/RESEARCH_REPORT.md,5.3,text
+P10,0.61 ; 0.96,"fees per contract and side, micro indices and micro gold",report/RESEARCH_REPORT.md,5.3,text
+P11,less than 1 basis point ; about 2,"round-trip cost in basis points, order of magnitude",report/RESEARCH_REPORT.md,5.3,text
+P12,below 1 basis point,round trip of the full-size contract at the one-tick floor,report/RESEARCH_REPORT.md,5.3,text
+P13,93 seal files,sealed-plan files,report/RESEARCH_REPORT.md,6.2,text
+P14,10/09 ; 09/10 ; 16/10 ; 26/10 ; 11/11 ; 12/11,dates on which the rules of the method came into force,report/RESEARCH_REPORT.md,10.2,text
+P15,+24.06 % ; 13.16 % ; 21.84 % ; 14.22 % ; 0.020 % ; 0.010 %,replay of the certified chain with four entry variants,report/RESEARCH_REPORT.md,9.2,text
+P16,197 times out of 197 ; 1.3-2.5,parity check that passed while entries differed,report/RESEARCH_REPORT.md,9.3,text
+P17,38 %,"move after a signal of the LSTM detector, without direction",report/RESEARCH_REPORT.md,9.4,text
+P18,there are 21,ledger rows outside the cumulative N,report/RESEARCH_REPORT.md,6.5,text+ledger
+P19,1 362 ; 1 021 ; 2 363 ; 3.67·10⁻⁵ ; 4.90·10⁻⁵ ; 2.12·10⁻⁵,cumulative N per perimeter and first-rank Holm thresholds,report/RESEARCH_REPORT.md,3.2,text+ledger
+P20,are 22,"rows that pass the cumulative Holm, all volatility or timing",report/RESEARCH_REPORT.md,6.5,text+ledger
+P21,4 117 ; only 25 ; 44 of the 47,"p-value floor: rows with p, rows below 1e-4, campaigns whose smallest p is above the threshold",report/RESEARCH_REPORT.md,6.5,text+ledger
+P22,0.0052 ; 49 999,smallest p among direction trials with 49 999 replicas,report/RESEARCH_REPORT.md,6.5,text+ledger
+P23,9 rows would have passed,sensitivity of the passing rows to N,report/RESEARCH_REPORT.md,6.5,text
+P24,49 999,replicas of the complete system on MNQ,report/RESEARCH_REPORT.md,6.6,text
+P25,42 ; Entry 41 ; Entry 40 ; Entry 44 ; Entry 63,examples of errors found by another role,report/RESEARCH_REPORT.md,7.3,text
+P26,14 techniques ; 0 confirmed ; 9 refuted ; 3 undecided ; 2 invalid ; 0.490 ; 0.494 ; 2.3 million ; 12 trials out of 342 ; +0.75,LSTM chain revalidation,report/RESEARCH_REPORT.md,2.3,text
+P27,0 out of 192 ; 0 out of 200 ; 8 out of 8 refuted ; 0 out of 168 ; 49-52 % ; 51-59 %,tree models on intraday direction,report/RESEARCH_REPORT.md,8.1,text
+P28,+4.47 ; +5.52,best net in the target contest and shuffled-label net,report/RESEARCH_REPORT.md,8.7,text
+P29,3 cells out of 7 ; 1.3-2.1 ; 52.1 % ; 53.8 % ; 0.015 ; 0.26 ; no admissible cell out of 32,stage 5 and 6 direction results,report/RESEARCH_REPORT.md,8.2,text
+P30,18 years,years of signals needed to confirm NQ at 240 minutes,report/RESEARCH_REPORT.md,5b,text
+P31,854 ; 273 ; 1 127,cells not detectable and refuted in the thirteen rule families,report/RESEARCH_REPORT.md,10.3,text
+P32,47 families ; in 30 the ; in 6 the ; in 11 the,cost does not decide in 30 of 47 families,report/RESEARCH_REPORT.md,5b,text
+P33,4.21 ; 2.62,highest gross against cost: opening range breakout; BTC at 4 hours,report/RESEARCH_REPORT.md,5b,text
+P34,28 029 ; 1 out of 4 ; 1.29 ; 3 675 ; 12 189 ; 0.81 ; 8 % ; 124 configurations,"complete system on MNQ, 2020-2023",report/RESEARCH_REPORT.md,8.6,text
+P35,612 = 356 + 256 ; 690 = 612 + 78,growth of the cumulative count in the multi-asset campaigns,report/RESEARCH_REPORT.md,6.5,text
+P36,0.81 ; 1.0155 ; 27 %,same-day expiry options used without direction,report/RESEARCH_REPORT.md,8.2,text
+P37,0 % at every horizon ; 15-17 % ; 3 contracts in 2 asset classes ; 2.56 ; 3.63 ; 127 ; 71 have no estimate,"things not tested: order-flow pilot, trend capital gate, commodities, non-price information",report/RESEARCH_REPORT.md,8.4,text
+P38,+3.61 %,"KuCoin funding-rate collection, trial of 4/10",report/RESEARCH_REPORT.md,8.7,text
+P39,+0.95 bps ; +0.19 ; 8 out of 12 ; 9 required ; 3.2 to 5.9 ; 0 out of 11,breakout played in reverse; overnight drift on SPY and QQQ,report/RESEARCH_REPORT.md,8.7,text
+P40,0.81 ; 0.36 ; 1.26 ; 0.14 ; 0.93 ; 1.20 ; 0.0679 ; 1990-2009 ; 2022-2025,90-day carry on 49 futures and the 70 long/short finalists,report/RESEARCH_REPORT.md,8.7,text
+P41,62.1 ; 630 ; 1 265 ; 20 euros ; 30 to 60 times,trade volumes at 5 minutes: power and data cost,report/RESEARCH_REPORT.md,8.10,text
+P42,1.2 % ; 38.5 % ; 0.83 ; 1.2-1.4,days-to-months direction: power and effective number of markets,report/RESEARCH_REPORT.md,8.10,text
+P43,313 ; 1 349 ; Only 7,scenario with the full-size contract on recorded gross results,report/RESEARCH_REPORT.md,8.10,text
+P44,0.07 % ; 2.07 % ; 11-14 ; 42 ; 44,power of the three candidates of block 3,report/RESEARCH_REPORT.md,8.10,text
+P45,Eighteen questions,questions closed and entered in the ledger with empty p,report/RESEARCH_REPORT.md,8.10,text
+P46,"0.09 % ; 0.05 % ; 0.02 % ; 20,300 ; 22,600 ; 0 euros",options with real prices: power and alarm sessions needed,report/RESEARCH_REPORT.md,8.12,text
+P47,0.0 % ; 0.68 % ; 0.11 %,power of four questions of block C,report/RESEARCH_REPORT.md,8.12,text
+P48,59.96 ; 59.98 ; 61.4 ; 0.68 % ; 1.8 % ; 41.5 %,the two cases at the edge: confidence filter and catalogue strategy C3,report/RESEARCH_REPORT.md,8.12,text
+P49,0.864 ; 0.853 ; 0.839 ; 91-97 ; 42 %,stage 4 AUC and top-decile hit rate,report/RESEARCH_REPORT.md,8.2,text
+P50,0.80 ; 0.01 ; two markets out of three,hypotheses and success rule of the exam trial,report/RESEARCH_REPORT.md,8.9,text
+P51,2 of the 59 ; 1 380 ; 2.6·10⁻⁴,causal audit of stage 4 columns and effect of the amendment,report/RESEARCH_REPORT.md,8.9,text
+P52,0.8858 ; 0.8803 ; 0.8911 ; 0.8829 ; 0.8610 ; +0.0029 ; 0.0018 ; 0.0040 ; +0.0248 ; 0.8951 ; 0.8895 ; 0.9005 ; 0.8905 ; 0.8657 ; +0.0046 ; 0.0034 ; 0.0058 ; +0.0294 ; 33 % ; 0.8146 ; 0.8075 ; 0.8216 ; 0.8011 ; 0.7686 ; +0.0135 ; 0.0112 ; 0.0159 ; +0.0461 ; 56 %,table of the exam-period results,report/RESEARCH_REPORT.md,8.9,text
+P53,0.886 ; 0.895 ; 0.815 ; 0.025-0.046,exam outcome in words,report/RESEARCH_REPORT.md,8.9,text
+P54,+0.001 ; +0.0025 ; +0.015,AUC added by technical indicators,report/RESEARCH_REPORT.md,8.2,text
+P55,+0.06 % ; 4.2 ; +4.9 ; 0.49,the when against time of day plus 5-day volatility on same-day options,report/RESEARCH_REPORT.md,8.2,text
+P56,15 pieces of work,earlier work that had touched the exam period,report/RESEARCH_REPORT.md,8.9,text
+P57,lower in 2025 than in 2024,descriptive AUC drop in 2025,report/RESEARCH_REPORT.md,8.9,text
+P58,11 500 ; 6 000 ; 9 000 ; 115 000 ; 62 000 ; 88 000 ; 100 000 ; 250 000,minimum realistic capital and contracts that fit,report/RESEARCH_REPORT.md,8.11,text
+P59,29 137 ; in no row is there an edge,drawdown of the complete system; capital appendix,report/RESEARCH_REPORT.md,8.8,text
+P60,below 1 basis point ; 2019-2023,round trip of the full-size contract against the micros,report/RESEARCH_REPORT.md,8.10,text
+P61,0.09 basis points ; at most 0.6 ; 0.08 ; 313 to 349 ; 36 change sign,broker block: scenario recomputation with the commission removed,report/RESEARCH_REPORT.md,8.12,text
+P62,+0.01 to +0.22 ; 0.002 % to 0.012 % ; 14 to 715 times ; Twelve rules,broker block: the twelve candidates and their power,report/RESEARCH_REPORT.md,8.12,text
+P63,0.1-1 % ; 15-200 basis points,crypto commission per side and per round trip,report/RESEARCH_REPORT.md,8.12,text
+P64,112 campaigns ; in 88 ; in 46 ; in 24,method coverage of the 112 campaigns of 14/11,report/RESEARCH_REPORT.md,3.2,text
+P65,25 changes,changes to sealed criteria in the exam amendment,report/RESEARCH_REPORT.md,8.9,text
+P66,273 ; 854 ; 354 ; 372 ; 8 %,low-power outcomes,report/RESEARCH_REPORT.md,10.3,text
+P67,434 sub-trials in 47 entries ; 20 cells ; 405 trials ; 93 226 ; 4 740,incompleteness of the ledger; rows on the three underlyings,report/RESEARCH_REPORT.md,10.4,text+ledger
+P68,+246.8 % ; 66.7 % ; 0.70 ; +598.8 % ; 0.79 ; +108.2 % ; 50.0 % ; 0.45 ; +150.2 % ; 52.1 % ; 0.42 ; 36 % ; 25 % ; 52.5 % ; 48.2 % ; 192 months ; 2010-06-08 ; 2026-05-29,slow system numbers and limits,report/RESEARCH_REPORT.md,8.3,text
+P69,62 % ; few tenths of a basis point,what we do not know / cannot know,report/RESEARCH_REPORT.md,8.13,text
+P70,89,"numbered errata entries, no gaps and no duplicates",errata/ERRATA.md,Entry headings,errata
+P71,about four ; 0.10 dollars ; 20 000 contracts ; 113 milliseconds ; 42.4,distance between retail and institutional conditions,report/RESEARCH_REPORT.md,11.7,text
+P72,52 rows ; 33 are ; 8 are defaults of zero ; 8 are ; 3 are,the 52 cost-check rows of phase 1 (erratum 89),errata/ERRATA.md,Entry 89,errata-text
+P73,10 % global ; 0.95,criterion of the thirteen rule families,report/RESEARCH_REPORT.md,5b,text
+P74,40-60 %,band of the power rule in which the author decides,report/RESEARCH_REPORT.md,8.10,text
