@@ -26,6 +26,8 @@ regole sono la parte più riusabile del progetto.
   pubblicato; l'elenco privato ha una voce 87 con lo stesso contenuto e i nomi dei file interni.
 - La voce 88 (27/11/2026, chiusura totale, versione 2.0.0) non cambia nessun numero pubblicato; è stata scritta prima
   in questo elenco pubblico, e l'elenco privato ha la stessa voce (aggiunta la stessa sera).
+- La voce 89 (27/11/2026, le 52 righe del controllo costi in `phase1_lstm/`, versione 2.1.0) non cambia nessun numero
+  pubblicato; l'elenco privato ha una voce 89 con lo stesso contenuto e i nomi dei file interni.
 - Nelle voci, «pubblicato» vuol dire caricato nel repository dello studio, allora privato: niente era stato reso
   pubblico.
 - Due rami di lavoro paralleli hanno usato lo stesso numero 44: nell'elenco unito il calendario FOMC si chiama
@@ -1255,6 +1257,26 @@ applicata a tutti) sono raccontati nell'archivio privato (`quadro_ricerca/docs/C
   validator non era tracciato quando ha girato. Il controllo dei costi delle prime corse guardava solo la sottocartella; le
   uscite finali di B e C vengono da rifacimenti dopo il commit, con il repository intero verde.
 - La stessa voce è nell'elenco privato (voce 88).
+
+## Voce 89 — 27/11/2026 · controllo costi sul repository dello studio: le 52 righe di `phase1_lstm/`
+
+- Nessun numero pubblicato cambia. La voce 88 (punto 6) diceva che il controllo dei costi fallisce su questo repository
+  con 52 righe, tutte in `phase1_lstm/`; questa voce dice che cosa sono. Tabella completa riga per riga in
+  `docs/COST_CHECK_PHASE1.md`.
+- Delle 52 righe: 33 sono costi storici scritti a mano della fase 1 (un costo per giro di 0,0264 %, fatto di
+  0,0164 % di spread e 0,01 % di slippage, e qualche altro default); 8 sono default a zero; 8 sono
+  docstring, esempi d'uso o messaggi d'errore; 3 sono formule che leggono il cost book e non cablano nessun
+  costo (falsi positivi).
+- Perché restano: il codice della fase 1 è chiuso, spento e conservato com'era, per poter riprodurre i suoi numeri;
+  cambiarlo cambierebbe i numeri storici. L'elenco delle occorrenze storiche ammesse del controllo non si tocca mai
+  (regola permanente), perciò la strada scelta è questa nota.
+- Che cosa ne dipende: nessun numero della fase 2 (`pipeline/`, `scripts/`, registro pubblico, conclusioni); `grep`
+  non trova lì nessun import di `phase1_lstm`. I totali ritirati della catena LSTM (rapporto, sezione 9: +24,06 %,
+  −13,16 %, −21,84 %, −14,22 % [N100]; +0,01148 % [N104]; da +34,4 % a +88,8 % [N107]) sono stati prodotti col modello
+  di costo della fase 1, prima dei costi ufficiali del 09/10/2026; il ricalcolo coi costi ufficiali è [N102]. Niente
+  viene cambiato.
+- Anche nell'elenco privato, voce 89 (stesso contenuto, nomi dei file interni). Rilevato dalla sessione di lavoro
+  (Claude Opus 5.5, 27/11/2026).
 
 ---
 

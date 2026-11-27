@@ -17,12 +17,13 @@ abstract: >-
   scenario rows and erratum 87 (declared deviations), and changes no number. Version 2.0.0 (27/11/2026) adds the total
   closure: a comparison of the brokers (with the cheapest, nothing changes), options with real prices (not bought, power
   below 0.1 %), and the complete coverage map of 112 lines (54 tested, 40 not examinable with the power attached, 18 out
-  of reach, none without a state); the closure clause triggers; erratum 88.
+  of reach, none without a state); the closure clause triggers; erratum 88. Version 2.1.0 (27/11/2026) changes no number:
+  it adds the pre-publication checks (erratum 89, `docs/COST_CHECK_PHASE1.md`).
 type: dataset
 authors:
   - given-names: Dennis
     family-names: Gallicchio
-version: "2.0.0"
+version: "2.1.0"
 date-released: "2026-11-27"
 license:
   - CC-BY-4.0

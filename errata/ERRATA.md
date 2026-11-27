@@ -25,12 +25,14 @@ down; many changed no outcome but produced a working rule, and those rules are t
   number; the private list has an entry 87 with the same content and the internal file names.
 - Entry 88 (27/11/2026, total closure, version 2.0.0) changes no published number; it was written first in this
   public list, and the private list has the same entry (added the same evening).
+- Entry 89 (27/11/2026, the 52 cost-check rows of `phase1_lstm/`, version 2.1.0) changes no published number; the
+  private list has an entry 89 with the same content and the internal file names.
 - In the entries, "published" means uploaded to the study's repository, which was private at the time: nothing had been
   made public.
 - Two parallel work branches used the same number 44: in the merged list the FOMC calendar entry is called **44-FI**.
   Entries 43 and 44 describe the same defect (the zigzag), written once on each branch; the reference number is 44.
   There is also an **unnumbered note** (DMI/ADX convention), placed after 44-FI.
-- Number 70 was used by one branch and skipped by another (see entry 71): from 1 to 88 there are no gaps and no
+- Number 70 was used by one branch and skipped by another (see entry 71): from 1 to 89 there are no gaps and no
   duplicates.
 - At the end is the **agent error log** (since 16/09/2026), merged into the private list on 21/11/2026: its counts are
   given here.
@@ -1229,6 +1231,24 @@ are told in the private archive (`quadro_ricerca/docs/CAUSA_ERRORE_COSTI.md`) an
   validator's script was not tracked when it ran. The cost check of the first runs looked only at the subfolder; the
   final outputs of B and C come from reruns after the commit, with the whole repository green.
 - The same entry is in the private list (entry 88).
+
+## Entry 89 — 27/11/2026 · cost check on the study repository: the 52 rows of `phase1_lstm/`
+
+- No published number changes. Entry 88 (point 6) said that the cost check fails on this repository with 52 rows, all
+  in `phase1_lstm/`; this entry says what they are. Full table, row by row (Italian), in `docs/COST_CHECK_PHASE1.md`.
+- Of the 52 rows: 33 are hand-written historical costs of phase 1 (a round-trip cost of 0.0264 %, made of a
+  0.0164 % spread and a 0.01 % slippage, and a few other defaults); 8 are defaults of zero; 8 are
+  docstrings, usage examples or error messages; 3 are formulas that read the cost book and hard-code no cost
+  (false positives).
+- Why they stay: the code of phase 1 is closed, switched off and kept as it was, so that its numbers can be reproduced;
+  changing it would change the historical numbers. The list of admitted historical occurrences of the check is never
+  touched (standing rule), so the road chosen is this note.
+- What depends on them: no number of phase 2 (`pipeline/`, `scripts/`, public ledger, conclusions); `grep` finds no
+  import of `phase1_lstm` there. The withdrawn totals of the LSTM chain (report section 9: +24.06 %, −13.16 %,
+  −21.84 %, −14.22 % [N100]; +0.01148 % [N104]; +34.4 % to +88.8 % [N107]) were produced with the cost model of
+  phase 1, before the official costs of 09/10/2026; the recomputation with official costs is [N102]. Nothing is changed.
+- Also in the private list, entry 89 (same content, internal file names). Found by the working session (Claude Opus 5.5,
+  27/11/2026).
 
 ---
 
