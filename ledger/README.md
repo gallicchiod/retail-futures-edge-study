@@ -36,7 +36,7 @@ rebuild, of 2026-11-21, had 7 311 rows from the private file with sha256
 | `build_public_ledger.py` | builds `ledger.csv` from the private ledger and runs the checks below |
 | `campaign_summary.csv`, `campaign_summary.md` | one row per campaign (133): counts from the ledger, verdict from the cited source |
 | `method_coverage.csv` | per campaign, whether a plan was sealed, power was written before the data and a separate validator gave the verdict; it covers the **112 campaigns of 2026-11-14** (7 280 rows), not the 21 added later (left as it is on 2026-11-24, 2026-11-26 and 2026-11-27; report, section 3.2) |
-| `coverage_map.csv` | the 112 lines of the coverage map at the total closure of 2026-11-27 (id, chapter, line in Italian and English, state, reason in Italian): 54 proved, 39 not examinable, 19 out of reach (report, section 8.12 and appendix H) |
+| `coverage_map.csv` | the 112 lines of the coverage map at the total closure of 2026-11-27 (id, chapter, line in Italian and English, state in Italian and English, reason in Italian, attachment in Italian and English: the power calculation or the cost): 54 proved, 40 not examinable, 18 out of reach (report, section 8.12 and appendix H) |
 | `build_campaign_summary.py`, `campaign_annotations.json` | the script that writes the summary, and the hand-curated part it reads |
 
 All paths written in this folder that are not inside the public repository (for example

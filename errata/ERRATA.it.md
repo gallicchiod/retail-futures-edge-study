@@ -25,7 +25,7 @@ regole sono la parte più riusabile del progetto.
 - La voce 87 (27/11/2026, tre scostamenti dichiarati dell'ultima campagna, versione 1.3.1) non cambia nessun numero
   pubblicato; l'elenco privato ha una voce 87 con lo stesso contenuto e i nomi dei file interni.
 - La voce 88 (27/11/2026, chiusura totale, versione 2.0.0) non cambia nessun numero pubblicato; è stata scritta prima
-  in questo elenco pubblico (l'elenco privato si ferma alla 87 a quella data).
+  in questo elenco pubblico, e l'elenco privato ha la stessa voce (aggiunta la stessa sera).
 - Nelle voci, «pubblicato» vuol dire caricato nel repository dello studio, allora privato: niente era stato reso
   pubblico.
 - Due rami di lavoro paralleli hanno usato lo stesso numero 44: nell'elenco unito il calendario FOMC si chiama
@@ -1229,11 +1229,15 @@ applicata a tutti) sono raccontati nell'archivio privato (`quadro_ricerca/docs/C
   catalogo con più serie indipendenti (41,5 % contro 1,8 %). Tutte restano sotto il 60 % col metro; il verdetto del
   validator è «decisioni confermate, tre scarti elencati», non un CONFIRMED pieno. Il filtro sulla sicurezza senza
   decadimento sta sulla soglia (59,96-61,4 % secondo la deviazione usata), non 0,04 punti sotto; decide il metro (0,68 %).
-- (2) Nei file delle quote al minuto un gruppo di righe va dal 2022-04 al 2025-03: la libreria lo decodifica e il filtro
-  di lettura scarta le righe dal 2024-01-01 prima di ogni calcolo. Nessun dato 2024-2025 è stato usato (ultimo istante
-  letto 2023-12-31).
-- (3) La vendita di volatilità (O3) non è stata rifatta, per decisione della sessione di lavoro; la tabella dei broker
-  non è stata usata nei conti (la regola dei costi ammette solo il listino di Interactive Brokers e il file dei costi).
+- (2) Nei file delle quote al minuto un gruppo di righe va dal 2022-04 al 2025-03: la libreria lo decodifica e la lettura
+  scarta le righe dal 2024-01-01 prima di ogni calcolo, con errore duro sul massimo (ultimo istante letto dai grezzi
+  2023-12-31). Il periodo d'esame non è stato aperto e nessuna decisione è stata presa su quei dati. Tre ingressi sono
+  però risultati salvati che comprendono il 2024-2025: la riga 3897 del registro per le 216 celle mai eseguite (finestra
+  di test 2020-01 → 2025-09), due candidate del blocco A (le numero 8 e 9) e la riga 669 di O3 (finestra 2015-2026).
+- (3) La vendita di volatilità (O3) non è stata rifatta, per decisione della sessione di lavoro; la sua versione al netto
+  delle code (H5-O3n) è «non esaminabile» per potenza (scenario centrale sotto il 40 %); la tabella dei broker non è stata
+  usata nei conti (la regola dei costi ammette solo il listino di Interactive Brokers e il file dei costi). Se
+  Interactive Brokers accetti un residente svizzero non è stato verificato in questa sessione.
 - (4) La delega ha riaperto uno studio che il piano del progetto dava chiuso; la contraddizione è scritta nel registro
   delle decisioni del piano. Il tetto di spesa della delega era vuoto e valeva la regola dei 20 euro; non si è speso
   niente.
@@ -1243,7 +1247,14 @@ applicata a tutti) sono raccontati nell'archivio privato (`quadro_ricerca/docs/C
   nuova); le prime 7 356 righe sono identiche a quelle della versione 1.3.1. `ledger/method_coverage.csv` copre ancora le
   112 campagne del 14/11, non le 21 aggiunte dopo. Le quattro domande del blocco C contano 20 celle nel registro (la
   versione a 13,5 anni della prova sull'esposizione è una sensibilità della sua cella, non una cella).
-- Non ancora nell'elenco privato: questa voce è scritta prima qui.
+- (6) Il controllo dei costi (`controllo_costi.py`) passa sul repository di lavoro della chiusura e **fallisce sul
+  repository di questo studio con 52 righe, tutte in `phase1_lstm/`**: costi storici della fase 1 chiusa, invariati dalla
+  1.3.1; nessun conto di questa delega li usa; l'elenco delle occorrenze storiche ammesse non si tocca.
+- (7) Codice non in git prima della corsa, in tre casi: i due script della potenza delle 12 candidate dei broker sono nello
+  stesso commit delle loro uscite; la prima corsa del blocco B e di quello C è partita prima del commit; lo script del
+  validator non era tracciato quando ha girato. Il controllo dei costi delle prime corse guardava solo la sottocartella; le
+  uscite finali di B e C vengono da rifacimenti dopo il commit, con il repository intero verde.
+- La stessa voce è nell'elenco privato (voce 88).
 
 ---
 

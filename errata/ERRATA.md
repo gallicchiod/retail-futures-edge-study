@@ -24,7 +24,7 @@ down; many changed no outcome but produced a working rule, and those rules are t
 - Entry 87 (27/11/2026, three declared deviations of the last campaign, version 1.3.1) changes no published
   number; the private list has an entry 87 with the same content and the internal file names.
 - Entry 88 (27/11/2026, total closure, version 2.0.0) changes no published number; it was written first in this
-  public list (the private list stops at 87 on that date).
+  public list, and the private list has the same entry (added the same evening).
 - In the entries, "published" means uploaded to the study's repository, which was private at the time: nothing had been
   made public.
 - Two parallel work branches used the same number 44: in the merged list the FOMC calendar entry is called **44-FI**.
@@ -1205,10 +1205,14 @@ are told in the private archive (`quadro_ricerca/docs/CAUSA_ERRORE_COSTI.md`) an
   confirmed, three gaps listed", not a full CONFIRMED. The confidence filter without decay sits on the threshold
   (59.96-61.4 % depending on the deviation used), not 0.04 points under it; the yardstick decides (0.68 %).
 - (2) In the one-minute quote files a group of rows runs from 2022-04 to 2025-03: the library decodes it and the reading
-  filter drops the rows from 2024-01-01 before any calculation. No 2024-2025 datum was used (last instant read
-  2023-12-31).
-- (3) Volatility selling (O3) was not redone, by decision of the working session; the table of brokers was not used in
-  the calculations (the cost rule allows only the Interactive Brokers price list and the cost file).
+  drops the rows from 2024-01-01 before any calculation, with a hard error on the maximum (last instant read from the
+  raw data 2023-12-31). The exam period was not opened and no decision was taken on those data. Three inputs are,
+  however, saved results that include 2024-2025: row 3897 of the ledger for the 216 never-run cells (test window
+  2020-01 to 2025-09), two candidates of block A (numbers 8 and 9) and row 669 for O3 (window 2015-2026).
+- (3) Volatility selling (O3) was not redone, by decision of the working session; its version net of the tails (H5-O3n)
+  is "not examinable" for power (central scenario below 40 %); the table of brokers was not used in the calculations
+  (the cost rule allows only the Interactive Brokers price list and the cost file). Whether Interactive Brokers accepts
+  a Swiss resident was not verified in this session.
 - (4) The mandate reopened a study that the project plan gave as closed; the contradiction is recorded in the plan's
   register of decisions. The mandate's spending cap was empty and the rule of 20 euros applied; nothing was spent.
 - (5) The public ledger is now built from the private one with an exclusion: the private ledger holds, besides the 38
@@ -1217,7 +1221,14 @@ are told in the private archive (`quadro_ricerca/docs/CAUSA_ERRORE_COSTI.md`) an
   first 7 356 rows are identical to version 1.3.1. `ledger/method_coverage.csv` still covers the 112 campaigns of 14/11,
   not the 21 added later. The four questions of block C count as 20 ledger cells (the 13.5-year version of the
   volatility-exposure test is a sensitivity of its cell, not a cell).
-- Not in the private list yet: this entry is written first here.
+- (6) The cost check (`controllo_costi.py`) passes on the work repository of the closure and **fails on this study's
+  repository with 52 rows, all in `phase1_lstm/`**: historical costs of the closed phase 1, unchanged since version
+  1.3.1; no calculation of this mandate uses them; the list of allowed historical occurrences is not touched.
+- (7) Code not in git before the run, in three cases: the two scripts of the power of the 12 broker candidates were
+  committed together with their outputs; the first run of block B and of block C started before the commit; the
+  validator's script was not tracked when it ran. The cost check of the first runs looked only at the subfolder; the
+  final outputs of B and C come from reruns after the commit, with the whole repository green.
+- The same entry is in the private list (entry 88).
 
 ---
 

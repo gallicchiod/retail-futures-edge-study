@@ -61,7 +61,7 @@ direction at days to months on a century of sector data, a final coverage pass, 
 contracts with capital up to 250 000 francs) ran no trial: almost every question was closed for power below 60 %; the
 direction from 5-minute volumes reached 62 % but its data cost 30-60 times the budget, so it was closed for budget; for
 ADX, DMI and the ETF flows the power could not be computed; and the closure clause sealed beforehand triggered
-(sections 8.10 and 8.11) [N202] [N203]. The total closure of 27/11 (comparison of brokers, options with real prices, coverage map at 100 %) ran no trial and bought no data: with the cheapest broker nothing changes; the options have a power below 0.1 % (the rule asks for 40 % before buying); of the 112 lines of the map 54 are proved, 39 not examinable and 19 out of reach, none without a state; the clause sealed beforehand triggers, and section 8.13 says what we know, what we do not and what cannot be known with these means (sections 8.12 and 8.13) [N206] [N210].
+(sections 8.10 and 8.11) [N202] [N203]. The total closure of 27/11 (comparison of brokers, options with real prices, coverage map at 100 %) ran no trial and bought no data: with the cheapest broker nothing changes; the options have a power below 0.1 % (the rule asks for 40 % before buying); of the 112 lines of the map 54 are proved, 40 not examinable and 18 out of reach, none without a state; the clause sealed beforehand triggers, and section 8.13 says what we know, what we do not and what cannot be known with these means (sections 8.12 and 8.13) [N206] [N210].
 
 The project leaves three things that may be of use to others: a ledger of the trials, including the failures and the
 cells declared and never run, with its declared gaps (section 10.4); a method (plans sealed before the numbers, checks
@@ -236,7 +236,7 @@ its first commit on 16/03/2025 [N157].
 | 19-20/11 | information other than price (CFTC positions, calendars, curves) [N34] | no trial with sufficient power; research closed on 20/11 |
 | 24/11 | exam trial of the "when" on 2024-2025, authorised by the author after the closure [N169] | on the Nasdaq and the S&P 500 the model holds on new data, but beats the hour-plus-volatility rule by less than the useful margin; on gold the trial does not decide (section 8.9) |
 | 26/11 | extension: trade volumes, direction at days to months, coverage pass, last campaign on full-size contracts and capital [N194] | no trial run: closed for power below 60 %, for the data budget (5-minute volumes) or because the power could not be computed; the closure clause triggers (sections 8.10 and 8.11) |
-| 27/11 | total closure: comparison of brokers, options with real prices, coverage map of 112 lines [N206] | no trial run, no data bought (0 euros): with the cheapest broker nothing changes, the options have power below 0.1 %, 54 lines proved, 39 not examinable, 19 out of reach; the clause triggers (sections 8.12 and 8.13) |
+| 27/11 | total closure: comparison of brokers, options with real prices, coverage map of 112 lines [N206] | no trial run, no data bought (0 euros): with the cheapest broker nothing changes, the options have power below 0.1 %, 54 lines proved, 40 not examinable, 18 out of reach; the clause triggers (sections 8.12 and 8.13) |
 
 ### 2.5 The two public repositories
 
@@ -1057,7 +1057,7 @@ tested.
 | **M · Extension: full-size contracts and capital** (26/11) [N200] [N201] [N202] | with capital up to 250 000 francs and full-size contracts, does a rule already measured pay? | costs and capital per contract; scenario on 1 424 recorded gross results; power of 3 candidates | 3 rows, 0 run (the scenario is not a trial) | 313 rows of 1 349 with positive net at the point, none had passed its own criterion; 3 candidates not examinable; closure clause triggered | the full-size contract saves a fraction of a basis point on the indices; candidates' effects 2.8-5.6 times below what 60 % needs | insufficient: 0.07-2.1 % | the exam period 2024-2025 (block 4 not started) |
 | **M · Total closure: brokers** (27/11) [N207] [N208] | with the cheapest broker accessible to a Swiss resident, does any rule already measured become profitable? | table of broker costs (documentation); scenario recomputation with zero commission on 1 349 recorded gross results; power of 12 candidates | 12 rows, 0 run (the recomputation is not a trial) | with the cheapest broker nothing changes: 36 rows change sign (at most +0.6 basis points), none had passed its own criterion; 12 candidates not examinable | exchange fees and spread are the same for everyone and the commission is worth about a tenth of a basis point | insufficient: 0.002-0.012 % | crypto (Swiss access not verified, spread not published); US brokers whose country is not verified |
 | **M · Total closure: options** (27/11) [N209] | does a straddle bought only at the alarms of the "when" pay after real costs? does selling volatility stay positive with real prices? | power only, before buying: O1 and O2 on three markets; quotes of the sources | 6 rows, 0 run | not bought (0 euros); O1 and O2 not examinable | about 20 000 alarm sessions per market would be needed, against 414-917 | insufficient: O1 0.02-0.09 %, O2 below 0.01 % | volatility selling net of the cost of the tails (items not in the cost file) |
-| **M · Total closure: coverage** (27/11) [N210] [N211] [N212] | does every line of the study have a state? | 112 lines with state, reason and source; power of the four questions never tried (exits, filter, exposure, combination) | 20 rows, 0 run | 54 proved, 39 not examinable, 19 out of reach, 0 without a state; clause triggered | literature effects below the cost, or power below 60 % | insufficient: none at 60 % with the yardstick (the confidence filter, 59.96 % without decay) | the 19 out-of-reach lines (appendix H) |
+| **M · Total closure: coverage** (27/11) [N210] [N211] [N212] | does every line of the study have a state? | 112 lines with state, reason and source; power of the four questions never tried (exits, filter, exposure, combination) | 20 rows, 0 run | 54 proved, 40 not examinable, 18 out of reach, 0 without a state; clause triggered | literature effects below the cost, or power below 60 % | insufficient: none at 60 % with the yardstick (the confidence filter, 59.96 % without decay) | the 18 out-of-reach lines (appendix H) |
 | **Z · Never run** [N82] | — | cells declared in the plans and never run | 283 rows without a date, plus 1 sealed and never launched | they count in N with p = 1 | data not in house or no market selected | — | — |
 
 The rows are taken, in abbreviated form, from the project's coverage map and its addition of 20/11; the four "M" rows
@@ -1796,8 +1796,7 @@ and because the returns of straddles have a very high variance. "Passes its crit
 validator on a sealed plan; a line that is "not examinable" or "out of reach" does not pass.
 
 **In one sentence.** No trial was run and no data were bought (0 euros of 20): with the cheapest broker nothing changes;
-the options are not bought because the power is below 0.1 %; of the 112 lines of the map 54 are proved, 39 not
-examinable and 19 out of reach, none without a state. **The clause triggers.**
+the options are not bought because the power is below 0.1 %; of the 112 lines of the map 54 are proved, 40 not examinable and 18 out of reach, none without a state. **The clause triggers.**
 
 **Who did what.** Execution and map: Sonnet 5.5; proposer and validator: Opus 5.5, with separate code for the two power
 calculations; the critical review of the final version is separate. The validator recomputed the power of blocks A, B and
@@ -1812,7 +1811,7 @@ calculations use only the Interactive Brokers price list and the exchange fees i
 
 | broker | accepts a Swiss resident? | commission per side on futures | note |
 |---|---|---|---|
-| Interactive Brokers (IB UK) | yes (the price list the project uses) | micro 0.25 $, full-size 0.85 $; tiers down to 0.10 $ and 0.25 $ above 20,000 contracts a month | the only one used in the calculations |
+| Interactive Brokers (IB UK) | not verified in this session (the project uses the IB UK price list) | micro 0.25 $, full-size 0.85 $; tiers down to 0.10 $ and 0.25 $ above 20,000 contracts a month | the only one used in the calculations |
 | Saxo Bank Switzerland | yes | "from 1 $"; the table cannot be read without JavaScript | exchange fees excluded |
 | Swissquote | yes | 1.99 $ with a minimum of 5 $ per order | a micro pays the minimum |
 | Dukascopy | yes, but it does not offer CME futures | – | excluded |
@@ -1888,13 +1887,13 @@ appendix H [N210].
 | state | lines |
 |---|---:|
 | proved (a verdict or a saved measurement exists, as the source writes it) | 54 |
-| not examinable (a power calculation exists, below 60 % with the house yardstick) | 39 |
-| out of reach (data, permissions, capital, time or broker; with the cost or the reason) | 19 |
+| not examinable (a power calculation exists, below 60 % with the house yardstick) | 40 |
+| out of reach (data, permissions, capital, time or broker; with the cost or the reason) | 18 |
 | **total** | **112** |
 
 **Lines without a state: 0.** A "proved" line without power counts for the study as "not detected", not "false" (section
-10.3). The "out of reach" lines are paid data (trade volumes, 630-1,265 dollars against 20 euros; long-history highs and
-lows; dealer options), high frequency below the second and the full order book, crypto assets a retail client of IB UK
+10.3). The "out of reach" lines are paid data (trade volumes, 630-1,265 dollars against 20 euros; dealer
+options), high frequency below the second and the full order book, crypto assets a retail client of IB UK
 cannot trade, closed periods (2024-2025, confirmation from 28/09/2025) and tail events that no data measure.
 
 *The author's choices.* The map also lists the sixteen things the author excluded by choice, with the date (for example
@@ -1913,14 +1912,15 @@ effect cut to 42 % [N211]:
 | a filter on signal confidence on the simple rules | on the GBM (stage 6: 0 of 32) and on one crypto case, never on simple rules | MNQ 0.68 % (59.96 % without decay), MES 0.38 % (51.9 %), MGC negative | not examinable |
 | more exposure when volatility rises | the opposite (reducing it) is proved: volatility targeting, section 8.3 | at most the significance level: the literature gives the effect the opposite sign | not examinable |
 | combining many simple rules | as an adaptive system (0 of 168) and as a complete system (−28,029 dollars), section 8.6 and chapter B | MNQ 0.11 % (17.9 %), MES 0.03 % (10.8 %), MGC negative | not examinable |
-| estimated prices instead of real ones | in H4 (options from the VIX), I5 (bitcoin with Binance costs and the CME future as a proxy) and in the full-size contract test (spread at a one-tick floor); the gold option prices of H1 are to be verified | – | list |
+| estimated prices instead of real ones | in H4 (options from the VIX), I5 (bitcoin with Binance costs and the CME future as a proxy) and in the full-size contract test (spread at a one-tick floor); the gold option prices of H1 are real quotes (Databento GLBX.MDP3 bbo-1s, checked on 27/11) | – | list |
 
 The confidence filter is the case on the edge: without decay it sits **on** the 60 % threshold (59.96 % for the
 proposer, 59.98 % for the validator, 61.4 % if the deviation of the kept trades alone is used), but with the house
 yardstick it is 0.68 %. The yardstick is not changed after seeing the table: it is the same case as the composite of
 chapter L. The other "not examinable" lines that lacked the calculation (the most favourable of the 216 never-run cells of
 the margin map, the imbalance of aggressive buyers on crypto, the order-book quotes, the sixteen strategies of the
-catalogue) now have their power computed: the highest is 1.3 % with the yardstick and 41 % without decay.
+catalogue) now have their power computed: the highest is 1.3 % with the yardstick and 41 % without decay (the validator takes C3, one of the sixteen strategies of
+the catalogue, from 1.8 % to 41.5 % with the deviation of several independent series: still below 60 %).
 
 **Outcome of block C: no trial to run; 112 lines, each with a state.**
 
@@ -1941,10 +1941,14 @@ from 7,356 to 7,394 rows, the first 7,356 identical [N213]. The cumulative N per
   the yardstick); with the implied deviation of several independent series, one of the sixteen strategies of the
   catalogue (C3) rises from 1.8 % to 41.5 %. All stay below 60 % with the house yardstick, so the decisions are
   confirmed; the validator's verdict is "decisions confirmed, three gaps listed", not a full CONFIRMED.
-- **2024-2025 data inside the files, not used**: in the one-minute quote files a group of rows runs from April 2022 to
-  March 2025; the library decodes it and the rows from 2024-01-01 are dropped by the reading filter before any
-  calculation. The last instant read is 31/12/2023.
-- **O3 was not redone**, by decision of the working session; the broker table is not used in the calculations.
+- **2024-2025 data inside the files and inside three saved results**: in the one-minute quote files a group of rows runs
+  from April 2022 to March 2025; the library decodes it and the rows from 2024-01-01 are dropped at reading, with a hard
+  error on the maximum, before any calculation; the last instant read from the raw data is 31/12/2023. **The exam period
+  was not opened and no decision was taken on those data.** Three inputs are, however, saved results that include
+  2024-2025: row 3897 of the ledger for the 216 never-run cells (test window 2020-01 → 2025-09), two candidates of block
+  A (numbers 8 and 9) and row 669 for O3 (window 2015-2026).
+- **O3 was not redone**, by decision of the working session; its version net of the tails (H5-O3n) is "not examinable"
+  for power (central scenario below 40 %); the broker table is not used in the calculations.
 - **No sealed plan** besides the clause, because no trial started; the draft plan of the options stays a draft.
 - **The mandate reopened a study** that the project plan gave as closed (erratum 88).
 - The powers depend on literature effects applied to a single market or a single horizon, generous by construction:
@@ -1989,7 +1993,7 @@ each line the map says what it would cost):
 
 - Whether trade volumes add direction on the micro Nasdaq at 5 minutes: the power was 62 %, but the data cost 630-1,265
   dollars against 20 euros and the purchase was not authorised (line M1-V5v).
-- Whether a small effect exists in strategies with power below 60 %: 39 lines (appendix H, state "not examinable"). They
+- Whether a small effect exists in strategies with power below 60 %: 40 lines (appendix H, state "not examinable"). They
   are not rejected, they are **not detectable** with 5 years of data and the cumulative threshold.
 - What the closed periods say: 2024-2025 (already touched by nearby trials) and the period from 28/09/2025, opened only
   with the author's written authorisation.
@@ -2013,8 +2017,11 @@ private budget would buy it):
 - Agents that trade on news: a test on the past measures the model's memory, a forward test over years is needed.
 
 **The conclusion of the study, in one sentence.** With the means of a private individual, up to 250,000 francs and the
-brokers accessible to a Swiss resident, **no net edge was found**, and for what remains untested the information to test
-it is not in the data or costs more than a private individual can spend; the clause sealed beforehand triggers, and the
+brokers accessible to a Swiss resident, **no net edge was found**. The "No" holds. For what remains
+untested, either the information to test it is not in the data, or the power is below 60 % (40 lines), or the data,
+permissions or time are out of reach (18 lines). The only line with power ≥ 60 % (trade volumes at 5 minutes, 62.1 %) is
+out because of the spending cap (20 euros against 630-1,265 dollars) and because of the author's exclusion of 26/11; the
+clause sealed beforehand triggers, and the
 study reopens only with new data or a documented change in costs (section 8.11).
 
 ---
@@ -2380,7 +2387,7 @@ reusable method and a map of what remains to be tried, with the reason why it wa
   contracts with more capital were closed almost all for power below 60 %, the 5-minute volumes for the data budget
   (power 62 %), and three questions because their power could not be computed; the clause sealed beforehand closes the search
   for every capital up to 250 000 francs and for all the data in house (sections 8.10 and 8.11).
-- The total closure of 27/11 also closed the lines that remained: with the cheapest broker nothing changes (exchange fees and spread are the same for everyone); options with real prices are not bought because the power is below 0.1 %; of the 112 lines of the map 54 are proved, 39 not examinable and 19 out of reach, none without a state. Section 8.13 says what we know, what we do not know and what cannot be known with these means.
+- The total closure of 27/11 also closed the lines that remained: with the cheapest broker nothing changes (exchange fees and spread are the same for everyone); options with real prices are not bought because the power is below 0.1 %; of the 112 lines of the map 54 are proved, 40 not examinable and 18 out of reach, none without a state. Section 8.13 says what we know, what we do not know and what cannot be known with these means.
 - A strict method, applied with software agents, produces results that can be recalculated within the project and a
   ledger of the trials, with the gaps declared in section 10.4; verification from outside remains limited (section
   10.6), and the method does not by itself produce compliance with its own rules.
@@ -2859,122 +2866,124 @@ but the criterion did not ask for an edge. Sources row by row in the companion f
 ### Appendix H. The complete coverage map (112 lines)
 
 The 112 lines of the study at the total closure of 27/11/2026, each with exactly one of three states: **proved** (54),
-**not examinable** (39, with the power calculation), **out of reach** (19, with the reason). Lines without a state: 0.
-The file `ledger/coverage_map.csv` has the same rows, with the Italian line and the Italian reason (section 8.12,
-block C) [N210]. Rows "proved" without power count as "not detected", not "false" (section 10.3); the reasons and
-numbers of each line are in the Italian column of that file and in appendix H of the Italian report.
+**not examinable** (40, with the power calculation), **out of reach** (18, with the order of magnitude of the cost or the reason why it cannot be given). Lines without a state: 0.
+The file `ledger/coverage_map.csv` has the same rows, with the Italian line, the Italian reason and the attachment in
+Italian and English (section 8.12, block C) [N210]. Rows "proved" without power count as "not detected", not "false"
+(section 10.3); the reasons of each line are in the Italian column of that file and in appendix H of the Italian
+report. The last column gives the power calculation or the cost (an order of magnitude with its source, or the reason
+why a cost cannot be given); for "proved" rows the verdict and the ledger rows are in the Italian report.
 
-| id | chapter | line | state |
-|---|---|---|---|
-| A1 | A neural networks | LSTM chain + filters + tree-based exit (gold, bitcoin) | proved |
-| A2 | A neural networks | LSTM revalidation, 14 techniques | proved |
-| A3 | A neural networks | Moments chosen by LSTM against moments chosen by GBM | proved |
-| A4 | A neural networks | LSTM (third revision) and classic rules on 28 listed funds | proved |
-| B1 | B trees on direction | ML on 1-5 minute bars (trees, forests, states, 5 techniques), gold and bitcoin | proved |
-| B2 | B trees on direction | The "triangle" (when, how much, time, direction) and the final when/how-much | proved |
-| B3 | B trees on direction | Direction at the detector's moments, gold (direction module) | proved |
-| B4 | B trees on direction | Ten GBM targets with a money test (v2) | proved |
-| B5 | B trees on direction | Break-even map by amplitude, gold 120-480 minutes | proved |
-| B6 | B trees on direction | Nine families of technical indicators on gold | proved |
-| B7 | B trees on direction | Diagnosis with the full-size contract (GC, ES, NQ) and the overnight zigzag test | proved |
-| B8 | B trees on direction | Race of 168 targets and adaptive system (MNQ, MES, MGC) | proved |
-| C1 | C when and stages | Detector of when and how much, gold | proved |
-| C2 | C when and stages | Stage 3: choice of what to predict (labels) | proved |
-| C3 | C when and stages | Stage 4: the when and the technical indicators | proved |
-| C4 | C when and stages | Stage 5: direction beyond volatility, and amplitude | proved |
-| C5 | C when and stages | Stage 6: trade selection with fixed thresholds | proved |
-| C6 | C when and stages | Return to stage 5: VIX (T3), when on the slow system (T2) | proved |
-| C6-T1 | C when and stages | Order flow as direction on MNQ (T1 of the return to stage 5) | not examinable |
-| C7 | C when and stages | From the when to the system, 60-240 minutes, exits, limit order (milestone 12/11) | proved |
-| C8 | C when and stages | Complete intraday system on MNQ, single trial | proved |
-| D1 | D classic rules | Opening-range breakout (ORB) and intraday momentum (thirteen families) | proved |
-| D2 | D classic rules | The other eleven of the thirteen families (Donchian, EIA, COT, seasonality, mean reversion...) | proved |
-| D3 | D classic rules | Intraday rule factory, gold/silver/bitcoin | proved |
-| D4 | D classic rules | Daily rules and filters for staying long (night, gap, premia, regimes) | proved |
-| D5 | D classic rules | Overnight drift of the indices | proved |
-| D6 | D classic rules | Wide selection of 70 long/short rules and confirmation of the finalists | proved |
-| E1 | E markets and capital | Basket of 6 micro futures: momentum, carry, relative value | proved |
-| E2 | E markets and capital | Trend on 13 and 26 markets with listed funds since 1993 | proved |
-| E3 | E markets and capital | 49 futures: 20 rules, carry, five new strategies | proved |
-| E4 | E markets and capital | Margin map: 7 futures, NQ and ES, gold redo, system S1 | proved |
-| E4-NE | E markets and capital | 216 cells declared in the margin map and never run (no market selected) | not examinable |
-| E5 | E markets and capital | Anticipating the rebalancing of commodity indices | proved |
-| E6 | E markets and capital | Trend on 20-30 markets / micro portfolio | not examinable |
-| E7 | E markets and capital | Long horizons: 292 new cells (2 hours to days) | not examinable |
-| E8 | E markets and capital | Commodity families: model phase and single market on long history | not examinable |
-| E9 | E markets and capital | Position sizing of the slow system (hourly volatility, monthly, lows) | proved |
-| F1 | F high frequency and quotes | Convolutional nets, trees, price patterns, quotes (gold 1-5 minutes) | proved |
-| F2 | F high frequency and quotes | Single-trade (tick) model on MGC | proved |
-| F3 | F high frequency and quotes | First-level book imbalance, MNQ at 15 minutes at the moments of the when | proved |
-| F4 | F high frequency and quotes | Limit orders and passive liquidity supply (NG, NQ, CL, gold, micros) | proved |
-| G1 | G order flow | Order flow on perpetuals (Solana, Dogecoin), 23/10 | not examinable |
-| G2 | G order flow | Large unbalanced trades at 15 and 60 minutes and depth (crypto, 19/11): cells D1 and D3 | proved |
-| G2-D2 | G order flow | Cell D2 at 60 minutes of the crypto flow | not examinable |
-| G3 | G order flow | Imbalance of aggressive buyers on bitcoin and ether, 15 minutes, 1 h, 4 h | not examinable |
-| H1 | H options | Gold options (straddle, selling volatility, LSTM amplitude) and last attempts | proved |
-| H2 | H options | Volatility premium on the Cboe indices (36 years) | proved |
-| H3 | H options | Volatility premium with XSP options and short VIX | proved |
-| H4 | H options | The when without direction: 0DTE options at the moments of the when (prices estimated from the VIX) | proved |
-| H5-O1 | H options | O1: straddle bought at the first alarm of the when against a same-hour straddle on random sessions | not examinable |
-| H5-O2 | H options | O2: net mean return of the alarm straddle after real costs | not examinable |
-| H5-O3 | H options | O3: risk-limited volatility selling with real prices (Cboe condor and butterfly indices) | proved |
-| H5-O3n | H options | O3n: the same selling net of the real cost of the tails (bought wings) | out of reach |
-| H5-T18 | H options | T18: directional options bought on a signal | out of reach |
-| BRK | brokers | Comparison of brokers accessible to a Swiss resident (cost per round trip) and scenario recomputation | proved |
-| BRK-C | brokers | The 12 new candidates of the scenario recomputation (9 full-size, 3 micro), listed and not tested | not examinable |
-| I1 | I crypto direction | Daily crypto direction with trees and logistic regression, three rounds | proved |
-| I2 | I crypto direction | Wide exploration: coins together, short horizons, second level, regimes | proved |
-| I3 | I crypto direction | "Last round": long/short, panel, extreme events | proved |
-| I4 | I crypto direction | Money-weighted targets, bitcoin and ether | proved |
-| I5 | I crypto direction | Bitcoin in the margin map with Binance costs | proved |
-| I6 | I crypto direction | Selling bitcoin in US hours (description only) | out of reach |
-| J1 | J carry | Strategies on a crypto exchange: pairs, funding collection, difference with CME | proved |
-| J2 | J carry | Funding rate "the other way round" on bitcoin | proved |
-| J3 | J carry | Funding collection on BTC, ETH, SOL, 12 variants (replica of J1, 19/11) | proved |
-| J3-V | J carry | Untested variants of funding collection (other exchanges, rare rebalancing, limit orders, collateral) | not examinable |
-| J3-R | J carry | Risks the funding account does not see (exchange failure/freeze, depeg, forced closure, tax, currency) | out of reach |
-| K1 | K slow system | Risk-controlled long per asset, 10 % volatility target, ES and gold (bitcoin withdrawn) | proved |
-| K2 | K slow system | Volatility-managed ETF portfolio | proved |
-| L1 | L non-price information | The 10 trials with CFTC, BLS/Fed days, Treasury auctions, curve, composite | not examinable |
-| L2 | L non-price information | 12 source-market pairs with the work not read (weather to gas, EIA, WASDE, Crop Progress, OPEC...) | out of reach |
-| L3 | L non-price information | 59 pairs without a literature number; stocks with publication date | out of reach |
-| M1-V5v | M extension: volumes | V-5: 5-minute direction with aggressive volumes on MNQ against a null with the same exposure | out of reach |
-| M1-V5c | M extension: volumes | V-5: paying the costs | not examinable |
-| M1-V15 | M extension: volumes | V-15 / V-30 / V-60: direction with volumes | not examinable |
-| M1-VAL | M extension: volumes | V-alarm at 30 and 60 minutes (only at the moments of the when) | not examinable |
-| M1-VG | M extension: volumes | V-day: imbalance of the day on the next day | not examinable |
-| M1-MES | M extension: volumes | The same on MES | out of reach |
-| M1-X | M extension: volumes | Unsigned volume in the when | proved |
-| M2-G1 | M extension: days-months | G1: 12-month trend / price above the 10-month average, history from 1926 | not examinable |
-| M2-G2a | M extension: days-months | G2a: sectors 12-1 | not examinable |
-| M2-G2b | M extension: days-months | G2b: strongest sectors | not examinable |
-| M2-G2c | M extension: days-months | G2c: strongest countries | not examinable |
-| M2-G34 | M extension: days-months | G3/G4: ADX, DMI and exit on trend exhaustion | not examinable |
-| M2-ETF | M extension: days-months | Aggregate weekly ETF flows | not examinable |
-| M3-NG | M full-size contracts | 30-minute breakout with volume filter on natural gas (full-size) | not examinable |
-| M3-CL | M full-size contracts | EIA continuation of the first 15 minutes on crude oil (full-size) | not examinable |
-| M3-NQ | M full-size contracts | Opening gap continued to the close on NQ (full-size) | not examinable |
-| N-X1 | N other untested lines | Full order book (MBO, MBP-10) on MNQ, MES, MGC | out of reach |
-| N-X2 | N other untested lines | High frequency below the second (millisecond trades, latency) | out of reach |
-| N-06 | N other untested lines | Post-earnings drift (PEAD) on stocks | not examinable |
-| N-08 | N other untested lines | Gold and stocks in opposite directions at moments of fear, the following week | not examinable |
-| N-10 | N other untested lines | Quote imbalance with the when; spread alone as a rule; mean imbalance in the last 15 minutes on the Nasdaq | not examinable |
-| N-11a | N other untested lines | First level of the book on crypto | out of reach |
-| N-11b | N other untested lines | Crypto flow variants (other coins, spot, resting orders, other horizons, opposite direction) | not examinable |
-| N-12 | N other untested lines | Blockchain transaction data; crypto futures as a professional client | out of reach |
-| N-19 | N other untested lines | Agents trading on news | out of reach |
-| N-20 | N other untested lines | 16 strategies of the 06/10 literature catalogue | not examinable |
-| N-21 | N other untested lines | Bonds to stocks at months (T07) | not examinable |
-| N-22 | N other untested lines | VIX curve: short micro VIX in contango, hedged (T16) | not examinable |
-| N-23 | N other untested lines | Currency carry on micro FX (T04) | not examinable |
-| N-24 | N other untested lines | Option dealer hedging and leveraged ETFs at the close (T26) | out of reach |
-| N-25 | N other untested lines | Oil to stocks (T08) | out of reach |
-| N-27 | N other untested lines | Stages 7-10 of the chain (entry and exit, size, adaptivity, money judgement) | not examinable |
-| N-28 | N other untested lines | 2024-2025 exam for direction, amplitude, profit, costs, system | out of reach |
-| N-29 | N other untested lines | Confirmation from 28/09/2025 (18 never-converted vendor files) and crypto from 2026-02-01 | out of reach |
-| N-30 | N other untested lines | Institutional cost for the six families with positive gross; gross of the 11 without a number | out of reach |
-| N-31b | N other untested lines | 64 bitcoin cells on Binance bars (PIANO_Y phase 3, not run) | out of reach |
-| Q1 | Q questions of the mandate | Smart exits (dynamic stop, take profit, barrier exit) with a 50 % entry | not examinable |
-| Q2 | Q questions of the mandate | Filter on signal confidence (meta-labelling) on the simple rules | not examinable |
-| Q3 | Q questions of the mandate | Increasing exposure when volatility rises | not examinable |
-| Q4 | Q questions of the mandate | Combination (average) of many simple rules | not examinable |
+| id | chapter | line | state | attachment (power or cost) |
+|---|---|---|---|---|
+| A1 | A neural networks | LSTM chain + filters + tree-based exit (gold, bitcoin) | proved | — |
+| A2 | A neural networks | LSTM revalidation, 14 techniques | proved | — |
+| A3 | A neural networks | Moments chosen by LSTM against moments chosen by GBM | proved | — |
+| A4 | A neural networks | LSTM (third revision) and classic rules on 28 listed funds | proved | — |
+| B1 | B trees on direction | ML on 1-5 minute bars (trees, forests, states, 5 techniques), gold and bitcoin | proved | — |
+| B2 | B trees on direction | The "triangle" (when, how much, time, direction) and the final when/how-much | proved | — |
+| B3 | B trees on direction | Direction at the detector's moments, gold (direction module) | proved | — |
+| B4 | B trees on direction | Ten GBM targets with a money test (v2) | proved | — |
+| B5 | B trees on direction | Break-even map by amplitude, gold 120-480 minutes | proved | — |
+| B6 | B trees on direction | Nine families of technical indicators on gold | proved | — |
+| B7 | B trees on direction | Diagnosis with the full-size contract (GC, ES, NQ) and the overnight zigzag test | proved | — |
+| B8 | B trees on direction | Race of 168 targets and adaptive system (MNQ, MES, MGC) | proved | — |
+| C1 | C when and stages | Detector of when and how much, gold | proved | — |
+| C2 | C when and stages | Stage 3: choice of what to predict (labels) | proved | — |
+| C3 | C when and stages | Stage 4: the when and the technical indicators | proved | — |
+| C4 | C when and stages | Stage 5: direction beyond volatility, and amplitude | proved | — |
+| C5 | C when and stages | Stage 6: trade selection with fixed thresholds | proved | — |
+| C6 | C when and stages | Return to stage 5: VIX (T3), when on the slow system (T2) | proved | — |
+| C6-T1 | C when and stages | Order flow as direction on MNQ (T1 of the return to stage 5) | not examinable | power 54.8 % / 6.4 % (RF:491; M3 row 9) |
+| C7 | C when and stages | From the when to the system, 60-240 minutes, exits, limit order (milestone 12/11) | proved | — |
+| C8 | C when and stages | Complete intraday system on MNQ, single trial | proved | — |
+| D1 | D classic rules | Opening-range breakout (ORB) and intraday momentum (thirteen families) | proved | — |
+| D2 | D classic rules | The other eleven of the thirteen families (Donchian, EIA, COT, seasonality, mean reversion...) | proved | — |
+| D3 | D classic rules | Intraday rule factory, gold/silver/bitcoin | proved | — |
+| D4 | D classic rules | Daily rules and filters for staying long (night, gap, premia, regimes) | proved | — |
+| D5 | D classic rules | Overnight drift of the indices | proved | — |
+| D6 | D classic rules | Wide selection of 70 long/short rules and confirmation of the finalists | proved | — |
+| E1 | E markets and capital | Basket of 6 micro futures: momentum, carry, relative value | proved | — |
+| E2 | E markets and capital | Trend on 13 and 26 markets with listed funds since 1993 | proved | — |
+| E3 | E markets and capital | 49 futures: 20 rules, carry, five new strategies | proved | — |
+| E4 | E markets and capital | Margin map: 7 futures, NQ and ES, gold redo, system S1 | proved | — |
+| E4-NE | E markets and capital | 216 cells declared in the margin map and never run (no market selected) | not examinable | power 0.37 % (×0.42) / 19.8 % (without decay), validator on r601 (proposer 0.04 % / 0.83 % on r3897), upper bound from the most favourable cell; C_POTENZA.md §3 |
+| E5 | E markets and capital | Anticipating the rebalancing of commodity indices | proved | — |
+| E6 | E markets and capital | Trend on 20-30 markets / micro portfolio | not examinable | power 15-17 % (RF:515; RS:1024) |
+| E7 | E markets and capital | Long horizons: 292 new cells (2 hours to days) | not examinable | power: 247/292 < 60 %, max 15.8 % (M3 row 15) |
+| E8 | E markets and capital | Commodity families: model phase and single market on long history | not examinable | max power 36 % (M3 row 14); N_eff 2.56 (REG:r7298-7301) |
+| E9 | E markets and capital | Position sizing of the slow system (hourly volatility, monthly, lows) | proved | — |
+| F1 | F high frequency and quotes | Convolutional nets, trees, price patterns, quotes (gold 1-5 minutes) | proved | — |
+| F2 | F high frequency and quotes | Single-trade (tick) model on MGC | proved | — |
+| F3 | F high frequency and quotes | First-level book imbalance, MNQ at 15 minutes at the moments of the when | proved | — |
+| F4 | F high frequency and quotes | Limit orders and passive liquidity supply (NG, NQ, CL, gold, micros) | proved | — |
+| G1 | G order flow | Order flow on perpetuals (Solana, Dogecoin), 23/10 | not examinable | power 9-28 % (RS:1026); ledger r4443-4454 (measure) |
+| G2 | G order flow | Large unbalanced trades at 15 and 60 minutes and depth (crypto, 19/11): cells D1 and D3 | proved | — |
+| G2-D2 | G order flow | Cell D2 at 60 minutes of the crypto flow | not examinable | power 48.5 % (RF:534, :594) |
+| G3 | G order flow | Imbalance of aggressive buyers on bitcoin and ether, 15 minutes, 1 h, 4 h | not examinable | power ≤ α (0.006 %) in money; as a gross question 7.5 % with the yardstick, 97.0 % without decay; C_POTENZA.md §3 |
+| H1 | H options | Gold options (straddle, selling volatility, LSTM amplitude) and last attempts | proved | — |
+| H2 | H options | Volatility premium on the Cboe indices (36 years) | proved | — |
+| H3 | H options | Volatility premium with XSP options and short VIX | proved | — |
+| H4 | H options | The when without direction: 0DTE options at the moments of the when (prices estimated from the VIX) | proved | — |
+| H5-O1 | H options | O1: straddle bought at the first alarm of the when against a same-hour straddle on random sessions | not examinable | power 0.09 / 0.05 / 0.02 % (B_POTENZA.md, outcome); no purchase; the informative maximum 41.7 % (S&P 500) pools every favourable choice and does not decide |
+| H5-O2 | H options | O2: net mean return of the alarm straddle after real costs | not examinable | power < 0.01 % (B_POTENZA.md, outcome); with μ₀ −2 % without decay 1.78 / 0.71 / 0.19 % (section 3); informative maximum at zero costs 69.5 % S&P 500, 27.2 % with costs |
+| H5-O3 | H options | O3: risk-limited volatility selling with real prices (Cboe condor and butterfly indices) | proved | — |
+| H5-O3n | H options | O3n: the same selling net of the real cost of the tails (bought wings) | not examinable | power with costs, S&P 500 (916 sessions): 0.0 / 1.8 / 97.5 % (μ₀ −2 / −10 / −20 %, without decay); with the yardstick at zero costs 0.0 / 1.4 / 30.7 %; central scenario below 40 % (B_POTENZA.md §4; the costs of the four legs are informative, not from COSTI_IBKR.json); data: OPRA quotes already in house, bought for 88 USD in October, no new spend |
+| H5-T18 | H options | T18: directional options bought on a signal | out of reach | data cost from the block B quote (minimum format, 2019-2023): Databento GLBX about 15.7-18.4 USD per market (about 51 USD for the three; cautious about 275 per market); ThetaData 40 USD (from 2020) or 80 USD (2019-2023); above the 20 euro cap for three markets |
+| BRK | brokers | Comparison of brokers accessible to a Swiss resident (cost per round trip) and scenario recomputation | proved | — |
+| BRK-C | brokers | The 12 new candidates of the scenario recomputation (9 full-size, 3 micro), listed and not tested | not examinable | proposer power 0.002-0.012 % (A3_POTENZA.md); validator with own code 0.0023-0.0122 % (A3_VALIDATOR.md); sensitivity up to 18 % only with the extreme combination on candidate 10 |
+| I1 | I crypto direction | Daily crypto direction with trees and logistic regression, three rounds | proved | — |
+| I2 | I crypto direction | Wide exploration: coins together, short horizons, second level, regimes | proved | — |
+| I3 | I crypto direction | "Last round": long/short, panel, extreme events | proved | — |
+| I4 | I crypto direction | Money-weighted targets, bitcoin and ether | proved | — |
+| I5 | I crypto direction | Bitcoin in the margin map with Binance costs | proved | — |
+| I6 | I crypto direction | Selling bitcoin in US hours (description only) | out of reach | what it would take: a crypto broker accessible to a Swiss resident with a cost below the gross (today 20 bps per round trip read, against 5.7 bps/day); cost 0 for the (public) data |
+| J1 | J carry | Strategies on a crypto exchange: pairs, funding collection, difference with CME | proved | — |
+| J2 | J carry | Funding rate "the other way round" on bitcoin | proved | — |
+| J3 | J carry | Funding collection on BTC, ETH, SOL, 12 variants (replica of J1, 19/11) | proved | — |
+| J3-V | J carry | Untested variants of funding collection (other exchanges, rare rebalancing, limit orders, collateral) | not examinable | power 0.3 % (1×), 11 % (3×, observed rate) [N131] (RS:1029) |
+| J3-R | J carry | Risks the funding account does not see (exchange failure/freeze, depeg, forced closure, tax, currency) | out of reach | cost not given, reason: no provider or data measures tail and counterparty events, so there is no price to pay; it would take a history of counterparty events and the Swiss tax framework |
+| K1 | K slow system | Risk-controlled long per asset, 10 % volatility target, ES and gold (bitcoin withdrawn) | proved | — |
+| K2 | K slow system | Volatility-managed ETF portfolio | proved | — |
+| L1 | L non-price information | The 10 trials with CFTC, BLS/Fed days, Treasury auctions, curve, composite | not examinable | max power 19.6 % (M3 row 16; RS:1031); ledger r7302-7312 |
+| L2 | L non-price information | 12 source-market pairs with the work not read (weather to gas, EIA, WASDE, Crop Progress, OPEC...) | out of reach | cost not given, reason: the texts are paid or blocked and no project file gives a price (M3:97); a price would not change the state, since without the effect from the work there is no power to compute |
+| L3 | L non-price information | 59 pairs without a literature number; stocks with publication date | out of reach | cost not given, reason: the 59 pairs have no literature figure (it cannot be bought); for stocks with a publication date no project file gives a price (M3:98); the 4 EIA energy series are free (power 7.9 %) |
+| M1-V5v | M extension: volumes | V-5: 5-minute direction with aggressive volumes on MNQ against a null with the same exposure | out of reach | data cost 630-1,265 USD (central ~950, 30-60× the cap); source: estimate from Databento quotes already in house, not from a price list (M3:71); power 62.1 % |
+| M1-V5c | M extension: volumes | V-5: paying the costs | not examinable | power 0 % (RS:1032; FB) |
+| M1-V15 | M extension: volumes | V-15 / V-30 / V-60: direction with volumes | not examinable | power 0.0-0.05 % (RS:1032; FB) |
+| M1-VAL | M extension: volumes | V-alarm at 30 and 60 minutes (only at the moments of the when) | not examinable | power 0.0-0.05 % (FB) |
+| M1-VG | M extension: volumes | V-day: imbalance of the day on the next day | not examinable | power 0.16 % (FB) |
+| M1-MES | M extension: volumes | The same on MES | out of reach | data cost: same order of magnitude as M1-V5v, hundreds of USD against the 20 euro cap; tariff about 1.25 USD per million trades from quotes already in house (A_DATI_PREVENTIVO.md:56-62; MES 120.84 USD for 96.5 million trades in a year); internal estimate, not from a price list |
+| M1-X | M extension: volumes | Unsigned volume in the when | proved | — |
+| M2-G1 | M extension: days-months | G1: 12-month trend / price above the 10-month average, history from 1926 | not examinable | power 1.2 % (RS:1033; FB; REG:r7348) |
+| M2-G2a | M extension: days-months | G2a: sectors 12-1 | not examinable | power 0.1 % (FB) |
+| M2-G2b | M extension: days-months | G2b: strongest sectors | not examinable | power 1.3 % (FB) |
+| M2-G2c | M extension: days-months | G2c: strongest countries | not examinable | power 0.4 % (FB) |
+| M2-G34 | M extension: days-months | G3/G4: ADX, DMI and exit on trend exhaustion | not examinable | power 0.01 % (α) with the yardstick and without decay: effect nil in the US after the 1980s (B2_RICALCOLO.md:172-173, :246-247; C_POTENZA.md §3); OHLC data cost Norgate 148.50 USD/6 months, 270 USD/12 months (licence not read) |
+| M2-ETF | M extension: days-months | Aggregate weekly ETF flows | not examinable | max power 37.6 % (M3P: flussi_etf_settimanali_ici; M3:82) |
+| M3-NG | M full-size contracts | 30-minute breakout with volume filter on natural gas (full-size) | not examinable | power 2.07 % / 2.1 % (RS:1035; REG:r7355-7357) |
+| M3-CL | M full-size contracts | EIA continuation of the first 15 minutes on crude oil (full-size) | not examinable | power 0.67 % / 0.7 % (RS:1035) |
+| M3-NQ | M full-size contracts | Opening gap continued to the close on NQ (full-size) | not examinable | power 0.07 % / 0.14 % (RS:1035) |
+| N-X1 | N other untested lines | Full order book (MBO, MBP-10) on MNQ, MES, MGC | out of reach | cost not given, reason: Databento's price page does not state the tariff per schema of GLBX.MDP3 (opened 26/11); only a real quote (get_cost, with the key) gives it; all that is known is that trades cost about 1.25 USD per million trades, and the full book has more records than trades; proximity to the servers and member tariffs are not a matter of price |
+| N-X2 | N other untested lines | High frequency below the second (millisecond trades, latency) | out of reach | cost not given, reason: colocation and member tariffs have no public price list in the project files; the barrier is physical more than financial (250 ms snapshots and ~113 ms to Chicago against 42 µs; report section 11.7) |
+| N-06 | N other untested lines | Post-earnings drift (PEAD) on stocks | not examinable | power 0.05 % (M3:81); data: Norgate Platinum 346.50 USD/6 months, Diamond 433.13 USD/6 months (URL P4 in M3) |
+| N-08 | N other untested lines | Gold and stocks in opposite directions at moments of fear, the following week | not examinable | power 0.05 %, max 21.5 % (M3:83; M3P) |
+| N-10 | N other untested lines | Quote imbalance with the when; spread alone as a rule; mean imbalance in the last 15 minutes on the Nasdaq | not examinable | power 0.0 % (×0.42 and without decay; gross 0.10 % / 3.2 %): literature accuracy 0.5035 at 5', 0.5018 at 15' against break-evens 0.545 and 0.529; C_POTENZA.md §3 |
+| N-11a | N other untested lines | First level of the book on crypto | out of reach | cost 0 for the public Binance data, which cover only 6 months out of 28; for complete historical quotes no provider or price in the project files (M3:91) |
+| N-11b | N other untested lines | Crypto flow variants (other coins, spot, resting orders, other horizons, opposite direction) | not examinable | power ≤ α (0.004 %) with the yardstick and without decay: same gross as G3 on less liquid coins, costs ≥; C_POTENZA.md §3 |
+| N-12 | N other untested lines | Blockchain transaction data; crypto futures as a professional client | out of reach | cost not given, reason: no on-chain data provider or price list in the project files (M3:92); professional-client status is not a price |
+| N-19 | N other untested lines | Agents trading on news | out of reach | cost not in money: it takes time and a forward register over years (5 rows proposed, never started); no data cost estimated in the files (M3:99) |
+| N-20 | N other untested lines | 16 strategies of the 06/10 literature catalogue | not examinable | max power 1.27 % (×0.42) / 41.0 % (without decay), N in days 432+16; H3, H6 negative and L1 nil = α; detail per item in C_POTENZA.md §3; limits: capital and products |
+| N-21 | N other untested lines | Bonds to stocks at months (T07) | not examinable | power 23-38 % (one country), 42-71 % (panel of 8-10 countries, not tradable) (M3:101) |
+| N-22 | N other untested lines | VIX curve: short micro VIX in contango, hedged (T16) | not examinable | power 33 % (M3:102) |
+| N-23 | N other untested lines | Currency carry on micro FX (T04) | not examinable | power 34-40 % (M3:103) |
+| N-24 | N other untested lines | Option dealer hedging and leveraged ETFs at the close (T26) | out of reach | OPRA data cost (statistics): Standard 199 USD/month, Plus 1,500 USD/month on an annual contract, i.e. from about 2,400 to 18,000 USD a year (M3:104, sources P1-P2); no price in the files for the leveraged-ETF data |
+| N-25 | N other untested lines | Oil to stocks (T08) | out of reach | cost not given, reason: not a matter of price; there is no verifiable source and no tradable index (discarded 14/11, M3:105) |
+| N-27 | N other untested lines | Stages 7-10 of the chain (entry and exit, size, adaptivity, money judgement) | not examinable | max power 8 % (C8) with the yardstick; max 59.96 % without decay (via filter (b)); stages 7-9 = tests (a), (b), (c), (d) and E9, B8; C_POTENZA.md §3 |
+| N-28 | N other untested lines | 2024-2025 exam for direction, amplitude, profit, costs, system | out of reach | what it would take: written authorisation; data cost 0 (in house) |
+| N-29 | N other untested lines | Confirmation from 28/09/2025 (18 never-converted vendor files) and crypto from 2026-02-01 | out of reach | what it would take: the author's go-ahead and conversion; data cost 0 (on disk) |
+| N-30 | N other untested lines | Institutional cost for the six families with positive gross; gross of the 11 without a number | out of reach | cost not given, reason: there is no price; an institutional cost book is measured only by an exchange member (M3:110) |
+| N-31b | N other untested lines | 64 bitcoin cells on Binance bars (PIANO_Y phase 3, not run) | out of reach | what it would take: an accessible crypto broker (country check for Binance); data 0 |
+| Q1 | Q questions of the mandate | Smart exits (dynamic stop, take profit, barrier exit) with a 50 % entry | not examinable | net power 0.0 % (decides); gross 4.1 % with the yardstick, 90.8 % without decay (validator 76-77 %, gap from Monte Carlo noise; only with the generous continuation); C_POTENZA.md §2(a) |
+| Q2 | Q questions of the mandate | Filter on signal confidence (meta-labelling) on the simple rules | not examinable | power 0.68 % (MNQ, ×0.42); without decay 59.96 % (MNQ; validator 59.98 %, 61.4 % with the dispersion of the kept trades: on the threshold), 51.9 % (MES); the yardstick ×0.42 decides; threshold 60 %; C_POTENZA.md §2(b) |
+| Q3 | Q questions of the mandate | Increasing exposure when volatility rises | not examinable | power ≤ α (0.01 %) in every scenario, with and without decay; C_POTENZA.md §2(c) |
+| Q4 | Q questions of the mandate | Combination (average) of many simple rules | not examinable | power 0.11 % (MNQ, ×0.42); without decay 17.9 % (MES 10.8 %); gross 0.99 % / 43.1 %; C_POTENZA.md §2(d) |

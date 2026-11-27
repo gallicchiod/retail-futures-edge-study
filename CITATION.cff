@@ -16,7 +16,7 @@ abstract: >-
   the closure clause sealed beforehand triggered. Version 1.3.1 adds a reading of the
   scenario rows and erratum 87 (declared deviations), and changes no number. Version 2.0.0 (27/11/2026) adds the total
   closure: a comparison of the brokers (with the cheapest, nothing changes), options with real prices (not bought, power
-  below 0.1 %), and the complete coverage map of 112 lines (54 tested, 39 not examinable with the power attached, 19 out
+  below 0.1 %), and the complete coverage map of 112 lines (54 tested, 40 not examinable with the power attached, 18 out
   of reach, none without a state); the closure clause triggers; erratum 88.
 type: dataset
 authors:

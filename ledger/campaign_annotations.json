@@ -913,7 +913,7 @@
  "chiusura totale 27/11 · blocco C · Q2 · non esaminabile per potenza": {
   "gloss": "Total closure, block C, question Q2: a filter on the confidence of the signal applied to the simple rules",
   "what_was_tried": "Power of keeping the stronger half of the days of the last-half-hour rule on MNQ, MES and MGC (3 cells)",
-  "verdict": "non esaminabile per potenza (not examinable for power): MNQ 0.68 %, MES 0.38 %, MGC 0.0 % after the yardstick; without decay 59.96 % on MNQ, 0.04 points under the threshold; validator 59.98 %",
+  "verdict": "non esaminabile per potenza (not examinable for power): MNQ 0.68 %, MES 0.38 %, MGC 0.0 % after the yardstick; without decay 59.96 % on MNQ, on the threshold (59.96-61.4 % depending on the deviation used; the yardstick decides); validator 59.98 %",
   "verdict_source": "chiusura_totale/research/chiusura_totale/c_copertura/potenza/C_POTENZA.md; chiusura_totale/research/chiusura_totale/validator_bc/VERDICT.md",
   "public_summary": "none (results in report/RAPPORTO_DI_RICERCA.md, section 8.12)"
  },
