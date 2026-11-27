@@ -48,7 +48,7 @@ keywords:
   - research ledger
 references:
   - type: software
-    title: "prereg-research-agents: pre-registered quantitative research with separated AI agents"
+    title: "prereg-research-agents — doing quantitative research with AI agents without fooling yourself"
     authors:
       - given-names: Dennis
         family-names: Gallicchio
