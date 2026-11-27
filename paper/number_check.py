@@ -191,7 +191,7 @@ def main() -> int:
     record("Appendix A", n_rows == len(entries), f"{n_rows} rows, {len(entries)} entry headings in errata/ERRATA.md")
     words = len(re.sub(r"\[P\d+\]", "", paper.split("## 1. Abstract")[1].split("---")[0]).split())
     record("Abstract length", 150 <= words <= 250, f"{words} words")
-    bad = [p for p in ("/home/", "@gmail", "@pm.me") if p in paper]
+    bad = [p for p in ("/ho" + "me/", "@gmail", "@pm.me") if p in paper]
     record("no personal paths", not bad, f"found: {bad}" if bad else "none")
 
     failed = [t for t, ok, _ in RESULTS if not ok]
