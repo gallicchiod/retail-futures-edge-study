@@ -22,12 +22,14 @@ regole sono la parte più riusabile del progetto.
   datate (25/11/2026), che lasciano invariato il testo sopra.
 - La voce 86 (26/11/2026, estensione dello studio, versione 1.3.0) non cambia nessun numero pubblicato; l'elenco
   privato ha una voce 86 con lo stesso contenuto e i nomi dei file interni.
+- La voce 87 (27/11/2026, tre scostamenti dichiarati dell'ultima campagna, versione 1.3.1) non cambia nessun numero
+  pubblicato; l'elenco privato ha una voce 87 con lo stesso contenuto e i nomi dei file interni.
 - Nelle voci, «pubblicato» vuol dire caricato nel repository dello studio, allora privato: niente era stato reso
   pubblico.
 - Due rami di lavoro paralleli hanno usato lo stesso numero 44: nell'elenco unito il calendario FOMC si chiama
   **44-FI**. Le voci 43 e 44 descrivono lo stesso difetto (lo zigzag), scritto una volta su ciascun ramo; il numero di
   riferimento è il 44. C'è anche una **nota senza numero** (convenzione del DMI/ADX), riportata dopo la 44-FI.
-- Il numero 70 è stato usato da un ramo e saltato da un altro (vedi voce 71): da 1 a 86 non ci sono buchi né
+- Il numero 70 è stato usato da un ramo e saltato da un altro (vedi voce 71): da 1 a 87 non ci sono buchi né
   doppioni.
 - In coda c'è il **registro degli errori degli agenti** (dal 16/09/2026), unito all'elenco privato il 21/11/2026:
   qui ne riporto i conteggi.
@@ -1191,6 +1193,27 @@ applicata a tutti) sono raccontati nell'archivio privato (`quadro_ricerca/docs/C
   pubblicazione: lo stato dei volumi a 5 minuti (potenza 62 %, chiusa per il budget dei dati, non per potenza) e di ADX,
   DMI e flussi degli ETF (potenza non calcolabile), e il prefisso dei percorsi delle fonti.
 - Anche nell'elenco privato, voce 86, scritta lo stesso giorno.
+
+---
+
+## Voce 87 — 27/11/2026 · ultima campagna «capitale e costi»: tre scostamenti dichiarati
+
+- Nessun numero pubblicato cambia. L'esito (nessuna candidata esaminabile, clausola di chiusura scattata) non dipende da
+  questi scostamenti.
+- (1) Le tre candidate del blocco 2 sono state scelte con filtri decisi guardando l'elenco già ordinato per netto
+  (rapporto, sezione 8.10). La selezione è stata per netto, quindi può solo gonfiare l'effetto delle tre, e questo rende
+  più solido il loro «non esaminabile»; per le righe non scelte la potenza non è stata calcolata, salvo il controllo
+  informativo del punto 3.
+- (2) Le regole del calcolo della potenza del blocco 3 sono state scritte e messe in un commit prima del calcolo, ma dopo
+  aver visto le candidate, e non sono state sigillate.
+- (3) Un controllo informativo fuori dalle candidate, la rottura giocata al contrario sul Nasdaq a 30 minuti, ha dato
+  3,5 % col proposer e 33,5 % col validator: più dei 10 punti della regola dello stop. Lo scarto viene dalla deviazione
+  standard per operazione. Il valore ritenuto realistico è quello basso, perché viene dalla dispersione misurata della
+  regola stessa (il validator trova 1,7 % nel decile più alto di volatilità, vicino ai momenti di allarme in cui la regola
+  entra). Il lavoro non si è fermato, perché la regola dello stop valeva per le candidate: una decisione della sessione,
+  scritta nei file. Nessuno dei due valori arriva al 60 %. Il 3,5 % del proposer legge il limite inferiore della fonte
+  come a un lato, mentre la fonte usa un intervallo a due lati; con questa lettura la revisione critica stima circa 5-8 %.
+- Anche nell'elenco privato, voce 87, scritta lo stesso giorno (versione 1.3.1 dello studio).
 
 ---
 

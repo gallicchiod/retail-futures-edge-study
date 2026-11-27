@@ -13,13 +13,14 @@ abstract: >-
   adds the extension of 26/11 (trade volumes, direction at days to months on long histories, a coverage pass, and
   full-size contracts with capital up to 250 000 CHF): no trial was run; almost every question was closed for power
   below 60 %, one (5-minute volumes, power 62 %) for the data budget, and three had a power that could not be computed;
-  the closure clause sealed beforehand triggered.
+  the closure clause sealed beforehand triggered. Version 1.3.1 is the final version: it adds a reading of the
+  scenario rows and erratum 87 (declared deviations), and changes no number.
 type: dataset
 authors:
   - given-names: Dennis
     family-names: Gallicchio
-version: "1.3.0"
-date-released: "2026-11-26"
+version: "1.3.1"
+date-released: "2026-11-27"
 license:
   - CC-BY-4.0
   - Apache-2.0

@@ -11,7 +11,7 @@ micro; dal 17/11 il capitale si riporta a parte; nella versione 1.1 dello studio
 cifra era un esempio di conto realistico, non un tetto (sezione 1). La ricerca si è chiusa il 20/11/2026; la versione
 1.0 di questo studio è del 22/11, la 1.1 (la prova d'esame del quando) del 24/11, la 1.2 (correzioni, nessun numero
 cambiato) del 25/11, la 1.2.1 (formulazione e costi come ordine di grandezza dopo la revisione finale, nessun
-risultato cambiato) del 26/11 e la 1.3.0 (l'estensione del 26/11, nessuna prova eseguita) del 26/11. Il lavoro è passato da una catena di reti
+risultato cambiato) del 26/11, la 1.3.0 (l'estensione del 26/11, nessuna prova eseguita) del 26/11 e la 1.3.1 (definitiva: una lettura delle righe dello scenario, gli scostamenti dichiarati dell'ultima campagna nell'errata 87, nessun numero cambiato) del 27/11. Il lavoro è passato da una catena di reti
 neurali sull'oro (fase 1, una LSTM: rete a memoria lunga e breve, *long short-term memory*) a una pipeline a stadi con
 piani sigillati e alberi a potenziamento del gradiente (GBM, *gradient boosting machine*) sui micro future di
 Nasdaq-100, S&P 500 e oro (MNQ, MES, MGC), studiati sui contratti grandi corrispondenti (NQ, ES, GC) (fase 2), e poi ad
@@ -31,7 +31,7 @@ tutta orologio e volatilità recente, e il verso che lo accompagna non paga il c
 sul periodo d'esame 2024-2025, tenuto chiuso dalla pipeline, quel modello regge su dati nuovi sul Nasdaq e sull'S&P 500
 (AUC 0,886-0,895; sull'oro la prova non decide), ma lì batte una regola semplice d'orario più volatilità di meno di un
 margine utile, e il periodo era stato toccato da prove vicine, quindi anche questo è un'ipotesi di ricerca. L'unica regola certificata, una posizione lunga scalata su una volatilità bersaglio,
-passa il suo criterio su ES e lo tocca sull'oro, ma rende meno del semplice restare lunghi. Lo studio non dimostra che
+passa il suo criterio su ES e lo tocca sull'oro, ma rende meno del semplice restare lunghi. Con più capitale e contratti interi (il primo, l'S&P 500, da circa 62 000 franchi) non c'è un margine misurabile con i dati in casa: nessuna delle tre candidate migliori si poteva nemmeno esaminare (rapporto, 8.10). Lo studio non dimostra che
 un vantaggio non possa esistere: dice che cosa non è stato trovato, con quali dati, costi e capitale, e che cosa non è
 mai stato provato (dettagli nelle sezioni 4 e 6 sotto).
 
@@ -356,7 +356,7 @@ l'esame 2024-2025 per verso, ampiezza e sistema (sull'esame è stato provato sol
 |---|---|
 | [`report/`](report/) | il rapporto di ricerca ([italiano, originale](report/RAPPORTO_DI_RICERCA.md); [traduzione inglese](report/RESEARCH_REPORT.md)), i [riferimenti verificati](report/RIFERIMENTI_VERIFICATI.md), le figure |
 | [`ledger/`](ledger/README.md) | il registro pubblico delle prove (7 356 righe), i riassunti delle campagne, la tabella di copertura del metodo, i costruttori |
-| [`errata/`](errata/ERRATA.it.md) | gli errori annotati dall'11/10/2026, numerati da 1 a 86, più il caso del 31/08 e i conteggi del registro degli errori degli agenti di settembre, con il loro effetto sui numeri (inglese e italiano) |
+| [`errata/`](errata/ERRATA.it.md) | gli errori annotati dall'11/10/2026, numerati da 1 a 87, più il caso del 31/08 e i conteggi del registro degli errori degli agenti di settembre, con il loro effetto sui numeri (inglese e italiano) |
 | [`phase1_lstm/`](phase1_lstm/README.md) | il codice della catena LSTM, spenta, con la storia dell'uso del futuro |
 | [`pipeline/`](pipeline/README.md) | il codice della pipeline a stadi con piani sigillati, un README per stadio, un esempio sintetico |
 | [`reports/`](reports/README.md) | riassunti in inglese delle 112 campagne registrate fino al 14/11, scritti prima del 18/11 per una bozza precedente (alcuni hanno costi vecchi; prevalgono il rapporto e il registro) |

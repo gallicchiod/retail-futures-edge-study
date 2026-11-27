@@ -1,6 +1,6 @@
 # Is there a net edge for a retail trader in micro futures? A pre-registered study
 
-*Version 1.3.0 of 26/11/2026 (adds the extension of 26/11: sections 8.10 and 8.11, new rows in the coverage map of section 8.1 and in appendix D; ledger counts updated with the 36 rows of 25-26/11; no earlier result changed), 1.2.1 of 26/11/2026 (wording after the final review; three costs written as an order of magnitude; no result changed), 1.2 of 25/11/2026 (1.1 of 24/11/2026, 1.0 of 22/11/2026), study closed; what changes in 1.1 is in errata 82-84, and 1.1 adds the exam trial of the "when" on 2024-2025 (section 8.9); 1.2 changes no number: it completes the errata as one list 1-85 and adds the list of price-list sources (`docs/PRICE_LIST_SOURCES.md`). English translation of the Italian original, [`RAPPORTO_DI_RICERCA.md`](RAPPORTO_DI_RICERCA.md) ("Esiste un guadagno netto per un privato sui future micro? Uno studio con piani sigillati"); where the two differ, the Italian text prevails. The ledger counts 7 356 trial rows [N1].*
+*Version 1.3.1 of 27/11/2026, final (adds to section 8.10 a reading of the 7 rows with the lower bound above zero, the extra power check among the declared deviations, and erratum 87; no number changed), 1.3.0 of 26/11/2026 (adds the extension of 26/11: sections 8.10 and 8.11, new rows in the coverage map of section 8.1 and in appendix D; ledger counts updated with the 36 rows of 25-26/11; no earlier result changed), 1.2.1 of 26/11/2026 (wording after the final review; three costs written as an order of magnitude; no result changed), 1.2 of 25/11/2026 (1.1 of 24/11/2026, 1.0 of 22/11/2026), study closed; what changes in 1.1 is in errata 82-84, and 1.1 adds the exam trial of the "when" on 2024-2025 (section 8.9); 1.2 changes no number: it completes the errata as one list 1-85 and adds the list of price-list sources (`docs/PRICE_LIST_SOURCES.md`). English translation of the Italian original, [`RAPPORTO_DI_RICERCA.md`](RAPPORTO_DI_RICERCA.md) ("Esiste un guadagno netto per un privato sui future micro? Uno studio con piani sigillati"); where the two differ, the Italian text prevails. The ledger counts 7 356 trial rows [N1].*
 
 **Author:** Dennis Gallicchio
 
@@ -69,7 +69,7 @@ with a known outcome, look-ahead checks also on entry and exit prices, cumulativ
 minimum power, internal recomputation with separate code); and a list of errors. At 21/11/2026 the private list has 81
 numbered entries [N10], and the public errata (`errata/ERRATA.md`, in English and in Italian) report all of them, plus
 entries 82-84 of version 1.1 and entry 85, which concerns only the follow-up project (Project 2) and changes no number
-printed in this report (the rows of the M59 sweep in the public ledger are computed with the frozen columns, entry 83), and entry 86 of the extension (section 8.10), which changes no published
+printed in this report (the rows of the M59 sweep in the public ledger are computed with the frozen columns, entry 83), and entries 86 and 87 of the extension (section 8.10), which change no published
 number; in
 the agents' error log, kept from 16 to 18/09 with an organisation of roles earlier than the one described here, 55
 rows out of 65 name the validation agent as the discoverer [N134]. The most instructive case is from 31/08/2026: a
@@ -1608,7 +1608,22 @@ without a written gross, crypto, grains whose price unit does not match the cost
 [N201]. With the full-size contract the net is positive at the point estimate in 313 rows out of 1 349; 232 of them do
 not touch the exam period, and 302 have at least 100 trades. Only 7 also have the lower bound of the net above zero,
 and all 7 are measured on periods that enter 2024-2025. **None of the 1 349 rows had passed the statistical criterion
-of its own trial** [N201]. The filters for the candidates (at least 100 trades; the source writes that the rule beats
+of its own trial** [N201].
+
+*How to read the 7.* The scenario applies no statistical correction. The lower bound of the net (the 2.5th
+percentile of an interval with two sides) is written by its source for only 394 of the 1 349 rows; 72 of them are
+opposite rules that mirror 72 others, and 393 of the 394 are measured on periods that touch the exam, so "all 7 touch
+the exam period" is true of almost every row with a bound. How many of the 394 would pass by chance depends on the null
+[N204]. If every rule had a true net of exactly zero, about 10 (2.5 %) would have the lower bound above zero, and 7
+would be fewer than chance. If instead every rule had a true gross of zero, so that its true net is minus the cost,
+about 1 or 2 would pass, and 7 would be more. The count therefore decides nothing either way. Two facts weigh against
+reading the 7 as an edge. Their distance from zero is 2.0-2.6 standard errors, against about 3.7-4.0 needed by a
+correction over these rows or by the cumulative Holm on the Nasdaq. And they are not 7 independent findings but 3-4
+clusters, all on the Nasdaq: four variants of the same breakout played in reverse, two of the same GBM, one two-stage
+regime. The rules are not independent of each other (neighbouring variants, the same markets and years, the same gross
+shifted by the same cost), which widens the spread of the count around either expectation.
+
+The filters for the candidates (at least 100 trades; the source writes that the rule beats
 staying long, at least at the point; not a long-only rule, not beaten by its own null; one per family; not an opposite
 rule never tested) were decided while looking at the sorted list, and this is declared. The first three by net that
 pass them:
@@ -1671,16 +1686,25 @@ the data in house, including the development years 2019-2023, the exam period 20
 house, no candidate could even be examined. The full-size contract lowers the cost by a fraction of a basis point on
 the indices, and none of the rules measured had passed its own criterion.
 
-**Declared deviations.**
+**Declared deviations** (three of those of the last campaign are also erratum 87).
 
 - **No critical review at the end of each milestone**: a single final review, on Fable 5.2.
 - **Block 3 without a sealed plan**: the rules of the power calculation were written and committed before the
   calculation, but after the candidates had been seen.
+- **An extra check outside the candidates, with a gap above the stop rule**: on the breakout played in reverse on the
+  Nasdaq at 30 minutes the proposer found 3.5 % and the validator 33.5 %, more than 10 points apart. The gap comes from
+  the standard deviation per trade: the validator's unconditional one is generous for a rule that enters at moving
+  moments. The value held realistic is the low one, because it comes from the measured dispersion of the rule itself
+  (the validator finds 1.7 % in the top decile of volatility, near the alarm moments where the rule enters), and neither
+  value reaches 60 %. The proposer's 3.5 % reads the lower bound of the source as one-sided, while the source uses an
+  interval with two sides; with that reading the critical review estimates about 5-8 %, still far from 60 %. The work
+  did not stop, because the stop rule applied to the candidates: a decision of the session.
 - **Block 2 wider than the delegation**: it includes rows of 2017-2021 and periods that touch the exam, and two of the
   three candidates are on natural gas and crude oil.
 - **The rows of milestones 1 and 2 entered the ledger after the N of block 3 had been counted** (negligible effect).
-- **The filters of the candidates were decided while looking at the list**; the candidates are the best of a
-  selection, which makes "not examinable" more solid, not less.
+- **The filters of the candidates were decided while looking at the list**; the selection was by net, so the effect
+  of the three candidates is, if anything, inflated, which makes their "not examinable" more solid. It does not show
+  that no other row would have been examinable: the rows not chosen had no power computed, except the informative check.
 - **The outcome was almost determined beforehand**: at the thresholds of the cumulative Holm a candidate needed an
   effect of 3.5-4.2 standard errors of its mean.
 
@@ -1874,7 +1898,7 @@ and that the error was often found afterwards. The validator is not an external 
 is partly enforced by code and partly only by context. Some verdicts were issued on a fallback model. The documents
 record the author's mandates and decisions, but not what the author verified in person (code, numbers, literature);
 until this declaration is present, the reader does not know which part of the work was checked by a person.
-At version 1.3.0 of 26/11/2026 this declaration has not been written.
+At version 1.3.1 of 27/11/2026 this declaration has not been written.
 
 ### 10.6 Internal verifiability only
 

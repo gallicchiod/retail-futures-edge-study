@@ -21,12 +21,14 @@ down; many changed no outcome but produced a working rule, and those rules are t
   foot (25/11/2026), which leave the text above them unchanged.
 - Entry 86 (26/11/2026, extension of the study, version 1.3.0) changes no published number; the private list has an
   entry 86 with the same content and the internal file names.
+- Entry 87 (27/11/2026, three declared deviations of the last campaign, version 1.3.1) changes no published
+  number; the private list has an entry 87 with the same content and the internal file names.
 - In the entries, "published" means uploaded to the study's repository, which was private at the time: nothing had been
   made public.
 - Two parallel work branches used the same number 44: in the merged list the FOMC calendar entry is called **44-FI**.
   Entries 43 and 44 describe the same defect (the zigzag), written once on each branch; the reference number is 44.
   There is also an **unnumbered note** (DMI/ADX convention), placed after 44-FI.
-- Number 70 was used by one branch and skipped by another (see entry 71): from 1 to 86 there are no gaps and no
+- Number 70 was used by one branch and skipped by another (see entry 71): from 1 to 87 there are no gaps and no
   duplicates.
 - At the end is the **agent error log** (since 16/09/2026), merged into the private list on 21/11/2026: its counts are
   given here.
@@ -1167,6 +1169,26 @@ are told in the private archive (`quadro_ricerca/docs/CAUSA_ERRORE_COSTI.md`) an
   the state of the 5-minute volumes (power 62 %, closed for the data budget, not for power) and of ADX, DMI and the ETF
   flows (power not computable), and the prefix of the source paths.
 - Also in the private list, entry 86, written the same day.
+
+---
+
+## Entry 87 — 27/11/2026 · last campaign "capital and costs": three declared deviations
+
+- No published number changes. The outcome (no candidate examinable, closure clause triggered) does not depend on
+  these deviations.
+- (1) The three candidates of block 2 were chosen with filters decided while looking at the list already sorted by net
+  (report, section 8.10). The selection was by net, so it can only inflate the effect of the three, which makes their
+  "not examinable" more solid; the rows not chosen had no power computed, except the informative check of point 3.
+- (2) The rules of the power calculation of block 3 were written and committed before the calculation, but after the
+  candidates had been seen, and they were not sealed.
+- (3) An informative check outside the candidates, the breakout played in reverse on the Nasdaq at 30 minutes, gave
+  3.5 % with the proposer and 33.5 % with the validator: more than the 10 points of the stop rule. The gap comes from the
+  standard deviation per trade. The value held realistic is the low one, because it comes from the measured dispersion
+  of the rule itself (the validator finds 1.7 % in the top decile of volatility, near the alarm moments where the rule
+  enters). The work did not stop, because the stop rule applied to the candidates: a decision of the session, written in
+  the files. Neither value reaches 60 %. The proposer's 3.5 % reads the lower bound of the source as one-sided, while
+  the source uses an interval with two sides; with that reading the critical review estimates about 5-8 %.
+- Also in the private list, entry 87, written the same day (version 1.3.1 of the study).
 
 ---
 

@@ -1,6 +1,6 @@
 # Esiste un guadagno netto per un privato sui future micro? Uno studio con piani sigillati
 
-*Versione 1.3.0 del 26/11/2026 (aggiunge l'estensione del 26/11: sezioni 8.10 e 8.11, righe nuove nella mappa di copertura della sezione 8.1 e nell'appendice D; conteggi del registro aggiornati con le 36 righe del 25-26/11; nessun risultato precedente cambiato), 1.2.1 del 26/11/2026 (formulazione dopo la revisione finale; tre costi scritti come ordine di grandezza; nessun risultato cambiato), 1.2 del 25/11/2026 (1.1 del 24/11/2026, 1.0 del 22/11/2026), studio chiuso; che cosa cambia nella 1.1 è nelle errata 82-84, e la 1.1 aggiunge la prova d'esame del «quando» sul 2024-2025 (sezione 8.9); la 1.2 non cambia nessun numero: completa le errata in un elenco unico 1-85 e aggiunge l'elenco delle fonti dei listini (`docs/PRICE_LIST_SOURCES.md`). Titolo inglese: «Is there a net edge for a retail trader in micro futures? A pre-registered study». Il registro conta 7 356 righe di prova [N1].*
+*Versione 1.3.1 del 27/11/2026, definitiva (aggiunge alla sezione 8.10 una lettura delle 7 righe col limite inferiore sopra zero, il controllo di potenza in più fra gli scostamenti dichiarati e l'errata 87; nessun numero cambiato), 1.3.0 del 26/11/2026 (aggiunge l'estensione del 26/11: sezioni 8.10 e 8.11, righe nuove nella mappa di copertura della sezione 8.1 e nell'appendice D; conteggi del registro aggiornati con le 36 righe del 25-26/11; nessun risultato precedente cambiato), 1.2.1 del 26/11/2026 (formulazione dopo la revisione finale; tre costi scritti come ordine di grandezza; nessun risultato cambiato), 1.2 del 25/11/2026 (1.1 del 24/11/2026, 1.0 del 22/11/2026), studio chiuso; che cosa cambia nella 1.1 è nelle errata 82-84, e la 1.1 aggiunge la prova d'esame del «quando» sul 2024-2025 (sezione 8.9); la 1.2 non cambia nessun numero: completa le errata in un elenco unico 1-85 e aggiunge l'elenco delle fonti dei listini (`docs/PRICE_LIST_SOURCES.md`). Titolo inglese: «Is there a net edge for a retail trader in micro futures? A pre-registered study». Il registro conta 7 356 righe di prova [N1].*
 
 **Autore:** Dennis Gallicchio
 
@@ -63,7 +63,7 @@ Il progetto lascia tre cose che possono servire ad altri: un registro delle prov
 dichiarate e mai eseguite, con le sue lacune dichiarate (sezione 10.4); un metodo (piani sigillati prima dei numeri,
 controlli con esito noto, controllo dell'uso del futuro anche sui prezzi d'ingresso e d'uscita, correzione cumulata per
 le prove multiple, potenza minima, ricalcolo interno con codice separato); e un elenco degli errori. Al 21/11/2026
-l'elenco privato ha 81 voci numerate [N10], e le errata pubbliche (`errata/ERRATA.md`, in inglese e in italiano) le riportano tutte, più le voci 82-84 della versione 1.1 e la voce 85, che riguarda solo il progetto successivo (Progetto 2) e non cambia nessun numero stampato in questo rapporto (le righe dello sweep di M59 nel registro pubblico sono calcolate con le colonne congelate, errata 83), e la voce 86 dell'estensione (sezione 8.10), che non cambia nessun numero pubblicato; nel registro degli errori degli agenti, tenuto dal 16 al 18/09 con un'organizzazione dei ruoli precedente a quella
+l'elenco privato ha 81 voci numerate [N10], e le errata pubbliche (`errata/ERRATA.md`, in inglese e in italiano) le riportano tutte, più le voci 82-84 della versione 1.1 e la voce 85, che riguarda solo il progetto successivo (Progetto 2) e non cambia nessun numero stampato in questo rapporto (le righe dello sweep di M59 nel registro pubblico sono calcolate con le colonne congelate, errata 83), e le voci 86 e 87 dell'estensione (sezione 8.10), che non cambiano nessun numero pubblicato; nel registro degli errori degli agenti, tenuto dal 16 al 18/09 con un'organizzazione dei ruoli precedente a quella
 descritta qui, 55 righe su 65 indicano come scopritore l'agente di validazione [N134]. Il caso più istruttivo è del 31/08/2026: un risultato certificato
 internamente come guadagno era prodotto da un prezzo d'ingresso preso 59 secondi prima che l'informazione che lo
 sceglieva esistesse [N100].
@@ -1581,7 +1581,23 @@ righe di regole di verso, ognuna con il lordo per operazione scritto dalla sua f
 costi, e tre senza lordo) [N201]. Col contratto intero il netto è positivo nel punto in 313 righe su 1 349; 232 di
 queste non toccano il periodo d'esame, e 302 hanno almeno 100 operazioni. Solo 7 hanno anche il limite inferiore del
 netto sopra zero, e tutte e 7 sono misurate su periodi che entrano nel 2024-2025. **Nessuna delle 1 349 righe aveva
-passato il criterio statistico della propria prova** [N201]. I filtri delle candidate (almeno 100 operazioni; la fonte
+passato il criterio statistico della propria prova** [N201].
+
+*Come leggere le 7.* Lo scenario non applica nessuna correzione statistica. Il limite inferiore del netto (il 2,5°
+percentile di un intervallo a due lati) la fonte lo scrive solo per 394 delle 1 349 righe; 72 di queste sono regole
+opposte, specchio di altre 72, e 393 delle 394 sono misurate su periodi che toccano l'esame, quindi «tutte e 7 toccano
+il periodo d'esame» vale per quasi ogni riga con un limite. Quante delle 394 passerebbero per caso dipende dal nullo
+[N204]. Se ogni regola avesse un netto vero esattamente nullo, circa 10 (il 2,5 %) avrebbero il limite inferiore sopra
+zero, e 7 sarebbero meno del caso. Se invece ogni regola avesse un lordo vero nullo, cioè un netto vero pari a meno il
+costo, ne passerebbero 1 o 2, e 7 sarebbero di più. Il conto quindi non decide in nessuno dei due sensi. Due fatti
+pesano contro il leggere le 7 come un margine. La loro distanza da zero è di 2,0-2,6 errori standard, contro i circa
+3,7-4,0 che chiederebbe una correzione su queste righe o l'Holm cumulato sul Nasdaq. E non sono 7 risultati
+indipendenti ma 3-4 grappoli, tutti sul Nasdaq: quattro varianti della stessa rottura giocata al contrario, due dello
+stesso GBM, un regime a due stadi. Le regole non sono indipendenti tra loro (varianti vicine, gli stessi mercati e gli
+stessi anni, lo stesso lordo spostato dallo stesso costo), e questo allarga la dispersione del conto attorno a entrambi
+i valori attesi.
+
+I filtri delle candidate (almeno 100 operazioni; la fonte
 scrive che la regola batte il restare lunghi, almeno nel punto; non una regola di sola esposizione lunga, non battuta
 dal proprio nullo; una per famiglia; non una regola opposta mai provata) sono stati decisi guardando l'elenco ordinato,
 e lo si dichiara. Le prime tre per netto che li passano:
@@ -1644,16 +1660,26 @@ dati di conferma (sezione 8.11). Alla domanda «c'è un margine con più capital
 in casa, nessuna candidata si poteva nemmeno esaminare. Il contratto intero abbassa il costo di una frazione di punto
 base sugli indici, e nessuna delle regole misurate aveva passato il proprio criterio.
 
-**Scostamenti dichiarati.**
+**Scostamenti dichiarati** (tre di quelli dell'ultima campagna sono anche l'errata 87).
 
 - **Nessuna revisione critica a fine di ogni milestone**: una sola revisione finale, su Fable 5.2.
 - **Blocco 3 senza piano sigillato**: le regole del calcolo della potenza sono state scritte e messe in un commit prima
   del calcolo, ma dopo aver visto le candidate.
+- **Un controllo in più fuori dalle candidate, con uno scarto oltre la regola dello stop**: sulla rottura giocata al
+  contrario sul Nasdaq a 30 minuti il proposer ha trovato 3,5 % e il validator 33,5 %, più di 10 punti di distanza. Lo
+  scarto viene dalla deviazione standard per operazione: quella incondizionata del validator è generosa per una regola
+  che entra in momenti mossi. Il valore ritenuto realistico è quello basso, perché viene dalla dispersione misurata della
+  regola stessa (il validator trova 1,7 % nel decile più alto di volatilità, vicino ai momenti di allarme in cui la regola
+  entra), e nessuno dei due valori arriva al 60 %. Il 3,5 % del proposer legge il limite inferiore della fonte come a
+  un lato, mentre la fonte usa un intervallo a due lati; con questa lettura la revisione critica stima circa 5-8 %,
+  sempre lontano dal 60 %. Il lavoro non si è fermato, perché la regola dello stop valeva per le candidate: una
+  decisione della sessione.
 - **Blocco 2 più largo della delega**: entrano righe del 2017-2021 e periodi che toccano l'esame, e due candidate su
   tre sono su gas naturale e greggio.
 - **Le righe delle milestone 1 e 2 sono entrate nel registro dopo il conto dell'N del blocco 3** (effetto trascurabile).
-- **I filtri delle candidate sono stati decisi guardando l'elenco**; le candidate sono le migliori di una selezione, e
-  questo rende il «non esaminabile» più solido, non meno.
+- **I filtri delle candidate sono stati decisi guardando l'elenco**; la selezione è stata per netto, quindi l'effetto
+  delle tre candidate è semmai gonfiato, e questo rende più solido il loro «non esaminabile». Non dimostra che nessun'altra
+  riga sarebbe stata esaminabile: per le righe non scelte la potenza non è stata calcolata, salvo il controllo informativo.
 - **L'esito era quasi determinato in partenza**: alle soglie dell'Holm cumulato una candidata aveva bisogno di un
   effetto di 3,5-4,2 errori standard della sua media.
 
@@ -1847,7 +1873,7 @@ sbagliato e che spesso l'errore è stato trovato dopo. Il validatore non è una 
 è in parte imposta dal codice e in parte solo dal contesto. Alcuni verdetti sono stati emessi su un modello di ripiego.
 I documenti registrano i mandati e le decisioni dell'autore, ma non che cosa l'autore abbia verificato di persona
 (codice, numeri, letteratura); finché manca questa dichiarazione, il lettore non sa quale parte del lavoro sia stata
-controllata da una persona. Alla versione 1.3.0 del 26/11/2026 questa dichiarazione non è stata scritta.
+controllata da una persona. Alla versione 1.3.1 del 27/11/2026 questa dichiarazione non è stata scritta.
 
 ### 10.6 Verificabilità solo interna
 
