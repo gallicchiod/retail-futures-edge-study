@@ -1,8 +1,8 @@
-# Esiste un guadagno netto per un privato sui future micro? Uno studio di un solo autore con un registro di prove e una chiusura scritta (versione italiana breve)
+# Esiste un guadagno netto per un privato sui future micro? Uno studio con piani sigillati, 2025-2026 (versione italiana breve)
 
 **Dennis Gallicchio, ricercatore indipendente**
 
-Versione italiana breve dell'articolo `paper/paper.md` (inglese), basata sulla versione 2.1.0 dello studio (27/11/2026). Contiene
+Versione italiana breve dell'articolo `paper/paper.md` (inglese), basata sulla versione 2.1.1 dello studio (28/11/2026). Contiene
 solo l'abstract e le conclusioni; il testo che prevale, per i numeri, è il rapporto italiano `report/RAPPORTO_DI_RICERCA.md`.
 Licenza: CC BY 4.0.
 

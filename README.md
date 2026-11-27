@@ -1,4 +1,4 @@
-# Is there a net edge for a retail trader in micro futures? A pre-registered study
+# Is there a net edge for a retail trader in micro futures? A study with sealed plans, 2025-2026
 
 Research on whether a retail trader with a small account can find a net, stable edge in micro futures, carried out by
 Dennis Gallicchio, closed in November 2026. A preprint article derived from the report is in [`paper/`](paper/paper.pdf).
@@ -18,6 +18,7 @@ realistic account, not a ceiling (section 1). The research closed on 20/11/2026.
 - 1.3.1 (27/11): a reading of the scenario rows and the declared deviations of the last campaign (erratum 87), no number changed;
 - 2.0.0 (27/11): the total closure (broker comparison, options with real prices, coverage map of 112 lines), no earlier number changed;
 - 2.1.0 (27/11, ready to be published, not yet published): the pre-publication checks (erratum 89, `docs/COST_CHECK_PHASE1.md`), the preprint article in [`paper/`](paper/paper.pdf) and the corrections after its referee review ([`paper/REVIEW_RESPONSE.md`](paper/REVIEW_RESPONSE.md)); no number changed.
+- 2.1.1 (28/11): title without "pre-registered"; no number changed.
 
 The work moved from a neural-network chain on gold (phase 1, an LSTM: long short-term memory
 network) to a staged pre-registered pipeline with gradient-boosted trees (GBM: gradient boosting machine) on the

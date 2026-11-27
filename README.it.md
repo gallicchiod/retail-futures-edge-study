@@ -1,4 +1,4 @@
-# Esiste un guadagno netto per un privato sui future micro? Uno studio con piani sigillati
+# Esiste un guadagno netto per un privato sui future micro? Uno studio con piani sigillati, 2025-2026
 
 Ricerca sulla possibilità, per un privato con un conto piccolo, di trovare un guadagno netto e stabile sui future
 micro, svolta da Dennis Gallicchio, chiusa nel novembre 2026. Un articolo preprint derivato dal rapporto è in [`paper/`](paper/paper.pdf) (in inglese; versione italiana breve in [`paper/paper.it.md`](paper/paper.it.md)).
@@ -18,6 +18,7 @@ cifra era un esempio di conto realistico, non un tetto (sezione 1). La ricerca s
 - 1.3.1 (27/11): una lettura delle righe dello scenario e gli scostamenti dichiarati dell'ultima campagna (errata 87), nessun numero cambiato;
 - 2.0.0 (27/11): la chiusura totale (confronto dei broker, opzioni con prezzi veri, mappa di copertura di 112 linee), nessun numero precedente cambiato;
 - 2.1.0 (27/11, pronta da pubblicare, non ancora pubblicata): i controlli prima della pubblicazione (errata 89, `docs/COST_CHECK_PHASE1.md`), l'articolo preprint in [`paper/`](paper/paper.pdf) e le correzioni dopo la sua revisione da referee ([`paper/REVIEW_RESPONSE.md`](paper/REVIEW_RESPONSE.md), in inglese); nessun numero cambiato.
+- 2.1.1 (28/11): titolo senza «pre-registered»; nessun numero cambiato.
 
 Il lavoro è passato da una catena di reti
 neurali sull'oro (fase 1, una LSTM: rete a memoria lunga e breve, *long short-term memory*) a una pipeline a stadi con

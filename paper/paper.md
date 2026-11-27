@@ -1,8 +1,8 @@
-# Is there a net edge for a retail trader in micro futures? A single-author study with a ledger of 7 394 trial rows and a written closure
+# Is there a net edge for a retail trader in micro futures? A study with sealed plans, 2025-2026
 
 **Dennis Gallicchio, independent researcher**
 
-Preprint, November 2026, based on version 2.1.0 of the study (27/11/2026). Licence: Creative Commons Attribution 4.0
+Preprint, November 2026, based on version 2.1.1 of the study (28/11/2026). Licence: Creative Commons Attribution 4.0
 International (CC BY 4.0). Companion repository files: `report/RESEARCH_REPORT.md` (the full report, from which this
 article is derived), `ledger/` (public trial ledger and coverage map), `errata/ERRATA.md`.
 
