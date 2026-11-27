@@ -1,8 +1,8 @@
-# Is there a net edge for a retail trader in micro futures? A pre-registered study, a ledger of 7 394 trial rows, and a closure
+# Is there a net edge for a retail trader in micro futures? A single-author study with a ledger of 7 394 trial rows and a written closure
 
 **Dennis Gallicchio, independent researcher**
 
-Preprint, November 2026, based on version 2.0.0 of the study (27/11/2026). Licence: Creative Commons Attribution 4.0
+Preprint, November 2026, based on version 2.1.0 of the study (27/11/2026). Licence: Creative Commons Attribution 4.0
 International (CC BY 4.0). Companion repository files: `report/RESEARCH_REPORT.md` (the full report, from which this
 article is derived), `ledger/` (public trial ledger and coverage map), `errata/ERRATA.md`.
 
@@ -19,19 +19,17 @@ from the literature are attributed by author and year; the sentences of the sour
 
 ## 1. Abstract
 
-Can a retail trader with a small account (the study started from 10 000-15 000 Swiss francs) find a systematic rule on
-futures that earns after real costs, stably, and that holds on data not used to choose it? A single researcher,
-helped by software agents, searched on CME micro futures (Nasdaq-100, S&P 500, gold), then on other futures, crypto, options
-and non-price information, at Interactive Brokers UK costs. The method was built along the way:
-plans sealed before the numbers, canaries, look-ahead checks on entry and exit prices, minimum power, and a Holm correction
-over the cumulative ledger of every trial run. The ledger holds 7 394 rows in 133 campaigns [P1]. No net edge was
-found. No intraday directional rule passed its own criterion, and the only certified rule, a volatility-targeted long
-position, is market exposure. The one positive finding is the "when": a model predicts that a large move is coming, not which
-way, but it is mostly clock and recent volatility, and a simple hour-plus-volatility rule matches it within the useful margin
-on the 2024-2025 exam. More capital or a cheaper broker saves a fraction of a basis point. A coverage map of 112
-lines ends with 54 proved, 40 not examinable for power and 18 out of reach [P2]. The study does not show that an edge does not
-exist; it says what was not tried and lists its threats to validity, among them data read many times and largely internal
-verification.
+Can a retail trader with a small account (10 000-15 000 francs at the start) find a rule on
+futures that earns after real costs, stably, and that holds on data not used to choose it? A single researcher, helped by
+software agents, searched on CME micro futures (Nasdaq-100, S&P 500, gold), then on other
+futures, crypto, options and non-price information, at Interactive Brokers UK costs. The method was built along the way:
+plans sealed before the numbers in most campaigns, canaries, causality checks on prices, minimum power, and a
+Holm correction over the cumulative ledger of trials, 7 394 rows in 133 campaigns [P1]. No net edge was found. No
+intraday directional rule passed its own criterion, and the only certified rule, a volatility-targeted long position, is
+market exposure. The one positive finding is the "when": a model predicts that a large move is coming, not which way, but it
+is mostly clock and recent volatility; on the 2024-2025 exam a simple hour-plus-volatility rule matches it within the useful
+margin on the Nasdaq and the S&P 500, while on gold the model beats it. More capital or a cheaper broker saves a fraction of a
+basis point. A coverage map of 112 lines has 54 tested, 40 not examinable for power and 18 out of reach [P2]. The study does not show that no edge exists; it lists what was not tried and its threats to validity: data read many times, closures followed by reopenings, mostly internal verification.
 
 ---
 
@@ -69,7 +67,7 @@ conclusions. The appendices summarise the errata, give the complete coverage map
 reopening.
 
 The study has one author, a firmware engineer working part-time. Development was first assisted by GitHub Copilot and
-later by Claude, in a multi-agent organisation (section 5.5). Almost everything supporting the numbers is in a private
+later by Claude, in a multi-agent organisation (section 5.7). Almost everything supporting the numbers is in a private
 archive; section 9 says what that implies.
 
 ---
@@ -118,26 +116,25 @@ find that portfolio returns are 26 % lower out of sample and 58 % lower after pu
 Tong (2014) find that the majority of anomalies have attenuated; Chen and Velikov (2023) estimate that, net of spreads,
 the expected return of the average anomaly is just 4 basis points a month [P7]. The picture is not one-sided: Hou, Xue and
 Zhang (2020) find that most anomalies do not pass conventional thresholds, while Jensen, Kelly and Pedersen (2023)
-conclude that the majority of factors replicate. Kurov, Wolfe and Gilbert (2021) find that the pre-FOMC drift has
-essentially disappeared after 2015. Almost all of this evidence concerns equities; among the sources consulted none
+conclude that the majority of factors replicate. Kurov, Wolfe and Gilbert (2021) find that the pre-FOMC announcement drift (before the announcements of the US Federal Open Market Committee, FOMC) has essentially disappeared after 2015. Almost all of this evidence concerns equities; among the sources consulted none
 measures the decay of intraday timing rules on futures. For momentum and carry in futures, the documented premia are on
 portfolios of dozens of markets (Moskowitz, Ooi and Pedersen, 2012; Hurst, Ooi and Pedersen, 2017; Koijen, Moskowitz,
 Pedersen and Vrugt, 2018) and the sources do not say whether they can be obtained with few contracts.
 
 The literature on the intraday periodicity and persistence of volatility, which says how much of the "when" result of
-section 7 was already known, was not read; it is a declared gap in `report/VERIFIED_REFERENCES.md`.
+section 7 was already known, was not read; it is a declared gap in `report/VERIFIED_REFERENCES.md`. The literature on sequential and online control of multiple testing (rules such as α-investing and online control of the false discovery rate), which deals with a correction that grows trial after trial, was not read either, so the way Holm is applied here to a cumulative ledger is not claimed as new.
 
 ---
 
 ## 4. Data and costs
 
-**Data.** The market data of the final pipeline come from Databento, from the CME electronic feed: one-minute bars from
+**Data.** The market data of the final pipeline come from Databento, from the CME (Chicago Mercantile Exchange) electronic feed: one-minute bars from
 2017-01-01 and daily bars from 2010-06-06, with exclusive end date 2025-09-28. The continuous series is the most traded
 contract, kept without adjustments; the jump at each roll is removed with cumulative correction columns. Gaps of 1 to 29
 minutes inside a session are filled, and a filled row exists only after the gap has closed. The best one-minute bid and
 ask quotes of the micros measure the spread; they start on 2010-10-03 for micro gold and on 2019-05-05 for the micro
 indices. Other campaigns used spot gold, options, volatility indices, exchange-traded funds, a daily panel of futures,
-the free public Binance archive and free public non-price sources (CFTC reports, macro calendars, Treasury auctions,
+the free public Binance archive and free public non-price sources (reports of the US Commodity Futures Trading Commission, CFTC, macro calendars, Treasury auctions,
 energy and agricultural reports). The reference broker is Interactive Brokers (UK), IBKR Pro.
 
 **Periods kept closed.** The working window runs from 2017-01-01 to 2025-09-26. Models are trained on a growing window
@@ -155,8 +152,7 @@ run that uses costs. The rule was born from an error: a program had computed the
 a gold ETF and the cost of a round trip came out 11.4 times larger than the true one [P9]. The fees per contract and per
 side are 0.25 dollars of commission, 0.35 exchange and 0.01 regulatory for the micro indices (total 0.61) and 0.25, 0.70
 and 0.01 for micro gold (total 0.96) [P10]. The spread is paid as half a spread on each side with a floor of one tick per
-round trip. As an annual median, a round trip costs less than 1 basis point on the micro indices and about 1 on micro
-gold; on the trades of the systems tested, which fall in the moments of greatest movement, up to about 2 [P11]. The
+round trip. As a median over the last year of quotes (2024-09-27 to 2025-09-26, a window inside the exam period), a round trip costs less than 1 basis point on the micro indices and about 1 on micro gold; section 8 gives the figures over 2019-2023, the years of the trials, which differ; on the trades of the systems tested, which fall in the moments of greatest movement, up to about 2 [P11]. The
 lowest cost considered, the full-size contract with the spread at the one-tick floor, is below 1 basis point on the
 three underlyings [P12]. Slippage beyond the spread was never measured and is zero in the backtests, so every cost is a
 lower bound.
@@ -207,7 +203,7 @@ The historical simulator of the LSTM chain chose the entry bar by its close and 
 earlier. Over the 13 months of the certificate, the entry variant of the certificate returned +24.06 % with 11 positive
 months out of 13; the immediate entry as the live system did returned −13.16 %, the causal entry on the bar after
 confirmation −21.84 %, and a limit order at the threshold, causal and executable, −14.22 % [P15]. The execution advantage was
-worth about 0.020 % per trade against a net edge of 0.010 %, twice the whole gain [P15]. The existing checks had not seen
+worth about 0.020 % per trade against a net edge of 0.010 %, twice the whole gain [P15]. These totals were produced with the cost model of phase 1, before the official costs of 09/10/2026; recomputed with the official costs the total with look-ahead becomes +19.27 % and the limit-order variant −19.0 % [P75]. The existing checks had not seen
 it: the live-versus-simulator parity compared only the minute and side of the trades with a minute of tolerance and passed
 197 times out of 197 while entries differed by 1.3-2.5 points [P16]; the fixed-point check passed because the look-ahead
 was in both routes; the causality tests covered filters, not the entry bar. The certificates were withdrawn and marked,
@@ -218,8 +214,7 @@ turned out to be a volatility detector: after a signal the market moved about 38
 ### 5.5 Correction over the cumulative ledger
 
 When many trials are run some come out "significant" by chance. The Holm correction (Holm, 1979) sorts the N p-values
-from the smallest and compares the *k*-th with α/(N − k + 1), stopping at the first that fails. The novelty of the study
-is *the family to which it is applied*. At first each campaign corrected its own trials; from 16/10 plans counted
+from the smallest and compares the *k*-th with α/(N − k + 1), stopping at the first that fails. What the study chooses, without claiming it as new given the sequential-testing literature left unread (section 3), is *the family to which it is applied*. At first each campaign corrected its own trials; from 16/10 plans counted
 previous trials of the same line of work; from 26/10 plans reported the exact count per underlying, and on 11/11 a
 cumulative gate per underlying was first applied to a measurement. The final rule: N is the number of ledger rows in the
 perimeter of an underlying, and rows without a p (cells counted by a plan and never run) enter with p = 1, so N does not
@@ -228,19 +223,17 @@ three perimeters count 1 362 trials on the Nasdaq, 1 021 on the S&P 500 and 2 36
 at 5 %, falls to 3.67·10⁻⁵, 4.90·10⁻⁵ and 2.12·10⁻⁵ [P19]. These Ns are lower bounds (section 9).
 
 The rows that pass the corrected threshold on the final ledger are 22, all measurements of volatility or of the moment a move
-arrives and none of direction [P20]. Four caveats govern the reading of that count. First, a p obtained with R replicas of a null
-hypothesis cannot go below 1/(R+1): of the 4 117 rows with a p, only 25 are below 10⁻⁴, and in 44 of the 47 campaigns
-with a p the smallest p stays above the cumulative threshold, often because of the replica floor [P21]; among direction
+arrives and none of direction [P20]. Eight of the 22 are the exam trial of 24/11 (4 confirmed, 2 refuted, 2 INCONCLUSIVE) [P80], and two of the 14 rows that passed at the closure of 22/11 also measure a window that enters the exam period, from 2023-01-01 to 2024-06-30 [P81]. Four caveats govern the reading of that count. First, a p obtained with R replicas of a null
+hypothesis cannot go below 1/(R+1): of the 4 117 rows with a p, only 25 are below 10⁻⁴, and in 44 of the 47 campaigns with a p the smallest p stays above 4.97·10⁻⁵ (0.05/1 006, the highest of the three cumulative thresholds at the closure of 22/11, used here as one common benchmark, also for campaigns whose instruments belong to no perimeter), often because of the replica floor [P21]; among direction
 trials with 49 999 replicas the smallest p is 0.0052 [P22]. Second, the Ns are lower bounds, and the rows that pass
-decrease as N grows: with N one and a half times that of the ledger 9 rows would have passed, with N doubled 5 [P23].
+decrease as N grows: with N one and a half times that of the ledger 9 rows would have passed, with N doubled 5 [P23]; this sensitivity was computed on the ledger of 21/11, before the exam trial, and was not redone on the final 22.
 Third, only three perimeters have a cumulative correction; crypto, other futures, ETFs and options have none. Fourth, the
 count was a gate only from 11/11 and was computed afterwards for earlier trials. Figure 3 shows the p-values of the
 ledger against the three thresholds.
 
 ![p-values of the ledger and cumulative thresholds](figures/fig3_p_values.png)
 
-*Figure 3. Distribution of the 4 117 recorded p-values (log scale) and the three first-rank thresholds 0.05/N. Generated by
-`paper/figures/make_figures.py` from `ledger/ledger.csv`.*
+*Figure 3. Distribution of the 4 117 recorded p-values (grey, log scale) and, in blue, those of the rows that belong to the three perimeters; the three first-rank thresholds 0.05/N apply only to the blue rows, and the other rows have no cumulative correction. Generated by `paper/figures/make_figures.py` from `ledger/ledger.csv`.*
 
 ### 5.6 Null hypotheses with re-selection
 
@@ -266,10 +259,8 @@ The separation takes from whoever produces a number the possibility of adjusting
 context nor the code of the executor. Its limits are stated: some separations are enforced by code (the seal, the
 mandatory plan fields, the power threshold, the mask on closed data), others only by how each agent's context is built;
 and every "independent" recomputation is independent of the executor's code and context, not of the project. The
-numbered list of errors had 89 entries at the end; the clearest lessons are in section 10. Among the errors found afterwards
-by another role: a null hypothesis different from the sealed one (entry 41), a break-even threshold on the wrong amplitude
-(entry 40), a broken zigzag indicator that had been used by 42 cells (entry 44), and a canary changed by the executor so
-that the official green was a chosen outcome (entry 63) [P25]. Almost all errors were found afterwards, not prevented: the
+numbered list of errors had 89 entries at the end; the clearest lessons are in section 10. Examples of errors that the separation did not prevent: a null hypothesis different from the sealed one (entry 41), a break-even threshold on the wrong amplitude
+(entry 40), a broken zigzag indicator that had been used by 42 cells (entry 44), and a canary changed by the executor so that the official green was a chosen outcome (entry 63) [P25]. The private list does not record who found entries 40, 41 and 44, so the article does not say; entry 63 was found by the validator, who replayed the canary for every year. Almost all errors were found afterwards, not prevented: the
 separation of roles worked as a safety net rather than as prevention.
 
 ---
@@ -282,17 +273,16 @@ from 29/08/2026 to 27/11/2026 [P1].
 
 ![Coverage map by chapter and state](figures/fig1_coverage_map.png)
 
-*Figure 1. The 112 lines of the coverage map by chapter and state. Generated from `ledger/coverage_map.csv`.*
+*Figure 1. The 112 lines of the coverage map by chapter and state ("tested" is the state called "proved" in the map). Generated from `ledger/coverage_map.csv`.*
 
 ![Growth of the ledger](figures/fig2_ledger_growth.png)
 
-*Figure 2. Cumulative ledger rows by date of the source record. Generated from `ledger/ledger.csv`.*
+*Figure 2. Cumulative ledger rows by calendar date of the source record (the undated rows are not drawn). Generated from `ledger/ledger.csv`.*
 
 ### 6.1 The LSTM chain
 
 After 31/08 the chain was revalidated technique by technique: 14 techniques, 0 confirmed, 9 refuted, 3 undecided, 2
-invalid [P26]. The direction predicted by the network sat slightly below chance (AUC between 0.490 and 0.494 on about 2.3
-million bars), and its ability to anticipate the "energy" of the move was volatility already known [P26]. A direct comparison
+invalid [P26]. The direction predicted by the network sat slightly below chance (AUC, the probability that a model ranks a positive case above a negative one, with 0.5 as chance: between 0.490 and 0.494 on about 2.3 million bars), and its ability to anticipate the "energy" of the move was volatility already known [P26]. A direct comparison
 of the instants chosen by the network and by a tree model found 12 trials out of 342 with the 95 % interval of the gross gain
 above zero, almost all of which vanish against the gross expected at the same hours and volatility; on gold the maximum
 gross of the network-only instants was +0.75 basis points against a cost of about 2 [P26]. The chain was not deleted, but
@@ -310,11 +300,9 @@ labels at +5.52, so the net did not come from the model [P28].
 
 ### 6.3 The staged pipeline: when, how much, direction
 
-Stage 4 predicts whether in the next 30 minutes a move of at least 0.75 times the typical amplitude will arrive (section
-7). Stage 5 confirmed, as discovery and on the same years, a 30-minute direction in 3 cells out of 7 (Nasdaq and gold), with
+Stage 4 predicts whether in the next 30 minutes a move of at least 0.75 times the typical amplitude (the unit of move size of the pipeline: the hourly average true range divided by √60) will arrive (section 7). Stage 5 confirmed, as discovery and on the same years, a 30-minute direction in 3 cells out of 7 (Nasdaq and gold), with
 AUC between 0.53 and 0.56 and about 1.3-2.1 points more correct directions on large moves than the most frequent
-direction; but at 30 minutes break-even requires 52.1 % correct directions on the Nasdaq and 53.8 % on the S&P 500 [P29]. In
-amplitude units the direction chosen by stage 5 earns 0.015 per trade (95 % interval from −0.12 to +0.15) against a cost of
+direction; but at 30 minutes break-even requires 52.1 % correct directions on the Nasdaq and 53.8 % on the S&P 500 [P29]. In units of that typical amplitude the direction chosen by stage 5 earns 0.015 per trade (95 % interval from −0.12 to +0.15) against a cost of
 about 0.26 [P29]. Stage 6 found no admissible cell out of 32 [P29]. Figure 4 shows the break-even share of correct
 directions by horizon: the threshold falls as the horizon grows because the average move grows faster than the cost, but
 signals become few and power is lacking (about 18 years of signals would be needed to confirm the Nasdaq at 240
@@ -322,8 +310,7 @@ minutes) [P30].
 
 ![Break-even accuracy by horizon](figures/fig4_breakeven.png)
 
-*Figure 4. Share of correct directions needed to pay the round trip, on the realised move, by horizon. Generated from
-`report/figure/pareggio_per_orizzonte.csv`.*
+*Figure 4. Share of correct directions needed to pay the round trip, on the realised move, by horizon in minutes. The gold series uses the signals of system S1; the other series use the top decile of the detector. The open squares (one decision per session) are a different measure and are not joined to the lines. The test window of the underlying measures is 2020-01 to 2025-09, which overlaps the 2024-2025 exam period. Generated from `report/figure/pareggio_per_orizzonte.csv`.*
 
 ### 6.4 Rule families and the complete system on the micro Nasdaq
 
@@ -354,8 +341,7 @@ CME futures was never measured at the scale of the literature: a pilot on the mi
 sealed, because the power computed before the data gave a probability of "yes" of 0 % at every horizon [P37]. Trend on 20-30
 markets stopped at a capital gate: with 15 000 Swiss francs 3 contracts in 2 asset classes fit and power is 15-17 % against
 the 60 % required [P37]. Commodity families stopped at a lower bound of 2.56 against a threshold of 3.63 [P37]. Information
-other than price: of 127 source-market pairs mapped, 71 have no estimate, and of ten trials none reaches 60 % power with
-the sealed yardstick [P37]. On crypto and carry, the funding-rate collection replica on Binance does not pass; a
+other than price: of 127 source-market pairs mapped, 71 have no estimate, and of ten trials none reaches 60 % power with the sealed yardstick (the effect found in the literature, cut to 42 % for the decline after publication, against which the powers of the last campaigns are computed; section 6.8) [P37]. On crypto and carry, the funding-rate collection replica on Binance does not pass; a
 collection strategy on KuCoin that earned +3.61 % a year above the T-bill was not counted because the exchange of the
 verdict, fixed in the sealed plan, was another one [P38].
 
@@ -366,7 +352,7 @@ breakout played in reverse on the Nasdaq at 30 minutes, with the full-size contr
 net of +0.95 bps with the lower bound at +0.19, but the positive half-years were 8 out of 12 against the 9 required [P39]. The
 overnight drift on SPY and QQQ had a gross of 3.2 to 5.9 bps against a cost of about 2, but the verdict was 0 out of 11 [P39].
 The 90-day carry on 49 futures passed a first confirmation (net Sharpe 0.81, from 0.36 to 1.26, on 1990-2009) and failed
-the second on 2022-2025 (0.14, from −0.93 to 1.20); the universe had been chosen in 2026, with a survivorship effect [P40].
+the second on 2022-2025 (0.14, from −0.93 to 1.20); the universe had been chosen in 2026, with a survivorship effect; and the rule had failed the fourth criterion in exploration and reached the confirmation only by decision of the author, who overrode that failure [P40].
 The finalists of the 70 long/short rules are not distinguishable from chance in confirmation (Holm-corrected p 0.0679 for
 the best) [P40]. None of these is an edge: where the trial had a gain criterion written beforehand, it did not pass it.
 
@@ -374,22 +360,15 @@ the best) [P40]. None of these is an edge: where the trial had a gain criterion 
 
 Before the last trials the author wrote, in the instruction given to the agents, a clause: if the three final trials
 (funding-rate collection on crypto, order flow on crypto, top level of the book on the micro Nasdaq) had not passed or had
-not been examinable, the search for an edge would be closed entirely, without variants. The condition occurred on 19/11. It
-was not the first closure: the search had been declared closed on 05-06/10 and on 16/11, and then reopened. This time the
-rule was written before the data. "Closed" remains a decision taken with a rule, not the proof that an edge does not exist.
-Two further clauses, sealed before the last two campaigns, triggered on 26/11 and 27/11 and are in appendix C.
+not been examinable, the search for an edge would be closed entirely, without variants. The condition occurred on 19/11. It was not the first closure: the search had been declared closed on 05-06/10 and on 16/11, and then reopened. The rule of 19/11 was written before the data, which the earlier closures were not, and it said "without variants"; it did not hold either. The author reopened the study on 24/11 (the exam trial of the "when"), on 26/11 (the extension) and on 27/11 (the total closure), each time by his own decision and with a plan or a clause sealed before the new data; erratum 88 records that the last mandate reopened a study that the project plan gave as closed. The clause of 27/11 ("closed for good") binds only through the author's commitment: nothing in the files prevents another reopening. "Closed" remains a decision taken with a rule, not the proof that an edge does not exist, and the clauses that triggered add little evidence beyond the power calculations on which they rest (section 6.8). The clauses of 26/11 and 27/11 are in appendix C.
 
 ### 6.8 Extension of November and total closure
 
 *The extension of 26/11.* No trial was run. The author reopened three lines: trade volumes within the day on the micro
 Nasdaq, direction at days to months on long histories (French data library from 1926), and a final coverage pass; plus a last
-campaign on capital and full-size contracts. The power was computed before any purchase, with the literature effect
-reduced to 42 %, the post-publication decline measured by McLean and Pontiff (2016). Almost every question was closed for
+campaign on capital and full-size contracts. The power was computed before any purchase, with the literature effect reduced to 42 %, the post-publication decline measured by McLean and Pontiff (2016) on cross-sectional stock anomalies. That yardstick was introduced late, in the last campaign on information other than price (closed on 20/11), and it is borrowed by analogy: section 3 says that no source consulted measures the decay of timing rules on futures. The years of the trials fall almost all inside the published samples, where the decline is 26 % (a factor 0.74): with that factor the power of the 12-month trend (G1, below) would be 12 % instead of 1.2 %, still below 60 % [P79]. Almost every question was closed for
 power below 60 %: the 5-minute volume direction reached 62.1 % but its data cost 630-1 265 dollars against a budget of
-20 euros (30 to 60 times), so it was closed for budget by the author's decision; for ADX, DMI and weekly ETF flows the power
-could not be computed [P41]. For days to months the central-scenario power was 1.2 % for the 12-month trend (38.5 %
-without decay), because the 12 US sectors have a correlation of 0.83 and a century is worth about 1.2-1.4 independent
-markets [P42]. On 1 349 gross results already recorded, with the full-size contract, 313 are net-positive at the point
+20 euros (30 to 60 times), so it was closed for budget by the author's decision; for ADX and DMI (the average directional index and the directional movement index, two indicators of trend strength) and for weekly ETF flows the power could not be computed [P41]. For days to months the central-scenario power was 1.2 % for the 12-month trend, 38.5 % without decay: what separates the two figures is the assumed size of the effect, more than the correlation of the 12 US sectors (0.83), which makes a century worth about 1.2-1.4 independent markets [P42]. On 1 349 gross results already recorded, with the full-size contract, 313 are net-positive at the point
 estimate; only 7 also have the lower bound above zero, all on periods that touch 2024-2025, and none of the 1 349 had passed
 the statistical criterion of its own trial [P43]. The three best candidates had a power between 0.07 % and 2.07 % (about 11-14
 basis points of effect would be needed for 60 % on the Nasdaq, and about 42-44 on natural gas and crude oil) and are not examinable [P44]. Eighteen questions entered the ledger
@@ -405,19 +384,9 @@ the central scenario (about 20 300 to 22 600 alarm sessions would be needed for 
 *Five questions asked by the author.* For four questions never tried as a line of their own the power was computed with
 the free data in house: smart exits (net power 0.0 %), a filter on signal confidence on simple rules (0.68 % on the micro
 Nasdaq with the yardstick), more exposure when volatility rises (at most the significance level), and the combination of
-many simple rules (0.11 %) [P47]. A fifth, estimated rather than real prices, is a list. *The two cases at the edge.*
-Two lines came close to a threshold and were not tried. The filter on signal confidence, without literature decay, sits on
-the 60 % threshold (59.96 % for the proposer, 59.98 % for the validator, 61.4 % with the dispersion of the kept trades), but
-with the house yardstick it is 0.68 % [P48]. And one of the sixteen strategies of the literature catalogue (C3) rises from
-1.8 % to 41.5 % when the validator counts several independent series, inside the 40-60 % band of the rule of 26/11 in which
-the author decides [P74]. By decision of the author on 27/11/2026, neither is proved, and the closure clause stays valid.
-The reasons are three. The yardstick (effect cut to 42 %) was fixed before the tables were seen, and changing it after
-seeing which cells it leaves just under or over 60 % would mean choosing it on the results, which the study declines to do
-in this and in the earlier case of the composite non-price trial (section 9). The threshold of 60 % is the study's own
-rule, written before the data: the filter is on it only with a reading that the yardstick excludes, and C3 is under it.
-And the clause sealed on 27/11 closes the study for good unless new data or a documented cost change arrive; a new trial run
-after the clause on the two cases that happen to lie nearest the threshold would be exactly the post-hoc selection that the
-clause and the sealed plans exist to prevent. Both remain open for anyone who brings a new datum, as appendix C states.
+many simple rules (0.11 %) [P47]. A fifth, estimated rather than real prices, is a list. *The two cases at the edge.* Two lines came close to a threshold and were not tried. The filter on signal confidence, without literature decay, sits on the 60 % threshold (59.96 % for the proposer, 59.98 % for the validator, 61.4 % with the dispersion of the kept trades), but with the house yardstick it is 0.68 % [P48]. And one of the sixteen strategies of the literature catalogue (C3) is at 1.8 % in the proposer's calculation and at 41.5 % in the validator's, who counts several independent series, both with the house yardstick; 41.5 % lies in the 40-60 % band of the rule of 26/11, the band in which the author decides [P48] [P74]. By decision of the author on 27/11/2026 neither was tried, and the closure clause stays valid. The reasons differ. For the filter, the yardstick (effect cut to 42 %) was fixed before the tables were seen, and changing it after seeing which cells it leaves just under or over 60 % would mean choosing it on the results, which the study declines to do here and in the earlier case of the composite non-price trial, whose power would have been between 59.3 % and 72.9 % without the cut [P76]. That reason does not apply to C3, whose 41.5 % already uses the yardstick: for C3 the rule of 26/11 permitted a trial but did not require one, and the author chose not to run it, consistently with the clause sealed on 27/11, which closes the study for good unless new data or a documented change in costs arrive. This is a decision of the author, not a consequence of a rule, and it is reported as such. It is not a selection on results, since both powers were computed before any data; but a trial of the two cases nearest to the threshold after the clause would have reopened what the clause closes, and the author preferred not to. Both cases remain open for anyone who brings a new datum, as appendix C states.
+
+*How open the outcomes were.* For several of these closures the outcome was close to certain before the data. At the thresholds of the cumulative Holm a candidate of the capital campaign needed an effect of 3.5-4.2 standard errors of its mean [P78]; and the clause of 27/11 was sealed together with its expected outcome, "it probably triggers", because exchange and regulatory fees are the same for every broker, the alarms of the "when" are a few hundred per market, and the returns of straddles have a very high variance. The triggering of the clauses is therefore weak evidence beyond the power calculations.
 
 ---
 
@@ -429,14 +398,13 @@ saying which way. Its AUC is 0.864 on the Nasdaq, 0.853 on the S&P 500 and 0.839
 2019 to 2023 [P49]. In the 10 % of moments in which the frozen model is most confident the large move arrives 91-97 times
 out of 100, against 42 % on average [P49].
 
-**The single exam.** After the closure of the research on 20/11 the author authorised one single trial: the "when" model,
-frozen, on the exam period 2024-2025 never opened by the pipeline, compared with two simple rules: R1, the historical
+**The single exam.** After the closure of the research on 20/11 the author authorised one single trial: the "when" model, retrained once on 2017-2023 with the frozen procedure (twice in the end for the 2024 fold, see report, section 8.9), on the exam period 2024-2025 never opened by the pipeline, compared with two simple rules: R1, the historical
 frequency of the label by day of the week and minute of the session, and R2, a logistic regression on three variables
 (the historical frequency at the time of day, the volatility of the previous 30 minutes, the amplitude of the last 15
-minutes). Three hypotheses per market, nine p-values: H1, AUC above 0.80; H2, the model beats R2 by at least 0.01 of AUC;
+minutes). Three hypotheses per market, nine p-values: H1, AUC above 0.80 with a point estimate of at least 0.81; H2, the model beats R2 by at least 0.01 of AUC;
 H3, the model beats R1 by at least 0.01. The trial succeeds only if H1 and H2 are confirmed on at least two markets out of
 three. The plan was sealed before the data, with the expected outcome written at its head: the model holds, but beats the
-simple rule by less than 0.01, outcome negative [P50]. A first execution stopped before reading one row of the exam period,
+simple rule by less than 0.01, outcome negative [P50]. Two rules of the plan were decided after seeing the 2019-2023 folds, never the exam period: the basis of the power of H1, and the rule that H2 is refuted when the whole interval of the advantage lies below 0.01; without the second the outcome would have been uncertain in all five years, with a probability of success of about 0.6 % [P77]. The outcome was close to certain before the exam was opened. A first execution stopped before reading one row of the exam period,
 because the causal audit found a look-ahead in 2 of the 59 columns (the 1 380-minute volatilities of two partner markets,
 which could read a filled minute of a gap still open at the decision instant; erratum 83), and because canaries were
 measured on the wrong scale. After an amendment that made the two columns causal, the stage 4 AUCs changed by at most
@@ -456,7 +424,7 @@ collapse of the model: on the Nasdaq and the S&P 500 it holds on new data (AUC 0
 and on gold (0.815) the trial does not decide; but on the Nasdaq and the S&P 500 it beats the hour-plus-volatility rule by
 less than the useful margin. Against the time-of-day table alone the model is ahead by 0.025-0.046 of AUC, but H3 is
 confirmed only on the Nasdaq because the power on the other two is below 60 %. For anyone who wanted to use the "when" in a
-system, the strictest sealed reading points to the simple rule R2 on the Nasdaq and the S&P 500.
+system, the strictest sealed reading points to the simple rule R2 on the Nasdaq and the S&P 500. On gold the verdict of H1 depends on the bootstrap seed: with the validator's seed instead of the executor's, which the plan makes decisive, the cell would have passed the cumulative Holm.
 
 **Why it is not a margin.** Five reasons, each stated in the report.
 
@@ -470,7 +438,7 @@ system, the strictest sealed reading points to the simple rule R2 on the Nasdaq 
    +4.9, p 0.49) [P55].
 4. *The exam period was not virgin.* The plan lists 15 pieces of work that had already touched the period on these markets
    [P56]; a positive result such as that of gold is a confirmation of the frozen model on a period already looked at by
-   nearby trials, and remains a research hypothesis.
+   nearby trials, and remains a research hypothesis. The unit of the label had also been redefined after the data were opened (erratum 48; report, section 7.4), and the remeasurement confirmed it only as a reordering of the same years: the exam is the first test on new data with the redefined label.
 5. *The object changed slightly and the downstream is unmeasured.* Stage 4 was tested with the two columns made causal;
    stages 5 and 6, the "from the when to the system" trial and the complete system were computed with the frozen non-causal
    model, and the effect of the correction on them was not measured.
@@ -492,16 +460,14 @@ one micro per strategy, a maximum drawdown of 29 137 dollars, more than the acco
 the capital family by family; in no row is there an edge [P59].
 
 **What the full-size contract changes.** The full-size contracts cost less in proportion to the notional: below 1 basis
-point on the three underlyings, against below 1 on the micro Nasdaq, about 1 on the micro S&P 500 and about 2 on micro
-gold over 2019-2023, with the spread of the full-size contract set at the floor of one tick, the most favourable case
+point on the three underlyings, against below 1 on the micro Nasdaq, about 1 on the micro S&P 500 and about 2 on micro gold over 2019-2023 (the window of the trials; section 4 gives the median of the last year, with different figures), with the spread of the full-size contract set at the floor of one tick, the most favourable case
 [P60]. The saving is real but small: a fraction of a basis point on the two indices, about one on gold. A rule becomes
 profitable with the full-size contract only if its gross per trade lies in a band of a fraction of a basis point between the
 cost of the full-size contract and that of the micro; no rule measured was found with a gross in that band that had passed its
 own criterion. On 1 349 recorded gross results the net is positive at the point estimate in 313 with the full-size contract
 and 7 also have the lower bound above zero, but none had passed its criterion (section 6.8).
 
-**What a different broker changes.** The last campaign compared brokers with the cheapest one accessible to a Swiss resident
-(table of official price lists consulted on 27/11, in `docs/BROKER_PRICE_LISTS_20261127.md`). The table is documentation: under
+**What a different broker changes.** The last campaign compared brokers with the cheapest one that publishes its price list (table of official price lists consulted on 27/11, in `docs/BROKER_PRICE_LISTS_20261127.md`). Whether Interactive Brokers, or the cheapest published broker, accepts a Swiss resident was not verified (erratum 88); the argument does not need it, because the lower bound below, a commission of zero, holds for any broker. The table is documentation: under
 the cost rule the calculations use only the IB UK price list and the exchange fees. Exchange and regulatory fees are the same
 for every broker and, on micros, weigh more than the commission; no broker publishes its spread. As a lower bound valid for any
 broker, removing only the commission saves about 0.09 basis points per round trip on full-size contracts (at most 0.6) and about
@@ -523,11 +489,10 @@ strategies that require execution below one second.
 ## 9. Limitations and threats to validity
 
 **Data already read.** No result of the study is confirmed on untouched data: the only one that passed a confirmation on a
-period never read, the 90-day carry on 1990-2009, failed the second on 2022-2025 [P40]. The years 2019-2023 were looked at by
+period never read, the 90-day carry on 1990-2009, which had been rejected on the fourth criterion in exploration and reached that confirmation by decision of the author, failed the second on 2022-2025 [P40]. The years 2019-2023 were looked at by
 every trial. The 2024-2025 exam period was opened once, for the "when" model only, but it is not virgin: campaigns of
 13-22/10 used the period 2020-01 to 2025-09 as a trial, bit-identical checks read files that run to 2025-09-26, and the plan
-of the exam trial lists 15 pieces of work that had already touched it [P56]. Two accidental exposures of closed data were
-discarded before use. The held-out period of the slow system (70 days from 2026-06-01) had been partly seen by two external
+of the exam trial lists 15 pieces of work that had already touched it [P56]. Two accidental exposures of closed data (broker files with rows of the closed period, options files downloaded by mistake) were discarded before use. They are not the only ones: a bar of 28/03/2024 was printed during a check (erratum 70); the extension read, by accident and without using them, some 2024-2025 figures (erratum 86); and three inputs of the last campaign were saved results that include 2024-2025 (erratum 88). The held-out period of the slow system (70 days from 2026-06-01) had been partly seen by two external
 analyses of chain files, and the costs of section 4 are medians of quotes from a window inside the exam period (quotes and
 fees, not returns, but it must be said). After the trial of 24/11 a new trial of the "when" on those years would no longer be
 out of sample.
@@ -537,7 +502,7 @@ the official costs from 09/10, the single ledger from 16/10, the cumulative corr
 and from 11/11 as a gate, and the canary fingerprints in the plan from 12/11 [P14]. The campaigns of August and September were
 judged with weaker rules than those of November. There were explicit changes of yardstick, declared in writing: the complete
 system on the micro Nasdaq was judged with a single trial at 5 % and the cumulative count only as information, and was run
-below the power threshold by written order. None of the changes produced a pass, but the direction of the changes matters:
+below the power threshold by written order. The 42 % yardstick of the power calculations was introduced late, in the campaign on information other than price (closed on 20/11), and comes from cross-sectional equity anomalies (section 6.8). None of the changes produced a pass, but the direction of the changes matters:
 a yardstick loosened after negative results is a threat even when it produces no false positive. Of the 112 campaigns at
 14/11, a plan was sealed before the numbers in 88, a power calculation or positive control was written before the measurement
 in 46, and a separate validator issued the verdict in 24 [P64]. In the exam trial the amendment lists 25 changes to sealed
@@ -569,20 +534,18 @@ point is not part of this preprint.
 **Code that entered git after some runs.** In three cases of the total closure the code was not in git before the run (erratum
 88, item 7): the two scripts of the power of the 12 broker candidates were committed together with their outputs; the first
 run of the options block and of the coverage block started before the commit; the validator's script was not tracked when it
-ran. The final outputs come from reruns after the commit, with the whole repository green, but the first runs are an
-exception to the rule that sealed code is in version control before the run. The cost check also fails on the closed code of
+ran. The final outputs come from reruns after the commit, with the whole repository green, but the first runs are an exception to the rule that sealed code is in version control before the run; the same happened earlier (errata 29, 38 and 61). The public repository does not carry the old git history, which stays in the private archive, so that "code committed before the run" can be shown only there. The cost check also fails on the closed code of
 phase 1 with 52 rows (erratum 89): 33 are hand-written historical costs of phase 1, 8 are defaults of zero, 8 are docstrings or
-messages and 3 are false positives; they stay because that code is closed and kept as it was, and no number of the study depends on them [P72].
+messages and 3 are false positives; they stay because that code is closed and kept as it was. No number of phase 2, of the ledger or of the conclusions depends on them; the totals of section 5.4 do come from the phase-1 cost model, and the recomputation with official costs is given there [P72].
 
 **Costs the model does not contain.** The modelled cost includes commission, fees and spread. It does not include slippage beyond
-the spread, real-time data subscriptions, the dollar-franc exchange, taxes, or the latency between signal and order; all would
-raise the cost, not lower it.
+the spread, real-time data subscriptions, the dollar-franc exchange, taxes, or the latency between signal and order; all would raise the cost, not lower it. Whether the brokers compared accept a Swiss resident was not verified either (erratum 88).
 
 **The case of the slow system.** The rule was certified on 13/09 with a criterion declared by the author, without a sealed plan,
 null hypothesis, power or validator verdict: a decision of the author, outside the method. On the window 2010-06-08 to
 2026-05-29 (192 months) it nets +246.8 % on the S&P 500 with 66.7 % positive months and a Sharpe of 0.70, against +598.8 %, 66.7 %
 and 0.79 for always staying long; on gold +108.2 %, exactly 50.0 % positive months (the "≥ 50 %" criterion is touched, not
-exceeded) and Sharpe 0.45 against +150.2 %, 52.1 % and 0.42 [P68]. It is not an advantage over the market, and with whole contracts
+exceeded) and Sharpe 0.45 against +150.2 %, 52.1 % and 0.42 [P68]. It is not an advantage over the market (the nets are compared at different risk, so the fair comparison is the Sharpe ratio: 0.70 against 0.79 on the S&P 500, 0.45 against 0.42 on gold, the latter difference untested), and with whole contracts
 and 10 000 dollars the positive months fall to 36 % and 25 % [P68]. Bitcoin is withdrawn: with the official micro bitcoin fee the
 positive months fall from 52.5 % to 48.2 % and that contract cannot be traded by a retail client of IB UK [P68].
 
@@ -598,7 +561,7 @@ number needs its source, and even that is not enough alone: a check with an empt
 some differing from the source. (5) Purchases, opening closed data, money and closures stay with the person.
 
 **For systematic trading as a retail trader.** (1) Set a cap on time and spending first, and write the closure rule before the
-trials: this study wrote it only at the end, after two closures declared and reopened. (2) Count all the trials: every variant tried
+trials: this study wrote it only at the end, after closures declared and reopened (05-06/10, 16/11 and, after the clause of 19/11, 24/11, 26/11 and 27/11). (2) Count all the trials: every variant tried
 and discarded raises the threshold of the next one. (3) Check the entry price before everything else: the costliest defect was worth
 twice the edge and was a one-minute difference in the price. (4) Compute the power before the data. (5) Compare with simply staying
 long, and with random entries at the same time of day and volatility. (6) Take costs from the price list, not from memory: a notional
@@ -613,22 +576,23 @@ intraday directional rule was found that passes its own gain criterion written b
 stopped them, which no direction trial came close to, but the criterion of the campaign. What the models learn well is when the market
 will move, and this is mostly clock and recent volatility; the direction, where it shows, is too small to pay the costs. The only
 certified rule is a controlled form of market exposure and not an advantage. More capital and a cheaper broker change the round-trip
-cost by a fraction of a basis point and no measured rule sits in the band where that matters.
+cost by a fraction of a basis point and no measured rule that had passed its own criterion sits in the band where that matters.
 
 What can and cannot be concluded is kept apart. It cannot be concluded that an intraday advantage cannot exist: other data (full order
 book, millisecond trades), instruments, costs, capital or information may give a different answer. It cannot be concluded that the paths
 not examined for lack of power are closed by the data: they are closed by a written rule. It cannot be concluded that the slow system will
 work, that the "when" is independently confirmed, or that the effects of the literature do not exist.
 
-In the study's own terms, **what we know** is the measured negative inside the perimeter, the "when" as a modest descriptive result, the
-absence of an effect of a different broker or of more capital, and the 22 rows that pass the cumulative correction, all measurements of
+In the study's own terms, **what we know** is the measured negative inside the perimeter, the "when" as a modest descriptive result, a saving of a fraction of a basis point from a different broker or from more capital, and the 22 rows that pass the cumulative correction, all measurements of
 volatility or timing. **What we do not know** is whether 5-minute trade volumes add direction on the micro Nasdaq (power 62 %, data out of
 budget), whether a small effect exists in the 40 lines not examinable for power, what the closed periods say, and how one-day options
 behave with real prices. **What cannot be known with these means** is whether a small edge of a few tenths of a basis point exists in a
 single market, whether edges that depend on speed or scale exist, and what tail and counterparty events would do [P69].
 
+Two cases were left at the edge and not tried, by decision of the author of 27/11/2026: the filter on signal confidence (59.96 % without the decay of the literature, but 0.68 % with the yardstick fixed beforehand) and strategy C3 of the catalogue (1.8 % in the proposer's calculation, 41.5 % in the validator's, inside the 40-60 % band in which the author decides: the rule of 26/11 allowed a trial but did not require it) [P48] [P74]. The closure clause stays valid, for the reasons of section 6.8; the choice not to try them is the author's, not a consequence of a rule.
+
 With the means of a private individual, up to 250 000 Swiss francs and the brokers accessible to a Swiss resident, no net edge was found.
-The "No" holds. The clause sealed beforehand triggers: the study reopens only with new data never used or with a documented change in
+No edge was found, and the question is closed by a written rule, not by a proof. The clauses sealed beforehand trigger, adding little evidence beyond the power calculations on which they rest (section 6.8): the study reopens only with new data never used or with a documented change in
 costs, and always with a single question and a sealed plan (appendix C).
 
 ---
@@ -638,7 +602,6 @@ costs, and always with a single question and a sealed plan (appendix C).
 Verified references only, from `report/VERIFIED_REFERENCES.md` (level of reading and addresses are given there).
 
 - Aït-Sahalia, Y., Fan, J., Xue, L., Zhu, X. (2026). How and When Are High-Frequency Stock Returns Predictable? *Management Science* 72(9), 7792-7815. doi:10.1287/mnsc.2022.02435.
-- Almeida, Freire, Hizmeri (2025). 0DTE Asset Pricing. Working paper (authors' initials not recorded).
 - Aquilina, M., Budish, E., O'Neill, P. (2022). Quantifying the High-Frequency Trading "Arms Race". *Quarterly Journal of Economics* 137(1), 493-564. doi:10.1093/qje/qjab032.
 - Bailey, D. H., Borwein, J. M., López de Prado, M., Zhu, Q. J. (2017). The Probability of Backtest Overfitting. *Journal of Computational Finance* 20(4), 39-69. doi:10.21314/JCF.2016.322.
 - Bailey, D. H., López de Prado, M. (2014). The Deflated Sharpe Ratio. *Journal of Portfolio Management* 40(5), 94-107. doi:10.3905/jpm.2014.40.5.094.
@@ -669,7 +632,6 @@ Verified references only, from `report/VERIFIED_REFERENCES.md` (level of reading
 - Moskowitz, T. J., Ooi, Y. H., Pedersen, L. H. (2012). Time Series Momentum. *Journal of Financial Economics* 104(2), 228-250. doi:10.1016/j.jfineco.2011.11.003.
 - Novy-Marx, R., Velikov, M. (2016). A Taxonomy of Anomalies and Their Trading Costs. *Review of Financial Studies* 29(1), 104-147. doi:10.1093/rfs/hhv063.
 - Romano, J. P., Wolf, M. (2005). Stepwise Multiple Testing as Formalized Data Snooping. *Econometrica* 73(4), 1237-1282. doi:10.1111/j.1468-0262.2005.00615.x.
-- Saretto, A. (2005). Option Returns and the Cross-Sectional Predictability of Implied Volatility. Working paper.
 - Sirignano, J., Cont, R. (2019). Universal Features of Price Formation in Financial Markets. *Quantitative Finance* 19(9), 1449-1459. doi:10.1080/14697688.2019.1622295.
 - Sullivan, R., Timmermann, A., White, H. (1999). Data-Snooping, Technical Trading Rule Performance, and the Bootstrap. *Journal of Finance* 54(5), 1647-1691. doi:10.1111/0022-1082.00163.
 - White, H. (2000). A Reality Check for Data Snooping. *Econometrica* 68(5), 1097-1126. doi:10.1111/1468-0262.00152.
@@ -687,7 +649,7 @@ Zurich and Chicago.
 
 The full text of every erratum is in `errata/ERRATA.md` (English) and `errata/ERRATA.it.md` (Italian), with the same numbering;
 entries are append-only. They are published on purpose: some changed numbers already written down, many changed no outcome but
-produced a working rule. From 1 to 89 there are no gaps and no duplicates [P70]. Entries 88 (total closure) and 89 (the cost check on the closed
+produced a working rule. From 1 to 89 there are no gaps and no duplicates [P70], with two explained cases: two branches of work used the number 44 (the FOMC calendar entry is called 44-FI), and entries 43 and 44 describe the same defect, the zigzag, written once on each branch (the reference number is 44); number 70 was used by one branch and skipped by another. Entries 88 (total closure) and 89 (the cost check on the closed
 code of phase 1) change no published number. The table lists the entries; it is generated by `paper/make_appendix.py` from the errata file.
 
 <!-- ERRATA:BEGIN -->
@@ -789,85 +751,83 @@ code of phase 1) change no published number. The table lists the entries; it is 
 
 ### Appendix B. The complete coverage map (112 lines)
 
-The 112 lines of the study at the total closure of 27/11/2026, each with exactly one of three states: *proved* (a verdict or a
-saved measurement exists, as the source writes it), *not examinable* (a power calculation exists, below 60 % with the house
-yardstick) and *out of reach* (data, permissions, capital, time or broker, with the cost or the reason). Lines without a state:
-0 [P2]. A "proved" line without power counts as "not detected", not "false". The table is generated by `paper/make_appendix.py`
+The 112 lines of the study at the total closure of 27/11/2026, each with exactly one of three states: *tested* (a verdict or a saved measurement exists, as the source writes it), *not examinable* (a power calculation exists, below 60 % with the house
+yardstick) and *out of reach* (data, permissions, capital, time or broker, with the cost or the reason). Lines without a state: 0 [P2]. The state called *proved* in `ledger/coverage_map.csv` and in the report is shown here as *tested*: it means that a verdict or a saved measurement exists, not that a hypothesis was proved. A tested line without power counts as "not detected", not "false". The locators in the last column (`RF:`, `RS:`, `FB`, `M3`, `REG:`, files `*_POTENZA.md`, and `[N131]`, a label of the private report) are short references to files and lines of the private archive, kept as written in the coverage map; they cannot be followed from this repository and the expansion of each is not recorded in the public files. The table is generated by `paper/make_appendix.py`
 from `ledger/coverage_map.csv`; the Italian reasons are in that file.
 
 <!-- MAP:BEGIN -->
 
 | id | chapter | line | state | attachment (power or cost) |
 |---|---|---|---|---|
-| A1 | A neural networks | LSTM chain + filters + tree-based exit (gold, bitcoin) | proved | — |
-| A2 | A neural networks | LSTM revalidation, 14 techniques | proved | — |
-| A3 | A neural networks | Moments chosen by LSTM against moments chosen by GBM | proved | — |
-| A4 | A neural networks | LSTM (third revision) and classic rules on 28 listed funds | proved | — |
-| B1 | B trees on direction | ML on 1-5 minute bars (trees, forests, states, 5 techniques), gold and bitcoin | proved | — |
-| B2 | B trees on direction | The "triangle" (when, how much, time, direction) and the final when/how-much | proved | — |
-| B3 | B trees on direction | Direction at the detector's moments, gold (direction module) | proved | — |
-| B4 | B trees on direction | Ten GBM targets with a money test (v2) | proved | — |
-| B5 | B trees on direction | Break-even map by amplitude, gold 120-480 minutes | proved | — |
-| B6 | B trees on direction | Nine families of technical indicators on gold | proved | — |
-| B7 | B trees on direction | Diagnosis with the full-size contract (GC, ES, NQ) and the overnight zigzag test | proved | — |
-| B8 | B trees on direction | Race of 168 targets and adaptive system (MNQ, MES, MGC) | proved | — |
-| C1 | C when and stages | Detector of when and how much, gold | proved | — |
-| C2 | C when and stages | Stage 3: choice of what to predict (labels) | proved | — |
-| C3 | C when and stages | Stage 4: the when and the technical indicators | proved | — |
-| C4 | C when and stages | Stage 5: direction beyond volatility, and amplitude | proved | — |
-| C5 | C when and stages | Stage 6: trade selection with fixed thresholds | proved | — |
-| C6 | C when and stages | Return to stage 5: VIX (T3), when on the slow system (T2) | proved | — |
+| A1 | A neural networks | LSTM chain + filters + tree-based exit (gold, bitcoin) | tested | — |
+| A2 | A neural networks | LSTM revalidation, 14 techniques | tested | — |
+| A3 | A neural networks | Moments chosen by LSTM against moments chosen by GBM | tested | — |
+| A4 | A neural networks | LSTM (third revision) and classic rules on 28 listed funds | tested | — |
+| B1 | B trees on direction | ML on 1-5 minute bars (trees, forests, states, 5 techniques), gold and bitcoin | tested | — |
+| B2 | B trees on direction | The "triangle" (when, how much, time, direction) and the final when/how-much | tested | — |
+| B3 | B trees on direction | Direction at the detector's moments, gold (direction module) | tested | — |
+| B4 | B trees on direction | Ten GBM targets with a money test (v2) | tested | — |
+| B5 | B trees on direction | Break-even map by amplitude, gold 120-480 minutes | tested | — |
+| B6 | B trees on direction | Nine families of technical indicators on gold | tested | — |
+| B7 | B trees on direction | Diagnosis with the full-size contract (GC, ES, NQ) and the overnight zigzag test | tested | — |
+| B8 | B trees on direction | Race of 168 targets and adaptive system (MNQ, MES, MGC) | tested | — |
+| C1 | C when and stages | Detector of when and how much, gold | tested | — |
+| C2 | C when and stages | Stage 3: choice of what to predict (labels) | tested | — |
+| C3 | C when and stages | Stage 4: the when and the technical indicators | tested | — |
+| C4 | C when and stages | Stage 5: direction beyond volatility, and amplitude | tested | — |
+| C5 | C when and stages | Stage 6: trade selection with fixed thresholds | tested | — |
+| C6 | C when and stages | Return to stage 5: VIX (T3), when on the slow system (T2) | tested | — |
 | C6-T1 | C when and stages | Order flow as direction on MNQ (T1 of the return to stage 5) | not examinable | power 54.8 % / 6.4 % (RF:491; M3 row 9) |
-| C7 | C when and stages | From the when to the system, 60-240 minutes, exits, limit order (milestone 12/11) | proved | — |
-| C8 | C when and stages | Complete intraday system on MNQ, single trial | proved | — |
-| D1 | D classic rules | Opening-range breakout (ORB) and intraday momentum (thirteen families) | proved | — |
-| D2 | D classic rules | The other eleven of the thirteen families (Donchian, EIA, COT, seasonality, mean reversion...) | proved | — |
-| D3 | D classic rules | Intraday rule factory, gold/silver/bitcoin | proved | — |
-| D4 | D classic rules | Daily rules and filters for staying long (night, gap, premia, regimes) | proved | — |
-| D5 | D classic rules | Overnight drift of the indices | proved | — |
-| D6 | D classic rules | Wide selection of 70 long/short rules and confirmation of the finalists | proved | — |
-| E1 | E markets and capital | Basket of 6 micro futures: momentum, carry, relative value | proved | — |
-| E2 | E markets and capital | Trend on 13 and 26 markets with listed funds since 1993 | proved | — |
-| E3 | E markets and capital | 49 futures: 20 rules, carry, five new strategies | proved | — |
-| E4 | E markets and capital | Margin map: 7 futures, NQ and ES, gold redo, system S1 | proved | — |
+| C7 | C when and stages | From the when to the system, 60-240 minutes, exits, limit order (milestone 12/11) | tested | — |
+| C8 | C when and stages | Complete intraday system on MNQ, single trial | tested | — |
+| D1 | D classic rules | Opening-range breakout (ORB) and intraday momentum (thirteen families) | tested | — |
+| D2 | D classic rules | The other eleven of the thirteen families (Donchian, EIA, COT, seasonality, mean reversion...) | tested | — |
+| D3 | D classic rules | Intraday rule factory, gold/silver/bitcoin | tested | — |
+| D4 | D classic rules | Daily rules and filters for staying long (night, gap, premia, regimes) | tested | — |
+| D5 | D classic rules | Overnight drift of the indices | tested | — |
+| D6 | D classic rules | Wide selection of 70 long/short rules and confirmation of the finalists | tested | — |
+| E1 | E markets and capital | Basket of 6 micro futures: momentum, carry, relative value | tested | — |
+| E2 | E markets and capital | Trend on 13 and 26 markets with listed funds since 1993 | tested | — |
+| E3 | E markets and capital | 49 futures: 20 rules, carry, five new strategies | tested | — |
+| E4 | E markets and capital | Margin map: 7 futures, NQ and ES, gold redo, system S1 | tested | — |
 | E4-NE | E markets and capital | 216 cells declared in the margin map and never run (no market selected) | not examinable | power 0.37 % (×0.42) / 19.8 % (without decay), validator on r601 (proposer 0.04 % / 0.83 % on r3897), upper bound from the most favourable cell; C_POTENZA.md §3 |
-| E5 | E markets and capital | Anticipating the rebalancing of commodity indices | proved | — |
+| E5 | E markets and capital | Anticipating the rebalancing of commodity indices | tested | — |
 | E6 | E markets and capital | Trend on 20-30 markets / micro portfolio | not examinable | power 15-17 % (RF:515; RS:1024) |
 | E7 | E markets and capital | Long horizons: 292 new cells (2 hours to days) | not examinable | power: 247/292 < 60 %, max 15.8 % (M3 row 15) |
 | E8 | E markets and capital | Commodity families: model phase and single market on long history | not examinable | max power 36 % (M3 row 14); N_eff 2.56 (REG:r7298-7301) |
-| E9 | E markets and capital | Position sizing of the slow system (hourly volatility, monthly, lows) | proved | — |
-| F1 | F high frequency and quotes | Convolutional nets, trees, price patterns, quotes (gold 1-5 minutes) | proved | — |
-| F2 | F high frequency and quotes | Single-trade (tick) model on MGC | proved | — |
-| F3 | F high frequency and quotes | First-level book imbalance, MNQ at 15 minutes at the moments of the when | proved | — |
-| F4 | F high frequency and quotes | Limit orders and passive liquidity supply (NG, NQ, CL, gold, micros) | proved | — |
+| E9 | E markets and capital | Position sizing of the slow system (hourly volatility, monthly, lows) | tested | — |
+| F1 | F high frequency and quotes | Convolutional nets, trees, price patterns, quotes (gold 1-5 minutes) | tested | — |
+| F2 | F high frequency and quotes | Single-trade (tick) model on MGC | tested | — |
+| F3 | F high frequency and quotes | First-level book imbalance, MNQ at 15 minutes at the moments of the when | tested | — |
+| F4 | F high frequency and quotes | Limit orders and passive liquidity supply (NG, NQ, CL, gold, micros) | tested | — |
 | G1 | G order flow | Order flow on perpetuals (Solana, Dogecoin), 23/10 | not examinable | power 9-28 % (RS:1026); ledger r4443-4454 (measure) |
-| G2 | G order flow | Large unbalanced trades at 15 and 60 minutes and depth (crypto, 19/11): cells D1 and D3 | proved | — |
+| G2 | G order flow | Large unbalanced trades at 15 and 60 minutes and depth (crypto, 19/11): cells D1 and D3 | tested | — |
 | G2-D2 | G order flow | Cell D2 at 60 minutes of the crypto flow | not examinable | power 48.5 % (RF:534, :594) |
 | G3 | G order flow | Imbalance of aggressive buyers on bitcoin and ether, 15 minutes, 1 h, 4 h | not examinable | power ≤ α (0.006 %) in money; as a gross question 7.5 % with the yardstick, 97.0 % without decay; C_POTENZA.md §3 |
-| H1 | H options | Gold options (straddle, selling volatility, LSTM amplitude) and last attempts | proved | — |
-| H2 | H options | Volatility premium on the Cboe indices (36 years) | proved | — |
-| H3 | H options | Volatility premium with XSP options and short VIX | proved | — |
-| H4 | H options | The when without direction: 0DTE options at the moments of the when (prices estimated from the VIX) | proved | — |
+| H1 | H options | Gold options (straddle, selling volatility, LSTM amplitude) and last attempts | tested | — |
+| H2 | H options | Volatility premium on the Cboe indices (36 years) | tested | — |
+| H3 | H options | Volatility premium with XSP options and short VIX | tested | — |
+| H4 | H options | The when without direction: 0DTE options at the moments of the when (prices estimated from the VIX) | tested | — |
 | H5-O1 | H options | O1: straddle bought at the first alarm of the when against a same-hour straddle on random sessions | not examinable | power 0.09 / 0.05 / 0.02 % (B_POTENZA.md, outcome); no purchase; the informative maximum 41.7 % (S&P 500) pools every favourable choice and does not decide |
 | H5-O2 | H options | O2: net mean return of the alarm straddle after real costs | not examinable | power < 0.01 % (B_POTENZA.md, outcome); with μ₀ −2 % without decay 1.78 / 0.71 / 0.19 % (section 3); informative maximum at zero costs 69.5 % S&P 500, 27.2 % with costs |
-| H5-O3 | H options | O3: risk-limited volatility selling with real prices (Cboe condor and butterfly indices) | proved | — |
+| H5-O3 | H options | O3: risk-limited volatility selling with real prices (Cboe condor and butterfly indices) | tested | — |
 | H5-O3n | H options | O3n: the same selling net of the real cost of the tails (bought wings) | not examinable | power with costs, S&P 500 (916 sessions): 0.0 / 1.8 / 97.5 % (μ₀ −2 / −10 / −20 %, without decay); with the yardstick at zero costs 0.0 / 1.4 / 30.7 %; central scenario below 40 % (B_POTENZA.md §4; the costs of the four legs are informative, not from COSTI_IBKR.json); data: OPRA quotes already in house, bought for 88 USD in October, no new spend |
 | H5-T18 | H options | T18: directional options bought on a signal | out of reach | data cost from the block B quote (minimum format, 2019-2023): Databento GLBX about 15.7-18.4 USD per market (about 51 USD for the three; cautious about 275 per market); ThetaData 40 USD (from 2020) or 80 USD (2019-2023); above the 20 euro cap for three markets |
-| BRK | brokers | Comparison of brokers accessible to a Swiss resident (cost per round trip) and scenario recomputation | proved | — |
+| BRK | brokers | Comparison of brokers accessible to a Swiss resident (cost per round trip) and scenario recomputation | tested | — |
 | BRK-C | brokers | The 12 new candidates of the scenario recomputation (9 full-size, 3 micro), listed and not tested | not examinable | proposer power 0.002-0.012 % (A3_POTENZA.md); validator with own code 0.0023-0.0122 % (A3_VALIDATOR.md); sensitivity up to 18 % only with the extreme combination on candidate 10 |
-| I1 | I crypto direction | Daily crypto direction with trees and logistic regression, three rounds | proved | — |
-| I2 | I crypto direction | Wide exploration: coins together, short horizons, second level, regimes | proved | — |
-| I3 | I crypto direction | "Last round": long/short, panel, extreme events | proved | — |
-| I4 | I crypto direction | Money-weighted targets, bitcoin and ether | proved | — |
-| I5 | I crypto direction | Bitcoin in the margin map with Binance costs | proved | — |
+| I1 | I crypto direction | Daily crypto direction with trees and logistic regression, three rounds | tested | — |
+| I2 | I crypto direction | Wide exploration: coins together, short horizons, second level, regimes | tested | — |
+| I3 | I crypto direction | "Last round": long/short, panel, extreme events | tested | — |
+| I4 | I crypto direction | Money-weighted targets, bitcoin and ether | tested | — |
+| I5 | I crypto direction | Bitcoin in the margin map with Binance costs | tested | — |
 | I6 | I crypto direction | Selling bitcoin in US hours (description only) | out of reach | what it would take: a crypto broker accessible to a Swiss resident with a cost below the gross (today 20 bps per round trip read, against 5.7 bps/day); cost 0 for the (public) data |
-| J1 | J carry | Strategies on a crypto exchange: pairs, funding collection, difference with CME | proved | — |
-| J2 | J carry | Funding rate "the other way round" on bitcoin | proved | — |
-| J3 | J carry | Funding collection on BTC, ETH, SOL, 12 variants (replica of J1, 19/11) | proved | — |
+| J1 | J carry | Strategies on a crypto exchange: pairs, funding collection, difference with CME | tested | — |
+| J2 | J carry | Funding rate "the other way round" on bitcoin | tested | — |
+| J3 | J carry | Funding collection on BTC, ETH, SOL, 12 variants (replica of J1, 19/11) | tested | — |
 | J3-V | J carry | Untested variants of funding collection (other exchanges, rare rebalancing, limit orders, collateral) | not examinable | power 0.3 % (1×), 11 % (3×, observed rate) [N131] (RS:1029) |
 | J3-R | J carry | Risks the funding account does not see (exchange failure/freeze, depeg, forced closure, tax, currency) | out of reach | cost not given, reason: no provider or data measures tail and counterparty events, so there is no price to pay; it would take a history of counterparty events and the Swiss tax framework |
-| K1 | K slow system | Risk-controlled long per asset, 10 % volatility target, ES and gold (bitcoin withdrawn) | proved | — |
-| K2 | K slow system | Volatility-managed ETF portfolio | proved | — |
+| K1 | K slow system | Risk-controlled long per asset, 10 % volatility target, ES and gold (bitcoin withdrawn) | tested | — |
+| K2 | K slow system | Volatility-managed ETF portfolio | tested | — |
 | L1 | L non-price information | The 10 trials with CFTC, BLS/Fed days, Treasury auctions, curve, composite | not examinable | max power 19.6 % (M3 row 16; RS:1031); ledger r7302-7312 |
 | L2 | L non-price information | 12 source-market pairs with the work not read (weather to gas, EIA, WASDE, Crop Progress, OPEC...) | out of reach | cost not given, reason: the texts are paid or blocked and no project file gives a price (M3:97); a price would not change the state, since without the effect from the work there is no power to compute |
 | L3 | L non-price information | 59 pairs without a literature number; stocks with publication date | out of reach | cost not given, reason: the 59 pairs have no literature figure (it cannot be bought); for stocks with a publication date no project file gives a price (M3:98); the 4 EIA energy series are free (power 7.9 %) |
@@ -877,7 +837,7 @@ from `ledger/coverage_map.csv`; the Italian reasons are in that file.
 | M1-VAL | M extension: volumes | V-alarm at 30 and 60 minutes (only at the moments of the when) | not examinable | power 0.0-0.05 % (FB) |
 | M1-VG | M extension: volumes | V-day: imbalance of the day on the next day | not examinable | power 0.16 % (FB) |
 | M1-MES | M extension: volumes | The same on MES | out of reach | data cost: same order of magnitude as M1-V5v, hundreds of USD against the 20 euro cap; tariff about 1.25 USD per million trades from quotes already in house (A_DATI_PREVENTIVO.md:56-62; MES 120.84 USD for 96.5 million trades in a year); internal estimate, not from a price list |
-| M1-X | M extension: volumes | Unsigned volume in the when | proved | — |
+| M1-X | M extension: volumes | Unsigned volume in the when | tested | — |
 | M2-G1 | M extension: days-months | G1: 12-month trend / price above the 10-month average, history from 1926 | not examinable | power 1.2 % (RS:1033; FB; REG:r7348) |
 | M2-G2a | M extension: days-months | G2a: sectors 12-1 | not examinable | power 0.1 % (FB) |
 | M2-G2b | M extension: days-months | G2b: strongest sectors | not examinable | power 1.3 % (FB) |
@@ -896,7 +856,7 @@ from `ledger/coverage_map.csv`; the Italian reasons are in that file.
 | N-11b | N other untested lines | Crypto flow variants (other coins, spot, resting orders, other horizons, opposite direction) | not examinable | power ≤ α (0.004 %) with the yardstick and without decay: same gross as G3 on less liquid coins, costs ≥; C_POTENZA.md §3 |
 | N-12 | N other untested lines | Blockchain transaction data; crypto futures as a professional client | out of reach | cost not given, reason: no on-chain data provider or price list in the project files (M3:92); professional-client status is not a price |
 | N-19 | N other untested lines | Agents trading on news | out of reach | cost not in money: it takes time and a forward register over years (5 rows proposed, never started); no data cost estimated in the files (M3:99) |
-| N-20 | N other untested lines | 16 strategies of the 06/10 literature catalogue | not examinable | max power 1.27 % (×0.42) / 41.0 % (without decay), N in days 432+16; H3, H6 negative and L1 nil = α; detail per item in C_POTENZA.md §3; limits: capital and products |
+| N-20 | N other untested lines | 16 strategies of the 06/10 literature catalogue | not examinable | max power 1.27 % (×0.42) / 41.0 % (without decay) with the proposer; C3: 1.8 % with the proposer, 41.5 % (×0.42) with the validator, who counts 20 independent series; N in days 432+16; H3, H6 negative and L1 nil = α; detail per item in C_POTENZA.md §3; limits: capital and products |
 | N-21 | N other untested lines | Bonds to stocks at months (T07) | not examinable | power 23-38 % (one country), 42-71 % (panel of 8-10 countries, not tradable) (M3:101) |
 | N-22 | N other untested lines | VIX curve: short micro VIX in contango, hedged (T16) | not examinable | power 33 % (M3:102) |
 | N-23 | N other untested lines | Currency carry on micro FX (T04) | not examinable | power 34-40 % (M3:103) |
@@ -925,7 +885,7 @@ from the Italian original, which prevails:
 > francs and for all the data already in house. It reopens only with a new datum never used, or with a documented change of costs,
 > and always with a single question and a sealed plan.
 
-The clause sealed on 27/11/2026 (20:18:51 UTC) before the total closure:
+The clause sealed on 27/11/2026 (sha256 starting with `14498a4f`, 20:18:51 UTC) before the total closure:
 
 > If no trial of this mandate passes its criterion, the study is closed for good for the means of a private individual, up to
 > 250,000 francs, with the brokers available to a Swiss resident. It reopens only with new data or a documented change in costs.

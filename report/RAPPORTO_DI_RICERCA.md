@@ -1,6 +1,6 @@
 # Esiste un guadagno netto per un privato sui future micro? Uno studio con piani sigillati
 
-*Versione 2.0.0 del 27/11/2026, completa (aggiunge la chiusura totale: sezioni 8.12 e 8.13, appendice H, righe nuove nella mappa di copertura della sezione 8.1 e nell'appendice D, errata 88; nessun numero precedente cambiato), 1.3.1 del 27/11/2026, definitiva (aggiunge alla sezione 8.10 una lettura delle 7 righe col limite inferiore sopra zero, il controllo di potenza in più fra gli scostamenti dichiarati e l'errata 87; nessun numero cambiato), 1.3.0 del 26/11/2026 (aggiunge l'estensione del 26/11: sezioni 8.10 e 8.11, righe nuove nella mappa di copertura della sezione 8.1 e nell'appendice D; conteggi del registro aggiornati con le 36 righe del 25-26/11; nessun risultato precedente cambiato), 1.2.1 del 26/11/2026 (formulazione dopo la revisione finale; tre costi scritti come ordine di grandezza; nessun risultato cambiato), 1.2 del 25/11/2026 (1.1 del 24/11/2026, 1.0 del 22/11/2026), studio chiuso; che cosa cambia nella 1.1 è nelle errata 82-84, e la 1.1 aggiunge la prova d'esame del «quando» sul 2024-2025 (sezione 8.9); la 1.2 non cambia nessun numero: completa le errata in un elenco unico 1-85 e aggiunge l'elenco delle fonti dei listini (`docs/PRICE_LIST_SOURCES.md`). Titolo inglese: «Is there a net edge for a retail trader in micro futures? A pre-registered study». Il registro conta 7 394 righe di prova [N1].*
+*Versione 2.1.0 del 27/11/2026 (nessun numero cambiato; correzioni dopo la revisione del preprint: impronte del registro pubblico e del file pubblico dei costi, il codice di ricalcolo spostato in `ledger/recount.py`, la riga N-20 della mappa di copertura allineata alla sua fonte, il conteggio delle chiusure nella sezione 12.2), 2.0.0 del 27/11/2026, completa (aggiunge la chiusura totale: sezioni 8.12 e 8.13, appendice H, righe nuove nella mappa di copertura della sezione 8.1 e nell'appendice D, errata 88; nessun numero precedente cambiato), 1.3.1 del 27/11/2026, definitiva (aggiunge alla sezione 8.10 una lettura delle 7 righe col limite inferiore sopra zero, il controllo di potenza in più fra gli scostamenti dichiarati e l'errata 87; nessun numero cambiato), 1.3.0 del 26/11/2026 (aggiunge l'estensione del 26/11: sezioni 8.10 e 8.11, righe nuove nella mappa di copertura della sezione 8.1 e nell'appendice D; conteggi del registro aggiornati con le 36 righe del 25-26/11; nessun risultato precedente cambiato), 1.2.1 del 26/11/2026 (formulazione dopo la revisione finale; tre costi scritti come ordine di grandezza; nessun risultato cambiato), 1.2 del 25/11/2026 (1.1 del 24/11/2026, 1.0 del 22/11/2026), studio chiuso; che cosa cambia nella 1.1 è nelle errata 82-84, e la 1.1 aggiunge la prova d'esame del «quando» sul 2024-2025 (sezione 8.9); la 1.2 non cambia nessun numero: completa le errata in un elenco unico 1-85 e aggiunge l'elenco delle fonti dei listini (`docs/PRICE_LIST_SOURCES.md`). Titolo inglese: «Is there a net edge for a retail trader in micro futures? A pre-registered study». Il registro conta 7 394 righe di prova [N1].*
 
 **Autore:** Dennis Gallicchio
 
@@ -502,7 +502,7 @@ I costi sono stati una fonte di errori, e dal 09/10/2026 sono governati da una r
 
 La regola è nata da un errore concreto: un programma aveva calcolato il nozionale del micro oro con il prezzo di un ETF
 sull'oro invece che con quello del future, e il costo di un giro risultava 11,4 volte più grande del vero [N50]. Il file
-dei costi in vigore è la versione del 2026-10-09, con impronta sha256 che comincia per `31e1fc0f` [N44]. Per i tre
+dei costi in vigore è la versione del 2026-10-09, con impronta sha256 che comincia per `31e1fc0f` [N44]: è l'impronta del file privato `COSTI_IBKR.json`, che il file pubblico `data/costs_ibkr_public.json` riporta nel campo `source_file_sha256`. Il file pubblico è un altro file, con sha256 `785eb02e7b3a179fa26a18bbc908fd5c201d764e275e5c52535532fd41ea828d` (calcolata il 27/11/2026 sul file di questo repository: `sha256sum data/costs_ibkr_public.json`). Per i tre
 micro le tariffe per contratto e per lato sono: MNQ e MES 0,25 dollari di commissione, 0,35 di borsa e 0,01
 regolamentari, totale 0,61; MGC 0,25, 0,70 e 0,01, totale 0,96 [N43]. La tariffa regolamentare di 0,01 dollari per lato è
 il valore del listino scritto nel file dei costi, versione 2026-10-09; dopo quella data non è stata riletta.
@@ -2321,7 +2321,7 @@ sezione 8.8.
 ### 12.2 Lezioni per chi fa trading sistematico da privato
 
 1. **Fissare prima un tetto di tempo e di spesa.** Questo progetto si è chiuso con una regola scritta prima solo alla
-   fine, dopo due chiusure dichiarate e riaperte. Un tetto fissato all'inizio, in mesi e in denaro, e una regola di
+   fine, dopo chiusure dichiarate e riaperte (05-06/10 e 16/11 e, dopo la clausola del 19/11, 24/11, 26/11 e 27/11; sezione 8.5). Un tetto fissato all'inizio, in mesi e in denaro, e una regola di
    chiusura scritta prima delle prove avrebbero posto prima la domanda della chiusura; quale risposta avrebbero dato non
    si può verificare. Il progetto, del resto, non ha contabilizzato né il tempo né la spesa (sezione 7.5).
 2. **Contare tutte le prove.** Ogni variante provata e scartata alza la soglia di quella successiva. Chi non le conta
@@ -2651,8 +2651,8 @@ repository (`ledger/campaign_summary.csv`, rigenerato sul registro di 7 394 righ
 
 ### Appendice E. Etichette che si ricalcolano dal registro pubblico
 
-Queste etichette si ricalcolano con il solo repository, dalla sua radice, con Python 3.9 o successivo e la sola
-libreria standard. Tutte le altre etichette rimandano a file dell'archivio privato (sezione 10.6).
+Queste etichette si ricalcolano con il solo repository, con Python 3.9 o successivo e la sola
+libreria standard, con lo script `ledger/recount.py` (si lancia con `python ledger/recount.py`). Tutte le altre etichette rimandano a file dell'archivio privato (sezione 10.6).
 
 | etichetta | che cosa | riga stampata dal comando sotto |
 |---|---|---|
@@ -2667,48 +2667,11 @@ libreria standard. Tutte le altre etichette rimandano a file dell'archivio priva
 | [N126] | campagne con almeno un p; quante hanno il p minimo sopra 0,05/1 006 | `N126` |
 | [N127] | prove di verso con 49 999 repliche e il loro p minimo | `N127` |
 
-```python
-import csv, hashlib
-F = "ledger/ledger.csv"
-R = list(csv.DictReader(open(F, encoding="utf-8", newline="")))
-def p(v):
-    try:
-        return float(v)
-    except ValueError:
-        return None
-fuori = lambda r: any("fuori dall'n cumulato" in (v or "").lower() for v in r.values())
-D = [r["date"] for r in R if r["date"].strip()]
-print("N1", len(R), len({r["campaign"] for r in R}), sum(p(r["p_value"]) is not None for r in R),
-      len(R) - len(D), sum(fuori(r) for r in R))
-print("N2", min(D), max(D))
-P = {"NQ": {"NQ", "MNQ", "ES/NQ", "MES, MNQ"},
-     "ES": {"ES", "MES", "ES/NQ", "MES, MNQ", "gold_mgc, MES", "MES, MGC", "gold_mgc, MES, GLD (retest)", "RTY/ES"},
-     "GC": {"GC", "MGC", "gold_mgc", "gold_mgc (gold_def2)", "gold_mgc (gold_def2, banco causale)", "GLD, GC, MGC",
-            "ORO", "gold_mgc, MES", "MES, MGC", "gold_mgc, MES, GLD (retest)", "GC/SI"}}
-for k, s in P.items():
-    ps = sorted(p(r["p_value"]) if p(r["p_value"]) is not None else 1.0
-                for r in R if r["instrument"] in s and not fuori(r))
-    n, passa = len(ps), 0
-    while passa < n and ps[passa] * (n - passa) < 0.05:
-        passa += 1
-    print("N7-N9", k, n, f"{0.05 / n:.3g}", passa)
-print("N112", sum(1 for r in R if r["model"].strip()))
-print("N114", sum(1 for r in R if r["instrument"] in set().union(*P.values())))
-print("N122", hashlib.sha256(open(F, "rb").read()).hexdigest())
-print("N123", len(list(csv.DictReader(open("ledger/campaign_summary.csv", encoding="utf-8")))))
-print("N124", sum(1 for r in R if (p(r["p_value"]) or 1) < 1e-4), sum(1 for r in R if (p(r["p_value"]) or 1) <= 5e-5))
-cp = {}
-for r in R:
-    if p(r["p_value"]) is not None:
-        cp.setdefault(r["campaign"], []).append(p(r["p_value"]))
-print("N126", len(cp), sum(1 for v in cp.values() if min(v) > 0.05 / 1006))
-V = [p(r["p_value"]) for r in R if p(r["p_value"]) is not None and (
-     ("49 999" in r["campaign"] and r["direction"] not in ("B1 quando", "")) or "notte sistema intraday MNQ" in r["campaign"])]
-print("N127", len(V), min(V))
-```
+Il codice sta in [`ledger/recount.py`](../ledger/recount.py); oltre alle righe della tabella stampa una riga `N-distinct`, il numero di
+righe distinte del registro che passano Holm cumulato in almeno un perimetro (22).
 
-Il comando stampa, sulla copia pubblica del 27/11/2026: `N1 7394 133 4117 283 21`; `N2 2026-08-29 2026-11-27`;
-`N7-N9 NQ 1362 3.67e-05 7`, `ES 1021 4.9e-05 9`, `GC 2363 2.12e-05 6`; `N112 3441`; `N114 4740`; `N122 0acd7967…06fb`;
+Lo script stampa, sulla copia pubblica del 27/11/2026: `N1 7394 133 4117 283 21`; `N2 2026-08-29 2026-11-27`;
+`N7-N9 NQ 1362 3.67e-05 7`, `ES 1021 4.9e-05 9`, `GC 2363 2.12e-05 6`; `N112 3441`; `N114 4740`; `N122 0acd7967…a0d1`;
 `N123 133`; `N124 25 23`; `N126 47 44`; `N127 492 0.0052`. Le righe che passano nei tre perimetri sono 22 distinte.
 Sulla copia del 26/11/2026 stampava `N1 7356 127 4117 283 21`; `N2 2026-08-29 2026-11-26`;
 `N7-N9 NQ 1351 3.7e-05 7`, `ES 1013 4.94e-05 9`, `GC 2350 2.13e-05 6`; `N112 3403`; `N114 4708`; `N122 d59257f0…94d1`;
@@ -2944,7 +2907,7 @@ grandezza (sezione 5.4).
 | N-11b | Varianti del flusso cripto (altre monete, spot, ordini in attesa, altri orizzonti, verso contrario) | non esaminabile | Chiuse dalla clausola; stessa famiglia di G1 (9-28 %) e D2 (48,5 %: era contro un effetto pari al costo, non contro la letteratura) | potenza ≤ α (0,004 %) col metro e senza decadimento: stesso lordo di G3 su monete meno liquide, costi ≥; C_POTENZA.md §3 |
 | N-12 | Dati delle transazioni sulle blockchain; future cripto da cliente professionale | fuori portata | Mai entrati in una delega; decisione di Dennis non presa | costo non dato, motivo: nessun fornitore di dati on-chain né listino nei file del progetto (M3:92); la qualifica di cliente professionale non è un prezzo |
 | N-19 | Agenti che operano sulle notizie | fuori portata | Una prova sul passato misura la memoria del modello: serve una prova in avanti per anni | costo non in denaro: servono tempo e un registro in avanti per anni (5 righe proposte, mai partito); nessun costo di dati stimato nei file (M3:99) |
-| N-20 | 16 strategie del catalogo della letteratura del 06/10 | non esaminabile | Escluse da un filtro senza prova (effetto non confrontabile o negativo); limiti di capitale e di prodotto restano. Potenza calcolata per le 16 voci: la più alta è 1,27 % (E5, I1) col metro, 41,0 % senza decadimento; il validator, contando 20 serie per C3 (e 7 e 11 per A9 e G3), porta C3 al 41,5 % col metro: sempre sotto il 60 % | potenza max 1,27 % (×0,42) / 41,0 % (senza decadimento), N a giorni 432+16; H3, H6 negative e L1 nulla = α; dettaglio per voce in C_POTENZA.md §3; limiti: capitale e prodotti |
+| N-20 | 16 strategie del catalogo della letteratura del 06/10 | non esaminabile | Escluse da un filtro senza prova (effetto non confrontabile o negativo); limiti di capitale e di prodotto restano. Potenza calcolata per le 16 voci: la più alta è 1,27 % (E5, I1) col metro, 41,0 % senza decadimento; il validator, contando 20 serie per C3 (e 7 e 11 per A9 e G3), porta C3 al 41,5 % col metro: sempre sotto il 60 % | potenza max 1,27 % (×0,42) / 41,0 % (senza decadimento) col proposer; C3: 1,8 % col proposer, 41,5 % (×0,42) col validator, che conta 20 serie indipendenti; N a giorni 432+16; H3, H6 negative e L1 nulla = α; dettaglio per voce in C_POTENZA.md §3; limiti: capitale e prodotti |
 | N-21 | Obbligazioni → azioni a mesi (T07) | non esaminabile | Versione operabile (un paese) 23-38 % già ad alfa 0,05 senza Holm; pannello non operabile | potenza 23-38 % (un paese), 42-71 % (pannello 8-10 paesi, non operabile) (M3:101) |
 | N-22 | Curva del VIX: micro VIX corto in contango coperto (T16) | non esaminabile | Potenza 33 % con Sharpe 0,5 ipotizzato; voce VX non_utilizzabile; 2024-2025 chiuso | potenza 33 % (M3:102) |
 | N-23 | Carry valutario sui micro FX (T04) | non esaminabile | Famiglia chiusa da regola sigillata (R3.4: A passa, B fallisce); potenza 34-40 % | potenza 34-40 % (M3:103) |

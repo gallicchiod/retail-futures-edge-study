@@ -1,6 +1,6 @@
 # Is there a net edge for a retail trader in micro futures? A pre-registered study
 
-*Version 2.0.0 of 27/11/2026, complete (adds the total closure: sections 8.12 and 8.13, appendix H, new rows in the coverage map of section 8.1 and in appendix D, erratum 88; no earlier number changed), 1.3.1 of 27/11/2026, final (adds to section 8.10 a reading of the 7 rows with the lower bound above zero, the extra power check among the declared deviations, and erratum 87; no number changed), 1.3.0 of 26/11/2026 (adds the extension of 26/11: sections 8.10 and 8.11, new rows in the coverage map of section 8.1 and in appendix D; ledger counts updated with the 36 rows of 25-26/11; no earlier result changed), 1.2.1 of 26/11/2026 (wording after the final review; three costs written as an order of magnitude; no result changed), 1.2 of 25/11/2026 (1.1 of 24/11/2026, 1.0 of 22/11/2026), study closed; what changes in 1.1 is in errata 82-84, and 1.1 adds the exam trial of the "when" on 2024-2025 (section 8.9); 1.2 changes no number: it completes the errata as one list 1-85 and adds the list of price-list sources (`docs/PRICE_LIST_SOURCES.md`). English translation of the Italian original, [`RAPPORTO_DI_RICERCA.md`](RAPPORTO_DI_RICERCA.md) ("Esiste un guadagno netto per un privato sui future micro? Uno studio con piani sigillati"); where the two differ, the Italian text prevails. The ledger counts 7 394 trial rows [N1].*
+*Version 2.1.0 of 27/11/2026 (no number changed; corrections after the referee review of the preprint: fingerprints of the public ledger and of the public cost file, the recount code moved to `ledger/recount.py`, the row N-20 of the coverage map aligned with its source, the count of closures in section 12.2), 2.0.0 of 27/11/2026, complete (adds the total closure: sections 8.12 and 8.13, appendix H, new rows in the coverage map of section 8.1 and in appendix D, erratum 88; no earlier number changed), 1.3.1 of 27/11/2026, final (adds to section 8.10 a reading of the 7 rows with the lower bound above zero, the extra power check among the declared deviations, and erratum 87; no number changed), 1.3.0 of 26/11/2026 (adds the extension of 26/11: sections 8.10 and 8.11, new rows in the coverage map of section 8.1 and in appendix D; ledger counts updated with the 36 rows of 25-26/11; no earlier result changed), 1.2.1 of 26/11/2026 (wording after the final review; three costs written as an order of magnitude; no result changed), 1.2 of 25/11/2026 (1.1 of 24/11/2026, 1.0 of 22/11/2026), study closed; what changes in 1.1 is in errata 82-84, and 1.1 adds the exam trial of the "when" on 2024-2025 (section 8.9); 1.2 changes no number: it completes the errata as one list 1-85 and adds the list of price-list sources (`docs/PRICE_LIST_SOURCES.md`). English translation of the Italian original, [`RAPPORTO_DI_RICERCA.md`](RAPPORTO_DI_RICERCA.md) ("Esiste un guadagno netto per un privato sui future micro? Uno studio con piani sigillati"); where the two differ, the Italian text prevails. The ledger counts 7 394 trial rows [N1].*
 
 **Author:** Dennis Gallicchio
 
@@ -518,7 +518,7 @@ Costs were a source of errors, and since 09/10/2026 they have been governed by a
 
 The rule was born from a concrete error: a program had computed the notional of micro gold with the price of a gold
 ETF instead of that of the future, and the cost of a round trip came out 11.4 times larger than the true one [N50]. The
-cost file in force is the version of 2026-10-09, with a sha256 fingerprint starting with `31e1fc0f` [N44]. For the three
+cost file in force is the version of 2026-10-09, with a sha256 fingerprint starting with `31e1fc0f` [N44]: that is the fingerprint of the private file `COSTI_IBKR.json`, which the public file `data/costs_ibkr_public.json` records in its field `source_file_sha256`. The public file is a different file, with sha256 `785eb02e7b3a179fa26a18bbc908fd5c201d764e275e5c52535532fd41ea828d` (computed on 27/11/2026 on the file of this repository: `sha256sum data/costs_ibkr_public.json`). For the three
 micros the fees per contract and per side are: MNQ and MES 0.25 dollars of commission, 0.35 exchange and 0.01
 regulatory, total 0.61; MGC 0.25, 0.70 and 0.01, total 0.96 [N43]. The regulatory fee of 0.01 dollars per side is the
 price-list value written in the cost file, version 2026-10-09; it has not been re-read after that date.
@@ -2341,7 +2341,7 @@ family is in section 8.8.
 ### 12.2 Lessons for those doing systematic trading as a retail trader
 
 1. **Set a cap on time and spending first.** This project was closed with a rule written beforehand only at the end,
-   after two closures declared and reopened. A cap set at the start, in months and in money, and a closure rule written
+   after closures declared and reopened (05-06/10 and 16/11 and, after the clause of 19/11, 24/11, 26/11 and 27/11; section 8.5). A cap set at the start, in months and in money, and a closure rule written
    before the trials would have raised the question of closure earlier; what answer they would have given cannot be
    verified. The project, for that matter, accounted for neither the time nor the spending (section 7.5).
 2. **Count all the trials.** Every variant tried and discarded raises the threshold of the next one. Whoever does not
@@ -2672,8 +2672,8 @@ except where "reports" is stated. The full list, campaign by campaign, is in the
 
 ### Appendix E. Labels that can be recomputed from the public ledger
 
-These labels can be recomputed with the repository alone, from its root, with Python 3.9 or later and only the
-standard library. All the other labels refer to files of the private archive (section 10.6).
+These labels can be recomputed with the repository alone, with Python 3.9 or later and only the
+standard library, by the script `ledger/recount.py` (run `python ledger/recount.py`). All the other labels refer to files of the private archive (section 10.6).
 
 | label | what | line printed by the command below |
 |---|---|---|
@@ -2688,48 +2688,11 @@ standard library. All the other labels refer to files of the private archive (se
 | [N126] | campaigns with at least one p; how many have the minimum p above 0.05/1 006 | `N126` |
 | [N127] | direction trials with 49 999 replicas and their minimum p | `N127` |
 
-```python
-import csv, hashlib
-F = "ledger/ledger.csv"
-R = list(csv.DictReader(open(F, encoding="utf-8", newline="")))
-def p(v):
-    try:
-        return float(v)
-    except ValueError:
-        return None
-fuori = lambda r: any("fuori dall'n cumulato" in (v or "").lower() for v in r.values())
-D = [r["date"] for r in R if r["date"].strip()]
-print("N1", len(R), len({r["campaign"] for r in R}), sum(p(r["p_value"]) is not None for r in R),
-      len(R) - len(D), sum(fuori(r) for r in R))
-print("N2", min(D), max(D))
-P = {"NQ": {"NQ", "MNQ", "ES/NQ", "MES, MNQ"},
-     "ES": {"ES", "MES", "ES/NQ", "MES, MNQ", "gold_mgc, MES", "MES, MGC", "gold_mgc, MES, GLD (retest)", "RTY/ES"},
-     "GC": {"GC", "MGC", "gold_mgc", "gold_mgc (gold_def2)", "gold_mgc (gold_def2, banco causale)", "GLD, GC, MGC",
-            "ORO", "gold_mgc, MES", "MES, MGC", "gold_mgc, MES, GLD (retest)", "GC/SI"}}
-for k, s in P.items():
-    ps = sorted(p(r["p_value"]) if p(r["p_value"]) is not None else 1.0
-                for r in R if r["instrument"] in s and not fuori(r))
-    n, passa = len(ps), 0
-    while passa < n and ps[passa] * (n - passa) < 0.05:
-        passa += 1
-    print("N7-N9", k, n, f"{0.05 / n:.3g}", passa)
-print("N112", sum(1 for r in R if r["model"].strip()))
-print("N114", sum(1 for r in R if r["instrument"] in set().union(*P.values())))
-print("N122", hashlib.sha256(open(F, "rb").read()).hexdigest())
-print("N123", len(list(csv.DictReader(open("ledger/campaign_summary.csv", encoding="utf-8")))))
-print("N124", sum(1 for r in R if (p(r["p_value"]) or 1) < 1e-4), sum(1 for r in R if (p(r["p_value"]) or 1) <= 5e-5))
-cp = {}
-for r in R:
-    if p(r["p_value"]) is not None:
-        cp.setdefault(r["campaign"], []).append(p(r["p_value"]))
-print("N126", len(cp), sum(1 for v in cp.values() if min(v) > 0.05 / 1006))
-V = [p(r["p_value"]) for r in R if p(r["p_value"]) is not None and (
-     ("49 999" in r["campaign"] and r["direction"] not in ("B1 quando", "")) or "notte sistema intraday MNQ" in r["campaign"])]
-print("N127", len(V), min(V))
-```
+The code is in [`ledger/recount.py`](../ledger/recount.py); besides the lines of the table it prints a line `N-distinct`, the number of
+distinct ledger rows that pass the cumulative Holm in at least one perimeter (22).
 
-On the public copy of 27/11/2026 the command prints: `N1 7394 133 4117 283 21`; `N2 2026-08-29 2026-11-27`;
-`N7-N9 NQ 1362 3.67e-05 7`, `ES 1021 4.9e-05 9`, `GC 2363 2.12e-05 6`; `N112 3441`; `N114 4740`; `N122 0acd7967…06fb`;
+On the public copy of 27/11/2026 the script prints: `N1 7394 133 4117 283 21`; `N2 2026-08-29 2026-11-27`;
+`N7-N9 NQ 1362 3.67e-05 7`, `ES 1021 4.9e-05 9`, `GC 2363 2.12e-05 6`; `N112 3441`; `N114 4740`; `N122 0acd7967…a0d1`;
 `N123 133`; `N124 25 23`; `N126 47 44`; `N127 492 0.0052`. The rows that pass in the three perimeters are 22 distinct
 ones. On the copy of 26/11/2026 it printed `N1 7356 127 4117 283 21`; `N2 2026-08-29 2026-11-26`;
 `N7-N9 NQ 1351 3.7e-05 7`, `ES 1013 4.94e-05 9`, `GC 2350 2.13e-05 6`; `N112 3403`; `N114 4708`; `N122 d59257f0…94d1`;
@@ -2972,7 +2935,7 @@ why a cost cannot be given); for "proved" rows the verdict and the ledger rows a
 | N-11b | N other untested lines | Crypto flow variants (other coins, spot, resting orders, other horizons, opposite direction) | not examinable | power ≤ α (0.004 %) with the yardstick and without decay: same gross as G3 on less liquid coins, costs ≥; C_POTENZA.md §3 |
 | N-12 | N other untested lines | Blockchain transaction data; crypto futures as a professional client | out of reach | cost not given, reason: no on-chain data provider or price list in the project files (M3:92); professional-client status is not a price |
 | N-19 | N other untested lines | Agents trading on news | out of reach | cost not in money: it takes time and a forward register over years (5 rows proposed, never started); no data cost estimated in the files (M3:99) |
-| N-20 | N other untested lines | 16 strategies of the 06/10 literature catalogue | not examinable | max power 1.27 % (×0.42) / 41.0 % (without decay), N in days 432+16; H3, H6 negative and L1 nil = α; detail per item in C_POTENZA.md §3; limits: capital and products |
+| N-20 | N other untested lines | 16 strategies of the 06/10 literature catalogue | not examinable | max power 1.27 % (×0.42) / 41.0 % (without decay) with the proposer; C3: 1.8 % with the proposer, 41.5 % (×0.42) with the validator, who counts 20 independent series; N in days 432+16; H3, H6 negative and L1 nil = α; detail per item in C_POTENZA.md §3; limits: capital and products |
 | N-21 | N other untested lines | Bonds to stocks at months (T07) | not examinable | power 23-38 % (one country), 42-71 % (panel of 8-10 countries, not tradable) (M3:101) |
 | N-22 | N other untested lines | VIX curve: short micro VIX in contango, hedged (T16) | not examinable | power 33 % (M3:102) |
 | N-23 | N other untested lines | Currency carry on micro FX (T04) | not examinable | power 34-40 % (M3:103) |

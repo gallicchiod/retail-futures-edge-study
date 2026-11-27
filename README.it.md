@@ -1,17 +1,25 @@
 # Esiste un guadagno netto per un privato sui future micro? Uno studio con piani sigillati
 
 Ricerca sulla possibilità, per un privato con un conto piccolo, di trovare un guadagno netto e stabile sui future
-micro, svolta da Dennis Gallicchio, chiusa nel novembre 2026.
+micro, svolta da Dennis Gallicchio, chiusa nel novembre 2026. Un articolo preprint derivato dal rapporto è in [`paper/`](paper/paper.pdf) (in inglese; versione italiana breve in [`paper/paper.it.md`](paper/paper.it.md)).
 
 **Che cosa è stato fatto.** Fino al novembre 2026 una persona ha cercato la tecnica che dà il segnale di trading
 migliore (quando il mercato sta per muoversi, di quanto, da che parte) e il modo di trasformarlo in un guadagno netto
 dopo i costi reali, su più mercati, verificato su dati non usati per sceglierlo. Il piano e i mandati fino al 17/11/2026
 fissano come condizione il conto di un cliente al dettaglio di un broker, 10 000-15 000 franchi svizzeri (CHF) e contratti
 micro; dal 17/11 il capitale si riporta a parte; nella versione 1.1 dello studio (24/11) l'autore precisa che quella
-cifra era un esempio di conto realistico, non un tetto (sezione 1). La ricerca si è chiusa il 20/11/2026; la versione
-1.0 di questo studio è del 22/11, la 1.1 (la prova d'esame del quando) del 24/11, la 1.2 (correzioni, nessun numero
-cambiato) del 25/11, la 1.2.1 (formulazione e costi come ordine di grandezza dopo la revisione finale, nessun
-risultato cambiato) del 26/11, la 1.3.0 (l'estensione del 26/11, nessuna prova eseguita) del 26/11 e la 1.3.1 (definitiva: una lettura delle righe dello scenario, gli scostamenti dichiarati dell'ultima campagna nell'errata 87, nessun numero cambiato) del 27/11 e la 2.0.0 (la chiusura totale: confronto dei broker, opzioni con prezzi veri, mappa di copertura; nessun numero precedente cambiato) del 27/11. Il lavoro è passato da una catena di reti
+cifra era un esempio di conto realistico, non un tetto (sezione 1). La ricerca si è chiusa il 20/11/2026. Le versioni di questo studio:
+
+- 1.0 (22/11): lo studio come pubblicato la prima volta;
+- 1.1 (24/11): la prova d'esame del «quando»;
+- 1.2 (25/11): correzioni, nessun numero cambiato;
+- 1.2.1 (26/11): formulazione e costi come ordine di grandezza dopo la revisione finale, nessun risultato cambiato;
+- 1.3.0 (26/11): l'estensione del 26/11, nessuna prova eseguita;
+- 1.3.1 (27/11): una lettura delle righe dello scenario e gli scostamenti dichiarati dell'ultima campagna (errata 87), nessun numero cambiato;
+- 2.0.0 (27/11): la chiusura totale (confronto dei broker, opzioni con prezzi veri, mappa di copertura di 112 linee), nessun numero precedente cambiato;
+- 2.1.0 (27/11, pronta da pubblicare, non ancora pubblicata): i controlli prima della pubblicazione (errata 89, `docs/COST_CHECK_PHASE1.md`), l'articolo preprint in [`paper/`](paper/paper.pdf) e le correzioni dopo la sua revisione da referee ([`paper/REVIEW_RESPONSE.md`](paper/REVIEW_RESPONSE.md), in inglese); nessun numero cambiato.
+
+Il lavoro è passato da una catena di reti
 neurali sull'oro (fase 1, una LSTM: rete a memoria lunga e breve, *long short-term memory*) a una pipeline a stadi con
 piani sigillati e alberi a potenziamento del gradiente (GBM, *gradient boosting machine*) sui micro future di
 Nasdaq-100, S&P 500 e oro (MNQ, MES, MGC), studiati sui contratti grandi corrispondenti (NQ, ES, GC) (fase 2), e poi ad
@@ -90,7 +98,7 @@ dal registro.
 | registro delle prove | una riga per prova, compresi i fallimenti e le celle dichiarate e mai eseguite (contate con p = 1); niente prima del 29/08/2026 e lacune note dopo | 6.5, 10.4, appendice A |
 | correzione per le prove multiple | Holm sul numero cumulato di prove sullo stesso sottostante, non solo dentro la campagna | 6.5 |
 | potenza minima | dal 10/09/2026, sotto il 60 % di potenza contro l'effetto dichiarato nessun piano parte; alcune prove sono state eseguite sotto la soglia per ordine scritto dell'autore, fra cui il sistema su MNQ all'8 % | 3.2, 6.7 |
-| revisore critico | un revisore in sola lettura alla fine di ogni stadio e sul giudizio finale | 6.9 |
+| revisore critico | un revisore in sola lettura in tre momenti fissi: la fine di ogni stadio, prima di un'integrazione, il giudizio finale | 6.9 |
 
 ## 4. Le due fasi
 
@@ -196,10 +204,7 @@ privato e resta lì.
 
 ## 5. Lavoro fatto
 
-La mappa di copertura ha 58 righe (57 linee di lavoro in 11 capitoli, A-K, più le celle mai eseguite); il capitolo L,
-informazioni diverse dal prezzo, è stato aggiunto il 20/11 con altre 5 righe. 52 righe distinte hanno almeno una prova
-eseguita (una, il flusso degli ordini sui perpetui cripto, è stata eseguita ma senza celle esaminabili per potenza).
-Raggruppate secondo la tabella dei lordi, le 112 campagne registrate fino al 14/11 formano 47 famiglie (rapporto,
+La mappa di copertura ha 112 linee, nei capitoli A-N, nei broker e nelle domande della delega (`ledger/coverage_map.csv`); ogni linea sta in uno stato solo: 54 sottoposte a prova (esiste un verdetto o una misura salvata), 40 non esaminabili per potenza, 18 fuori portata (rapporto, sezioni 8.1 e 8.12). La tabella qui sotto riassume i capitoli A-M. Raggruppate secondo la tabella dei lordi, le 112 campagne registrate fino al 14/11 formano 47 famiglie (rapporto,
 sezioni 1 e 8.8).
 
 | capitolo | domanda | mercati | periodo (2026) | esito | documenti |
@@ -321,8 +326,7 @@ valori del grafico sono in [`report/figure/pareggio_per_orizzonte.csv`](report/f
 ## 8. Limiti e cose non provate
 
 Dati già letti in campagne precedenti, regole cambiate durante il percorso, potenza bassa in molte celle, registro
-incompleto (niente prima del 29/08/2026, lacune dopo), decisioni prese da agenti, verificabilità soprattutto interna, costi che il modello
-non contiene (rapporto, sezione 10). La prova d'esame del quando ha limiti suoi: il periodo d'esame era già stato
+incompleto (niente prima del 29/08/2026, lacune dopo), decisioni prese da agenti, verificabilità soprattutto interna, codice entrato in git dopo alcune corse (errata 29, 38, 61 e 88), costi che il modello non contiene (rapporto, sezione 10). La prova d'esame del quando ha limiti suoi: il periodo d'esame era già stato
 toccato da campagne vicine, quindi i suoi verdetti positivi sono ipotesi di ricerca, non conferme indipendenti; tutti i
 suoi agenti hanno girato sul modello di ripiego (il modello previsto era senza crediti); la base della potenza di H1 è
 stata scelta dopo aver visto le pieghe 2019-2023, e così la regola che decide l'esito, «H2 smentita se l'intervallo al
@@ -355,19 +359,19 @@ l'esame 2024-2025 per verso, ampiezza e sistema (sull'esame è stato provato sol
 | cartella | contenuto |
 |---|---|
 | [`report/`](report/) | il rapporto di ricerca ([italiano, originale](report/RAPPORTO_DI_RICERCA.md); [traduzione inglese](report/RESEARCH_REPORT.md)), i [riferimenti verificati](report/RIFERIMENTI_VERIFICATI.md), le figure |
-| [`ledger/`](ledger/README.md) | il registro pubblico delle prove (7 394 righe), la mappa delle 112 linee (`coverage_map.csv`), i riassunti delle campagne, la tabella di copertura del metodo, i costruttori |
-| [`errata/`](errata/ERRATA.it.md) | gli errori annotati dall'11/10/2026, numerati da 1 a 88, più il caso del 31/08 e i conteggi del registro degli errori degli agenti di settembre, con il loro effetto sui numeri (inglese e italiano) |
+| [`ledger/`](ledger/README.md) | il registro pubblico delle prove (7 394 righe), la mappa delle 112 linee (`coverage_map.csv`), i riassunti delle campagne, la tabella di copertura del metodo, i costruttori, e `recount.py`, che ricalcola le etichette dell'appendice E del rapporto |
+| [`errata/`](errata/ERRATA.it.md) | gli errori annotati dall'11/10/2026, numerati da 1 a 89, più il caso del 31/08 e i conteggi del registro degli errori degli agenti di settembre, con il loro effetto sui numeri (inglese e italiano) |
 | [`phase1_lstm/`](phase1_lstm/README.md) | il codice della catena LSTM, spenta, con la storia dell'uso del futuro |
 | [`pipeline/`](pipeline/README.md) | il codice della pipeline a stadi con piani sigillati, un README per stadio, un esempio sintetico |
 | [`reports/`](reports/README.md) | riassunti in inglese delle 112 campagne registrate fino al 14/11, scritti prima del 18/11 per una bozza precedente (alcuni hanno costi vecchi; prevalgono il rapporto e il registro) |
 | [`data/`](data/) | il file pubblico dei costi: tariffe ufficiali con indirizzo e data, senza spread misurati |
 | [`docs/ANALYSES.md`](docs/ANALYSES.md) | che cosa è stato analizzato, tecnica per tecnica: i passi delle due fasi, gli sweep, SHAP, la rete contro gli alberi, i tentativi di monetizzare il segnale, il capitale (in inglese) |
-| [`docs/reproduce.md`](docs/reproduce.md) | quali dati ricomprare, da chi, per quali simboli, schemi e date; l'ordine della pipeline e che cosa non si riproduce da questo repository da solo (in inglese) |
+| [`docs/reproduce.md`](docs/reproduce.md) | la guida completa: che cosa si controlla con il solo repository (installazione, test, esempio sintetico, ricalcolo del registro e della correzione cumulata, il file dei costi), quali dati ricomprare, da chi, per quali simboli, schemi e date; l'ordine della pipeline e che cosa non si riproduce (in inglese) |
+| [`paper/`](paper/paper.pdf) | l'articolo preprint derivato dal rapporto: [`paper.md`](paper/paper.md) (inglese; il PDF è nella stessa cartella), una [versione italiana breve](paper/paper.it.md), le figure, il controllo dei suoi numeri contro il rapporto e il registro (`NUMBERS.csv`, `number_check.py`) e la [risposta alla revisione del referee](paper/REVIEW_RESPONSE.md) (in inglese) |
 | [`docs/PRICE_LIST_SOURCES.md`](docs/PRICE_LIST_SOURCES.md) | ogni cifra letta da una copia della Wayback Machine di una pagina CME o IBKR, con il link originale per controllarla nel browser (in inglese) |
 | [`scripts/`](scripts/) | costruttori del file pubblico dei costi, della tabella di copertura del metodo e dell'indice dei riassunti |
 
-**Si riproduce con il solo repository:** ogni conteggio del registro e la correzione di Holm cumulata (rapporto,
-appendice E); la parte di tariffe del file dei costi contro i listini citati; la pipeline e i suoi test su dati
+**Si riproduce con il solo repository:** ogni conteggio del registro e la correzione di Holm cumulata (rapporto, appendice E; `python ledger/recount.py`); la parte di tariffe del file dei costi contro i listini citati; la pipeline e i suoi test su dati
 sintetici. **Non si riproduce senza ricomprare i dati:** ogni misura di mercato. I dati (Databento, IBKR) non si possono
 ridistribuire e non sono qui; `docs/reproduce.md` elenca che cosa comprare. I numeri che vengono da file di risultati
 privati sono etichettati nel rapporto e si possono controllare solo con l'archivio privato (rapporto, 10.6).

@@ -1,15 +1,25 @@
 # Is there a net edge for a retail trader in micro futures? A pre-registered study
 
 Research on whether a retail trader with a small account can find a net, stable edge in micro futures, carried out by
-Dennis Gallicchio, closed in November 2026.
+Dennis Gallicchio, closed in November 2026. A preprint article derived from the report is in [`paper/`](paper/paper.pdf).
 
 **What was done.** Up to November 2026, one person looked for the technique that gives the best trading signal
 (when the market is about to move, by how much, which way) and for a way to turn it into a net gain after real costs,
 on several markets, verified on data not used to choose it. The plan and the mandates up to 17/11/2026 set the account
 of a retail client of a broker, 10 000-15 000 Swiss francs (CHF) and micro futures contracts, as a condition; from 17/11
 capital is reported apart; in version 1.1 of the study (24/11) the author specifies that the figure was an example of a
-realistic account, not a ceiling (section 1). The research closed on 20/11/2026; version 1.0 of this study is of 22/11,
-version 1.1 (the exam trial of the "when") of 24/11, version 1.2 (corrections, no number changed) of 25/11, version 1.2.1 (wording and order-of-magnitude costs after the final review, no result changed) of 26/11, version 1.3.0 (the extension of 26/11, no trial run) of 26/11 and version 1.3.1 (final: a reading of the scenario rows, the declared deviations of the last campaign in erratum 87, no number changed) of 27/11 and version 2.0.0 (the total closure: broker comparison, options with real prices, coverage map; no earlier number changed) of 27/11. The work moved from a neural-network chain on gold (phase 1, an LSTM: long short-term memory
+realistic account, not a ceiling (section 1). The research closed on 20/11/2026. The versions of this study:
+
+- 1.0 (22/11): the study as first published;
+- 1.1 (24/11): the exam trial of the "when";
+- 1.2 (25/11): corrections, no number changed;
+- 1.2.1 (26/11): wording and order-of-magnitude costs after the final review, no result changed;
+- 1.3.0 (26/11): the extension of 26/11, no trial run;
+- 1.3.1 (27/11): a reading of the scenario rows and the declared deviations of the last campaign (erratum 87), no number changed;
+- 2.0.0 (27/11): the total closure (broker comparison, options with real prices, coverage map of 112 lines), no earlier number changed;
+- 2.1.0 (27/11, ready to be published, not yet published): the pre-publication checks (erratum 89, `docs/COST_CHECK_PHASE1.md`), the preprint article in [`paper/`](paper/paper.pdf) and the corrections after its referee review ([`paper/REVIEW_RESPONSE.md`](paper/REVIEW_RESPONSE.md)); no number changed.
+
+The work moved from a neural-network chain on gold (phase 1, an LSTM: long short-term memory
 network) to a staged pre-registered pipeline with gradient-boosted trees (GBM: gradient boosting machine) on the
 Nasdaq-100, S&P 500 and gold micro futures (MNQ, MES, MGC), studied on the corresponding full-size contracts (NQ, ES,
 GC) (phase 2), and then to other futures, crypto, options and non-price information. The method grew stricter along the way: of the 112
@@ -86,7 +96,7 @@ exist from 10-11/09/2026; earlier work, without them, is described in the report
 | ledger of the trials | one row per trial, including failures and cells declared but never run (counted with p = 1); nothing before 29/08/2026 and known gaps after | 6.5, 10.4, appendix A |
 | correction for multiple trials | Holm over the cumulative number of trials on the same underlying, not only within the campaign | 6.5 |
 | minimum power | from 10/09/2026, below 60 % power against the declared effect no plan is run; some trials ran below it by the author's written order, among them the MNQ system at 8 % | 3.2, 6.7 |
-| critical reviewer | a read-only reviewer at the end of each stage and on the final judgment | 6.9 |
+| critical reviewer | a read-only reviewer at three fixed moments: the end of each stage, before an integration, the final judgment | 6.9 |
 
 ## 4. The two phases
 
@@ -190,9 +200,7 @@ the ledger as results; their code was not cleaned up for publication, depends on
 
 ## 5. Work done
 
-The coverage map has 58 lines (57 lines of work in 11 chapters, A-K, plus the cells never run); chapter L, non-price
-information, was added on 20/11 with 5 more lines. 52 distinct lines have at least one test run (one of them, the
-order flow on crypto perpetuals, ran but had no cell examinable for power). Grouped by the gross-return table, the 112
+The coverage map has 112 lines, in chapters A-N, the brokers and the questions of the mandate (`ledger/coverage_map.csv`); each line is in exactly one state: 54 tested (a verdict or a saved measurement exists), 40 not examinable for power, 18 out of reach (report, sections 8.1 and 8.12). The table below summarises chapters A-M. Grouped by the gross-return table, the 112
 campaigns registered by 14/11 form 47 families (report, sections 1 and 8.8).
 
 | chapter | question | markets | period (2026) | outcome | documents |
@@ -312,8 +320,7 @@ tree models on intraday direction measured 49-52 % (chapter B above). Report, se
 ## 8. Limitations and what was not tried
 
 Data already read in earlier campaigns, rules changed along the way, low power in many cells, an incomplete ledger
-(nothing before 29/08/2026, gaps after it), decisions taken by agents, verification that is mostly internal, costs the model does not contain
-(report, section 10). The exam trial of the "when" has its own limits: the exam period had already been touched by
+(nothing before 29/08/2026, gaps after it), decisions taken by agents, verification that is mostly internal, code that entered git after some runs (errata 29, 38, 61 and 88), costs the model does not contain (report, section 10). The exam trial of the "when" has its own limits: the exam period had already been touched by
 nearby campaigns, so its positive verdicts are research hypotheses, not independent confirmations; all its agents ran
 on the fallback model (the planned model was out of credits); the basis of the power of H1 was chosen after seeing the
 2019-2023 folds, and so was the rule that decides the outcome, "H2 falsified when the whole 95 % interval of the
@@ -343,19 +350,19 @@ trend on 20-30 markets (not operable with this capital), real option prices (rep
 | folder | content |
 |---|---|
 | [`report/`](report/) | the research report ([English](report/RESEARCH_REPORT.md), [Italian original](report/RAPPORTO_DI_RICERCA.md)), [verified references](report/VERIFIED_REFERENCES.md), figures |
-| [`ledger/`](ledger/README.md) | the public ledger of the trials (7 394 rows), the map of the 112 lines (`coverage_map.csv`), campaign summaries, method-coverage table, builders |
-| [`errata/`](errata/ERRATA.md) | the errors recorded from 11/10/2026, numbered 1-88, plus the case of 31/08 and the counts of the agent error log of September, with their effect on the numbers (English and Italian) |
+| [`ledger/`](ledger/README.md) | the public ledger of the trials (7 394 rows), the map of the 112 lines (`coverage_map.csv`), campaign summaries, method-coverage table, builders, and `recount.py`, which recomputes the labels of appendix E of the report |
+| [`errata/`](errata/ERRATA.md) | the errors recorded from 11/10/2026, numbered 1-89, plus the case of 31/08 and the counts of the agent error log of September, with their effect on the numbers (English and Italian) |
 | [`phase1_lstm/`](phase1_lstm/README.md) | code of the LSTM chain, switched off, with the story of the look-ahead error |
 | [`pipeline/`](pipeline/README.md) | code of the staged pre-registered pipeline, one README per stage, a synthetic example |
 | [`reports/`](reports/README.md) | English summaries of the 112 campaigns registered by 14/11, written before 18/11 for an earlier draft (some carry older cost figures; the report and the ledger prevail) |
 | [`data/`](data/) | the public cost file: official fees with URL and date, no measured spreads |
 | [`docs/ANALYSES.md`](docs/ANALYSES.md) | what was analysed, technique by technique: the steps of the two phases, the sweeps, SHAP, the network against the trees, the attempts to monetise the signal, capital |
-| [`docs/reproduce.md`](docs/reproduce.md) | what data to buy again, from whom, for which symbols, schemas and dates; the order of the pipeline and what cannot be reproduced from this repository alone |
+| [`docs/reproduce.md`](docs/reproduce.md) | the complete guide: what can be checked with this repository alone (installation, tests, synthetic example, recount of the ledger and of the cumulative correction, the cost file), what data to buy again, from whom, for which symbols, schemas and dates; the order of the pipeline and what cannot be reproduced |
+| [`paper/`](paper/paper.pdf) | the preprint article derived from the report: [`paper.md`](paper/paper.md) (English; PDF in the same folder), a [short Italian version](paper/paper.it.md), figures, the check of its numbers against the report and the ledger (`NUMBERS.csv`, `number_check.py`), and the [response to the referee review](paper/REVIEW_RESPONSE.md) |
 | [`docs/PRICE_LIST_SOURCES.md`](docs/PRICE_LIST_SOURCES.md) | every figure read from a Wayback Machine copy of a CME or IBKR page, with the original link to check it in a browser |
 | [`scripts/`](scripts/) | builders of the public cost file, the method-coverage table and the campaign-summary index |
 
-**Reproducible from this repository alone:** every count of the ledger and the cumulative Holm correction (report,
-appendix E); the fee part of the cost file against the cited price lists; the pipeline and its tests on synthetic data.
+**Reproducible from this repository alone:** every count of the ledger and the cumulative Holm correction (report, appendix E; `python ledger/recount.py`); the fee part of the cost file against the cited price lists; the pipeline and its tests on synthetic data.
 **Not reproducible without buying the data again:** every market measurement. The data (Databento, IBKR) cannot be
 redistributed and is not here; `docs/reproduce.md` lists what to buy. Numbers that come from private result files are
 labelled in the report and can be checked only with the private archive (report, 10.6).

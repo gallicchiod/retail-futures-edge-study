@@ -34,6 +34,11 @@ PERIMETERS = {
            "ORO", "gold_mgc, MES", "MES, MGC", "gold_mgc, MES, GLD (retest)", "GC/SI"},
 }
 RESULTS: list[tuple[str, bool, str]] = []
+# Threshold of P21 ("44 of the 47 campaigns"): 0.05/1006 = 4.97e-05, the highest of the three cumulative thresholds at the
+# closure of 22/11 (the S&P 500 perimeter had 1 006 rows then; report, section 6.5). It is used as ONE common benchmark
+# for every campaign with a p, including campaigns whose instruments belong to no perimeter (they have no cumulative
+# threshold of their own). The count does not change with 0.05/1013 (report, appendix E), so the choice is immaterial.
+CLOSURE_THRESHOLD = 0.05 / 1006
 
 
 def record(tag: str, ok: bool, detail: str) -> None:
@@ -111,7 +116,7 @@ def ledger_checks(rows: list[dict]) -> dict[str, tuple[bool, str]]:
     cp: dict[str, list[float]] = collections.defaultdict(list)
     for r in with_p:
         cp[r["campaign"]].append(pval(r["p_value"]))
-    above = sum(1 for v in cp.values() if min(v) > 0.05 / 1006)
+    above = sum(1 for v in cp.values() if min(v) > CLOSURE_THRESHOLD)
     out["P21"] = ((len(with_p), below, len(cp), above) ==
                   (exp["with_p"], exp["below_1e-4"], exp["campaigns_with_p"], exp["campaigns_min_p_above_threshold"]),
                   f"rows with p {len(with_p)}, p<1e-4 {below}, campaigns with p {len(cp)}, min p above 0.05/1006 in {above}")

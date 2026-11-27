@@ -13,6 +13,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 PAPER = Path(__file__).resolve().parent / "paper.md"
+# The coverage map and the report call the first state "proved"; the article shows it as "tested" (a verdict or a saved
+# measurement exists), because "proved" suggests that a hypothesis was proved.
+STATE_LABEL = {"proved": "tested"}
 
 
 def errata_table() -> str:
@@ -35,7 +38,7 @@ def map_table() -> str:
     out = ["| id | chapter | line | state | attachment (power or cost) |", "|---|---|---|---|---|"]
     for r in rows:
         att = (r["attachment_en"] or "—").replace("|", "/").replace("\n", " ")
-        out.append(f"| {r['id']} | {r['chapter']} | {r['line_en'].replace('|', '/')} | {r['state_en']} | {att} |")
+        out.append(f"| {r['id']} | {r['chapter']} | {r['line_en'].replace('|', '/')} | {STATE_LABEL.get(r['state_en'], r['state_en'])} | {att} |")
     return "\n".join(out)
 
 

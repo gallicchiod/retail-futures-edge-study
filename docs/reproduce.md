@@ -1,15 +1,102 @@
 # How to reproduce
 
-> Updated on 2026-11-22 to this repository as published. The numbers of the study are in
-> [`report/RAPPORTO_DI_RICERCA.md`](../report/RAPPORTO_DI_RICERCA.md) (English: [`report/RESEARCH_REPORT.md`](../report/RESEARCH_REPORT.md)); this page lists the data and the steps.
+> Updated on 2026-11-27 to version 2.1.0 of the study, as prepared for publication. The numbers of the study are in
+> [`report/RAPPORTO_DI_RICERCA.md`](../report/RAPPORTO_DI_RICERCA.md) (English: [`report/RESEARCH_REPORT.md`](../report/RESEARCH_REPORT.md)).
+> This page is the complete guide: part A is what can be checked with this repository alone, with commands and
+> expected results; parts 1-4 say what data to buy again, what the computations need, the order of the pipeline and
+> what cannot be reproduced.
 
 This repository contains **no market data**, raw or derived. The code of the two main phases is public: the first
 phase in `phase1_lstm/` and the staged pre-registered pipeline (goal_train) in `pipeline/`, with its configuration in
-`pipeline/config/`. This page says what data to buy again, from whom, for which symbols and dates; what the
-computations need; in which order the pipeline ran; and, honestly, what cannot be reproduced from this repository
-alone. Paths in backticks that start with a folder of this repository (`pipeline/`, `phase1_lstm/`, `data/`,
-`ledger/`, `report/`, `errata/`) point here; the others point into the private archive of the project, from which
-manifest names, symbol lists, date ranges, row counts and file hashes are cited (contents are not).
+`pipeline/config/`. This page says what you can check without buying anything (part A); what data to buy again, from
+whom, for which symbols and dates; what the computations need; in which order the pipeline ran; and, honestly, what
+cannot be reproduced from this repository alone. Paths in backticks that start with a folder of this repository
+(`pipeline/`, `phase1_lstm/`, `data/`, `ledger/`, `report/`, `errata/`, `paper/`) point here; the others point into the
+private archive of the project, from which manifest names, symbol lists, date ranges, row counts and file hashes are
+cited (contents are not).
+
+## A. What can be checked with this repository alone
+
+All commands run from the root of the repository. Reference run of 27/11/2026: a clean clone, Python 3.12.3, a fresh
+virtual environment, Linux; nothing else installed.
+
+| what | command | expected result | time |
+|---|---|---|---|
+| A1 install | `python3.12 -m venv venv && venv/bin/pip install -r requirements.txt` | no error | about 20 s |
+| A2 tests | `venv/bin/python -m pytest -q` | 1157 passed, 19 skipped (the skips need the real data or the `RFES_*` variables, and say so) | about 2.5 min |
+| A3 synthetic example | `venv/bin/python pipeline/examples/synthetic/run_example.py --out /tmp/example_out` | stages 1.2, 2, 1.4 and 3 run on a seeded random walk and every check passes; stages 4 and 5 are declared "not run" | about 1 min |
+| A4 ledger recount | `venv/bin/python ledger/recount.py` | the 13 lines listed in the docstring of the script, for instance `N1 7394 133 4117 283 21` | seconds |
+| A5 numbers of the preprint | `venv/bin/python paper/number_check.py` | all checks pass | seconds |
+| A6 cost file | see A6 below | fees add up; sha256 of the public file | seconds |
+
+**A1 Installation.** Python 3.12 and the pins of `requirements.txt` (numpy 1.26.4, pandas 2.2.2, pyarrow 23.0.1,
+scikit-learn 1.4.2, shap 0.44.1 and the others) install without problems; `databento` and `numba` are in the file but
+the tests do not use them. A different version of numpy, pandas, pyarrow or scikit-learn makes the definitive-output
+guard of the pipeline reject an earlier output, so keep the pins if you want bit-identical regeneration.
+
+**A2 Tests.** The pytest options are in `pyproject.toml` (`testpaths` = `pipeline/tests` and `phase1_lstm/tests`).
+The reference run printed `1157 passed, 19 skipped`. The tests use synthetic data only. The generic tool for the
+validation method has its own repository and tests (`prereg-research-agents`, 104 tests, with its own synthetic example).
+
+**A3 Synthetic example.** It runs the real stage code and the real sealed configuration of ES on a random walk; it shows
+that the code runs, not a result (`pipeline/examples/synthetic/README.md`).
+
+**A4 Recount of the ledger and of the cumulative correction.** `ledger/recount.py` (Python 3.9 or later, standard
+library only) reads `ledger/ledger.csv` and `ledger/campaign_summary.csv` and prints one line per label of appendix E of
+the report. On the copy of 27/11/2026, line by line:
+
+```
+N1 7394 133 4117 283 21                     rows, campaigns, rows with a p, rows without a date, rows outside the cumulative N
+N2 2026-08-29 2026-11-27                    first and last date
+N7-N9 NQ 1362 3.67e-05 7                    N of the perimeter, rank-1 threshold 0.05/N, rows that pass the cumulative Holm
+N7-N9 ES 1021 4.9e-05 9
+N7-N9 GC 2363 2.12e-05 6
+N-distinct 22                               distinct rows that pass in at least one perimeter
+N112 3441   N114 4740                       rows with the model column; rows in the union of the three perimeters
+N122 0acd7967e63faa402360658de903bd9446fbc61c92b53f76e302113b182da0d1     sha256 of ledger/ledger.csv
+N123 133                                    campaigns in ledger/campaign_summary.csv
+N124 25 23   N126 47 44   N127 492 0.0052   rows with p < 1e-4 and <= 5e-5; campaigns with a p and with the minimum p above 0.05/1006; direction trials with 49 999 replicas and their minimum p
+```
+
+The cumulative Holm correction is the `N7-N9` and `N-distinct` lines: N is the number of ledger rows in the perimeter of
+an underlying (rows without a p enter with p = 1; rows marked "outside the cumulative N" are excluded), and a row passes
+if its p, sorted, is below 0.05 / (N - rank + 1) at every rank up to it. The coverage map has its own count: 112 lines,
+54 proved, 40 not examinable, 18 out of reach (`ledger/coverage_map.csv`, column `state_en`); `paper/number_check.py`
+recomputes it too. If a line differs from the one above, the ledger or the script was changed: compare
+`sha256sum ledger/ledger.csv` with the `N122` line.
+
+**A5 Numbers of the preprint.** `paper/number_check.py` (standard library only) checks that every tagged number of
+`paper/paper.md` is in the cited section of the report and recomputes the ledger and map numbers.
+
+**A6 Cost file.** `data/costs_ibkr_public.json` keeps, for every instrument, commission, exchange fee and regulatory fee
+per side with URL and consultation date. Two different files must not be confused: the **private** cost file
+`COSTI_IBKR.json` has sha256 `31e1fc0fe6bdcdfff176e8dd733136c9b9ca41058d30e525ee6adcf77a4b2167` (the report, section 5.3,
+cites it by its first eight digits, `31e1fc0f`, and the public file records it in `source_file_sha256`); the **public** file
+of this repository has sha256 `785eb02e7b3a179fa26a18bbc908fd5c201d764e275e5c52535532fd41ea828d`
+(`sha256sum data/costs_ibkr_public.json`). The private file cannot be rebuilt from the public one
+(`scripts/make_public_costs.py` needs the private file). What you can check: for every future that has all
+its fees written (two, SIL and VX, have a missing value and are marked as such in the file) the three fees add up to
+`total_fee_per_side_usd`, and the three micros have the totals of the report, 0.61 (MNQ, MES) and 0.96 (MGC):
+
+```
+venv/bin/python -c "
+import json
+d = json.load(open('data/costs_ibkr_public.json'))['instruments']
+keys = ('ibkr_commission_per_side_usd', 'exchange_fee_per_side_usd', 'regulatory_fee_per_side_usd', 'total_fee_per_side_usd')
+fut = {k: v for k, v in d.items() if v.get('type') == 'future' and all(v.get(f) is not None for f in keys)}
+bad = [k for k, v in fut.items() if abs(sum(v[f] for f in keys[:3]) - v[keys[3]]) > 1e-9]
+print(len(fut), 'futures with all fees; those that do not add up:', bad)
+print({k: d[k]['total_fee_per_side_usd'] for k in ('MNQ', 'MES', 'MGC')})"
+```
+
+Expected: the number of futures with all fees and an empty list, then `{'MNQ': 0.61, 'MES': 0.61, 'MGC': 0.96}`. The private cost test also needs a reference
+price per future and a band, which were removed; the public reader replaces them with your own price range (part 4).
+Nothing here was re-checked against the online price lists on 27/11 (URLs and dates are in the file and in
+`docs/PRICE_LIST_SOURCES.md`).
+
+**What the reference run could not do.** It did not re-download any market data and did not rerun any campaign: every
+market measurement needs the data of part 1 and, for the campaigns other than the pipeline, code that is private (part
+4).
 
 ## 1. Market data to buy again
 
@@ -169,7 +256,7 @@ Said plainly:
   redacted files exclude the same rows (`pipeline/s01_dati/README.md`); the stage manifests record the sha256 of the
   public files, not of the private ones.
 
-What a reader can do from this repository: buy the same data (section 1), run the pipeline of `pipeline/` on them
+What a reader can do from this repository: check everything in part A without buying anything, buy the same data (section 1), run the pipeline of `pipeline/` on them
 (`pipeline/README.md`), or apply the method of the report (section 6) with the published tool or their own code; use
 the public cost file for commissions and fees and the purchased quotes for spreads; and check whether they reach the
 same aggregates. Agreement would be a replication; disagreement would be

@@ -38,6 +38,7 @@ rebuild, of 2026-11-21, had 7 311 rows from the private file with sha256
 | `method_coverage.csv` | per campaign, whether a plan was sealed, power was written before the data and a separate validator gave the verdict; it covers the **112 campaigns of 2026-11-14** (7 280 rows), not the 21 added later (left as it is on 2026-11-24, 2026-11-26 and 2026-11-27; report, section 3.2) |
 | `coverage_map.csv` | the 112 lines of the coverage map at the total closure of 2026-11-27 (id, chapter, line in Italian and English, state in Italian and English, reason in Italian, attachment in Italian and English: the power calculation or the cost): 54 proved, 40 not examinable, 18 out of reach (report, section 8.12 and appendix H) |
 | `build_campaign_summary.py`, `campaign_annotations.json` | the script that writes the summary, and the hand-curated part it reads |
+| `recount.py` | recomputes the labels of appendix E of the report (counts, cumulative Holm per perimeter, sha256 of `ledger.csv`); run `python ledger/recount.py` |
 
 All paths written in this folder that are not inside the public repository (for example
 `pipeline_pulita/research/ledger_riconciliazione.md`) are paths in the **private archive**: the folder that holds the
@@ -263,8 +264,7 @@ October studies); the rest are on other futures, crypto assets, ETFs and option 
 ES or NQ under names the exact-match rule skips (for example `gold_data (XAU spot)`, gold options, mixed rows). The two
 campaigns that never ran hold 280 rows (216 + 64). These figures were recounted on the 7 394-row file on 2026-11-27 (on the 7 356-row file of 2026-11-26 the union was 4 708 and the sum 4 720; on the 7 320-row file of 2026-11-24 the union was 4 681 and the
 sum 4 693; on the 7 311-row file of 2026-11-21, 4 672 and 4 684);
-the 7 280-row version had been recounted by the number-check script of the superseded English paper (private archive; checks N82 and N96). The commands that recount the
-main figures from this folder alone are in appendix E of `report/RAPPORTO_DI_RICERCA.md`.
+the 7 280-row version had been recounted by the number-check script of the superseded English paper (private archive; checks N82 and N96). The script that recounts the main figures from this folder alone is `recount.py` (appendix E of `report/RAPPORTO_DI_RICERCA.md` points to it).
 
 ## Reproducing
 

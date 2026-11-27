@@ -19,11 +19,11 @@ P17,38 %,"move after a signal of the LSTM detector, without direction",report/RE
 P18,there are 21,ledger rows outside the cumulative N,report/RESEARCH_REPORT.md,6.5,text+ledger
 P19,1 362 ; 1 021 ; 2 363 ; 3.67·10⁻⁵ ; 4.90·10⁻⁵ ; 2.12·10⁻⁵,cumulative N per perimeter and first-rank Holm thresholds,report/RESEARCH_REPORT.md,3.2,text+ledger
 P20,are 22,"rows that pass the cumulative Holm, all volatility or timing",report/RESEARCH_REPORT.md,6.5,text+ledger
-P21,4 117 ; only 25 ; 44 of the 47,"p-value floor: rows with p, rows below 1e-4, campaigns whose smallest p is above the threshold",report/RESEARCH_REPORT.md,6.5,text+ledger
+P21,4 117 ; only 25 ; 44 of the 47 ; 4.97·10⁻⁵,"p-value floor: rows with p, rows below 1e-4, campaigns whose smallest p is above the threshold",report/RESEARCH_REPORT.md,6.5,text+ledger
 P22,0.0052 ; 49 999,smallest p among direction trials with 49 999 replicas,report/RESEARCH_REPORT.md,6.5,text+ledger
 P23,9 rows would have passed,sensitivity of the passing rows to N,report/RESEARCH_REPORT.md,6.5,text
 P24,49 999,replicas of the complete system on MNQ,report/RESEARCH_REPORT.md,6.6,text
-P25,42 ; Entry 41 ; Entry 40 ; Entry 44 ; Entry 63,examples of errors found by another role,report/RESEARCH_REPORT.md,7.3,text
+P25,42 ; Entry 41 ; Entry 40 ; Entry 44 ; Entry 63,examples of errors that the separation of roles did not prevent,report/RESEARCH_REPORT.md,7.3,text
 P26,14 techniques ; 0 confirmed ; 9 refuted ; 3 undecided ; 2 invalid ; 0.490 ; 0.494 ; 2.3 million ; 12 trials out of 342 ; +0.75,LSTM chain revalidation,report/RESEARCH_REPORT.md,2.3,text
 P27,0 out of 192 ; 0 out of 200 ; 8 out of 8 refuted ; 0 out of 168 ; 49-52 % ; 51-59 %,tree models on intraday direction,report/RESEARCH_REPORT.md,8.1,text
 P28,+4.47 ; +5.52,best net in the target contest and shuffled-label net,report/RESEARCH_REPORT.md,8.7,text
@@ -73,3 +73,10 @@ P71,about four ; 0.10 dollars ; 20 000 contracts ; 113 milliseconds ; 42.4,dista
 P72,52 rows ; 33 are ; 8 are defaults of zero ; 8 are ; 3 are,the 52 cost-check rows of phase 1 (erratum 89),errata/ERRATA.md,Entry 89,errata-text
 P73,10 % global ; 0.95,criterion of the thirteen rule families,report/RESEARCH_REPORT.md,5b,text
 P74,40-60 %,band of the power rule in which the author decides,report/RESEARCH_REPORT.md,8.10,text
+P75,+19.27 % ; 19.0 %,"total with look-ahead and limit-order variant of the withdrawn LSTM chain, recomputed with the official costs of 09/10",report/RESEARCH_REPORT.md,9.2,text
+P76,59.3 % ; 72.9 %,power of the composite non-price trial without the 42 % reduction,report/RESEARCH_REPORT.md,8.4,text
+P77,about 0.6 %,probability of success of the exam trial without the rule fixed after seeing the 2019-2023 folds,report/RESEARCH_REPORT.md,8.9,text
+P78,3.5-4.2,standard errors of effect a candidate needed at the cumulative Holm thresholds (capital campaign),report/RESEARCH_REPORT.md,8.10,text
+P79,26 % ; 0.74 ; 12 % ; 1.2 %,"post-publication decline in the published samples, its factor, and the power of G1 with that factor and with the 42 % yardstick",report/RESEARCH_REPORT.md,8.10,text
+P80,4 confirmed ; 2 refuted ; 2 INCONCLUSIVE,verdicts of the 8 rows of the exam trial among the 22 that pass the cumulative Holm,report/RESEARCH_REPORT.md,1,text
+P81,two of the 14 rows ; 2023-01-01 ; 2024-06-30,rows that passed at the closure of 22/11 and measure a window entering the exam period,report/RESEARCH_REPORT.md,10.1,text
