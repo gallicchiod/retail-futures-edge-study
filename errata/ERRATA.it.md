@@ -24,12 +24,14 @@ regole sono la parte più riusabile del progetto.
   privato ha una voce 86 con lo stesso contenuto e i nomi dei file interni.
 - La voce 87 (27/11/2026, tre scostamenti dichiarati dell'ultima campagna, versione 1.3.1) non cambia nessun numero
   pubblicato; l'elenco privato ha una voce 87 con lo stesso contenuto e i nomi dei file interni.
+- La voce 88 (27/11/2026, chiusura totale, versione 2.0.0) non cambia nessun numero pubblicato; è stata scritta prima
+  in questo elenco pubblico (l'elenco privato si ferma alla 87 a quella data).
 - Nelle voci, «pubblicato» vuol dire caricato nel repository dello studio, allora privato: niente era stato reso
   pubblico.
 - Due rami di lavoro paralleli hanno usato lo stesso numero 44: nell'elenco unito il calendario FOMC si chiama
   **44-FI**. Le voci 43 e 44 descrivono lo stesso difetto (lo zigzag), scritto una volta su ciascun ramo; il numero di
   riferimento è il 44. C'è anche una **nota senza numero** (convenzione del DMI/ADX), riportata dopo la 44-FI.
-- Il numero 70 è stato usato da un ramo e saltato da un altro (vedi voce 71): da 1 a 87 non ci sono buchi né
+- Il numero 70 è stato usato da un ramo e saltato da un altro (vedi voce 71): da 1 a 88 non ci sono buchi né
   doppioni.
 - In coda c'è il **registro degli errori degli agenti** (dal 16/09/2026), unito all'elenco privato il 21/11/2026:
   qui ne riporto i conteggi.
@@ -1215,6 +1217,33 @@ applicata a tutti) sono raccontati nell'archivio privato (`quadro_ricerca/docs/C
   come a un lato, mentre la fonte usa un intervallo a due lati; con la lettura a due lati la stessa formula dà circa 5-8 %
   (8,0 % con 8 000 operazioni, 5,2 % con 6 667).
 - Anche nell'elenco privato, voce 87, scritta lo stesso giorno (versione 1.3.1 dello studio).
+
+## Voce 88 — 27/11/2026 · chiusura totale: scostamenti dichiarati
+
+- Nessun numero pubblicato cambia. L'esito (nessuna prova eseguita, nessun dato comprato, clausola di chiusura scattata)
+  non dipende da questi scostamenti.
+- (1) Il validator, ricalcolando con codice proprio la potenza dei blocchi B e C, ha trovato tre scarti oltre 10 punti,
+  nessuno decisivo (rapporto, sezione 8.12): la potenza lorda delle uscite senza decadimento (76-77 % contro 90,8 %); la
+  cella più favorevole fra quelle mai eseguite della mappa dei margini (una riga diversa da quella che il piano
+  assumeva: 19,8 % contro 0,83 % senza decadimento, 0,37 % col metro della casa); e una delle sedici strategie del
+  catalogo con più serie indipendenti (41,5 % contro 1,8 %). Tutte restano sotto il 60 % col metro; il verdetto del
+  validator è «decisioni confermate, tre scarti elencati», non un CONFIRMED pieno. Il filtro sulla sicurezza senza
+  decadimento sta sulla soglia (59,96-61,4 % secondo la deviazione usata), non 0,04 punti sotto; decide il metro (0,68 %).
+- (2) Nei file delle quote al minuto un gruppo di righe va dal 2022-04 al 2025-03: la libreria lo decodifica e il filtro
+  di lettura scarta le righe dal 2024-01-01 prima di ogni calcolo. Nessun dato 2024-2025 è stato usato (ultimo istante
+  letto 2023-12-31).
+- (3) La vendita di volatilità (O3) non è stata rifatta, per decisione della sessione di lavoro; la tabella dei broker
+  non è stata usata nei conti (la regola dei costi ammette solo il listino di Interactive Brokers e il file dei costi).
+- (4) La delega ha riaperto uno studio che il piano del progetto dava chiuso; la contraddizione è scritta nel registro
+  delle decisioni del piano. Il tetto di spesa della delega era vuoto e valeva la regola dei 20 euro; non si è speso
+  niente.
+- (5) Il registro pubblico ora si costruisce da quello privato con un'esclusione: il privato contiene, oltre alle 38
+  righe della chiusura totale, 23 righe descrittive del Progetto 2 (fase 1 e torneo dei metodi, un progetto successivo
+  fuori da questo studio), e lo script di costruzione le toglie per prefisso di campagna con un conteggio atteso (opzione
+  nuova); le prime 7 356 righe sono identiche a quelle della versione 1.3.1. `ledger/method_coverage.csv` copre ancora le
+  112 campagne del 14/11, non le 21 aggiunte dopo. Le quattro domande del blocco C contano 20 celle nel registro (la
+  versione a 13,5 anni della prova sull'esposizione è una sensibilità della sua cella, non una cella).
+- Non ancora nell'elenco privato: questa voce è scritta prima qui.
 
 ---
 

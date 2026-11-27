@@ -9,14 +9,14 @@ on several markets, verified on data not used to choose it. The plan and the man
 of a retail client of a broker, 10 000-15 000 Swiss francs (CHF) and micro futures contracts, as a condition; from 17/11
 capital is reported apart; in version 1.1 of the study (24/11) the author specifies that the figure was an example of a
 realistic account, not a ceiling (section 1). The research closed on 20/11/2026; version 1.0 of this study is of 22/11,
-version 1.1 (the exam trial of the "when") of 24/11, version 1.2 (corrections, no number changed) of 25/11, version 1.2.1 (wording and order-of-magnitude costs after the final review, no result changed) of 26/11, version 1.3.0 (the extension of 26/11, no trial run) of 26/11 and version 1.3.1 (final: a reading of the scenario rows, the declared deviations of the last campaign in erratum 87, no number changed) of 27/11. The work moved from a neural-network chain on gold (phase 1, an LSTM: long short-term memory
+version 1.1 (the exam trial of the "when") of 24/11, version 1.2 (corrections, no number changed) of 25/11, version 1.2.1 (wording and order-of-magnitude costs after the final review, no result changed) of 26/11, version 1.3.0 (the extension of 26/11, no trial run) of 26/11 and version 1.3.1 (final: a reading of the scenario rows, the declared deviations of the last campaign in erratum 87, no number changed) of 27/11 and version 2.0.0 (the total closure: broker comparison, options with real prices, coverage map; no earlier number changed) of 27/11. The work moved from a neural-network chain on gold (phase 1, an LSTM: long short-term memory
 network) to a staged pre-registered pipeline with gradient-boosted trees (GBM: gradient boosting machine) on the
 Nasdaq-100, S&P 500 and gold micro futures (MNQ, MES, MGC), studied on the corresponding full-size contracts (NQ, ES,
 GC) (phase 2), and then to other futures, crypto, options and non-price information. The method grew stricter along the way: of the 112
 campaigns registered by 14/11/2026, 88 had a plan sealed before the numbers, 46 had a power calculation or a
 positive control written before the measurement, and a separate validator issued the verdict in 24; the full method
-was in force only from 11-12/11/2026. The trials are recorded in a ledger: 7 356 rows in 127 campaigns, 4 117 of them
-with a p-value, from 29/08/2026 to 26/11/2026, with known gaps. From 09/10/2026 futures costs come from one file of
+was in force only from 11-12/11/2026. The trials are recorded in a ledger: 7 394 rows in 133 campaigns, 4 117 of them
+with a p-value, from 29/08/2026 to 27/11/2026, with known gaps. From 09/10/2026 futures costs come from one file of
 official broker and exchange price lists.
 
 **Main conclusions.** No net edge was found with these means: no directional rule passed the gain criterion of its own
@@ -29,7 +29,7 @@ new data on the Nasdaq and the S&P 500 (AUC 0.886-0.895; on gold the trial does 
 simple hour-plus-volatility rule by less than a useful margin, and the period had been touched by nearby trials, so
 even this is a research hypothesis. The only certified rule, a long
 position sized to a volatility target, passes its criterion on ES and touches it on gold, but earns less than simply
-staying long. With more capital and full-size contracts (the first, the S&P 500, from about 62 000 francs) there is no measurable edge with the data in house: none of the three best candidates could even be examined (report, 8.10). The study does not show that an edge cannot exist; it says what was not found, with which data, costs and
+staying long. With more capital and full-size contracts (the first, the S&P 500, from about 62 000 francs) there is no measurable edge with the data in house: none of the three best candidates could even be examined (report, 8.10). The last step, on 27/11 (version 2.0.0), closed every remaining line: with the cheapest broker a Swiss resident can use, nothing changes (exchange fees and the spread are the same for everyone); options at real prices were not bought, because the chance of detecting an effect was below 0.1 % (the rule asks for 40 % before buying anything); and all 112 lines of the coverage map now have a state: 54 tested, 39 too weak to be examined (the calculation is attached), 19 out of reach (the reason and the cost are attached). **With the means of a private individual, up to 250 000 francs, no net edge was found, and the study is closed.** It reopens only with new data or a documented change in costs. What we know, what we do not know and what cannot be known with these means are in the report, sections 8.12 and 8.13. The study does not show that an edge cannot exist; it says what was not found, with which data, costs and
 capital, and what was never tried (details in sections 4 and 6 below).
 
 > **Related repository.**
@@ -288,7 +288,7 @@ full-size S&P 500 fits, from about 88 000 gold, from about 115 000 the Nasdaq (r
 | 7-10 | entry and exit, position size, adaptivity, final judgement | never run | [closure](reports/2026-10_to_11/goal_train_closure_change_of_ground.md) |
 | whole system on MNQ | complete intraday system, 2020-2023 | −28 029 USD net, p 0.81, power 8 % | [summary](reports/2026-10_to_11/night_mnq_intraday_system.md) |
 
-The same table for phase 1 is in section 4; the table of all 127 campaigns, with counts and verdicts, is
+The same table for phase 1 is in section 4; the table of all 133 campaigns, with counts and verdicts, is
 [`ledger/campaign_summary.md`](ledger/campaign_summary.md), and the index of the campaign summaries is
 [`reports/README.md`](reports/README.md).
 
@@ -343,8 +343,8 @@ trend on 20-30 markets (not operable with this capital), real option prices (rep
 | folder | content |
 |---|---|
 | [`report/`](report/) | the research report ([English](report/RESEARCH_REPORT.md), [Italian original](report/RAPPORTO_DI_RICERCA.md)), [verified references](report/VERIFIED_REFERENCES.md), figures |
-| [`ledger/`](ledger/README.md) | the public ledger of the trials (7 356 rows), campaign summaries, method-coverage table, builders |
-| [`errata/`](errata/ERRATA.md) | the errors recorded from 11/10/2026, numbered 1-87, plus the case of 31/08 and the counts of the agent error log of September, with their effect on the numbers (English and Italian) |
+| [`ledger/`](ledger/README.md) | the public ledger of the trials (7 394 rows), the map of the 112 lines (`coverage_map.csv`), campaign summaries, method-coverage table, builders |
+| [`errata/`](errata/ERRATA.md) | the errors recorded from 11/10/2026, numbered 1-88, plus the case of 31/08 and the counts of the agent error log of September, with their effect on the numbers (English and Italian) |
 | [`phase1_lstm/`](phase1_lstm/README.md) | code of the LSTM chain, switched off, with the story of the look-ahead error |
 | [`pipeline/`](pipeline/README.md) | code of the staged pre-registered pipeline, one README per stage, a synthetic example |
 | [`reports/`](reports/README.md) | English summaries of the 112 campaigns registered by 14/11, written before 18/11 for an earlier draft (some carry older cost figures; the report and the ledger prevail) |

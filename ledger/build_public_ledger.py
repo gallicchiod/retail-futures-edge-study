@@ -229,7 +229,14 @@ def main() -> int:
     parser.add_argument("--archive-root", required=True, help="folder that holds the private repositories")
     parser.add_argument("--out", required=True, type=Path, help="public ledger.csv to write")
     parser.add_argument("--expect-sha256", default=None, help="expected sha256 of the private ledger")
+    parser.add_argument("--exclude-campaign-prefix", action="append", default=[],
+                        help="drop the rows whose campaign starts with this text (a follow-up project that is not "
+                             "part of the study); repeatable; needs --expect-excluded")
+    parser.add_argument("--expect-excluded", type=int, default=None,
+                        help="exact number of rows the exclusion must drop (the build stops otherwise)")
     args = parser.parse_args()
+    if bool(args.exclude_campaign_prefix) != (args.expect_excluded is not None):
+        sys.exit("--exclude-campaign-prefix and --expect-excluded go together")
 
     try:
         source_sha = sha256_file(args.source)
@@ -244,6 +251,12 @@ def main() -> int:
 
     if header != list(COLUMN_MAP):
         sys.exit(f"unexpected header: {header}")
+    if args.exclude_campaign_prefix:
+        i_camp = header.index("campagna")
+        kept = [r for r in rows if not any(r[i_camp].startswith(x) for x in args.exclude_campaign_prefix)]
+        if len(rows) - len(kept) != args.expect_excluded:
+            sys.exit(f"exclusion dropped {len(rows) - len(kept)} rows, expected {args.expect_excluded}")
+        rows = kept
     if any(len(r) != len(header) for r in rows):
         sys.exit("a row has the wrong number of fields")
 

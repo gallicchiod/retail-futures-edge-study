@@ -283,7 +283,7 @@ rows of the 64 (report, section 8.8).
 ### An effect changes once it is known
 
 A rule found in historical data tends to weaken afterwards, for two reasons that add up. Part of it was never there:
-it was selected among many trials (the study counts its own: 7 356 rows, and 93 226 configurations in phase 1 alone).
+it was selected among many trials (the study counts its own: 7 394 rows, and 93 226 configurations in phase 1 alone).
 The rest is traded away by those who read about it. On 97 published stock-return predictors, returns are 26 % lower
 out of sample and 58 % lower after publication (McLean and Pontiff, 2016); the drift before Federal Reserve
 announcements largely disappeared after 2015 (Kurov, Wolfe and Gilbert, 2021). Almost all this evidence is on stocks;
@@ -305,5 +305,5 @@ ledger (report, section 10.4).
 | staged pipeline | gold, S&P 500, Nasdaq-100, with oil, 10-year note, euro and bitcoin as cross markets | [`pipeline/`](../pipeline/README.md) |
 | wide campaigns | 49 futures in six classes; commodities; crypto on exchanges; options on gold and on indices; stock and bond ETFs | [campaign table](../ledger/campaign_summary.md) |
 
-The ledger counts 2 350 trials on the gold perimeter, 1 351 on the Nasdaq and 1 013 on the S&P 500 in the cumulative N,
-the exam trial of 24/11, phase 0 of Project 2 (25/11) and the extension of 26/11 included ([`ledger/`](../ledger/README.md)).
+The ledger counts 2 363 trials on the gold perimeter, 1 362 on the Nasdaq and 1 021 on the S&P 500 in the cumulative N,
+the exam trial of 24/11, phase 0 of Project 2 (25/11), the extension of 26/11 and the total closure of 27/11 included ([`ledger/`](../ledger/README.md)).

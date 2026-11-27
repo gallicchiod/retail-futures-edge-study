@@ -11,15 +11,15 @@ micro; dal 17/11 il capitale si riporta a parte; nella versione 1.1 dello studio
 cifra era un esempio di conto realistico, non un tetto (sezione 1). La ricerca si è chiusa il 20/11/2026; la versione
 1.0 di questo studio è del 22/11, la 1.1 (la prova d'esame del quando) del 24/11, la 1.2 (correzioni, nessun numero
 cambiato) del 25/11, la 1.2.1 (formulazione e costi come ordine di grandezza dopo la revisione finale, nessun
-risultato cambiato) del 26/11, la 1.3.0 (l'estensione del 26/11, nessuna prova eseguita) del 26/11 e la 1.3.1 (definitiva: una lettura delle righe dello scenario, gli scostamenti dichiarati dell'ultima campagna nell'errata 87, nessun numero cambiato) del 27/11. Il lavoro è passato da una catena di reti
+risultato cambiato) del 26/11, la 1.3.0 (l'estensione del 26/11, nessuna prova eseguita) del 26/11 e la 1.3.1 (definitiva: una lettura delle righe dello scenario, gli scostamenti dichiarati dell'ultima campagna nell'errata 87, nessun numero cambiato) del 27/11 e la 2.0.0 (la chiusura totale: confronto dei broker, opzioni con prezzi veri, mappa di copertura; nessun numero precedente cambiato) del 27/11. Il lavoro è passato da una catena di reti
 neurali sull'oro (fase 1, una LSTM: rete a memoria lunga e breve, *long short-term memory*) a una pipeline a stadi con
 piani sigillati e alberi a potenziamento del gradiente (GBM, *gradient boosting machine*) sui micro future di
 Nasdaq-100, S&P 500 e oro (MNQ, MES, MGC), studiati sui contratti grandi corrispondenti (NQ, ES, GC) (fase 2), e poi ad
 altri future, alle cripto, alle opzioni e alle informazioni diverse dal prezzo. Il metodo è diventato più severo lungo il percorso: delle 112
 campagne registrate fino al 14/11/2026, 88 avevano un piano sigillato prima dei numeri, 46 una potenza o un controllo
 positivo scritti prima della misura, e in 24 il verdetto l'ha dato un validatore separato; il metodo intero è in
-vigore solo dall'11-12/11/2026. Le prove sono annotate in un registro: 7 356 righe in 127 campagne, 4 117 con un valore
-p, dal 29/08/2026 al 26/11/2026, con lacune note. Dal 09/10/2026 i costi dei future vengono da un solo file con i
+vigore solo dall'11-12/11/2026. Le prove sono annotate in un registro: 7 394 righe in 133 campagne, 4 117 con un valore
+p, dal 29/08/2026 al 27/11/2026, con lacune note. Dal 09/10/2026 i costi dei future vengono da un solo file con i
 listini ufficiali del broker e della borsa.
 
 **Conclusioni principali.** Con questi mezzi non è stato trovato nessun guadagno netto: nessuna regola direzionale ha
@@ -31,7 +31,7 @@ tutta orologio e volatilità recente, e il verso che lo accompagna non paga il c
 sul periodo d'esame 2024-2025, tenuto chiuso dalla pipeline, quel modello regge su dati nuovi sul Nasdaq e sull'S&P 500
 (AUC 0,886-0,895; sull'oro la prova non decide), ma lì batte una regola semplice d'orario più volatilità di meno di un
 margine utile, e il periodo era stato toccato da prove vicine, quindi anche questo è un'ipotesi di ricerca. L'unica regola certificata, una posizione lunga scalata su una volatilità bersaglio,
-passa il suo criterio su ES e lo tocca sull'oro, ma rende meno del semplice restare lunghi. Con più capitale e contratti interi (il primo, l'S&P 500, da circa 62 000 franchi) non c'è un margine misurabile con i dati in casa: nessuna delle tre candidate migliori si poteva nemmeno esaminare (rapporto, 8.10). Lo studio non dimostra che
+passa il suo criterio su ES e lo tocca sull'oro, ma rende meno del semplice restare lunghi. Con più capitale e contratti interi (il primo, l'S&P 500, da circa 62 000 franchi) non c'è un margine misurabile con i dati in casa: nessuna delle tre candidate migliori si poteva nemmeno esaminare (rapporto, 8.10). L'ultimo passo, il 27/11 (versione 2.0.0), ha chiuso tutte le linee rimaste: con il broker più economico che un residente svizzero può usare non cambia niente (le tasse di borsa e lo spread sono uguali per tutti); le opzioni a prezzi veri non sono state comprate, perché la probabilità di scoprire un effetto era sotto lo 0,1 % (la regola ne chiede il 40 % prima di comprare qualunque cosa); e tutte le 112 linee della mappa di copertura hanno ora uno stato: 54 provate, 39 troppo deboli per essere esaminate (con il calcolo allegato), 19 fuori portata (con il motivo e il costo). **Con i mezzi di un privato, fino a 250 000 franchi, non è stato trovato nessun guadagno netto, e lo studio è chiuso.** Si riapre solo con un dato nuovo o con un cambiamento di costi documentato. Che cosa sappiamo, che cosa non sappiamo e che cosa non si può sapere con questi mezzi è nel rapporto, sezioni 8.12 e 8.13. Lo studio non dimostra che
 un vantaggio non possa esistere: dice che cosa non è stato trovato, con quali dati, costi e capitale, e che cosa non è
 mai stato provato (dettagli nelle sezioni 4 e 6 sotto).
 
@@ -298,7 +298,7 @@ tiene un S&P 500 intero, da circa 88 000 l'oro, da circa 115 000 il Nasdaq (rapp
 | 7-10 | entrata e uscita, dimensione della posizione, adattività, giudizio finale | mai eseguiti | [chiusura](reports/2026-10_to_11/goal_train_closure_change_of_ground.md) |
 | sistema intero su MNQ | sistema intraday completo, 2020-2023 | −28 029 USD netti, p 0,81, potenza 8 % | [sintesi](reports/2026-10_to_11/night_mnq_intraday_system.md) |
 
-La stessa tabella per la fase 1 è nella sezione 4; la tabella di tutte le 127 campagne, con conteggi e verdetti, è
+La stessa tabella per la fase 1 è nella sezione 4; la tabella di tutte le 133 campagne, con conteggi e verdetti, è
 [`ledger/campaign_summary.md`](ledger/campaign_summary.md), e l'indice delle sintesi delle campagne è
 [`reports/README.md`](reports/README.md). Le sintesi delle campagne sono in inglese.
 
@@ -355,8 +355,8 @@ l'esame 2024-2025 per verso, ampiezza e sistema (sull'esame è stato provato sol
 | cartella | contenuto |
 |---|---|
 | [`report/`](report/) | il rapporto di ricerca ([italiano, originale](report/RAPPORTO_DI_RICERCA.md); [traduzione inglese](report/RESEARCH_REPORT.md)), i [riferimenti verificati](report/RIFERIMENTI_VERIFICATI.md), le figure |
-| [`ledger/`](ledger/README.md) | il registro pubblico delle prove (7 356 righe), i riassunti delle campagne, la tabella di copertura del metodo, i costruttori |
-| [`errata/`](errata/ERRATA.it.md) | gli errori annotati dall'11/10/2026, numerati da 1 a 87, più il caso del 31/08 e i conteggi del registro degli errori degli agenti di settembre, con il loro effetto sui numeri (inglese e italiano) |
+| [`ledger/`](ledger/README.md) | il registro pubblico delle prove (7 394 righe), la mappa delle 112 linee (`coverage_map.csv`), i riassunti delle campagne, la tabella di copertura del metodo, i costruttori |
+| [`errata/`](errata/ERRATA.it.md) | gli errori annotati dall'11/10/2026, numerati da 1 a 88, più il caso del 31/08 e i conteggi del registro degli errori degli agenti di settembre, con il loro effetto sui numeri (inglese e italiano) |
 | [`phase1_lstm/`](phase1_lstm/README.md) | il codice della catena LSTM, spenta, con la storia dell'uso del futuro |
 | [`pipeline/`](pipeline/README.md) | il codice della pipeline a stadi con piani sigillati, un README per stadio, un esempio sintetico |
 | [`reports/`](reports/README.md) | riassunti in inglese delle 112 campagne registrate fino al 14/11, scritti prima del 18/11 per una bozza precedente (alcuni hanno costi vecchi; prevalgono il rapporto e il registro) |

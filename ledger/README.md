@@ -1,7 +1,7 @@
 # The trial ledger
 
 `ledger.csv` is the register of the trials (cells) of the project whose rows are dated from 2026-08-29 to
-2026-11-26: **7 356 rows, 127 campaigns, 4 117 rows with a p-value** (counts redone on this file on 2026-11-26; its
+2026-11-27: **7 394 rows, 133 campaigns, 4 117 rows with a p-value** (counts redone on this file on 2026-11-27; its
 gaps are listed below and in section 10.4 of `report/RESEARCH_REPORT.md`, Italian original `report/RAPPORTO_DI_RICERCA.md`). The date of a row is the date of its source record
 (run manifest, first commit of a result file, last update of a registry entry, task date of the research-office
 database: `pipeline_pulita/research/ledger_riconciliazione.md:178-180, :393, :395-396`), not a registration date; the
@@ -28,12 +28,15 @@ stops before the opening have no rows, because the sealed plan (Annex G, in the 
 rebuild, of 2026-11-21, had 7 311 rows from the private file with sha256
 `9852c96d1595b7527474787004f3a3775bb150ad1dab0ba60434ad3ef77c2b95`, and the first 7 311 rows are unchanged.
 
+**The 38 rows added on 2026-11-27** (version 2.0.0) are the total closure (report, section 8.12): 12 candidate rules of the broker comparison, 6 rows for O1 and O2 on three markets, and the 20 cells of the four questions of block C (exits, confidence filter, exposure, combination), all with an empty p and inside the cumulative N. The private ledger also holds 23 descriptive rows of Project 2 (phase 1 monthly allocation and the tournament of methods, 14 + 9 rows), appended on 2026-11-27 before them: they are not part of this study and are not in the public file. The first 7 356 rows of the public file are identical to the 2026-11-26 version (checked with `cmp`: the new file begins with the old one); the redaction removed 20 values of `potenza_netta_*` and 12 of `effetto_bps` from the new rows (rule of 2026-11-22). The rebuild of 2026-11-27 has public sha256 `0acd7967e63faa402360658de903bd9446fbc61c92b53f76e302113b182da0d1`.
+
 | file | what it is |
 |---|---|
-| `ledger.csv` | the ledger, English column names, values as in the private file except the cost keys removed from the JSON cells (below); sha256 `d59257f026aa56abc9ba76e576ecaf11f9ab6d2d4a8699124a53cad8ed3794d1` |
+| `ledger.csv` | the ledger, English column names, values as in the private file except the cost keys removed from the JSON cells (below); sha256 `0acd7967e63faa402360658de903bd9446fbc61c92b53f76e302113b182da0d1` |
 | `build_public_ledger.py` | builds `ledger.csv` from the private ledger and runs the checks below |
-| `campaign_summary.csv`, `campaign_summary.md` | one row per campaign (127): counts from the ledger, verdict from the cited source |
-| `method_coverage.csv` | per campaign, whether a plan was sealed, power was written before the data and a separate validator gave the verdict; it covers the **112 campaigns of 2026-11-14** (7 280 rows), not the 15 added later (left as it is on 2026-11-24 and on 2026-11-26; report, section 3.2) |
+| `campaign_summary.csv`, `campaign_summary.md` | one row per campaign (133): counts from the ledger, verdict from the cited source |
+| `method_coverage.csv` | per campaign, whether a plan was sealed, power was written before the data and a separate validator gave the verdict; it covers the **112 campaigns of 2026-11-14** (7 280 rows), not the 21 added later (left as it is on 2026-11-24, 2026-11-26 and 2026-11-27; report, section 3.2) |
+| `coverage_map.csv` | the 112 lines of the coverage map at the total closure of 2026-11-27 (id, chapter, line in Italian and English, state, reason in Italian): 54 proved, 39 not examinable, 19 out of reach (report, section 8.12 and appendix H) |
 | `build_campaign_summary.py`, `campaign_annotations.json` | the script that writes the summary, and the hand-curated part it reads |
 
 All paths written in this folder that are not inside the public repository (for example
@@ -87,7 +90,7 @@ Counts in the last column come from the public file (`csv.DictReader`, non-blank
 ## How the public file was built
 
 `build_public_ledger.py --source <archive>/estensione/research/ledger.csv --archive-root <archive> --out
-ledger/ledger.csv --expect-sha256 7c92f33b…4a38` does the following and stops on any failure:
+ledger/ledger.csv --expect-sha256 7c92f33b…4a38` does the following and stops on any failure (from the 2026-11-27 rebuild the source is `chiusura_totale/research/ledger.csv`, 7 417 rows, sha256 `103972a389a43578ff740cf0e4ad1ef006adcb73e2ede995c205ed9b60b06fb8`, and the 23 descriptive rows of Project 2 in it are dropped before step 1 by the options `--exclude-campaign-prefix` and `--expect-excluded 23`, the build stopping if the count differs):
 
 1. checks the sha256 of the private ledger and its 14-column header;
 2. renames the columns (table above);
@@ -141,8 +144,8 @@ Kept although the name matches: `lordo_*` (gross), `sigma_bps`, `mde80_bps` (vol
 the hypothetical-cost scenarios `ipotetico_2bps`, `ipotetico_4bps`, `ipotetico_6bps`, the counts
 `anni_netti_positivi_su5` and `quota_righe_con_costo`, the Sharpe ratios `sharpe_netto` and `sharpe_eccesso` (kept by the `sha` prefix rule; the cost cannot be recovered from them without the volatility, which is not published per row), and the sha256 of the cost files (`sha256_COSTI_IBKR`, ...).
 The redaction leaves rows, campaigns, dates, instruments, p-values and the N per perimeter unchanged (checked at every
-rebuild; on 2026-11-26: 7 356 rows, 127 campaigns, 4 117 rows with a p; rows per perimeter NQ 1 353, ES 1 015, GC
-2 352, of which 1 351, 1 013 and 2 350 in the cumulative N), and `campaign_summary.csv` and `campaign_summary.md` are
+rebuild; on 2026-11-27: 7 394 rows, 133 campaigns, 4 117 rows with a p; rows per perimeter NQ 1 364, ES 1 023, GC
+2 365, of which 1 362, 1 021 and 2 363 in the cumulative N), and `campaign_summary.csv` and `campaign_summary.md` are
 rebuilt with `--strict` on the redacted file. The removed values stay in the private ledger.
 
 **The author's name inside values.** Ledger values are identifiers and are kept as in the private file, so the first
@@ -237,9 +240,9 @@ with p = 1 (they enlarge N and lower the rank-1 threshold). The perimeter rule, 
 
 | perimeter | instrument values counted | N on the final ledger |
 |---|---|---:|
-| NQ | `NQ`, `MNQ`, `ES/NQ`, `MES, MNQ` | **1 353** (1 351 in the cumulative N) |
-| ES | `ES`, `MES`, `ES/NQ`, `MES, MNQ`, `gold_mgc, MES`, `MES, MGC`, `gold_mgc, MES, GLD (retest)`, `RTY/ES` | **1 015** (1 013) |
-| GC | `GC`, `MGC`, `gold_mgc`, `gold_mgc (gold_def2)`, `gold_mgc (gold_def2, banco causale)`, `GLD, GC, MGC`, `ORO`, `gold_mgc, MES`, `MES, MGC`, `gold_mgc, MES, GLD (retest)`, `GC/SI` | **2 352** (2 350) |
+| NQ | `NQ`, `MNQ`, `ES/NQ`, `MES, MNQ` | **1 364** (1 362 in the cumulative N) |
+| ES | `ES`, `MES`, `ES/NQ`, `MES, MNQ`, `gold_mgc, MES`, `MES, MGC`, `gold_mgc, MES, GLD (retest)`, `RTY/ES` | **1 023** (1 021) |
+| GC | `GC`, `MGC`, `gold_mgc`, `gold_mgc (gold_def2)`, `gold_mgc (gold_def2, banco causale)`, `GLD, GC, MGC`, `ORO`, `gold_mgc, MES`, `MES, MGC`, `gold_mgc, MES, GLD (retest)`, `GC/SI` | **2 365** (2 363) |
 
 The three numbers are recounted on the public file by `build_campaign_summary.py`. The reconciliation note gives the
 counts after the MNQ night of 15/11 (`pipeline_pulita/research/ledger_riconciliazione.md:586`, "NQ 1 109 → 1 334,
@@ -253,12 +256,12 @@ number), the cumulative Holm of appendix E of the report does not (number in bra
 alpha 0.05 is 0.05 / N (for NQ 0.05 / 1 351 ≈ 3.70·10⁻⁵). Rows that name an instrument in a free-text form (for example `ES,NQ,GC,CL,6E (+RTY per P3b)`) are outside every
 perimeter; this is the source of the 1 334 / 1 336 difference above.
 
-The union of the three perimeters holds **4 708** rows (12 rows sit in two perimeters, so the three counts sum to
-4 720). It is a lower bound of the rows that concern the three underlyings. Of the other 2 648 rows, 405 have an empty
+The union of the three perimeters holds **4 740** rows (12 rows sit in two perimeters, so the three counts sum to
+4 752). It is a lower bound of the rows that concern the three underlyings. Of the other 2 654 rows, 405 have an empty
 `instrument` field (216 cells of the never-run multi-asset verification, 189 rows of the September registry and of
 October studies); the rest are on other futures, crypto assets, ETFs and option or volatility indices, or name gold,
 ES or NQ under names the exact-match rule skips (for example `gold_data (XAU spot)`, gold options, mixed rows). The two
-campaigns that never ran hold 280 rows (216 + 64). These figures were recounted on the 7 356-row file on 2026-11-26 (on the 7 320-row file of 2026-11-24 the union was 4 681 and the
+campaigns that never ran hold 280 rows (216 + 64). These figures were recounted on the 7 394-row file on 2026-11-27 (on the 7 356-row file of 2026-11-26 the union was 4 708 and the sum 4 720; on the 7 320-row file of 2026-11-24 the union was 4 681 and the
 sum 4 693; on the 7 311-row file of 2026-11-21, 4 672 and 4 684);
 the 7 280-row version had been recounted by the number-check script of the superseded English paper (private archive; checks N82 and N96). The commands that recount the
 main figures from this folder alone are in appendix E of `report/RAPPORTO_DI_RICERCA.md`.

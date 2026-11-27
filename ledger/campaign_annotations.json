@@ -888,5 +888,47 @@
   "verdict": "non esaminabile per potenza (not examinable for power): 0.07-2.1 %; block 4 not started; closure clause triggered",
   "verdict_source": "estensione/research/estensione/ultima_campagna/B3_ESITO.md",
   "public_summary": "none (results in report/RAPPORTO_DI_RICERCA.md, sections 8.10 and 8.11)"
+ },
+ "chiusura totale 27/11 · blocco A · candidata dello scenario del broker · non esaminabile per potenza": {
+  "gloss": "Total closure, block A: twelve rules that turn slightly positive when the broker commission is set to zero",
+  "what_was_tried": "Arithmetic on the 1 349 recorded gross results with the broker commission removed (a lower bound valid for any broker; exchange fees and the one-tick spread kept), then the power of the twelve rules that turn slightly positive (nine full-size, three micro), computed by the proposer and by the validator with their own code",
+  "verdict": "non esaminabile per potenza (not examinable for power): 0.002-0.012 % for all twelve, which is the power of a zero effect; with the cheapest broker nothing changes",
+  "verdict_source": "chiusura_totale/research/chiusura_totale/a_broker/A_SCENARIO.md; chiusura_totale/research/chiusura_totale/a_broker/a3_proposer/A3_POTENZA.md; chiusura_totale/research/chiusura_totale/a_broker/a3_validator/A3_VALIDATOR.md",
+  "public_summary": "none (results in report/RAPPORTO_DI_RICERCA.md, section 8.12)"
+ },
+ "chiusura totale 27/11 · blocco B · opzioni · non esaminabile per potenza (non si compra)": {
+  "gloss": "Total closure, block B: buying a straddle (a call plus a put) only at the alarms of the 'when', on S&P 500, Nasdaq and gold",
+  "what_was_tried": "Power before buying, with the number of alarms known from the pipeline and the straddle return variance from the literature: O1 (straddle at the alarm against a straddle at the same hour on random sessions) and O2 (net after costs) on three markets; the option data were not bought (rule: below 40 % power, no purchase)",
+  "verdict": "non esaminabile per potenza (not examinable for power): O1 0.02-0.09 % and O2 below 0.01 % in the central scenario; about 20 000 alarm sessions per market would be needed for 40 %, against 414-917 with an expiry in the day; nothing bought, 0 EUR spent; validator recomputation agrees",
+  "verdict_source": "chiusura_totale/research/chiusura_totale/b_opzioni/B_POTENZA.md; chiusura_totale/research/chiusura_totale/validator_bc/VERDICT.md",
+  "public_summary": "none (results in report/RAPPORTO_DI_RICERCA.md, section 8.12)"
+ },
+ "chiusura totale 27/11 · blocco C · Q1 · non esaminabile per potenza": {
+  "gloss": "Total closure, block C, question Q1: smart exits (fixed stop, take profit, trailing stop, triple barrier) with a 50 % entry",
+  "what_was_tried": "Power of 4 exits on MNQ, MES and MGC (12 cells), 2019-05..2023-12, free quotes already held; generous continuation effect from the literature",
+  "verdict": "non esaminabile per potenza (not examinable for power): net power 0.0 % in all 12 cells, gross 4.1 % after the sealed yardstick (90.8 % without decay, only under a generous assumption); the best exit adds at most 0.47 bps against 0.88-2.17 bps per round trip",
+  "verdict_source": "chiusura_totale/research/chiusura_totale/c_copertura/potenza/C_POTENZA.md; chiusura_totale/research/chiusura_totale/validator_bc/VERDICT.md",
+  "public_summary": "none (results in report/RAPPORTO_DI_RICERCA.md, section 8.12)"
+ },
+ "chiusura totale 27/11 · blocco C · Q2 · non esaminabile per potenza": {
+  "gloss": "Total closure, block C, question Q2: a filter on the confidence of the signal applied to the simple rules",
+  "what_was_tried": "Power of keeping the stronger half of the days of the last-half-hour rule on MNQ, MES and MGC (3 cells)",
+  "verdict": "non esaminabile per potenza (not examinable for power): MNQ 0.68 %, MES 0.38 %, MGC 0.0 % after the yardstick; without decay 59.96 % on MNQ, 0.04 points under the threshold; validator 59.98 %",
+  "verdict_source": "chiusura_totale/research/chiusura_totale/c_copertura/potenza/C_POTENZA.md; chiusura_totale/research/chiusura_totale/validator_bc/VERDICT.md",
+  "public_summary": "none (results in report/RAPPORTO_DI_RICERCA.md, section 8.12)"
+ },
+ "chiusura totale 27/11 · blocco C · Q3 · non esaminabile per potenza": {
+  "gloss": "Total closure, block C, question Q3: exposure that rises when volatility rises",
+  "what_was_tried": "Power of volatility-proportional against volatility-targeted exposure on ES and GC daily (2 cells)",
+  "verdict": "non esaminabile per potenza (not examinable for power): power at most equal to the significance level; the literature says the rule worsens the Sharpe ratio",
+  "verdict_source": "chiusura_totale/research/chiusura_totale/c_copertura/potenza/C_POTENZA.md; chiusura_totale/research/chiusura_totale/validator_bc/VERDICT.md",
+  "public_summary": "none (results in report/RAPPORTO_DI_RICERCA.md, section 8.12)"
+ },
+ "chiusura totale 27/11 · blocco C · Q4 · non esaminabile per potenza": {
+  "gloss": "Total closure, block C, question Q4: the combination of many simple rules",
+  "what_was_tried": "Power of the equal-weighted average of the simple rules on MNQ, MES and MGC (3 cells)",
+  "verdict": "non esaminabile per potenza (not examinable for power): MNQ 0.11 %, MES 0.03 %, MGC negative after the yardstick; without decay 17.9 % at most",
+  "verdict_source": "chiusura_totale/research/chiusura_totale/c_copertura/potenza/C_POTENZA.md; chiusura_totale/research/chiusura_totale/validator_bc/VERDICT.md",
+  "public_summary": "none (results in report/RAPPORTO_DI_RICERCA.md, section 8.12)"
  }
 }

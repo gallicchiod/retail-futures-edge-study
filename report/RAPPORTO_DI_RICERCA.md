@@ -1,6 +1,6 @@
 # Esiste un guadagno netto per un privato sui future micro? Uno studio con piani sigillati
 
-*Versione 1.3.1 del 27/11/2026, definitiva (aggiunge alla sezione 8.10 una lettura delle 7 righe col limite inferiore sopra zero, il controllo di potenza in più fra gli scostamenti dichiarati e l'errata 87; nessun numero cambiato), 1.3.0 del 26/11/2026 (aggiunge l'estensione del 26/11: sezioni 8.10 e 8.11, righe nuove nella mappa di copertura della sezione 8.1 e nell'appendice D; conteggi del registro aggiornati con le 36 righe del 25-26/11; nessun risultato precedente cambiato), 1.2.1 del 26/11/2026 (formulazione dopo la revisione finale; tre costi scritti come ordine di grandezza; nessun risultato cambiato), 1.2 del 25/11/2026 (1.1 del 24/11/2026, 1.0 del 22/11/2026), studio chiuso; che cosa cambia nella 1.1 è nelle errata 82-84, e la 1.1 aggiunge la prova d'esame del «quando» sul 2024-2025 (sezione 8.9); la 1.2 non cambia nessun numero: completa le errata in un elenco unico 1-85 e aggiunge l'elenco delle fonti dei listini (`docs/PRICE_LIST_SOURCES.md`). Titolo inglese: «Is there a net edge for a retail trader in micro futures? A pre-registered study». Il registro conta 7 356 righe di prova [N1].*
+*Versione 2.0.0 del 27/11/2026, completa (aggiunge la chiusura totale: sezioni 8.12 e 8.13, appendice H, righe nuove nella mappa di copertura della sezione 8.1 e nell'appendice D, errata 88; nessun numero precedente cambiato), 1.3.1 del 27/11/2026, definitiva (aggiunge alla sezione 8.10 una lettura delle 7 righe col limite inferiore sopra zero, il controllo di potenza in più fra gli scostamenti dichiarati e l'errata 87; nessun numero cambiato), 1.3.0 del 26/11/2026 (aggiunge l'estensione del 26/11: sezioni 8.10 e 8.11, righe nuove nella mappa di copertura della sezione 8.1 e nell'appendice D; conteggi del registro aggiornati con le 36 righe del 25-26/11; nessun risultato precedente cambiato), 1.2.1 del 26/11/2026 (formulazione dopo la revisione finale; tre costi scritti come ordine di grandezza; nessun risultato cambiato), 1.2 del 25/11/2026 (1.1 del 24/11/2026, 1.0 del 22/11/2026), studio chiuso; che cosa cambia nella 1.1 è nelle errata 82-84, e la 1.1 aggiunge la prova d'esame del «quando» sul 2024-2025 (sezione 8.9); la 1.2 non cambia nessun numero: completa le errata in un elenco unico 1-85 e aggiunge l'elenco delle fonti dei listini (`docs/PRICE_LIST_SOURCES.md`). Titolo inglese: «Is there a net edge for a retail trader in micro futures? A pre-registered study». Il registro conta 7 394 righe di prova [N1].*
 
 **Autore:** Dennis Gallicchio
 
@@ -33,7 +33,7 @@ contratti grandi corrispondenti; nel corso del lavoro la domanda si è allargata
 opzioni e a informazioni diverse dal prezzo.
 
 La risposta, dentro il perimetro del progetto, è che **non è stato trovato nessun vantaggio netto**. Il registro delle
-prove conta 7 356 righe in 127 campagne, di cui 4 117 con un valore p, datate dal 29/08/2026 al 26/11/2026 [N1] [N2]. Le 112
+prove conta 7 394 righe in 133 campagne, di cui 4 117 con un valore p, datate dal 29/08/2026 al 27/11/2026 [N1] [N2]. Le 112
 campagne registrate fino al 14/11 si raggruppano in 47 famiglie (una famiglia riunisce le righe di una stessa linea di lavoro, come le raggruppa
 la tabella dei lordi del 19/11) [C239] e nei 12 capitoli della mappa di copertura (sezione 8.1). Nessuna regola
 direzionale ha passato il criterio di guadagno della propria campagna; alcune misure del verso sono state confermate
@@ -57,13 +57,13 @@ dati settoriali, un passaggio finale di copertura e un'ultima campagna sui contr
 250 000 franchi) non ha eseguito nessuna prova: quasi tutte le domande sono state chiuse per potenza sotto il 60 %; il
 verso dai volumi a 5 minuti arrivava al 62 % ma i suoi dati costavano 30-60 volte il budget, quindi è stato chiuso per
 il budget; per ADX, DMI e flussi degli ETF la potenza non si poteva calcolare; e la clausola di chiusura sigillata prima
-è scattata (sezioni 8.10 e 8.11) [N202] [N203].
+è scattata (sezioni 8.10 e 8.11) [N202] [N203]. La chiusura totale del 27/11 (confronto dei broker, opzioni con prezzi veri, mappa di copertura al 100 %) non ha eseguito nessuna prova e non ha comprato dati: con il broker più economico non cambia niente; le opzioni hanno una potenza sotto lo 0,1 % (la regola chiede il 40 % per comprare); delle 112 linee della mappa 54 sono provate, 39 non esaminabili e 19 fuori portata, nessuna senza stato; la clausola sigillata prima scatta, e la sezione 8.13 dice che cosa sappiamo, che cosa no e che cosa non si può sapere con questi mezzi (sezioni 8.12 e 8.13) [N206] [N210].
 
 Il progetto lascia tre cose che possono servire ad altri: un registro delle prove, compresi i fallimenti e le celle
 dichiarate e mai eseguite, con le sue lacune dichiarate (sezione 10.4); un metodo (piani sigillati prima dei numeri,
 controlli con esito noto, controllo dell'uso del futuro anche sui prezzi d'ingresso e d'uscita, correzione cumulata per
 le prove multiple, potenza minima, ricalcolo interno con codice separato); e un elenco degli errori. Al 21/11/2026
-l'elenco privato ha 81 voci numerate [N10], e le errata pubbliche (`errata/ERRATA.md`, in inglese e in italiano) le riportano tutte, più le voci 82-84 della versione 1.1 e la voce 85, che riguarda solo il progetto successivo (Progetto 2) e non cambia nessun numero stampato in questo rapporto (le righe dello sweep di M59 nel registro pubblico sono calcolate con le colonne congelate, errata 83), e le voci 86 e 87 dell'estensione (sezione 8.10), che non cambiano nessun numero pubblicato; nel registro degli errori degli agenti, tenuto dal 16 al 18/09 con un'organizzazione dei ruoli precedente a quella
+l'elenco privato ha 81 voci numerate [N10], e le errata pubbliche (`errata/ERRATA.md`, in inglese e in italiano) le riportano tutte, più le voci 82-84 della versione 1.1 e la voce 85, che riguarda solo il progetto successivo (Progetto 2) e non cambia nessun numero stampato in questo rapporto (le righe dello sweep di M59 nel registro pubblico sono calcolate con le colonne congelate, errata 83), e le voci 86 e 87 dell'estensione (sezione 8.10) e la voce 88 della chiusura totale (sezione 8.12), che non cambiano nessun numero pubblicato; nel registro degli errori degli agenti, tenuto dal 16 al 18/09 con un'organizzazione dei ruoli precedente a quella
 descritta qui, 55 righe su 65 indicano come scopritore l'agente di validazione [N134]. Il caso più istruttivo è del 31/08/2026: un risultato certificato
 internamente come guadagno era prodotto da un prezzo d'ingresso preso 59 secondi prima che l'informazione che lo
 sceglieva esistesse [N100].
@@ -226,6 +226,7 @@ primo commit il 16/03/2025 [N157].
 | 19-20/11 | informazioni diverse dal prezzo (posizioni CFTC, calendari, curve) [N34] | nessuna prova con potenza sufficiente; ricerca chiusa il 20/11 |
 | 24/11 | prova d'esame del quando sul 2024-2025, autorizzata dall'autore dopo la chiusura [N169] | su Nasdaq e S&P 500 il modello regge su dati nuovi, ma batte la regola orario più volatilità di meno del margine utile; sull'oro la prova non decide (sezione 8.9) |
 | 26/11 | estensione: volumi degli scambi, verso a giorni-mesi, passaggio di copertura, ultima campagna su contratti interi e capitale [N194] | nessuna prova eseguita: chiuse per potenza sotto il 60 %, per il budget dei dati (volumi a 5 minuti) o perché la potenza non si poteva calcolare; la clausola di chiusura scatta (sezioni 8.10 e 8.11) |
+| 27/11 | chiusura totale: confronto dei broker, opzioni con prezzi veri, mappa di copertura a 112 linee [N206] | nessuna prova eseguita, nessun dato comprato (0 euro): con il broker più economico non cambia niente, le opzioni hanno potenza sotto lo 0,1 %, 54 linee provate, 39 non esaminabili, 19 fuori portata; la clausola scatta (sezioni 8.12 e 8.13) |
 
 ### 2.5 I due repository pubblici
 
@@ -280,11 +281,11 @@ Il criterio è stato reso operativo con quattro strumenti, introdotti per gradi.
    sufficiente, insufficiente o non scritta.
 3. **Correzione per le prove multiple sul registro cumulato.** Ogni valore p si giudica contro tutte le prove già fatte
    sullo stesso sottostante, non solo contro quelle della sua campagna (sezione 6.5). Alla fine del progetto il
-   perimetro del Nasdaq conta 1 351 prove, quello dell'S&P 500 1 013 e quello dell'oro 2 350 [N8]; la soglia della
-   prima prova, al 5 %, scende così a 3,70·10⁻⁵, 4,94·10⁻⁵ e 2,13·10⁻⁵ [N9]. Nella versione 1.0 del 22/11 i perimetri
+   perimetro del Nasdaq conta 1 362 prove, quello dell'S&P 500 1 021 e quello dell'oro 2 363 [N8]; la soglia della
+   prima prova, al 5 %, scende così a 3,67·10⁻⁵, 4,90·10⁻⁵ e 2,12·10⁻⁵ [N9]. Nella versione 1.0 del 22/11 i perimetri
    erano 1 335, 1 006 e 2 343; la prova d'esame del 24/11 ha aggiunto tre righe per perimetro (1 338, 1 009, 2 346), e
    nella versione 1.3.0 la Fase 0 del Progetto 2 (25/11) ne ha aggiunte quattro per perimetro e l'estensione del 26/11
-   nove sul Nasdaq.
+   nove sul Nasdaq; la chiusura totale del 27/11 ne ha aggiunte 11, 8 e 13 (sezione 8.12).
 4. **Periodi chiusi.** Gli anni dal 2024-01-01 al 2025-09-26 erano riservati come esame finale, da aprire una sola volta
    e solo dall'autore; i dati dal 28/09/2025 erano una seconda conferma [N40]. Fino alla chiusura nessuno dei due è stato
    aperto, perché nessuna prova è arrivata fin lì; il 24/11 l'autore ha aperto l'esame una volta, per il solo modello del
@@ -791,7 +792,7 @@ nessuna di verso; 14 passavano già alla chiusura del 22/11, e le altre 8 sono l
   sei dell'S&P 500 solo fino a 1 023; con N una volta e mezza quello del registro sarebbero passate 9 righe, con N doppio
   5 [N125]. Il conto non è stato rifatto con le righe della prova d'esame.
 - **Tre perimetri soli.** La correzione cumulata è stata fatta sui tre sottostanti principali, che contengono almeno
-  4 708 delle 7 356 righe [N114]. Le prove sulle cripto, sugli altri future, sui fondi quotati e sulle opzioni non hanno
+  4 740 delle 7 394 righe [N114]. Le prove sulle cripto, sugli altri future, sui fondi quotati e sulle opzioni non hanno
   un perimetro cumulato, e qualcuna passa la correzione della propria campagna: per esempio il verso del bitcoin a
   orizzonti brevi nell'esplorazione larga (sezione 8.1, capitolo I) [N78].
 - **Un conto in parte retrospettivo.** Il cumulato per sottostante è un cancello solo dall'11/11 [N52]; per le prove
@@ -998,7 +999,7 @@ I ruoli hanno girato su modelli diversi: i ruoli di progettazione e di controllo
 su un modello intermedio, e per i sigilli, i verdetti finali e le revisioni il modello più capace disponibile; quando
 quel modello non era disponibile per esaurimento dei crediti, il compito è stato rilanciato su un modello di ripiego e il
 ripiego è stato scritto nel rapporto (così anche nella prova d'esame del 24/11, tutta su Opus 5.5: sezione 8.9). La
-colonna del modello nel registro è riempita solo dal 21/10 in poi, per 3 403 righe [N112]: per le prove precedenti nessuna fonte lo registra. A titolo d'esempio, l'ultima campagna con prove di
+colonna del modello nel registro è riempita solo dal 21/10 in poi, per 3 441 righe [N112]: per le prove precedenti nessuna fonte lo registra. A titolo d'esempio, l'ultima campagna con prove di
 strategia, del 19/11, ha consumato circa 6,33 milioni di token dei sottoagenti [N66]. Il tempo di lavoro e la spesa in
 denaro (dati, abbonamenti, uso dei modelli) non sono contabilizzati nel loro insieme: alcuni riassunti delle campagne
 riportano singoli acquisti di dati o tetti di spesa, ma non esiste un totale; il consumo in token è registrato solo per
@@ -1033,10 +1034,13 @@ quella domanda, non è stato provato.
 | **M · Estensione: giorni-mesi** (26/11) [N196] [N198] | c'è un verso a giorni-mesi su storie lunghe che batte il restare lunghi? | solo potenza: tendenza, rotazione di settori e paesi, ADX e DMI sui dati French dal 1926 e su indici lunghi | 7 righe, 0 eseguite | chiusa per potenza; ADX, DMI e flussi ETF non calcolabili | 12 settori con correlazione 0,83: un secolo vale 1,2-1,4 mercati indipendenti; effetto ridotto al 42 % | insufficiente: G1 1,2 % (38,5 % senza decadimento), le altre al più 1,3 % | ADX e DMI con massimi e minimi (nessuna fonte gratuita); ETF dagli anni '90 |
 | **M · Estensione: passaggio di copertura** (26/11) [N197] | quali linee restano senza prova, e se ne potrebbe fare una? | 35 linee riviste: stato, motivo, che cosa serve, costo | 0 | nessuna linea al 60 % di potenza; nessuna prova proposta | dati a pagamento, o potenza troppo bassa alla soglia cumulata | insufficiente: la più vicina, i flussi settimanali degli ETF, circa 38 % solo nel caso più ottimista, e non causale | le 35 linee del passaggio |
 | **M · Estensione: contratti interi e capitale** (26/11) [N200] [N201] [N202] | con capitale fino a 250 000 franchi e contratti interi, una regola già misurata paga? | costi e capitale per contratto; scenario su 1 424 lordi registrati; potenza di 3 candidate | 3 righe, 0 eseguite (lo scenario non è una prova) | 313 righe su 1 349 con netto positivo nel punto, nessuna aveva passato il proprio criterio; 3 candidate non esaminabili; clausola di chiusura scattata | il contratto intero risparmia una frazione di punto base sugli indici; gli effetti delle candidate sono 2,8-5,6 volte sotto quello che serve per il 60 % | insufficiente: 0,07-2,1 % | il periodo d'esame 2024-2025 (blocco 4 non partito) |
+| **M · Chiusura totale: broker** (27/11) [N207] [N208] | con il broker più economico accessibile a un residente svizzero, qualche regola già misurata diventa profittevole? | tabella dei costi dei broker (documentazione); ricalcolo-scenario con commissione zero su 1 349 lordi registrati; potenza di 12 candidate | 12 righe, 0 eseguite (il ricalcolo non è una prova) | con il broker più economico non cambia niente: 36 righe cambiano segno (al massimo +0,6 punti base), nessuna aveva passato il proprio criterio; 12 candidate non esaminabili | le tasse di borsa e lo spread sono uguali per tutti e la commissione vale circa un decimo di punto base | insufficiente: 0,002-0,012 % | le cripto (accesso svizzero non verificato, spread non pubblicato); i broker USA con paese non verificato |
+| **M · Chiusura totale: opzioni** (27/11) [N209] | uno straddle comprato solo agli allarmi del «quando» paga dopo i costi reali? la vendita di volatilità resta positiva con prezzi veri? | solo potenza prima di comprare: O1 e O2 su tre mercati; preventivi delle fonti | 6 righe, 0 eseguite | non si compra (0 euro); O1 e O2 non esaminabili | servirebbero circa 20 000 sessioni d'allarme per mercato contro 414-917 | insufficiente: O1 0,02-0,09 %, O2 sotto 0,01 % | la vendita di volatilità al netto dei costi delle code (voci non nel file dei costi) |
+| **M · Chiusura totale: copertura** (27/11) [N210] [N211] [N212] | ogni linea dello studio ha uno stato? | 112 linee con stato, motivo e fonte; potenza delle quattro domande mai provate (uscite, filtro, esposizione, combinazione) | 20 righe, 0 eseguite | 54 provate, 39 non esaminabili, 19 fuori portata, 0 senza stato; clausola scattata | effetti di letteratura sotto il costo, o potenza sotto il 60 % | insufficiente: nessuna al 60 % col metro (il filtro sulla sicurezza, 59,96 % senza decadimento) | le 19 linee fuori portata (appendice H) |
 | **Z · Mai eseguite** [N82] | — | celle dichiarate nei piani e mai eseguite | 283 righe senza data, più 1 sigillata e mai lanciata | contano nell'N con p = 1 | dati non in casa o nessun mercato selezionato | — | — |
 
 Le righe sono riprese, in forma abbreviata, dalla mappa di copertura del progetto e dalla sua aggiunta del 20/11; le
-quattro righe «M» sono aggiunte nella versione 1.3.0 dall'estensione del 26/11 (sezione 8.10). In
+quattro righe «M» dell'estensione sono aggiunte nella versione 1.3.0 (sezione 8.10) e le tre della chiusura totale nella 2.0.0 (sezione 8.12). In
 alcuni punti le fonti non concordano sul conteggio (per esempio la prova «dal quando al sistema» dichiara 506 prove, il
 registro ne ha 503 con un p su 1 072 righe, il verdetto parla di 494 righe con un p nei blocchi decisivi) [N4]; il
 rapporto riporta il numero del registro dove c'è e segnala la differenza nel file di accompagnamento.
@@ -1744,6 +1748,250 @@ del contratto intero e quello del micro, una fascia di una frazione di punto bas
 dal progetto è stata trovata con un lordo in quella fascia che avesse passato il proprio criterio. Una riapertura dal
 lato dei costi richiederebbe quindi un cambiamento documentato dei listini, non soltanto più capitale.
 
+### 8.12 Chiusura totale (27/11/2026)
+
+**Aggiunta della versione 2.0.0 (27/11/2026).** Il 27/11 l'autore ha dato un'ultima delega, con l'obiettivo di chiudere
+lo studio **senza più dubbi**: ogni linea della mappa di copertura doveva finire in uno di tre stati, **provata** (con
+verdetto), **non esaminabile** (con il calcolo della potenza allegato) o **fuori portata** (con il motivo e il costo per
+farla), e nessuna linea doveva restare senza stato. La delega aveva tre blocchi: il confronto dei broker (A), le opzioni
+con prezzi veri (B) e la copertura al 100 % (C). Le regole erano quelle del resto dello studio: piani sigillati, potenza
+prima dei dati, costi solo dal file dei costi, validator con codice proprio, stesso registro e correzione cumulata; dati a
+pagamento solo con preventivo e doppia conferma, tetto di 20 euro (il campo della delega era vuoto); il 2024-2025
+chiuso. Una prova senza potenza si dichiara descrittiva e si sigilla dopo la revisione. La **clausola** fu scritta e
+sigillata prima di ogni lavoro (27/11/2026, 20:18:51 UTC) [N206]:
+
+> Se nessuna prova di questa delega passa il suo criterio, lo studio è chiuso in modo definitivo per i mezzi di un
+> privato, fino a 250.000 franchi, con i broker disponibili a un residente svizzero. Si riapre solo con un dato nuovo o
+> un cambiamento di costi documentato.
+
+Insieme alla clausola fu scritto l'esito atteso: la clausola probabilmente scatta, perché le tasse di borsa e
+regolatorie dei future sono le stesse per ogni broker, perché gli allarmi del «quando» sono poche centinaia per mercato e
+perché i rendimenti degli straddle hanno una varianza altissima. «Passa il suo criterio» vuol dire verdetto CONFIRMED del
+validator su un piano sigillato; una linea «non esaminabile» o «fuori portata» non passa.
+
+**In una frase.** Nessuna prova è stata eseguita e nessun dato è stato comprato (0 euro su 20): con il broker più
+economico non cambia niente; le opzioni non si comprano perché la potenza è sotto lo 0,1 %; delle 112 linee della mappa
+54 sono provate, 39 non esaminabili e 19 fuori portata, nessuna senza stato. **La clausola scatta.**
+
+**Chi ha fatto che cosa.** Esecuzione e mappa: Sonnet 5.5; proposer e validator: Opus 5.5, con codice separato per i due
+calcoli di potenza; revisione critica della versione finale a parte. Il validator ha ricalcolato le potenze dei blocchi A,
+B e C: le decisioni sono tutte confermate, con tre scarti oltre 10 punti elencati sotto fra i limiti [N208] [N212].
+
+#### Blocco A: confronto dei broker
+
+*La domanda:* con il broker più economico accessibile a un residente svizzero, qualche regola già misurata diventa
+profittevole? La tabella dei costi per giro viene dai listini ufficiali consultati il 27/11 (pagine salvate con la loro
+impronta) ed è **documentazione, non entra nei conti**: per la regola dei costi del progetto i conti usano solo il listino
+di Interactive Brokers e le tasse di borsa del file dei costi [N207]. I link e le date di consultazione sono in `docs/BROKER_PRICE_LISTS_20261127.md`.
+
+| broker | accetta un residente svizzero? | commissione per lato sui future | nota |
+|---|---|---|---|
+| Interactive Brokers (IB UK) | sì (è il listino usato dal progetto) | micro 0,25 $, interi 0,85 $; scaglioni fino a 0,10 $ e 0,25 $ oltre 20 000 contratti al mese | l'unico usato nei conti |
+| Saxo Bank Switzerland | sì | «da 1 $»; la tabella non si legge senza JavaScript | tasse di borsa escluse |
+| Swissquote | sì | 1,99 $ con minimo 5 $ per ordine | un micro paga il minimo |
+| Dukascopy | sì, ma non offre future CME | – | escluso |
+| NinjaTrader, Tradovate, AMP, TradeStation, Optimus | **non verificato** (nessuna pagina letta elenca la Svizzera) | da 0,09 $ (NinjaTrader, piano a vita) a 1,75 $ | il più economico pubblicato è NinjaTrader |
+| Cripto: Binance, Kraken, banche svizzere | in parte | 0,1-1 % per lato, cioè 15-200 punti base per giro | Coinbase e Sygnum non leggibili (errore 403) |
+
+Le tasse di borsa e regolatorie sono le stesse per ogni broker e, sui micro, pesano più della commissione. Lo spread non è
+pubblicato da nessun broker.
+
+*Il ricalcolo-scenario* (aritmetica su 1 349 risultati lordi già salvati, non una prova, fuori dalla correzione): il
+limite inferiore valido per **qualunque** broker toglie la sola commissione del broker, lasciando tasse di borsa e spread
+al pavimento di un tick. Sui contratti interi questo risparmia circa 0,09 punti base per giro (al massimo 0,6), sui
+micro circa 0,08. Le righe con netto positivo nel punto passano da 313 a 349: **36 cambiano segno**, tutte da poco
+negative a poco positive (al massimo +0,6 punti base), e **nessuna aveva passato il proprio criterio statistico**.
+
+*Le candidate.* Dodici regole diventano appena positive: nove sui contratti interi, tre sui micro, con effetti da +0,01 a
++0,22 punti base. La potenza, calcolata dal proposer e dal validator con codice proprio e con le regole dell'ultima
+campagna (effetto per operazione, operazioni non sovrapposte nel 2019-2023, deviazione incondizionata, soglia di Holm sul
+registro cumulato), è **dallo 0,002 % allo 0,012 %**, cioè quella di un effetto nullo; l'effetto che servirebbe per il
+60 % è da 14 a 715 volte quello dello scenario. La combinazione più generosa che il validator ha provato arriva al 18 %
+(tutte le sovrapposizioni contate come indipendenti, vietato dalle regole). Le 12 candidate sono **non esaminabili**
+[N208]. Due regole cripto (K.6 e K.7) tornano positive con la sola commissione zero, ma erano già state smentite dal
+confronto con il nullo, il bitcoin non è negoziabile per un privato di IB UK, e lo spread cripto non è pubblicato: sono
+elencate, non provate.
+
+**Esito del blocco A: con il broker più economico non cambia niente.**
+
+#### Blocco B: opzioni con prezzi veri
+
+*La domanda:* comprare uno straddle (una call e una put alla moneta) solo nei momenti di allarme del «quando» paga dopo i
+costi reali? E la vendita di volatilità, il cui premio il capitolo H aveva stimato, resta positiva con prezzi veri?
+
+*Le fonti.* Il formato minimo per la prova è la quota al minuto delle opzioni alla moneta con scadenza in giornata. La
+fonte più economica è lo stesso fornitore già usato per i future (opzioni su future CME, a consumo): circa 51 dollari per
+i tre mercati nello scenario centrale, ma solo un preventivo vero col fornitore lo conferma; le opzioni su SPX, XSP, QQQ
+e GLD di altri fornitori costano 40-600 dollari o più [N209].
+
+*La potenza prima di comprare.* Ipotesi, scritte prima: **O1**, straddle comprato al primo allarme del giorno e tenuto
+fino alla scadenza, contro uno straddle comprato alla stessa ora in sessioni a caso; **O2**, lo stesso straddle, netto dopo
+i costi. Effetto di O1 dalla letteratura (Saretto 2005: il lungo-corto sugli straddle rende il 12,9 % al mese, l'8,8 %
+dopo i costi; il lato comprato vale circa la metà, ridotto al 42 % dopo la pubblicazione); effetto di O2 dalla
+letteratura sullo 0DTE (Almeida, Freire e Hizmeri 2025: rendimenti medi **negativi**). Sessioni con una scadenza in
+giornata nel 2019-2023: 917 su S&P 500, 646 su Nasdaq, 414 su oro; allarmi circa 7 per sessione.
+
+| mercato | O1, scenario centrale | O1, prudente | O1, senza decadimento | O2, centrale | sessioni d'allarme per il 40 % (O1) |
+|---|---|---|---|---|---|
+| S&P 500 | 0,09 % | 0,03 % | 2,0 % | sotto 0,01 % | circa 20 300 |
+| Nasdaq | 0,05 % | 0,02 % | 0,8 % | sotto 0,01 % | circa 21 000 |
+| oro | 0,02 % | sotto 0,01 % | 0,2 % | sotto 0,01 % | circa 22 600 |
+
+La regola della delega è che sotto il 40 % di potenza **non si compra**: il periodo minimo utile alla potenza non esiste
+con i dati che esistono (servirebbero circa 80 anni di scadenze giornaliere). Nessuna fonte, a nessun prezzo, avrebbe
+dato potenza. **Non si è comprato niente: 0 euro.** O1 e O2 sono «non esaminabili» su tutti e tre i mercati. Due
+combinazioni informative superano il 40 % (O1 su S&P 500 al 41,7 %; O2 su S&P 500 senza spese al 69,5 %), ma mettono
+insieme le scelte più favorevoli e nessuna difendibile come scenario (con le spese O2 scende al 27 %); la regola decide
+sullo scenario centrale. Il validator ha ricalcolato le sessioni, la soglia e la deviazione dello straddle: stessi numeri
+[N212].
+
+*La vendita di volatilità (O3).* Con prezzi veri e gratuiti esistono solo gli indici Cboe (condor e farfalla con le ali
+comprate), già provati il 10/09: FALSIFIED, con un Sharpe negativo da quando esistono davvero. La versione al netto dei
+costi delle code richiede le voci delle opzioni nel file dei costi, che può scrivere solo l'autore: non si è rifatta e la
+linea resta fuori portata. La potenza dell'O3 con gli straddle (informativa) dipende quasi solo dalla grandezza vera del
+premio di varianza a un giorno, su cui la letteratura non concorda: nello scenario centrale resta sotto il 40 %.
+
+**Esito del blocco B: non si compra, nessuna prova.**
+
+#### Blocco C: copertura al 100 %
+
+*La mappa.* Le linee dello studio (capitoli A-M, le cose non provate della sezione 8.4 e le 35 linee del passaggio di
+copertura) sono 112; a ognuna è assegnato uno solo di tre stati, con il motivo e la fonte. L'elenco completo è
+nell'appendice H [N210].
+
+| stato | linee |
+|---|---:|
+| provata (esiste un verdetto o una misura salvata, come lo scrive la fonte) | 54 |
+| non esaminabile (c'è il calcolo di potenza, sotto il 60 % col metro della casa) | 39 |
+| fuori portata (dati, permessi, capitale, tempo o broker; con il costo o il motivo) | 19 |
+| **totale** | **112** |
+
+**Linee senza stato: 0.** Una «provata» senza potenza vale per lo studio «non rilevata», non «falsa» (sezione 10.3). Le
+linee «fuori portata» sono dati a pagamento (volumi degli scambi, 630-1 265 dollari contro 20 euro; massimi e minimi a
+storia lunga; opzioni dei dealer), l'alta frequenza sotto il secondo e il libro completo, le cripto non negoziabili da un
+privato di IB UK, i periodi chiusi (2024-2025, conferma dal 28/09/2025) e gli eventi di coda che nessun dato misura.
+
+*Le scelte dell'autore.* La mappa elenca anche le sedici cose che l'autore ha escluso per scelta, con la data (per esempio
+l'acquisto dei volumi degli scambi, 26/11; il libro completo e l'alta frequenza sotto il secondo, 26/11; il verso
+intraday dai prezzi, 12/11; il pilota del flusso degli ordini, 16/11; il 2024-2025 chiuso salvo autorizzazione scritta,
+prova per prova). Sono vincoli di perimetro, non risultati.
+
+*Le cinque domande.* Per ognuna delle cinque domande che l'autore aveva posto nelle ultime settimane la mappa dice dove è
+stata misurata; per le quattro mai provate come linea a sé la potenza è stata calcolata prima di ogni dato, con i dati
+gratuiti già in casa (quote al minuto dei tre micro, 2019-05 → 2023-12), il costo del giro e l'effetto di letteratura
+ridotto al 42 % [N211]:
+
+| domanda | dove era già stata provata | potenza (col metro; senza decadimento) | stato |
+|---|---|---|---|
+| uscite intelligenti (stop, take profit, inseguimento, tripla barriera) con un ingresso al 50 % | sei prove indirette, tutte negative (sezione 8.7 e capitolo D); mai come linea a sé | netta 0,0 % in tutte le 12 celle; lorda 4,1 % (90,8 % solo con una continuazione generosa a ogni mezz'ora, che la letteratura non documenta); l'uscita migliore aggiunge al più 0,47 punti base contro 0,9-2,2 di costo | non esaminabile |
+| filtro sulla sicurezza del segnale sulle regole semplici | sul GBM (stadio 6: 0 su 32) e su un caso cripto, mai sulle semplici | MNQ 0,68 % (59,96 % senza decadimento), MES 0,38 % (51,9 %), MGC negativo | non esaminabile |
+| più esposizione quando la volatilità sale | l'opposto (ridurla) è provato: volatilità bersaglio, sezione 8.3 | al più il livello di significatività: la letteratura dà l'effetto di segno contrario | non esaminabile |
+| combinazione di molte regole semplici | come sistema adattivo (0 su 168) e sistema completo (−28 029 dollari), sezione 8.6 e capitolo B | MNQ 0,11 % (17,9 %), MES 0,03 % (10,8 %), MGC negativo | non esaminabile |
+| prezzi stimati invece che veri | in H4 (opzioni dal VIX), I5 (bitcoin con costi di Binance e il future CME come proxy) e nella prova a contratti interi (spread al pavimento di un tick); da verificare i prezzi delle opzioni sull'oro di H1 | – | elenco |
+
+Il filtro sulla sicurezza è il caso al filo: senza decadimento sta **sulla** soglia del 60 % (59,96 % per il proponente,
+59,98 % per il validator, 61,4 % se si usa la deviazione delle sole operazioni tenute), ma col metro della casa è lo
+0,68 %. Non si cambia metro dopo aver visto la tabella: è lo stesso caso della composita del capitolo L. Le altre
+linee «non esaminabili» che mancavano del calcolo (la cella più favorevole delle 216 mai eseguite della mappa dei margini,
+lo squilibrio dei compratori aggressivi sulle cripto, le quote del libro, le sedici strategie del catalogo) hanno ora la
+potenza calcolata: la più alta è 1,3 % col metro e 41 % senza decadimento.
+
+**Esito del blocco C: nessuna prova da eseguire; 112 linee, ognuna con uno stato.**
+
+#### Il registro
+
+Le prove proposte e chiuse per potenza entrano nel registro, perché la correzione cumulata conta tutto: 12 candidate del
+blocco A, 6 righe di O1 e O2 (tre mercati), 20 celle delle quattro domande del blocco C (12 + 3 + 2 + 3), cioè **38 righe**
+con p vuoto, dentro l'N cumulato; il registro privato passa da 7 379 a 7 417 righe. Il registro pubblico, che non
+contiene le 23 righe descrittive del Progetto 2 (un progetto successivo, fuori da questo studio), passa da 7 356 a 7 394
+righe, con le prime 7 356 identiche [N213]. L'N cumulato per perimetro sale a 1 362 sul Nasdaq, 1 021 sull'S&P 500 e
+2 363 sull'oro (appendice E); le righe che passano Holm restano 22.
+
+#### Che cosa questo capitolo non dice, e gli scostamenti dichiarati
+
+- **Il validator ha trovato tre scarti oltre 10 punti**, nessuno decisivo [N212]: la potenza lorda senza decadimento delle
+  uscite è 76-77 % contro 90,8 % del piano (un errore Monte Carlo amplificato dalla soglia); la cella più favorevole
+  delle 216 mai eseguite non è la riga che il piano assumeva ma un'altra (19,8 % contro 0,83 % senza decadimento, e 0,37 %
+  col metro); con la deviazione implicita di più serie indipendenti, una delle sedici strategie del catalogo (C3) sale
+  da 1,8 % al 41,5 %. Tutte restano sotto il 60 % col metro della casa, quindi le decisioni sono confermate; il verdetto
+  del validator è «decisioni confermate, tre scarti elencati», non un CONFIRMED pieno.
+- **Dati 2024-2025 dentro i file, non usati**: nei file delle quote al minuto un gruppo di righe va da aprile 2022 a
+  marzo 2025; la libreria lo decodifica e le righe dal 2024-01-01 sono scartate dal filtro in lettura prima di ogni
+  calcolo. L'ultimo istante letto è il 31/12/2023.
+- **O3 non è stata rifatta** per decisione della sessione di lavoro; la tabella dei broker non è usata nei conti.
+- **Nessun piano sigillato** oltre alla clausola, perché nessuna prova è partita; la bozza del piano delle opzioni resta
+  bozza.
+- **La delega ha riaperto uno studio** che il piano del progetto dava chiuso (errata 88).
+- Le potenze dipendono da effetti di letteratura applicati a un solo mercato o a un solo orizzonte, generosi per
+  costruzione: **una potenza bassa è una chiusura solida, una potenza alta non lo sarebbe.**
+
+**Fonti delle etichette nuove** (nell'archivio privato, cartella `chiusura_totale/research/chiusura_totale/`): [N206]
+`CLAUSOLA_CHIUSURA_TOTALE.md` (sha256 `14498a4f…`), [N207] `a_broker/A_TABELLA_BROKER.md` e `A_SCENARIO.md`, [N208]
+`a_broker/a3_proposer/A3_POTENZA.md` e `a3_validator/A3_VALIDATOR.md`, [N209] `b_opzioni/B_FONTI_PREVENTIVO.md` e
+`B_POTENZA.md`, [N210] `c_copertura/C_MAPPA_COPERTURA.md`, [N211] `c_copertura/potenza/C_POTENZA.md`, [N212]
+`validator_bc/VERDICT.md`, [N213] `research/ledger.csv` (sha256 `103972a3…`). Il costo di un giro è dato qui solo come
+ordine di grandezza (sezione 5.4).
+
+### 8.13 Cosa sappiamo, cosa non sappiamo, cosa non si può sapere con questi mezzi
+
+Questa sezione riassume l'intero studio, dalla versione 1.0 a questa, in tre elenchi. «Questi mezzi» vuol dire: un
+privato con un capitale fino a 250 000 franchi, i broker accessibili a un residente svizzero, i dati già in casa (future
+CME, quote al minuto, qualche serie cripto e di opzioni), e un tetto di spesa per i dati di 20 euro.
+
+**Cosa sappiamo** (misurato, con potenza e verdetto, dentro il perimetro):
+
+- Su barre di un minuto e quote al primo livello, ai costi di un privato su micro future (Nasdaq, S&P 500, oro) e sui
+  contratti interi corrispondenti, nel 2019-2023, **nessuna regola direzionale dentro la giornata passa il proprio
+  criterio di guadagno**; dove il lordo è positivo, il costo lo supera o il criterio statistico non passa (sezioni 5b e
+  8.7).
+- Il modello del «quando» misura bene dove cade un movimento, ma è quasi tutto orologio e volatilità; sul periodo
+  d'esame regge su dati nuovi per Nasdaq e S&P 500 e batte di meno del margine utile la regola semplice d'orario più
+  volatilità (sezione 8.9).
+- Il premio per vendere volatilità esiste ma è un premio per il rischio, non un vantaggio distinguibile da zero a un anno
+  (capitolo H).
+- Un broker diverso non cambia il risultato: le tasse di borsa e lo spread, uguali per tutti, pesano quanto o più della
+  commissione; togliere tutta la commissione sposta i netti di circa un decimo di punto base (sezione 8.12, blocco A).
+- Un capitale maggiore non cambia il risultato: il contratto intero costa meno per dollaro di nozionale, ma una frazione
+  di punto base (sezioni 8.8, 8.10 e 8.11).
+- L'unica regola che ha passato un criterio, il lungo con rischio regolato sull'S&P 500 (oro al limite), è esposizione al
+  mercato, non un vantaggio; non è eseguibile come certificata con 10 000-15 000 franchi (sezione 8.3).
+- Ogni numero positivo che resta è una misura o una descrizione: 22 righe passano la correzione cumulata, e sono tutte
+  misure del momento in cui arriva un movimento o della volatilità.
+
+**Cosa non sappiamo** (la domanda è aperta, ma si potrebbe rispondere con più dati, più tempo o più budget; per ogni
+linea la mappa dice quanto costerebbe):
+
+- Se i volumi degli scambi aggiungono verso al micro Nasdaq a 5 minuti: la potenza era 62 %, ma i dati costavano 630-1 265
+  dollari contro 20 euro e l'acquisto non è stato autorizzato (linea M1-V5v).
+- Se un effetto piccolo esiste nelle strategie con potenza inferiore al 60 %: 39 linee (appendice H, stato «non
+  esaminabile»). Non sono smentite, sono **non rilevabili** con 5 anni di dati e con la soglia cumulata.
+- Che cosa dicono i periodi chiusi: il 2024-2025 (già toccato da prove vicine) e il periodo dal 28/09/2025, aperti solo
+  con l'autorizzazione scritta dell'autore.
+- Come si comportano le opzioni a un giorno con prezzi veri, sugli indici e sull'oro: non sono state comprate perché ne
+  servirebbero circa 80 anni; una prova descrittiva su un solo mercato costerebbe circa 16-18 dollari nello scenario centrale, da confermare con un preventivo vero.
+- Gli effetti di strategie che il progetto non ha provato per scelta dell'autore (sedici esclusioni, appendice H e sezione
+  8.12).
+
+**Cosa non si può sapere con questi mezzi** (l'informazione manca nei dati, nel tempo o nella scala, e nessun budget da
+privato la comprerebbe):
+
+- Se un vantaggio **piccolo** (qualche decimo di punto base per operazione) esiste su un solo mercato: servirebbero
+  decine o centinaia di anni di storia con la stessa struttura di mercato (per un effetto di 0,03-0,2 punti base servirebbe
+  un effetto da 14 a 700 volte più grande, o un numero di segnali di ordini di grandezza maggiore).
+- Se esistono vantaggi che dipendono dalla velocità o dalla scala: libro degli ordini completo, alta frequenza sotto il
+  secondo, tariffe da membro di borsa (vicinanza ai server a 42 microsecondi contro i 113 millisecondi di un privato).
+- Gli eventi di coda e di controparte (fallimento o blocco di una borsa cripto, depeg, chiusura forzata): nessun dato li
+  misura in un conto storico.
+- Se il «quando» funzionerà domani: l'esame è stato aperto una volta ed era già vicino a prove fatte; il verdetto resta
+  un'ipotesi di ricerca.
+- Gli agenti che operano sulle notizie: una prova sul passato misura la memoria del modello, serve una prova in avanti
+  per anni.
+
+**La conclusione dello studio, in una frase.** Con i mezzi di un privato, fino a 250 000 franchi e con i broker
+accessibili a un residente svizzero, **non è stato trovato nessun vantaggio netto**, e per ciò che resta non provato
+l'informazione per provarlo non c'è nei dati o costa più di quanto un privato possa spendere; la clausola sigillata
+prima scatta, e lo studio si riapre solo con un dato nuovo o un cambiamento di costi documentato (sezione 8.11).
+
 ---
 
 ## 9. Il caso dell'uso del futuro (31/08/2026)
@@ -1863,7 +2111,7 @@ campagne sono rimaste fuori (un «triangolo» di 20 celle e una prova del quando
 [N111] [N113]. Le 93 226 configurazioni cercate prima del registro non entrano in nessun N [N54]. Ne segue che gli N
 cumulati sono limiti inferiori: il numero vero di tentativi è più alto, e quindi le soglie vere sarebbero più severe. I
 conteggi per sottostante seguono i nomi esatti degli strumenti: le righe sui tre sottostanti principali sono almeno
-4 708 delle 7 356 [N114].
+4 740 delle 7 394 [N114].
 
 ### 10.5 Decisioni prese da agenti
 
@@ -2112,6 +2360,7 @@ errori, un metodo riusabile e una mappa di ciò che resta da provare, con il mot
   contratti interi con più capitale sono stati chiusi quasi tutti per potenza sotto il 60 %, i volumi a 5 minuti per il
   budget dei dati (potenza 62 %), e tre domande perché la loro potenza non si poteva calcolare; la clausola sigillata prima chiude la
   ricerca per ogni capitale fino a 250 000 franchi e per tutti i dati in casa (sezioni 8.10 e 8.11).
+- La chiusura totale del 27/11 ha chiuso anche le linee rimaste: con il broker più economico non cambia niente (le tasse di borsa e lo spread sono uguali per tutti); le opzioni con prezzi veri non si comprano perché la potenza è sotto lo 0,1 %; delle 112 linee della mappa 54 sono provate, 39 non esaminabili e 19 fuori portata, nessuna senza stato. La sezione 8.13 dice che cosa sappiamo, che cosa non sappiamo e che cosa non si può sapere con questi mezzi.
 - Un metodo severo, applicato con agenti software, produce risultati ricalcolabili dentro il progetto e un registro
   delle prove, con le lacune dichiarate nella sezione 10.4; la verifica da fuori resta limitata (sezione 10.6), e il
   metodo non produce da solo il rispetto delle proprie regole.
@@ -2137,6 +2386,7 @@ Le voci sono state riaperte il 21/11/2026, per lo più nella sola pagina dell'ab
 - **Asness, C. S., Moskowitz, T. J., Pedersen, L. H. (2013).** Value and Momentum Everywhere. *Journal of Finance* 68(3), 929-985. doi:10.1111/jofi.12021.
 - **Aït-Sahalia, Y., Fan, J., Xue, L., Zhu, X. (2026).** How and When Are High-Frequency Stock Returns Predictable? *Management Science* 72(9), 7792-7815. doi:10.1287/mnsc.2022.02435. (La versione di lavoro NBER 30366, 2022, ha come quarto autore Yifeng Zhou; l'articolo pubblicato, secondo il record Crossref depositato dall'editore e la voce «Published Versions» della pagina NBER, consultati il 22/11/2026, ha Xiaonan Zhu.)
 - **Aquilina, M., Budish, E., O'Neill, P. (2022).** Quantifying the High-Frequency Trading "Arms Race". *Quarterly Journal of Economics* 137(1), 493-564. doi:10.1093/qje/qjab032.
+- **Almeida, Freire, Hizmeri (2025).** 0DTE Asset Pricing. Documento di lavoro (letto nel pdf salvato il 27/11/2026; iniziali degli autori non registrate).
 - **Bailey, D. H., Borwein, J. M., López de Prado, M., Zhu, Q. J. (2017).** The Probability of Backtest Overfitting. *Journal of Computational Finance* 20(4), 39-69. doi:10.21314/JCF.2016.322.
 - **Bailey, D. H., López de Prado, M. (2014).** The Deflated Sharpe Ratio: Correcting for Selection Bias, Backtest Overfitting, and Non-Normality. *Journal of Portfolio Management* 40(5), 94-107. doi:10.3905/jpm.2014.40.5.094.
 - **Baltussen, G., Da, Z., Lammers, S., Martens, M. (2021).** Hedging Demand and Market Intraday Momentum. *Journal of Financial Economics* 142(1), 377-403. doi:10.1016/j.jfineco.2021.04.029.
@@ -2184,6 +2434,7 @@ Le voci sono state riaperte il 21/11/2026, per lo più nella sola pagina dell'ab
 - **Nagel, S. (2012).** Evaporating Liquidity. *Review of Financial Studies* 25(7), 2005-2039. doi:10.1093/rfs/hhs066.
 - **Novy-Marx, R., Velikov, M. (2016).** A Taxonomy of Anomalies and Their Trading Costs. *Review of Financial Studies* 29(1), 104-147. doi:10.1093/rfs/hhv063.
 - **Romano, J. P., Wolf, M. (2005).** Stepwise Multiple Testing as Formalized Data Snooping. *Econometrica* 73(4), 1237-1282. doi:10.1111/j.1468-0262.2005.00615.x.
+- **Saretto, A. (2005).** Option Returns and the Cross-Sectional Predictability of Implied Volatility. Documento di lavoro (testo letto il 27/11/2026; la versione pubblicata, Goyal e Saretto, *Journal of Financial Economics*, 2009, non è stata letta).
 - **Shleifer, A., Vishny, R. W. (1997).** The Limits of Arbitrage. *Journal of Finance* 52(1), 35-55. doi:10.1111/j.1540-6261.1997.tb03807.x.
 - **Sirignano, J., Cont, R. (2019).** Universal Features of Price Formation in Financial Markets: Perspectives from Deep Learning. *Quantitative Finance* 19(9), 1449-1459. doi:10.1080/14697688.2019.1622295.
 - **Sullivan, R., Timmermann, A., White, H. (1999).** Data-Snooping, Technical Trading Rule Performance, and the Bootstrap. *Journal of Finance* 54(5), 1647-1691. doi:10.1111/0022-1082.00163.
@@ -2221,14 +2472,16 @@ prezzi del fornitore (l'elenco delle chiavi tolte è nel README del registro), e
 delle righe restino identici. Il registro contiene solo statistiche: nessuna colonna di prezzo e nessun dato di mercato
 riga per riga.
 
-**Conteggi del registro unico** [N1] [N2]: 7 356 righe; 127 campagne distinte; 4 117 righe con un valore p; 283 righe
+**Conteggi del registro unico** [N1] [N2]: 7 394 righe; 133 campagne distinte; 4 117 righe con un valore p; 283 righe
 senza data (celle dichiarate e mai eseguite); 21 righe marcate «fuori dall'N cumulato»; date dal 29/08/2026 al
-26/11/2026. La copia pubblica `ledger/ledger.csv` ha lo stesso numero di righe, 7 356, con valori p e strumenti
-identici riga per riga a quelli del registro privato; la sua impronta sha256 è
-`d59257f026aa56abc9ba76e576ecaf11f9ab6d2d4a8699124a53cad8ed3794d1` [N122]. Alla chiusura del 22/11 il registro aveva
+27/11/2026. La copia pubblica `ledger/ledger.csv` ha 7 394 righe: il registro privato ne ha 7 417, e le 23 in più sono
+le righe descrittive del Progetto 2 (fase 1 e torneo dei metodi), un progetto successivo fuori da questo studio, che lo script di
+costruzione esclude per prefisso di campagna con un conteggio atteso; le altre hanno valori p e strumenti identici riga per
+riga a quelli del registro privato; l'impronta sha256 della copia pubblica è
+`0acd7967e63faa402360658de903bd9446fbc61c92b53f76e302113b182da0d1` [N122]. Alla chiusura del 22/11 il registro aveva
 7 311 righe in 119 campagne; le 9 righe aggiunte il 24/11 sono la prova d'esame del quando (sezione 8.9); le 36 righe
 aggiunte nella versione 1.3.0 sono la Fase 0 del Progetto 2 del 25/11 (18 righe in 4 campagne, di cui 6 controlli fuori
-dall'N cumulato; errata 85) e l'estensione del 26/11 (18 righe in 3 campagne, sezione 8.10). Ogni volta le righe
+dall'N cumulato; errata 85) e l'estensione del 26/11 (18 righe in 3 campagne, sezione 8.10); le 38 righe aggiunte nella versione 2.0.0 sono la chiusura totale del 27/11 (6 campagne, sezione 8.12). Ogni volta le righe
 precedenti sono rimaste identiche.
 
 **Che cos'è una riga.** Una riga è una cella come la conta la campagna stessa: l'unità del suo «0 su N» (un bersaglio,
@@ -2324,8 +2577,8 @@ sistema dal vivo.
 
 Una riga per campagna principale, in ordine di data, con il codice della mappa della sezione 8.1. Le prove sono righe del
 registro, salvo dove detto «rapporti». L'elenco completo, campagna per campagna, è nel riassunto delle campagne del
-repository (`ledger/campaign_summary.csv`, rigenerato sul registro di 7 356 righe: 127 campagne [N123]). Fonte delle righe:
-[N115]; la riga del 24/11: [N185]; le tre righe del 26/11 (estensione, sezione 8.10): [N203].
+repository (`ledger/campaign_summary.csv`, rigenerato sul registro di 7 394 righe: 133 campagne [N123]). Fonte delle righe:
+[N115]; la riga del 24/11: [N185]; le tre righe del 26/11 (estensione, sezione 8.10): [N203]; le sei righe del 27/11 (chiusura totale, sezione 8.12): [N213].
 
 | date (2026) | codice | campagna | mercati | prove | esito |
 |---|---|---|---|---|---|
@@ -2385,6 +2638,9 @@ repository (`ledger/campaign_summary.csv`, rigenerato sul registro di 7 356 righ
 | 26/11 | M | estensione, milestone 1: volumi degli scambi (solo potenza, fasi A e B) | MNQ | 8 (nessuna eseguita) | chiusa per potenza; V-5 per il budget dei dati (potenza 62 %) |
 | 26/11 | M | estensione, milestone 2: verso a giorni-mesi su storie lunghe (solo potenza) | settori e paesi French, indici lunghi | 7 (nessuna eseguita) | chiusa per potenza; ADX, DMI e flussi ETF non calcolabili |
 | 26/11 | M | estensione, ultima campagna: contratti interi e capitale (scenario, poi potenza di 3 candidate) | NG, CL, NQ | 3 (nessuna eseguita) | non esaminabile per potenza; clausola di chiusura scattata |
+| 27/11 | M | chiusura totale, blocco A: broker (ricalcolo-scenario e potenza di 12 candidate) | NQ, ES, GC e micro | 12 (nessuna eseguita) | non esaminabili per potenza (0,002-0,012 %); con il broker più economico non cambia niente |
+| 27/11 | M | chiusura totale, blocco B: opzioni (potenza prima di comprare) | S&P 500, Nasdaq, oro | 6 (nessuna eseguita) | non si compra (0 euro); non esaminabili (O1 0,02-0,09 %, O2 sotto 0,01 %) |
+| 27/11 | M | chiusura totale, blocco C: quattro domande (uscite, filtro, esposizione, combinazione) e mappa a 112 linee | MNQ, MES, MGC, ES, GC | 20 (nessuna eseguita) | non esaminabili per potenza; clausola di chiusura scattata |
 
 ### Appendice E. Etichette che si ricalcolano dal registro pubblico
 
@@ -2444,9 +2700,12 @@ V = [p(r["p_value"]) for r in R if p(r["p_value"]) is not None and (
 print("N127", len(V), min(V))
 ```
 
-Il comando stampa, sulla copia pubblica del 26/11/2026: `N1 7356 127 4117 283 21`; `N2 2026-08-29 2026-11-26`;
+Il comando stampa, sulla copia pubblica del 27/11/2026: `N1 7394 133 4117 283 21`; `N2 2026-08-29 2026-11-27`;
+`N7-N9 NQ 1362 3.67e-05 7`, `ES 1021 4.9e-05 9`, `GC 2363 2.12e-05 6`; `N112 3441`; `N114 4740`; `N122 0acd7967…06fb`;
+`N123 133`; `N124 25 23`; `N126 47 44`; `N127 492 0.0052`. Le righe che passano nei tre perimetri sono 22 distinte.
+Sulla copia del 26/11/2026 stampava `N1 7356 127 4117 283 21`; `N2 2026-08-29 2026-11-26`;
 `N7-N9 NQ 1351 3.7e-05 7`, `ES 1013 4.94e-05 9`, `GC 2350 2.13e-05 6`; `N112 3403`; `N114 4708`; `N122 d59257f0…94d1`;
-`N123 127`; `N124 25 23`; `N126 47 44`; `N127 492 0.0052`. Le righe che passano nei tre perimetri sono 22 distinte.
+`N123 127`, con gli stessi N124, N126, N127.
 Sulla copia del 24/11/2026 stampava `N1 7320 120 4117 283 15`; `N2 2026-08-29 2026-11-24`;
 `N7-N9 NQ 1338 3.74e-05 7`, `ES 1009 4.96e-05 9`, `GC 2346 2.13e-05 6`; `N112 3367`; `N114 4681`; `N122 ab4f1892…800c`;
 `N123 120`, con gli stessi N124, N126, N127. Sulla copia del 21/11/2026, prima della prova d'esame, stampava `N1 7311 119 4108 283 15`; `N2 2026-08-29 2026-11-19`;
@@ -2570,3 +2829,126 @@ per capitolo), più le cinque famiglie delle informazioni non di prezzo e il pil
 | L4 | struttura a termine come segnale | 14 materie prime | 19-20/11 | non misurato | no, non provato (chiusa per regola) |
 | L5 | coppie chiuse dalla regola senza numero | vari | 19-20/11 | non misurato | no, non provato |
 | — | pilota del flusso degli ordini su MNQ (non nella mappa) | MNQ (MNQZ3, ottobre 2023) | 15/11 | rif. MNQ ≈ 11 mila CHF per 1 contratto; per il pilota non misurato | no, non provato (bozza non sigillata, P(SÌ) 0 %) |
+
+### Appendice H. La mappa di copertura completa (112 linee)
+
+Le 112 linee dello studio alla chiusura totale del 27/11/2026, ognuna con uno solo di tre stati: **provata** (54),
+**non esaminabile** (39, con il calcolo di potenza), **fuori portata** (19, con il motivo). Linee senza stato: 0. Il file
+`ledger/coverage_map.csv` ha le stesse righe, con la riga di linea in inglese (sezione 8.12, blocco C) [N210]. Le righe
+«provata» senza potenza valgono «non rilevata», non «falsa» (sezione 10.3). Il costo di un giro è dato solo come ordine di
+grandezza (sezione 5.4).
+
+| id | linea | stato | motivo |
+|---|---|---|---|
+| A1 | Catena LSTM + filtri + uscita ad alberi (oro, bitcoin) | provata | Ritirato: il guadagno pubblicato veniva dal prezzo d'ingresso con look-ahead (31/08) |
+| A2 | Rivalidazione LSTM, 14 tecniche | provata | 0 confermate su 14; AUC del verso 0,489-0,494; l'«energia» è volatilità nota |
+| A3 | Istanti scelti da LSTM contro istanti scelti da GBM | provata | 12 su 342 con lordo sopra zero, spiegate da ora e volatilità; max +0,75 bps contro ~2,2 di costo |
+| A4 | LSTM (terza revisione) e regole classiche su 28 fondi quotati | provata | Smentita: la tendenza perde contro il caso 11 volte su 11 |
+| B1 | ML su barre 1-5 minuti (alberi, foreste, stati, 5 tecniche), oro e bitcoin | provata | 0 candidate; lordo oro +0,03 bps contro 0,67 di costo |
+| B2 | «Triangolo» (quando, quanto, tempo, verso) e quando/quanto definitivo | provata | 0 su 20 celle e 0 su 405 prove in soldi; lordo max +0,91 bps contro 3,0-3,8 |
+| B3 | Verso nei momenti del rilevatore, oro (modulo direzione) | provata | 0 su 192 al pareggio; 51,6 % giusto contro 55-59 % richiesto |
+| B4 | Dieci bersagli per il GBM con prova in soldi (v2) | provata | 0 promossi; lordo max +2,6 bps (solo 2020) |
+| B5 | Mappa di pareggio per ampiezza, oro 120-480 minuti | provata | 0/200; punto scelto −0,7 punti contro MDE 2,6: da 240 minuti senza potenza (non rilevato) |
+| B6 | Nove famiglie di indicatori tecnici sull'oro | provata | 8 su 8 smentite; lordo da −0,57 a +0,19 bps contro 1,7-1,85 |
+| B7 | Diagnosi col contratto pieno (GC, ES, NQ) e prova notturna zigzag | provata | 0 su 39 anche con contratto pieno; NQ a 240' non batte il restare lungo |
+| B8 | Gara di 168 bersagli e sistema adattivo (MNQ, MES, MGC) | provata | 0/168; il netto positivo lo danno anche etichette mescolate (+5,52 bps) |
+| C1 | Rilevatore del quando e del quanto, oro | provata | Passa il suo criterio (18 su 21) ma è informazione, non guadagno |
+| C2 | Stadio 3: scelta di che cosa prevedere (etichette) | provata | Riordino confermato sugli stessi anni 2019-2023; non è una strategia |
+| C3 | Stadio 4: il quando e gli indicatori tecnici | provata | Indicatori smentiti; il quando viene da ora e volatilità |
+| C4 | Stadio 5: verso oltre la volatilità e ampiezza | provata | Lordo 0,015 a1 (IC −0,12/+0,15) contro ~0,26 a1 di costo; mai confermato su dati nuovi |
+| C5 | Stadio 6: selezione dei trade a soglie fisse | provata | 0 celle su 32; effetto minimo escluso al 95 % con potenza sufficiente |
+| C6 | Ritorno sullo Stadio 5: VIX (T3), quando sul sistema lento (T2) | provata | T3 smentita; T2 solo descrittiva dopo errore di metodo (ERRATA 64) |
+| C6-T1 | Flusso degli ordini come verso su MNQ (T1 del ritorno sullo Stadio 5) | non esaminabile | Non eseguita: potenza 54,8 % e 6,4 % sotto il 60 % |
+| C7 | Dal quando al sistema 60-240 minuti, uscite, ordine limite (milestone 12/11) | provata | 0 candidati; 354 righe di verso su 372 senza potenza (non rilevato); lordo positivo spiegato dal mercato |
+| C8 | Sistema completo dentro la giornata su MNQ, prova unica | provata | No: −28 029 USD sul 2020-2023; potenza 8 % (non rilevato) |
+| D1 | Rottura prima ora (ORB) e momentum intraday (tredici famiglie) | provata | 0 passano; lordo positivo ma sotto i costi (NG +10,4 contro 16,2 bps) |
+| D2 | Le altre undici delle tredici famiglie (Donchian, EIA, COT, stagionalità, ritorno alla media...) | provata | 0 passano; per la maggior parte non rilevabili (854 celle su 1 127 senza potenza) |
+| D3 | Fabbrica di regole intraday, oro/argento/bitcoin | provata | Nessuna batte il caso; cancello economico non passa |
+| D4 | Regole giornaliere e filtri per stare lunghi (notte, gap, premi, regimi) | provata | Scartate o smentite; salto d'apertura MGC +27 → +15 fuori campione, p 0,15 |
+| D5 | Deriva notturna degli indici | provata | 0 su 11; il criterio che fa cadere le tre migliori non è scritto |
+| D6 | Selezione larga di 70 regole lungo/corto e conferma delle finaliste | provata | Finaliste non confermate (Holm p 0,0679) |
+| E1 | Paniere di 6 micro future: momentum, carry, valore relativo | provata | Smentita: lordo non distinguibile dal caso (p 0,42) |
+| E2 | Tendenza su 13 e 26 mercati con fondi quotati dal 1993 | provata | Regge solo sulla cripto; non regge fuori campione (+3,2 → +0,45) |
+| E3 | 49 future: 20 regole, carry, cinque strategie nuove | provata | 0/20, 0/5; carry chiuso (una conferma sì, una no) |
+| E4 | Mappa dei margini: 7 future, NQ ed ES, rifacimento oro, sistema S1 | provata | Nessun mercato selezionabile; 0/78; 0/15; NQ 240' +3,4 bps p 0,06 senza potenza |
+| E4-NE | 216 celle dichiarate nella mappa dei margini e mai eseguite (nessun mercato selezionato) | non esaminabile | Cancello di selezione non passato; la cella eseguita più favorevole è la r601 secondo il validator (0,37 % col metro, 19,8 % senza decadimento; il proposer aveva usato la r3897, 0,04 % / 0,83 %, che tocca anche il 2024-2025); il 60 % chiederebbe ~50 anni di segnali a effetto pieno |
+| E5 | Anticipo del ribilanciamento degli indici di materie prime | provata | Fallita in esplorazione: Sharpe lordo −0,09 e −0,44 |
+| E6 | Tendenza su 20-30 mercati / portafoglio di micro | non esaminabile | Cancello del capitale non passa: a 15 000 CHF 2 classi su 3; potenza 15-17 % |
+| E7 | Orizzonti lunghi: 292 celle nuove (2 ore-giorni) | non esaminabile | 247 su 292 sotto il 60 % contro Sharpe 0,5; la più alta, l'argento, 15,8 % |
+| E8 | Famiglie di materie prime: fase coi modelli e singolo mercato su storia lunga | non esaminabile | Cancello B2: 2,56 contro 3,63 scommesse indipendenti; singolo mercato al più 36 % |
+| E9 | Dimensione delle posizioni del sistema lento (volatilità oraria, mensile, minimi) | provata | Non batte la semplice volatilità bersaglio su tutti e tre (ES 0,19 contro 0,97) |
+| F1 | Reti convolutive, alberi, figure di prezzo, quote (oro 1-5 minuti) | provata | 0 su 96; 48,5-52,5 % giusto contro 51,6-56,1 % richiesto |
+| F2 | Modello sul singolo scambio (tick) su MGC | provata | 2 smentite, 1 non valida; AUC 0,494-0,547, 0 sopravvissuti su 9 con BH al 10 % |
+| F3 | Sbilanciamento al primo livello del libro, MNQ a 15' nei momenti del quando | provata | Livello del caso: 50,11 % contro 50,86 % di pareggio, p 0,985 (la Parte E non è stata rifatta, Dennis 19/11) |
+| F4 | Ordini limite e offerta passiva di liquidità (NG, NQ, CL, oro, micro) | provata | 0 su 24; offerta passiva −16,7 USD per contratto; prove senza potenza (non rilevabile) |
+| G1 | Flusso degli ordini sui perpetui (Solana, Dogecoin), 23/10 | non esaminabile | 0 esaminate: potenza 9-28 % |
+| G2 | Scambi grandi sbilanciati a 15 e 60' e profondità (cripto, 19/11): celle D1 e D3 | provata | D1 e D3 non passano: lordo −0,18 e +0,47 bps contro ~10,8 di costo |
+| G2-D2 | Cella D2 a 60 minuti del flusso cripto | non esaminabile | Non esaminata: potenza 48,5 % calcolata prima dei prezzi |
+| G3 | Squilibrio dei compratori aggressivi su bitcoin ed ether, 15' 1h 4h | non esaminabile | Eseguita ma risultato solo stampato, non salvato: nessun p. Lordo di letteratura 0,5-1 bps per quarto d'ora contro 15-20 bps per giro del costo cripto più basso letto (blocco A): netto negativo |
+| H1 | Opzioni sull'oro (straddle, vendita di volatilità, ampiezza LSTM) e ultimi tentativi | provata | Scartate/smentite: calendar +3,4 USD/oncia contro 8,0 di spread |
+| H2 | Premio di volatilità sugli indici CBOE (36 anni) | provata | C'è ma è un premio per il rischio: +1,4 %/anno, IC −0,9/+3,7 |
+| H3 | Premio di volatilità con opzioni XSP e VIX corto | provata | 0 su 21: lordo negativo o non distinguibile |
+| H4 | Il quando senza direzione: opzioni 0DTE nei momenti del quando (prezzi stimati dal VIX) | provata | «Chiuso, senza margine»: realizzato 0,81 del prezzato contro pareggio 1,0155; potenza 27 % (prezzi NON veri) |
+| H5-O1 | O1: straddle comprato al primo allarme del «quando» e tenuto a scadenza contro straddle a ora uguale in sessioni a caso, con prezzi veri (S&P 500, Nasdaq, oro) | non esaminabile | Potenza centrale 0,09 % S&P 500, 0,05 % Nasdaq, 0,02 % oro (prudente 0,03 / 0,02 / <0,01 %; senza decadimento 1,99 / 0,79 / 0,21 %); sotto il 40 %: non si compra. Sessioni con scadenza in giornata 2019-2023: 917 / 646 / 414, ne servirebbero circa 20 300 / 21 000 / 22 600 |
+| H5-O2 | O2: rendimento netto medio dello straddle all'allarme dopo i costi reali, con prezzi veri (S&P 500, Nasdaq, oro) | non esaminabile | Potenza centrale e prudente < 0,01 % nei tre mercati: il rendimento medio lordo dello straddle 0DTE è negativo in letteratura (Almeida, Freire e Hizmeri 2025). Sotto il 40 %: non si compra |
+| H5-O3 | O3: vendita di volatilità a rischio limitato con prezzi veri = indici Cboe CNDR (iron condor) e BFLY (iron butterfly), S&P 500, mensile, live dal 2015 | provata | Registro p4_cndr_bfly_rischio_definito_live (10/09/2026): FALSIFIED. Prezzi veri e gratuiti, già in casa; per l'S&P 500 il premio di varianza 0DTE dà potenza sotto il 40 % nello scenario centrale, quindi descrittiva |
+| H5-O3n | O3n: la stessa vendita di volatilità a rischio limitato al netto dei costi reali delle code (ali comprate), con quote vere | fuori portata | Mancano le voci delle opzioni SPX in COSTI_IBKR.json (le scrive solo Dennis) e lo spread misurato delle ali: senza non si calcola un netto (REGOLA COSTI punti 1 e 6) |
+| H5-T18 | T18: opzioni direzionali comprate su un segnale | fuori portata | Scartata il 14/11 (M3 riga 25: almeno 4 prove vicine smentite); B_POTENZA calcola solo gli straddle O1/O2, non questa linea: potenza non calcolata; servirebbero le stesse quote delle opzioni del blocco B |
+| BRK | Confronto dei broker accessibili a un residente svizzero (costi per giro) e ricalcolo-scenario | provata | Ricalcolo-scenario (aritmetica su numeri salvati, non una prova): con il broker più economico non cambia niente. Commissione 0: risparmio medio 0,09 bps per giro sui contratti interi (0,08 sui micro) contro costi 0,4-0,9 bps; righe con netto > 0 da 313 a 349 (36 cambiano segno, al massimo +0,6 bps); limite inferiore sopra zero da 7 a 8 righe. Fra i broker di future leggibili e raggiungibili (IBKR, Saxo, Swissquote) IBKR è il più economico; NinjaTrader Lifetime (paese non verificato) è sopra commissione 0 |
+| BRK-C | Le 12 candidate nuove del ricalcolo-scenario (9 sui contratti interi, 3 sui micro), elencate e non provate | non esaminabile | Potenza 0,002-0,012 % (pari alla soglia α/N, cioè a un effetto nullo): effetti da +0,01 a +0,22 bps contro dev. standard di 20-75 bps; l'effetto minimo al 60 % è 1,3-9,3 bps |
+| I1 | Direzione giornaliera cripto con alberi e logistica, tre giri | provata | 0 su 42, 0 su 84, 0 su 84; non batte il restare lunghi |
+| I2 | Esplorazione larga: monete insieme, orizzonti brevi, secondo livello, regimi | provata | 0 candidati; orizzonti brevi: verso c'è (+4,17 punti) ma lordo +0,34 contro 2,65 bps |
+| I3 | «Ultimo giro»: lungo/corto, pannello, eventi estremi | provata | 0 su 84 (E2); eventi estremi Holm 1,000 |
+| I4 | Bersagli pesati sui soldi, bitcoin ed ether | provata | 0 su 2 in conferma; netto positivo non distinguibile dal caso |
+| I5 | Bitcoin nella mappa dei margini con costi Binance | provata | 0: netto per segnale da −4,4 a −13,2 bps; 64 celle mai eseguite (riga N31b) |
+| I6 | Vendere bitcoin nelle ore americane (solo descrizione) | fuori portata | Mai provato: lordo descritto 5,7 bps/giorno sotto il costo 6,4; MBT non negoziabile da retail IB UK. Blocco A: la cripto più economica letta è Binance 0,10 %/lato (20 bps per giro, 15 con BNB), accesso di un residente svizzero non verificato; spread non pubblicato; Coinbase non leggibile (HTTP 403) |
+| J1 | Strategie su una borsa cripto: coppie, incasso del tasso, differenza col CME | provata | Conferma non passata (Deribit +0,03 %/anno sul T-bill) |
+| J2 | Tasso di finanziamento «al contrario» su bitcoin | provata | Sharpe 1,12 in esplorazione, 0,22 in conferma: non regge |
+| J3 | Incasso del tasso su BTC, ETH, SOL, 12 varianti (replica di J1, 19/11) | provata | 12 su 12 smentite; 10 rendono meno del T-bill dopo i costi; esito non indipendente da J1 |
+| J3-V | Varianti non provate dell'incasso del tasso (altre borse, ribilanciamento raro, ordini limite, garanzie) | non esaminabile | A leva 1× potenza al più 0,3 %; a 3× 86 % solo col tasso più favorevole, 11 % col tasso osservato |
+| J3-R | Rischi che il conto del tasso non vede (fallimento/blocco borsa, depeg, chiusura forzata, fisco, cambio) | fuori portata | Eventi di coda e di controparte: nessun dato che li misuri; non entrano in un conto storico |
+| K1 | Long per asset a volatilità bersaglio 10 %, ES e oro (bitcoin ritirato) | provata | ES passa; oro al limite (mesi positivi 50,0 %); bitcoin non passa; non deployable |
+| K2 | Portafoglio di ETF a volatilità gestita | provata | Passa il criterio d'investimento; Sharpe 0,82 contro 0,66 del 60/40 fisso, non significativo |
+| L1 | Le 10 prove con CFTC, giorni BLS/Fed, aste del Tesoro, curva, composita | non esaminabile | Nessuna al 60 % col metro sigillato: composita 19,6 %, aste 2 anni 10,4 % |
+| L2 | 12 coppie fonte-mercato col lavoro non letto (meteo→gas, EIA, WASDE, Crop Progress, OPEC...) | fuori portata | Testi a pagamento o bloccati: senza la cifra del lavoro non c'è effetto per la potenza |
+| L3 | 59 coppie senza numero di letteratura; scorte con data di pubblicazione | fuori portata | Nessuna cifra operabile; le scorte con data di pubblicazione non sono gratuite (tranne 4 energie EIA, 7,9 %) |
+| M1-V5v | V-5: verso a 5 minuti con volumi aggressivi su MNQ contro nullo a pari esposizione | fuori portata | Potenza 62,1 % ma dati (trades 2019-2023) 630-1 265 USD contro tetto 20 EUR; nessun acquisto (Dennis 26/11) |
+| M1-V5c | V-5: pagare i costi | non esaminabile | Potenza 0 % |
+| M1-V15 | V-15 / V-30 / V-60: verso con volumi | non esaminabile | Potenza 0,0-0,05 % |
+| M1-VAL | V-allarme a 30 e 60 minuti (solo nei momenti del quando) | non esaminabile | Potenza 0,0-0,05 % (validator 0,0 %) |
+| M1-VG | V-giorno: squilibrio del giorno sul giorno dopo | non esaminabile | Potenza 0,16 % |
+| M1-MES | Stesso su MES | fuori portata | Non partita: stesso acquisto non consentito dal tetto; stessa letteratura di M1-V5v |
+| M1-X | Volume non firmato nel quando | provata | Già provata nello Stadio 4: colonne volume_rel_log e l1_volrel_mod fra le candidate del quando |
+| M2-G1 | G1: tendenza a 12 mesi / prezzo sopra la media a 10 mesi, storia dal 1926 | non esaminabile | Potenza 1,2 % (38,5 % senza decadimento) |
+| M2-G2a | G2a: settori 12-1 | non esaminabile | Potenza 0,1 % |
+| M2-G2b | G2b: settori più forti | non esaminabile | Potenza 1,3 % (41,7 % senza decadimento) |
+| M2-G2c | G2c: paesi più forti | non esaminabile | Potenza 0,4 % |
+| M2-G34 | G3/G4: ADX, DMI e uscita sull'esaurimento della tendenza | non esaminabile | Non fattibile come scritta (mancano massimi e minimi); potenza fase A 2,1 % e 0,5 %, ricalcolata: effetto nullo, potenza = α |
+| M2-ETF | Flussi settimanali aggregati degli ETF | non esaminabile | Massimo 37,6 % con correlazione ottimista; dati rivisti senza data di pubblicazione: non causale |
+| M3-NG | Rottura dei primi 30' con filtro volume su gas naturale (contratto intero) | non esaminabile | Netto ~+15 bps ma potenza 2,07 % (validator 2,1 %); servirebbero ~42 bps |
+| M3-CL | Continuazione EIA dei primi 15' sul greggio (contratto intero) | non esaminabile | Netto ~+10 bps ma potenza 0,67 % (validator 0,7 %); servirebbero ~44 bps |
+| M3-NQ | Gap d'apertura continuato fino alla chiusura su NQ (contratto intero) | non esaminabile | Netto ~+2 bps ma potenza 0,07 % (validator 0,14 %); servirebbero ~11-14 bps |
+| N-X1 | Libro ordini completo (MBO, MBP-10) su MNQ, MES, MGC | fuori portata | Mai comprato; a quella scala contano vicinanza ai server e tariffe da membro |
+| N-X2 | Alta frequenza sotto il secondo (scambi al ms, latenza) | fuori portata | Retail: snapshot 250 ms e ~113 ms verso Chicago contro 42 µs |
+| N-06 | Deriva dopo gli utili (PEAD) sulle azioni | non esaminabile | Effetto nullo dal 2006 nei grandi titoli; potenza = alfa 0,05 % |
+| N-08 | Oro e azioni in direzioni opposte nei momenti di paura, la settimana dopo | non esaminabile | Potenza 0,05 % con l'effetto di letteratura; max 21,5 % con d 0,30 |
+| N-10 | Sbilanciamento delle quote con il quando; spread da solo come regola; sbilanciamento medio ultimi 15' sul Nasdaq | non esaminabile | Chiuse dalla clausola, non dai dati; letteratura: verso giusto 0,5035 contro pareggio 0,545 (flusso firmato a 5'), pareggio 52,9 % a 15'; la Parte E è inoltre esclusa da Dennis il 19/11 |
+| N-11a | Primo livello del libro sulle cripto | fuori portata | Quote gratuite solo 6 mesi su 28; cripto non negoziabili da retail IB UK |
+| N-11b | Varianti del flusso cripto (altre monete, spot, ordini in attesa, altri orizzonti, verso contrario) | non esaminabile | Chiuse dalla clausola; stessa famiglia di G1 (9-28 %) e D2 (48,5 %: era contro un effetto pari al costo, non contro la letteratura) |
+| N-12 | Dati delle transazioni sulle blockchain; future cripto da cliente professionale | fuori portata | Mai entrati in una delega; decisione di Dennis non presa |
+| N-19 | Agenti che operano sulle notizie | fuori portata | Una prova sul passato misura la memoria del modello: serve una prova in avanti per anni |
+| N-20 | 16 strategie del catalogo della letteratura del 06/10 | non esaminabile | Escluse da un filtro senza prova (effetto non confrontabile o negativo); limiti di capitale e di prodotto restano. Potenza calcolata per le 16 voci: la più alta è 1,27 % (E5, I1) col metro, 41,0 % senza decadimento; il validator, contando 20 serie per C3 (e 7 e 11 per A9 e G3), porta C3 al 41,5 % col metro: sempre sotto il 60 % |
+| N-21 | Obbligazioni → azioni a mesi (T07) | non esaminabile | Versione operabile (un paese) 23-38 % già ad alfa 0,05 senza Holm; pannello non operabile |
+| N-22 | Curva del VIX: micro VIX corto in contango coperto (T16) | non esaminabile | Potenza 33 % con Sharpe 0,5 ipotizzato; voce VX non_utilizzabile; 2024-2025 chiuso |
+| N-23 | Carry valutario sui micro FX (T04) | non esaminabile | Famiglia chiusa da regola sigillata (R3.4: A passa, B fallisce); potenza 34-40 % |
+| N-24 | Copertura dei dealer di opzioni e ETF a leva in chiusura (T26) | fuori portata | Servono gamma e interesse aperto delle opzioni e azioni in circolazione degli ETF a leva: non gratuiti |
+| N-25 | Petrolio → azioni (T08) | fuori portata | Legame su un indice fuori taglia, fonte dalla memoria; scartata il 14/11 |
+| N-27 | Stadi 7-10 della catena (entrata e uscita, dimensione, adattività, giudizio in soldi) | non esaminabile | Mai iniziati; chiusi da Dennis il 13/11; verso degli stadi 5-6 sotto i costi; sistema completo MNQ potenza 8 % |
+| N-28 | Esame 2024-2025 per verso, ampiezza, guadagno, costi, sistema | fuori portata | Lo apre solo Dennis (autorizzazione scritta, prova per prova); non è vergine |
+| N-29 | Conferma dal 28/09/2025 (18 file Databento mai convertiti) e cripto dal 2026-02-01 | fuori portata | Periodi chiusi: aspettano il via di Dennis |
+| N-30 | Costo da istituto per le sei famiglie col lordo positivo; lordo delle 11 senza numero | fuori portata | Nessun libro dei costi da istituto misurato |
+| N-31b | 64 celle bitcoin su barre Binance (PIANO_Y Fase 3, non eseguita) | fuori portata | Cripto non negoziabili da retail IB UK. Blocco A: la cripto più economica letta è Binance 0,10 %/lato (20 bps per giro), accesso svizzero non verificato; spread non pubblicato; Coinbase non leggibile (HTTP 403); K.6 e K.7 (2 candidate cripto) elencate e non provate, FALSIFICATE in origine |
+| Q1 | Uscite intelligenti (stop dinamico, take profit, uscita a barriera) con ingresso al 50 % (mappa §3.1) | non esaminabile | Mai provata come linea a sé; 12 celle (4 uscite × MNQ, MES, MGC): l'effetto massimo plausibile è 0,47 bps contro 0,88-2,17 bps di costo per giro, netto negativo in tutte le celle |
+| Q2 | Filtro sulla sicurezza del segnale (meta-labeling) sulle regole semplici (mappa §3.2) | non esaminabile | Mai applicato a regole semplici; 3 celle (ultima mezz'ora, metà dei giorni col segnale più forte): MNQ netto +2,77 bps col metro, +7,82 senza decadimento; MGC negativo |
+| Q3 | Aumento dell'esposizione quando la volatilità sale (mappa §3.3) | non esaminabile | Sul sistema lento (ES, GC) la letteratura va in senso contrario (la volatilità bersaglio non peggiora, esporsi di più ne è lo specchio); le parenti provate sono K1 ed E9 |
+| Q4 | Combinazione (media) di molte regole semplici (mappa §3.4) | non esaminabile | 3 celle (media equiponderata per mercato, un giro al giorno); le regole sono molto correlate (7 su 10 delle migliori sono una sola idea); netto MNQ +1,17 bps col metro, MGC negativo |
