@@ -1212,7 +1212,8 @@ applicata a tutti) sono raccontati nell'archivio privato (`quadro_ricerca/docs/C
   regola stessa (il validator trova 1,7 % nel decile più alto di volatilità, vicino ai momenti di allarme in cui la regola
   entra). Il lavoro non si è fermato, perché la regola dello stop valeva per le candidate: una decisione della sessione,
   scritta nei file. Nessuno dei due valori arriva al 60 %. Il 3,5 % del proposer legge il limite inferiore della fonte
-  come a un lato, mentre la fonte usa un intervallo a due lati; con questa lettura la revisione critica stima circa 5-8 %.
+  come a un lato, mentre la fonte usa un intervallo a due lati; con la lettura a due lati la stessa formula dà circa 5-8 %
+  (8,0 % con 8 000 operazioni, 5,2 % con 6 667).
 - Anche nell'elenco privato, voce 87, scritta lo stesso giorno (versione 1.3.1 dello studio).
 
 ---

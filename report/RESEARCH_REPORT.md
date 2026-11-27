@@ -1697,7 +1697,8 @@ the indices, and none of the rules measured had passed its own criterion.
   moments. The value held realistic is the low one, because it comes from the measured dispersion of the rule itself
   (the validator finds 1.7 % in the top decile of volatility, near the alarm moments where the rule enters), and neither
   value reaches 60 %. The proposer's 3.5 % reads the lower bound of the source as one-sided, while the source uses an
-  interval with two sides; with that reading the critical review estimates about 5-8 %, still far from 60 %. The work
+  interval with two sides; with the two-sided reading the same formula gives about 5-8 % (8.0 % with 8 000 trades,
+  5.2 % with 6 667) [N205], still far from 60 %. The work
   did not stop, because the stop rule applied to the candidates: a decision of the session.
 - **Block 2 wider than the delegation**: it includes rows of 2017-2021 and periods that touch the exam, and two of the
   three candidates are on natural gas and crude oil.

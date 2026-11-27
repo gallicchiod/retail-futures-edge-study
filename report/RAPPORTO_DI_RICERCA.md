@@ -1589,7 +1589,7 @@ opposte, specchio di altre 72, e 393 delle 394 sono misurate su periodi che tocc
 il periodo d'esame» vale per quasi ogni riga con un limite. Quante delle 394 passerebbero per caso dipende dal nullo
 [N204]. Se ogni regola avesse un netto vero esattamente nullo, circa 10 (il 2,5 %) avrebbero il limite inferiore sopra
 zero, e 7 sarebbero meno del caso. Se invece ogni regola avesse un lordo vero nullo, cioè un netto vero pari a meno il
-costo, ne passerebbero 1 o 2, e 7 sarebbero di più. Il conto quindi non decide in nessuno dei due sensi. Due fatti
+costo, ne passerebbero circa 1 o 2, e 7 sarebbero di più. Il conto quindi non decide in nessuno dei due sensi. Due fatti
 pesano contro il leggere le 7 come un margine. La loro distanza da zero è di 2,0-2,6 errori standard, contro i circa
 3,7-4,0 che chiederebbe una correzione su queste righe o l'Holm cumulato sul Nasdaq. E non sono 7 risultati
 indipendenti ma 3-4 grappoli, tutti sul Nasdaq: quattro varianti della stessa rottura giocata al contrario, due dello
@@ -1671,8 +1671,8 @@ base sugli indici, e nessuna delle regole misurate aveva passato il proprio crit
   che entra in momenti mossi. Il valore ritenuto realistico è quello basso, perché viene dalla dispersione misurata della
   regola stessa (il validator trova 1,7 % nel decile più alto di volatilità, vicino ai momenti di allarme in cui la regola
   entra), e nessuno dei due valori arriva al 60 %. Il 3,5 % del proposer legge il limite inferiore della fonte come a
-  un lato, mentre la fonte usa un intervallo a due lati; con questa lettura la revisione critica stima circa 5-8 %,
-  sempre lontano dal 60 %. Il lavoro non si è fermato, perché la regola dello stop valeva per le candidate: una
+  un lato, mentre la fonte usa un intervallo a due lati; con la lettura a due lati la stessa formula dà circa 5-8 %
+  (8,0 % con 8 000 operazioni, 5,2 % con 6 667) [N205], sempre lontano dal 60 %. Il lavoro non si è fermato, perché la regola dello stop valeva per le candidate: una
   decisione della sessione.
 - **Blocco 2 più largo della delega**: entrano righe del 2017-2021 e periodi che toccano l'esame, e due candidate su
   tre sono su gas naturale e greggio.

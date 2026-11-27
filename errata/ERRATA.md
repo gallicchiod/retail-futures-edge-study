@@ -1187,7 +1187,8 @@ are told in the private archive (`quadro_ricerca/docs/CAUSA_ERRORE_COSTI.md`) an
   of the rule itself (the validator finds 1.7 % in the top decile of volatility, near the alarm moments where the rule
   enters). The work did not stop, because the stop rule applied to the candidates: a decision of the session, written in
   the files. Neither value reaches 60 %. The proposer's 3.5 % reads the lower bound of the source as one-sided, while
-  the source uses an interval with two sides; with that reading the critical review estimates about 5-8 %.
+  the source uses an interval with two sides; with the two-sided reading the same formula gives about 5-8 % (8.0 % with
+  8 000 trades, 5.2 % with 6 667).
 - Also in the private list, entry 87, written the same day (version 1.3.1 of the study).
 
 ---
