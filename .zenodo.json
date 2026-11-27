@@ -1,0 +1,32 @@
+{
+  "title": "Is there a net edge for a retail trader in micro futures? A study with sealed plans, 2025-2026",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "A single-author study, closed in November 2026, of whether a retail trader with 10,000-15,000 CHF and micro futures can find a net, stable edge after real costs. Report (Italian original and English translation), ledger of the trials (7,394 rows in 133 campaigns), errata, preprint article, and code of the two phases (an LSTM chain and a staged pre-registered pipeline), without market data. No net edge was found with these means.",
+  "creators": [
+    {
+      "name": "Gallicchio, Dennis"
+    }
+  ],
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "quantitative finance",
+    "pre-registration",
+    "multiple testing",
+    "retail trading",
+    "micro futures",
+    "reproducibility",
+    "negative results"
+  ],
+  "version": "2.1.1",
+  "language": "eng",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/gallicchiod/prereg-research-agents",
+      "relation": "isSupplementedBy",
+      "resource_type": "software",
+      "scheme": "url"
+    }
+  ]
+}
