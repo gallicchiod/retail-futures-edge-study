@@ -2,7 +2,7 @@
   "title": "Is there a net edge for a retail trader in micro futures? A study with sealed plans, 2025-2026",
   "upload_type": "publication",
   "publication_type": "preprint",
-  "description": "A single-author study, closed in November 2026, of whether a retail trader with 10,000-15,000 CHF and micro futures can find a net, stable edge after real costs. Report (Italian original and English translation), ledger of the trials (7,394 rows in 133 campaigns), errata, preprint article, and code of the two phases (an LSTM chain and a staged pre-registered pipeline), without market data. No net edge was found with these means.",
+  "description": "A single-author study, closed in November 2026, of whether a private trader can find a net, stable edge in futures after real retail costs, and from what account size, if any, such an edge would leave a margin (capital examined up to 250,000 CHF). Report (Italian original and English translation), ledger of the trials (7,394 rows in 133 campaigns), errata, preprint article, and code of the two phases (an LSTM chain and a staged pre-registered pipeline), without market data. No net edge was found with these means.",
   "creators": [
     {
       "name": "Gallicchio, Dennis"
