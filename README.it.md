@@ -1,5 +1,7 @@
 # Esiste un guadagno netto per un privato sui future micro? Uno studio con piani sigillati, 2025-2026
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24624366.svg)](https://doi.org/10.5281/zenodo.24624366)
+
 Ricerca sulla possibilità, per un privato con un conto piccolo, di trovare un guadagno netto e stabile sui future
 micro, svolta da Dennis Gallicchio, chiusa nel novembre 2026. Un articolo preprint derivato dal rapporto è in [`paper/`](paper/paper.pdf) (in inglese; versione italiana breve in [`paper/paper.it.md`](paper/paper.it.md)).
 

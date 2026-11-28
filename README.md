@@ -1,5 +1,7 @@
 # Is there a net edge for a retail trader in micro futures? A study with sealed plans, 2025-2026
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24624366.svg)](https://doi.org/10.5281/zenodo.24624366)
+
 Research on whether a retail trader with a small account can find a net, stable edge in micro futures, carried out by
 Dennis Gallicchio, closed in November 2026. A preprint article derived from the report is in [`paper/`](paper/paper.pdf).
 
