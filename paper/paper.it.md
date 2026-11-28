@@ -2,7 +2,7 @@
 
 **Dennis Gallicchio, ricercatore indipendente**
 
-Versione italiana breve dell'articolo `paper/paper.md` (inglese), basata sulla versione 2.1.1 dello studio (28/11/2026). Contiene
+Versione italiana breve dell'articolo `paper/paper.md` (inglese), basata sulla versione 2.1.2 dello studio (28/11/2026). Contiene
 solo l'abstract e le conclusioni; il testo che prevale, per i numeri, è il rapporto italiano `report/RAPPORTO_DI_RICERCA.md`.
 Licenza: CC BY 4.0.
 

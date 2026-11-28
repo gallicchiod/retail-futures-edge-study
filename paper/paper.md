@@ -2,7 +2,7 @@
 
 **Dennis Gallicchio, independent researcher**
 
-Preprint, November 2026, based on version 2.1.1 of the study (28/11/2026). Licence: Creative Commons Attribution 4.0
+Preprint, November 2026, based on version 2.1.2 of the study (28/11/2026). Licence: Creative Commons Attribution 4.0
 International (CC BY 4.0). Companion repository files: `report/RESEARCH_REPORT.md` (the full report, from which this
 article is derived), `ledger/` (public trial ledger and coverage map), `errata/ERRATA.md`.
 
@@ -528,8 +528,8 @@ the public repository only the ledger counts can be recomputed. The sealed plans
 but the witness of the date is the git commit of a private repository: there is no external timestamp. The validator
 recomputes with its own code but is an agent of the same project, with the same author and the same data. Part of the minor
 method choices was delegated to agents with a rule of the most prudent option, some verdicts were issued on a fallback model,
-and the documents record the author's mandates but not what the author verified in person; the author's declaration on this
-point is not part of this preprint.
+and the documents record the author's mandates; what the author verified in person is stated in the author's statement before the
+references.
 
 **Code that entered git after some runs.** In three cases of the total closure the code was not in git before the run (erratum
 88, item 7): the two scripts of the power of the 12 broker candidates were committed together with their outputs; the first
@@ -596,6 +596,10 @@ No edge was found, and the question is closed by a written rule, not by a proof.
 costs, and always with a single question and a sealed plan (appendix C).
 
 ---
+
+## Author's statement
+
+This work was carried out by me, Dennis Gallicchio, without funding and without ties to the brokers or data providers cited. I designed the structure of the project: folders, rules, documentation and the organisation of the agents. In the first phase I checked the code in person. Afterwards, once rules and roles had been set, a large part of the code, the analyses and the texts was produced by artificial-intelligence agents (Claude) under my direction, and verification was entrusted to separate roles, the validator with its own code and the critical reviewer, as described in the method. I decided objectives, reopenings and every purchase. I took part in person in the discovery of the future-use error, comparing the live simulation with the backtest, and before publication I checked the cost price lists used. The study is not investment advice.
 
 ## References
 

@@ -1,6 +1,6 @@
 # Is there a net edge for a retail trader in micro futures? A study with sealed plans, 2025-2026
 
-*Version 2.1.1 of 28/11/2026 (title without "pre-registered"; no number changed), 2.1.0 of 27/11/2026 (no number changed; corrections after the referee review of the preprint: fingerprints of the public ledger and of the public cost file, the recount code moved to `ledger/recount.py`, the row N-20 of the coverage map aligned with its source, the count of closures in section 12.2), 2.0.0 of 27/11/2026, complete (adds the total closure: sections 8.12 and 8.13, appendix H, new rows in the coverage map of section 8.1 and in appendix D, erratum 88; no earlier number changed), 1.3.1 of 27/11/2026, final (adds to section 8.10 a reading of the 7 rows with the lower bound above zero, the extra power check among the declared deviations, and erratum 87; no number changed), 1.3.0 of 26/11/2026 (adds the extension of 26/11: sections 8.10 and 8.11, new rows in the coverage map of section 8.1 and in appendix D; ledger counts updated with the 36 rows of 25-26/11; no earlier result changed), 1.2.1 of 26/11/2026 (wording after the final review; three costs written as an order of magnitude; no result changed), 1.2 of 25/11/2026 (1.1 of 24/11/2026, 1.0 of 22/11/2026), study closed; what changes in 1.1 is in errata 82-84, and 1.1 adds the exam trial of the "when" on 2024-2025 (section 8.9); 1.2 changes no number: it completes the errata as one list 1-85 and adds the list of price-list sources (`docs/PRICE_LIST_SOURCES.md`). English translation of the Italian original, [`RAPPORTO_DI_RICERCA.md`](RAPPORTO_DI_RICERCA.md) ("Esiste un guadagno netto per un privato sui future micro? Uno studio con piani sigillati, 2025-2026"); where the two differ, the Italian text prevails. The ledger counts 7 394 trial rows [N1].*
+*Version 2.1.2 of 28/11/2026 (author's statement in section 10.5, section 9.3 completed; no number changed), 2.1.1 of 28/11/2026 (title without "pre-registered"; no number changed), 2.1.0 of 27/11/2026 (no number changed; corrections after the referee review of the preprint: fingerprints of the public ledger and of the public cost file, the recount code moved to `ledger/recount.py`, the row N-20 of the coverage map aligned with its source, the count of closures in section 12.2), 2.0.0 of 27/11/2026, complete (adds the total closure: sections 8.12 and 8.13, appendix H, new rows in the coverage map of section 8.1 and in appendix D, erratum 88; no earlier number changed), 1.3.1 of 27/11/2026, final (adds to section 8.10 a reading of the 7 rows with the lower bound above zero, the extra power check among the declared deviations, and erratum 87; no number changed), 1.3.0 of 26/11/2026 (adds the extension of 26/11: sections 8.10 and 8.11, new rows in the coverage map of section 8.1 and in appendix D; ledger counts updated with the 36 rows of 25-26/11; no earlier result changed), 1.2.1 of 26/11/2026 (wording after the final review; three costs written as an order of magnitude; no result changed), 1.2 of 25/11/2026 (1.1 of 24/11/2026, 1.0 of 22/11/2026), study closed; what changes in 1.1 is in errata 82-84, and 1.1 adds the exam trial of the "when" on 2024-2025 (section 8.9); 1.2 changes no number: it completes the errata as one list 1-85 and adds the list of price-list sources (`docs/PRICE_LIST_SOURCES.md`). English translation of the Italian original, [`RAPPORTO_DI_RICERCA.md`](RAPPORTO_DI_RICERCA.md) ("Esiste un guadagno netto per un privato sui future micro? Uno studio con piani sigillati, 2025-2026"); where the two differ, the Italian text prevails. The ledger counts 7 394 trial rows [N1].*
 
 **Author:** Dennis Gallicchio
 
@@ -8,8 +8,8 @@
 > Every number that comes from a result of the project carries a label in square brackets, for example [N12]. The
 > companion file, kept separately and not published, says for each label what the number is, which private file it comes from (with the
 > row or the key) and which command recomputes it. A number without a label is not a result of the project: it is a
-> calendar date, a definition or a parameter chosen beforehand. Where a source is missing or has not been reread, the
-> text writes "[TO BE VERIFIED]".
+> calendar date, a definition or a parameter chosen beforehand. At version 2.1.2 no "[TO BE VERIFIED]" marker remains
+> in the text: where a source were missing or not reread, the text would write it so.
 > Only some of the labels can be recomputed from this repository: those on the ledger counts, listed with the command
 > in appendix E. All the others point to files in the private archive, and an outside reader cannot check them
 > (section 10.6).
@@ -2058,8 +2058,8 @@ costs of 09/10 the total with look-ahead became +19.27 % and the limit-order var
 ### 9.3 How it was discovered, and why no check had seen it
 
 The defect explained why the live system, which does not have future bars, diverged from the simulator. The preserved
-sources describe the defect and its size in detail; the precise path that led to finding it is described only in
-part [TO BE VERIFIED]. It is clear, instead, why the existing checks had not seen it:
+sources describe the defect and its size in detail; the author took part in person in the discovery,
+comparing the live simulation with the backtest (source: the author's statement, section 10.5). It is clear, instead, why the existing checks had not seen it:
 
 - the parity check between the live system and the simulator compared only the minute and the side of the trades,
   with one minute of tolerance, never the prices or the gain: it passed 197 times out of 197 while the entries differed
@@ -2151,9 +2151,12 @@ Proposals, code, runs, recalculations, reviews and documents were produced by ag
 choices was delegated to them with the rule of the most prudent option. Section 7 shows that the agents made mistakes
 and that the error was often found afterwards. The validator is not an external replication. The separation of roles
 is partly enforced by code and partly only by context. Some verdicts were issued on a fallback model. The documents
-record the author's mandates and decisions, but not what the author verified in person (code, numbers, literature);
-until this declaration is present, the reader does not know which part of the work was checked by a person.
-At version 1.3.1 of 27/11/2026 this declaration has not been written.
+record the author's mandates and decisions; what the author verified in person is stated in the author's statement below,
+which has been part of the report since version 2.1.2 (28/11/2026).
+
+> **Author's statement (28/11/2026), translated from the Italian original**
+>
+> This work was carried out by me, Dennis Gallicchio, without funding and without ties to the brokers or data providers cited. I designed the structure of the project: folders, rules, documentation and the organisation of the agents. In the first phase I checked the code in person. Afterwards, once rules and roles had been set, a large part of the code, the analyses and the texts was produced by artificial-intelligence agents (Claude) under my direction, and verification was entrusted to separate roles, the validator with its own code and the critical reviewer, as described in the method. I decided objectives, reopenings and every purchase. I took part in person in the discovery of the future-use error, comparing the live simulation with the backtest, and before publication I checked the cost price lists used. The study is not investment advice.
 
 ### 10.6 Internal verifiability only
 

@@ -1,6 +1,6 @@
 # Esiste un guadagno netto per un privato sui future micro? Uno studio con piani sigillati, 2025-2026
 
-*Versione 2.1.1 del 28/11/2026 (titolo senza «pre-registered»; nessun numero cambiato), 2.1.0 del 27/11/2026 (nessun numero cambiato; correzioni dopo la revisione del preprint: impronte del registro pubblico e del file pubblico dei costi, il codice di ricalcolo spostato in `ledger/recount.py`, la riga N-20 della mappa di copertura allineata alla sua fonte, il conteggio delle chiusure nella sezione 12.2), 2.0.0 del 27/11/2026, completa (aggiunge la chiusura totale: sezioni 8.12 e 8.13, appendice H, righe nuove nella mappa di copertura della sezione 8.1 e nell'appendice D, errata 88; nessun numero precedente cambiato), 1.3.1 del 27/11/2026, definitiva (aggiunge alla sezione 8.10 una lettura delle 7 righe col limite inferiore sopra zero, il controllo di potenza in più fra gli scostamenti dichiarati e l'errata 87; nessun numero cambiato), 1.3.0 del 26/11/2026 (aggiunge l'estensione del 26/11: sezioni 8.10 e 8.11, righe nuove nella mappa di copertura della sezione 8.1 e nell'appendice D; conteggi del registro aggiornati con le 36 righe del 25-26/11; nessun risultato precedente cambiato), 1.2.1 del 26/11/2026 (formulazione dopo la revisione finale; tre costi scritti come ordine di grandezza; nessun risultato cambiato), 1.2 del 25/11/2026 (1.1 del 24/11/2026, 1.0 del 22/11/2026), studio chiuso; che cosa cambia nella 1.1 è nelle errata 82-84, e la 1.1 aggiunge la prova d'esame del «quando» sul 2024-2025 (sezione 8.9); la 1.2 non cambia nessun numero: completa le errata in un elenco unico 1-85 e aggiunge l'elenco delle fonti dei listini (`docs/PRICE_LIST_SOURCES.md`). Titolo inglese: «Is there a net edge for a retail trader in micro futures? A study with sealed plans, 2025-2026». Il registro conta 7 394 righe di prova [N1].*
+*Versione 2.1.2 del 28/11/2026 (dichiarazione dell'autore nella sezione 10.5, sezione 9.3 completata; nessun numero cambiato), 2.1.1 del 28/11/2026 (titolo senza «pre-registered»; nessun numero cambiato), 2.1.0 del 27/11/2026 (nessun numero cambiato; correzioni dopo la revisione del preprint: impronte del registro pubblico e del file pubblico dei costi, il codice di ricalcolo spostato in `ledger/recount.py`, la riga N-20 della mappa di copertura allineata alla sua fonte, il conteggio delle chiusure nella sezione 12.2), 2.0.0 del 27/11/2026, completa (aggiunge la chiusura totale: sezioni 8.12 e 8.13, appendice H, righe nuove nella mappa di copertura della sezione 8.1 e nell'appendice D, errata 88; nessun numero precedente cambiato), 1.3.1 del 27/11/2026, definitiva (aggiunge alla sezione 8.10 una lettura delle 7 righe col limite inferiore sopra zero, il controllo di potenza in più fra gli scostamenti dichiarati e l'errata 87; nessun numero cambiato), 1.3.0 del 26/11/2026 (aggiunge l'estensione del 26/11: sezioni 8.10 e 8.11, righe nuove nella mappa di copertura della sezione 8.1 e nell'appendice D; conteggi del registro aggiornati con le 36 righe del 25-26/11; nessun risultato precedente cambiato), 1.2.1 del 26/11/2026 (formulazione dopo la revisione finale; tre costi scritti come ordine di grandezza; nessun risultato cambiato), 1.2 del 25/11/2026 (1.1 del 24/11/2026, 1.0 del 22/11/2026), studio chiuso; che cosa cambia nella 1.1 è nelle errata 82-84, e la 1.1 aggiunge la prova d'esame del «quando» sul 2024-2025 (sezione 8.9); la 1.2 non cambia nessun numero: completa le errata in un elenco unico 1-85 e aggiunge l'elenco delle fonti dei listini (`docs/PRICE_LIST_SOURCES.md`). Titolo inglese: «Is there a net edge for a retail trader in micro futures? A study with sealed plans, 2025-2026». Il registro conta 7 394 righe di prova [N1].*
 
 **Autore:** Dennis Gallicchio
 
@@ -8,8 +8,8 @@
 > Ogni numero che viene da un risultato del progetto porta un'etichetta fra parentesi quadre, per esempio [N12]. Il
 > file di accompagnamento, tenuto a parte, dice per ogni etichetta che cosa è il numero, da quale file privato viene
 > (con la riga o la chiave) e con quale comando si ricalcola. Un numero senza etichetta non è un risultato del progetto:
-> è una data di calendario, una definizione o un parametro scelto prima. Dove una fonte manca o non è stata riletta, il
-> testo scrive «[DA VERIFICARE]».
+> è una data di calendario, una definizione o un parametro scelto prima. Alla versione 2.1.2 nel testo non resta nessun
+> marcatore «[DA VERIFICARE]»: dove una fonte mancasse o non fosse stata riletta, il testo lo scriverebbe così.
 > Solo una parte delle etichette si ricalcola da questo repository: quelle sui conteggi del registro, elencate con il
 > comando nell'appendice E. Tutte le altre rimandano a file dell'archivio privato, e un lettore esterno non le può
 > controllare (sezione 10.6).
@@ -2033,8 +2033,8 @@ con i costi ufficiali del 09/10 il totale con l'uso del futuro diventava +19,27 
 ### 9.3 Come è stato scoperto, e perché nessun controllo l'aveva visto
 
 Il difetto spiegava perché il sistema dal vivo, che le barre future non le ha, divergeva dal simulatore. Le fonti
-conservate descrivono il difetto e la sua misura in dettaglio; il percorso preciso che ha portato a trovarlo è
-descritto solo in parte [DA VERIFICARE]. È chiaro invece perché i controlli esistenti non l'avevano visto:
+conservate descrivono il difetto e la sua misura in dettaglio; l'autore ha partecipato di persona alla scoperta,
+confrontando la simulazione dal vivo con il backtest (fonte: dichiarazione dell'autore, sezione 10.5). È chiaro invece perché i controlli esistenti non l'avevano visto:
 
 - il controllo di parità fra il sistema dal vivo e il simulatore confrontava solo il minuto e il lato delle operazioni,
   con un minuto di tolleranza, mai i prezzi o il guadagno: passava 197 volte su 197 mentre gli ingressi differivano di
@@ -2126,9 +2126,12 @@ Proposte, codice, corse, ricalcoli, revisioni e documenti sono stati prodotti da
 metodo minori è stata delegata a loro con la regola dell'opzione più prudente. La sezione 7 mostra che gli agenti hanno
 sbagliato e che spesso l'errore è stato trovato dopo. Il validatore non è una replica esterna. La separazione dei ruoli
 è in parte imposta dal codice e in parte solo dal contesto. Alcuni verdetti sono stati emessi su un modello di ripiego.
-I documenti registrano i mandati e le decisioni dell'autore, ma non che cosa l'autore abbia verificato di persona
-(codice, numeri, letteratura); finché manca questa dichiarazione, il lettore non sa quale parte del lavoro sia stata
-controllata da una persona. Alla versione 1.3.1 del 27/11/2026 questa dichiarazione non è stata scritta.
+I documenti registrano i mandati e le decisioni dell'autore; che cosa l'autore abbia verificato di persona è detto nella
+dichiarazione dell'autore qui sotto, che dalla versione 2.1.2 (28/11/2026) fa parte del rapporto.
+
+> **Dichiarazione dell'autore (28/11/2026)**
+>
+> Questo lavoro è stato svolto da me, Dennis Gallicchio, senza finanziamenti né legami con i broker o i fornitori di dati citati. Ho progettato io la struttura del progetto: cartelle, regole, documentazione e organizzazione degli agenti. Nella prima fase ho controllato di persona il codice. In seguito, una volta stabilite regole e ruoli, gran parte del codice, delle analisi e dei testi è stata prodotta da agenti di intelligenza artificiale (Claude) sotto la mia direzione, e la verifica è stata affidata a ruoli separati, il validator con codice proprio e il revisore-critico, come descritto nel metodo. Ho deciso obiettivi, riaperture e ogni acquisto. Ho partecipato di persona alla scoperta dell'errore di uso del futuro, confrontando la simulazione dal vivo con il backtest, e prima della pubblicazione ho controllato i listini dei costi usati. Lo studio non è un consiglio d'investimento.
 
 ### 10.6 Verificabilità solo interna
 

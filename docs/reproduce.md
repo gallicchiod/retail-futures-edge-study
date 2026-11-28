@@ -1,6 +1,6 @@
 # How to reproduce
 
-> Updated on 2026-11-28 to version 2.1.1 of the study, as prepared for publication. The numbers of the study are in
+> Updated on 2026-11-28 to version 2.1.2 of the study, as prepared for publication. The numbers of the study are in
 > [`report/RAPPORTO_DI_RICERCA.md`](../report/RAPPORTO_DI_RICERCA.md) (English: [`report/RESEARCH_REPORT.md`](../report/RESEARCH_REPORT.md)).
 > This page is the complete guide: part A is what can be checked with this repository alone, with commands and
 > expected results; parts 1-4 say what data to buy again, what the computations need, the order of the pipeline and
