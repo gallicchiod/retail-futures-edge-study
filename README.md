@@ -19,6 +19,7 @@ realistic account, not a ceiling (section 1). The research closed on 20/11/2026.
 - 2.0.0 (27/11): the total closure (broker comparison, options with real prices, coverage map of 112 lines), no earlier number changed;
 - 2.1.0 (27/11, ready to be published, not yet published): the pre-publication checks (erratum 89, `docs/COST_CHECK_PHASE1.md`), the preprint article in [`paper/`](paper/paper.pdf) and the corrections after its referee review ([`paper/REVIEW_RESPONSE.md`](paper/REVIEW_RESPONSE.md)); no number changed.
 - 2.1.1 (28/11): title without "pre-registered"; no number changed.
+- 2.1.3 (28/11): author's statement without the sentence on the price lists, which the author had not checked; no number changed.
 - 2.1.2 (28/11): the author's statement, section 9.3 completed; no number changed.
 
 The work moved from a neural-network chain on gold (phase 1, an LSTM: long short-term memory

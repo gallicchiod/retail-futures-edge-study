@@ -2,7 +2,7 @@
 
 **Dennis Gallicchio, independent researcher**
 
-Preprint, November 2026, based on version 2.1.2 of the study (28/11/2026). Licence: Creative Commons Attribution 4.0
+Preprint, November 2026, based on version 2.1.3 of the study (28/11/2026). Licence: Creative Commons Attribution 4.0
 International (CC BY 4.0). Companion repository files: `report/RESEARCH_REPORT.md` (the full report, from which this
 article is derived), `ledger/` (public trial ledger and coverage map), `errata/ERRATA.md`.
 
@@ -599,7 +599,7 @@ costs, and always with a single question and a sealed plan (appendix C).
 
 ## Author's statement
 
-This work was carried out by me, Dennis Gallicchio, without funding and without ties to the brokers or data providers cited. I designed the structure of the project: folders, rules, documentation and the organisation of the agents. In the first phase I checked the code in person. Afterwards, once rules and roles had been set, a large part of the code, the analyses and the texts was produced by artificial-intelligence agents (Claude) under my direction, and verification was entrusted to separate roles, the validator with its own code and the critical reviewer, as described in the method. I decided objectives, reopenings and every purchase. I took part in person in the discovery of the future-use error, comparing the live simulation with the backtest, and before publication I checked the cost price lists used. The study is not investment advice.
+This work was carried out by me, Dennis Gallicchio, without funding and without ties to the brokers or data providers cited. I designed the structure of the project: folders, rules, documentation and the organisation of the agents. In the first phase I checked the code in person. Afterwards, once rules and roles had been set, a large part of the code, the analyses and the texts was produced by artificial-intelligence agents (Claude) under my direction, and verification was entrusted to separate roles, the validator with its own code and the critical reviewer, as described in the method. I decided objectives, reopenings and every purchase. I took part in person in the discovery of the future-use error, comparing the live simulation with the backtest. The study is not investment advice.
 
 ## References
 
