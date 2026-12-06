@@ -1,6 +1,6 @@
 """Recount the labels of appendix E of the report from the public ledger.
 
-Usage, from anywhere:  python ledger/recount.py        (Python 3.9 or later, standard library only)
+Usage, from anywhere:  python ledger/recount.py [--with-extension]        (Python 3.9 or later, standard library only)
 
 Reads ``ledger/ledger.csv`` and ``ledger/campaign_summary.csv`` (next to this file) and prints one line per label
 ([N1] ... [N127] of the report). On the public copy of 27/11/2026 the expected output is, line by line:
@@ -22,6 +22,15 @@ Reads ``ledger/ledger.csv`` and ``ledger/campaign_summary.csv`` (next to this fi
 ``N-distinct`` is the number of distinct ledger rows that pass the cumulative Holm in at least one of the three
 perimeters (a row on ES/NQ, for example, belongs to two perimeters). The perimeters are the ones of the report,
 section 6.5; a row marked "outside the cumulative N" never enters N. Exit code 0 always: the command only prints.
+
+With ``--with-extension`` it prints instead the cumulative Holm per perimeter with the 65 rows of
+``ledger_hf_extension_2026-12.csv`` appended to ``ledger.csv`` (appendix I.6 of the report, version 2.2.0):
+
+    EXT rows 7459
+    EXT NQ 1392 3.59e-05 7
+    EXT ES 1026 4.87e-05 9
+    EXT GC 2393 2.09e-05 6
+    EXT distinct 22
 """
 from __future__ import annotations
 
@@ -33,6 +42,7 @@ from typing import Optional
 HERE = Path(__file__).resolve().parent
 LEDGER = HERE / "ledger.csv"
 SUMMARY = HERE / "campaign_summary.csv"
+EXTENSION = HERE / "ledger_hf_extension_2026-12.csv"
 csv.field_size_limit(10**9)
 
 PERIMETERS = {
@@ -72,6 +82,19 @@ def holm_passing(rows: list[dict], names: set[str]) -> tuple[int, list[int]]:
     return n, [i for i, _ in members[:passing]]
 
 
+def with_extension() -> None:
+    """Print the cumulative Holm per perimeter with the extension's rows appended (appendix I.6)."""
+    rows = list(csv.DictReader(open(LEDGER, encoding="utf-8", newline="")))
+    rows += list(csv.DictReader(open(EXTENSION, encoding="utf-8", newline="")))
+    print("EXT rows", len(rows))
+    distinct: set[int] = set()
+    for name, names in PERIMETERS.items():
+        n, passing = holm_passing(rows, names)
+        distinct.update(passing)
+        print("EXT", name, n, f"{0.05 / n:.3g}", len(passing))
+    print("EXT distinct", len(distinct))
+
+
 def main() -> None:
     """Print the labels of appendix E."""
     rows = list(csv.DictReader(open(LEDGER, encoding="utf-8", newline="")))
@@ -103,4 +126,5 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    import sys
+    with_extension() if "--with-extension" in sys.argv[1:] else main()

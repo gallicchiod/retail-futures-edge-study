@@ -8,7 +8,8 @@
 >
 > As in the rest of the report (sections 5.3, 5.4 and 5b), costs in basis points and net results appear only as an order
 > of magnitude or as a sign, because together with the fee schedule they would give the vendor's spread. Published are
-> the differences between two variants on the same sessions, the counts, the powers and the p-values. Unit: basis points
+> the differences between two variants on the same sessions, the counts, the powers and the p-values; in the public ledger
+> the p-values of the test «D net > 0» have one decimal, because with more digits they would give back the net. Unit: basis points
 > (bps) per trade. The Italian original is `ESTENSIONE_ALTA_FREQUENZA.md`; this is its translation.
 
 ## I.1 Why the study was reopened
@@ -29,8 +30,9 @@ same underlying, with the limits written in I.6.
 - Sealed plan `F1_PIANO.md` (sha256 `ee22091d…bb75`, 2026-12-05T21:04:46Z).
   - Note 1 was sealed before any number and changes no criterion.
   - Amendment 1 was written after the look-ahead canary K-C2 had come out red in one cell (MGC 120', z 2.8 against 3). It
-    redefined that row, because the first execution did not follow the sealed text. It is the only sealed criterion that
-    changed.
+    redefined that row, because the first execution did not follow the sealed text. The new definition is more severe on
+    the causal side but wider in one point: it uses all years instead of 2022 alone, and with it MGC 120' goes from red
+    (z 2.84) to green (z 7.88). It is the only sealed criterion that changed.
   - Before the amendment was sealed, the first canaries had already written one real statistic of D minus B on MGC 120'
     (folds 2020-2021, z −0.20; a descriptive cell) and the shares of trades kept by D. No real run had started.
 - Markets: MNQ (data NQ) and MGC (data GC). MES only as a descriptive variant A.
@@ -57,8 +59,9 @@ same underlying, with the limits written in I.6.
   phase 1 cannot say «pays the costs» with a verdict.
 - Decision of the author of 6/12/2026: the cell MNQ 120' is excluded (p = 1).
   - There the canary K-C2.D, as redefined by the amendment, came out red (z 2.03 < 3).
-  - The decision was taken before the real run and before any net result, D minus B or p of D. The canaries had already
-    written the z of E minus B in all ten cells and the shares kept by D.
+  - The decision was taken before the real run and before any net result, D minus B or p of D of the real run. There
+    existed only the statistic of the first canaries on MGC 120', given above, the z of E minus B in all ten cells and
+    the shares kept by D.
   - With p = 1, the most prudent choice, no outcome changes. The text is in `F1_DECISIONE_DENNIS_20261206.md`.
 
 ## I.3 Results
@@ -85,8 +88,8 @@ same underlying, with the limits written in I.6.
 | MGC 120' | 7.7 % | +0.375 | [−0.732; +1.504] | 4/5 | 0.167 | negative, CI crosses zero | descriptive |
 
 D minus B is the difference between the net results per trade of D and of B on the same sessions. The round-trip cost
-frozen in the plan, which acts as the threshold, is just under 1 bps on MNQ and about 2 on MGC. The gross of the trades
-kept by D covers between 1 % and 40 % of it.
+frozen in the plan, which acts as the threshold, is below 1 bps on MNQ and about 2 on MGC. The gross of the trades
+kept by D covers less than half of it in every cell.
 
 - **MGC 15'** is the only cell with D minus B positive and an interval above zero, in 5 folds out of 5. It is an
   uncorrected nominal difference, not an edge:
@@ -113,14 +116,14 @@ depending on the fold (nominal 50 %), while E stays close to 50 %.
   GBMs were re-executed, not rewritten.
 - Every trade enters at the bar after the decision. The exam period was not read.
 - Thirteen deviations from the plan are in the errata (I.6): four found by the validator and nine by the critical review.
-  None changes an outcome.
+  Two more, minor and declared by the executor, are in the verdict. None changes an outcome.
 
 ## I.4 Order flow (phase 2)
 
 The sealed rule (§7.3 of the plan) says «worth buying the order-flow data» in two cases: if the filter comes close to
 the costs in at least one cell, or if the order flow would have power. Neither holds.
-- **The filter does not come close to the costs.** The gross of the trades kept by D covers at most 40 % of the cost,
-  below the 75 % required, in all nine measured cells. This is the criterion that decided.
+- **The filter does not come close to the costs.** The gross of the trades kept by D covers less than half of the cost,
+  against the 75 % required, in all nine measured cells. This is the criterion that decided.
 - **The order flow would have no power.** Computed before the data with the effect from the literature, the power is
   about 0 (at most 1.5·10⁻⁹) on every MNQ horizon.
   - Two older calculations used the same data. The order flow as direction on the Nasdaq at 30 minutes gave 54.8 % (line
@@ -144,9 +147,9 @@ decision, taken on the recommendation of the sealed rule. It was not closed by t
 ## I.5 What changes in the conclusions
 
 Nothing. Section 13 holds.
-- Where the measurement has the power to say so, a third model that filters the trades of the complete strategy rules out
-  a gain equal to the round-trip cost. In the five cells with a verdict the estimated difference ranges from −0.04 to
-  +0.14 bps, against a round-trip cost of just under 1 bps on MNQ and about 2 on MGC.
+- Where it has the power to say so, the measurement rules out that a third model filtering the trades of the complete
+  strategy adds a gain equal to the round-trip cost. In the five cells with a verdict the estimated difference ranges from −0.04 to
+  +0.14 bps, against a round-trip cost below 1 bps on MNQ and about 2 on MGC.
 - Where power is lacking the question stays undecided, with the estimated net negative all the same.
 - The bottleneck remains the direction (AUC 0.52-0.54), not the «when».
 - The order flow was not measured.
@@ -181,7 +184,7 @@ may differ.
 
   - None of the 20 p-values passes with either definition.
   - The 22 ledger rows that passed the cumulative Holm in 2.1 (7 Nasdaq, 9 S&P, 6 gold) still pass, recomputed with the
-    65 rows appended (`ledger/recount.py` on the two files one after the other). The margin is narrow for one S&P row,
+    65 rows appended (`python ledger/recount.py --with-extension`). The margin is narrow for one S&P row,
     which holds up to N = 1 026: exactly the new N.
   - The Ns are lower bounds. They leave out 405 ledger rows without an instrument. They also leave out the extra
     evaluations on the development years: the variants of D in the canaries, the validator's sensitivity checks and the

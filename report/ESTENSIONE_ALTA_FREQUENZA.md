@@ -8,7 +8,8 @@
 >
 > Come nel resto del rapporto (sezioni 5.3, 5.4 e 5b), i costi in punti base e i netti compaiono solo come ordine di
 > grandezza o come segno, perché insieme alle tariffe darebbero lo spread del fornitore. Si pubblicano le differenze fra
-> due varianti sulle stesse sessioni, i conteggi, le potenze e i p. Unità: punti base (bps) per operazione. La traduzione
+> due varianti sulle stesse sessioni, i conteggi, le potenze e i p; nel registro pubblico i p del test «D netto > 0»
+> hanno un solo decimale, perché a più cifre ridarebbero il netto. Unità: punti base (bps) per operazione. La traduzione
 > inglese è `HIGH_FREQUENCY_EXTENSION.md`.
 
 ## I.1 Perché lo studio è stato riaperto
@@ -29,8 +30,9 @@ sullo stesso sottostante, con i limiti scritti in I.6.
 - Piano sigillato `F1_PIANO.md` (sha256 `ee22091d…bb75`, 2026-12-05T21:04:46Z).
   - La nota 1 è stata sigillata prima di qualunque numero e non cambia criteri.
   - L'emendamento 1 è stato scritto dopo che il canarino dell'uso del futuro K-C2 era risultato rosso in una cella (MGC
-    120', z 2,8 contro 3). Ne ha ridefinito la riga, perché la prima esecuzione non seguiva il testo sigillato. È l'unico
-    criterio sigillato cambiato.
+    120', z 2,8 contro 3). Ne ha ridefinito la riga, perché la prima esecuzione non seguiva il testo sigillato. La nuova
+    definizione è più severa sul lato causale ma più larga in un punto: usa tutti gli anni invece del solo 2022, e con
+    essa MGC 120' passa da rossa (z 2,84) a verde (z 7,88). È l'unico criterio sigillato cambiato.
   - Prima del sigillo dell'emendamento, i primi canarini avevano già scritto una statistica reale di D meno B su MGC 120'
     (pieghe 2020-2021, z −0,20; cella descrittiva) e le quote di operazioni tenute da D. Nessuna corsa vera era partita.
 - Mercati: MNQ (dati NQ) e MGC (dati GC). MES solo come variante A descrittiva.
@@ -56,8 +58,9 @@ sullo stesso sottostante, con i limiti scritti in I.6.
   Quindi la fase 1 non può dire «paga i costi» con un verdetto.
 - Decisione dell'autore del 6/12/2026: la cella MNQ 120' è esclusa (p = 1).
   - Lì il canarino K-C2.D, nella definizione dell'emendamento, è risultato rosso (z 2,03 < 3).
-  - La decisione è stata presa prima della corsa vera e prima di qualunque netto, D meno B o p di D. I canarini avevano già
-    scritto lo z di E meno B in tutte le dieci celle e le quote tenute da D.
+  - La decisione è stata presa prima della corsa vera e prima di qualunque netto, D meno B o p di D della corsa vera.
+    Esistevano solo la statistica dei primi canarini su MGC 120', detta sopra, lo z di E meno B in tutte le dieci celle e
+    le quote tenute da D.
   - Con p = 1, la scelta più prudente, nessun esito cambia. Il testo è in `F1_DECISIONE_DENNIS_20261206.md`.
 
 ## I.3 Risultati
@@ -84,8 +87,8 @@ sullo stesso sottostante, con i limiti scritti in I.6.
 | MGC 120' | 7,7 % | +0,375 | [−0,732; +1,504] | 4/5 | 0,167 | negativo, IC attraversa lo zero | descrittiva |
 
 D meno B è la differenza fra i netti per operazione di D e di B sulle stesse sessioni. Il costo per giro congelato nel piano,
-che fa da soglia, è poco meno di 1 bps su MNQ e circa 2 su MGC. Il lordo delle operazioni tenute da D ne copre fra l'1 % e il
-40 %.
+che fa da soglia, è sotto 1 bps su MNQ e circa 2 su MGC. Il lordo delle operazioni tenute da D ne copre meno della metà
+in ogni cella.
 
 - **MGC 15'** è l'unica cella con D meno B positivo e intervallo sopra zero, in 5 pieghe su 5. È una differenza nominale
   non corretta, non un margine:
@@ -111,14 +114,14 @@ piega (nominale 50 %), E resta vicino al 50 %.
   rieseguiti, non riscritti.
 - Ogni operazione entra alla barra dopo la decisione. Il periodo d'esame non è stato letto.
 - Tredici scostamenti dal piano sono nelle errata (I.6): quattro trovati dal validator e nove dalla revisione critica.
-  Nessuno cambia un esito.
+  Altri due, minori e dichiarati dall'executor, sono nel verdetto. Nessuno cambia un esito.
 
 ## I.4 Flusso degli ordini (fase 2)
 
 La regola sigillata (§7.3 del piano) dice «vale la pena comprare i dati del flusso» in due casi: se il filtro arriva vicino
 ai costi in almeno una cella, oppure se il flusso avrebbe potenza. Nessuna delle due vale.
-- **Il filtro non arriva vicino ai costi.** Il lordo delle operazioni tenute da D copre al più il 40 % del costo, sotto il
-  75 % richiesto, in tutte e nove le celle misurate. È questo il criterio che ha deciso.
+- **Il filtro non arriva vicino ai costi.** Il lordo delle operazioni tenute da D copre meno della metà del costo, contro
+  il 75 % richiesto, in tutte e nove le celle misurate. È questo il criterio che ha deciso.
 - **Il flusso non avrebbe potenza.** Calcolata prima dei dati con l'effetto della letteratura, la potenza è circa 0 (al più
   1,5·10⁻⁹) su ogni orizzonte di MNQ.
   - Due conti più vecchi sugli stessi dati: il flusso come verso sul Nasdaq a 30 minuti dava 54,8 % (riga C6-T1
@@ -142,9 +145,9 @@ questa decisione, presa sulla raccomandazione della regola sigillata. Non l'ha c
 ## I.5 Che cosa cambia nelle conclusioni
 
 Niente. La sezione 13 regge.
-- Dove la misura ha la potenza per dirlo, un terzo modello che filtra le operazioni della strategia completa esclude un
-  guadagno pari al costo per giro. Nelle cinque celle con verdetto la differenza stimata va da −0,04 a +0,14 bps, contro un
-  costo per giro di poco meno di 1 bps su MNQ e circa 2 su MGC.
+- Dove ha la potenza per dirlo, la misura esclude che un terzo modello che filtra le operazioni della strategia completa
+  aggiunga un guadagno pari al costo per giro. Nelle cinque celle con verdetto la differenza stimata va da −0,04 a +0,14 bps, contro un
+  costo per giro sotto 1 bps su MNQ e circa 2 su MGC.
 - Dove la potenza manca la domanda resta non decisa, con il netto stimato comunque negativo.
 - Il collo di bottiglia resta il verso (AUC 0,52-0,54), non il quando.
 - Il flusso degli ordini non è stato misurato.
@@ -179,7 +182,7 @@ la risposta può essere diversa.
 
   - Nessuno dei 20 p passa con nessuna delle due definizioni.
   - Le 22 righe del registro che passavano l'Holm cumulato nella 2.1 (7 Nasdaq, 9 S&P, 6 oro) passano ancora, ricalcolate
-    con le 65 righe in coda (`ledger/recount.py` sui due file uno dopo l'altro). Il margine è stretto per una riga
+    con le 65 righe in coda (`python ledger/recount.py --with-extension`). Il margine è stretto per una riga
     dell'S&P, che regge fino a N = 1 026: proprio l'N nuovo.
   - Gli N sono limiti inferiori. Non contano 405 righe del registro senza strumento. Non contano nemmeno le valutazioni in
     più sugli anni di sviluppo: le varianti di D nei canarini, la sensibilità del validator e la statistica dei primi

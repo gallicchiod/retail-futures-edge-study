@@ -1281,7 +1281,8 @@ are told in the private archive (`quadro_ricerca/docs/CAUSA_ERRORE_COSTI.md`) an
   cell (MGC 120'), redefined that row and is the only sealed criterion changed; before its seal the first canaries had
   written one real statistic of D minus B on MGC 120' (folds 2020-2021, z −0.20, a descriptive cell) and the shares kept
   by D; the exclusion of MNQ 120' was decided by the author before the real run and before any net result, D minus B or
-  p of D (the canaries had already written the z of E minus B and the shares kept by D).
+  p of D of the real run (there existed only the statistic of the first canaries on MGC 120', the z of E minus B and the
+  shares kept by D). Two more minor deviations, declared by the executor, are judged in the verdict and not listed here.
 - The private list has an entry 90 with the same content and the internal file names and lines. Found by the validator
   and the critical reviewer (Claude Fable 5.2, 06/12/2026).
 

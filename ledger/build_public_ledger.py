@@ -131,6 +131,12 @@ REDACTED_KEYS_BY_CAMPAIGN: dict[str, dict[str, str]] = {
     "sistema adattivo 24-25/10": {"boot_p5": "bootstrap 5th percentile of the net result in bps"},
     "research_office (state.db": {"nota": "cost per round trip and cost share measured on broker quotes"},
 }
+# p-values that, read as one-sided normal tests together with a published interval and gross result, would give back
+# the net result and hence the cost: written with one decimal (decision of 2026-12-06, after the critical review of
+# version 2.2.0). Key: campaign fragment -> (prefix of `variante`, decimals).
+P_VALUE_ROUNDING: dict[str, tuple[str, int]] = {
+    "Estensione HF · Fase 1 filtro D": ("p2 D netto > 0", 1),
+}
 # Identifier columns that carry a net result: the number is replaced, the rest of the identifier stays (the
 # replacement keeps every identifier distinct; checked below).
 IDENTIFIER_REDACTIONS: dict[str, tuple[str, re.Pattern[str], str]] = {
@@ -306,6 +312,19 @@ def main() -> int:
                 redacted_identifiers += 1
         if len({out_rows[i][j] for i in rows_in}) != len(before_ids):
             sys.exit(f"identifier redaction in {fragment!r} merged two distinct {col} values")
+
+    rounded_p = 0
+    i_variant = header.index("variante")
+    i_p = header.index("p_value")
+    for fragment, (variant_prefix, decimals) in P_VALUE_ROUNDING.items():
+        for i, row in enumerate(out_rows):
+            if fragment in row[i_campaign] and row[i_variant].startswith(variant_prefix) and row[i_p].strip():
+                value = f"{round(float(row[i_p]), decimals):.{decimals}f}"
+                if value != row[i_p]:
+                    row[i_p] = value
+                    redacted_at.add((i, "p_value"))
+                    rounded_p += 1
+    print(f"p-values rounded: {rounded_p}")
 
     # 6. nothing else changed
     for i, (old, new) in enumerate(zip(rows, out_rows)):

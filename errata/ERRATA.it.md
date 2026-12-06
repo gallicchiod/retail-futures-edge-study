@@ -1311,7 +1311,9 @@ applicata a tutti) sono raccontati nell'archivio privato (`quadro_ricerca/docs/C
   rosso in una cella (MGC 120'), ne ha ridefinito la riga ed è l'unico criterio sigillato cambiato; prima del suo sigillo i
   primi canarini avevano scritto una statistica reale di D meno B su MGC 120' (pieghe 2020-2021, z −0,20, cella
   descrittiva) e le quote tenute da D; l'esclusione di MNQ 120' è stata decisa dall'autore prima della corsa vera e di
-  qualunque netto, D meno B o p di D (i canarini avevano già scritto lo z di E meno B e le quote tenute da D).
+  qualunque netto, D meno B o p di D della corsa vera (esistevano solo la statistica dei primi canarini su MGC 120', lo z
+  di E meno B e le quote tenute da D). Altri due scostamenti minori, dichiarati dall'executor, sono giudicati nel verdetto
+  e non elencati qui.
 - La lista privata ha una voce 90 con lo stesso contenuto e i nomi dei file e le righe interne. Trovati dal validator e dal
   revisore critico (Claude Fable 5.2, 06/12/2026).
 

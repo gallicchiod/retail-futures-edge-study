@@ -31,22 +31,24 @@ rebuild, of 2026-11-21, had 7 311 rows from the private file with sha256
 **The 38 rows added on 2026-11-27** (version 2.0.0) are the total closure (report, section 8.12): 12 candidate rules of the broker comparison, 6 rows for O1 and O2 on three markets, and the 20 cells of the four questions of block C (exits, confidence filter, exposure, combination), all with an empty p and inside the cumulative N. The private ledger also holds 23 descriptive rows of Project 2 (phase 1 monthly allocation and the tournament of methods, 14 + 9 rows), appended on 2026-11-27 before them: they are not part of this study and are not in the public file. The first 7 356 rows of the public file are identical to the 2026-11-26 version (checked with `cmp`: the new file begins with the old one); the redaction removed 20 values of `potenza_netta_*` and 12 of `effetto_bps` from the new rows (rule of 2026-11-22). The rebuild of 2026-11-27 has public sha256 `0acd7967e63faa402360658de903bd9446fbc61c92b53f76e302113b182da0d1`.
 
 **The 65 rows of the high-frequency extension (version 2.2.0, 2026-12-06)** are in a separate file,
-`ledger_hf_extension_2026-12.csv` (sha256 `6d4f16fe055e8ff728dbfcc1c27b99e4eb6418e612ee7c50071214295c71d5df`), with the
+`ledger_hf_extension_2026-12.csv` (sha256 `cce919dd89de7ab57ef6ecb2c51a4a6d34a36bee32565a31c1ee6590dbe5a0ac`), with the
 same header. They are phase 1 of the extension (report, appendix I): 20 rows with a p-value (the two tests of the filter D
 in ten cells; the two rows of MNQ 120' carry p = 1 by the author's decision) and 45 descriptive rows with an empty p
-(variants A, B, C, E; 30 MNQ, 30 MGC, 5 MES). They were built with `build_public_ledger.py` from the private ledger with
+(variants A, B, C, E; 20 MNQ, 20 MGC, 5 MES). They were built with `build_public_ledger.py` from the private ledger with
 sha256 `354cd9e214c6c9f4a33b6c5db995d04663855f00c076de489b55dc9d0ccfd7c1` (7 973 rows), excluding the 514 rows of Project 2
 (`--exclude-campaign-prefix "Progetto 2" --expect-excluded 514`): the output has 7 459 rows, its first 7 394 are byte for
 byte the `ledger.csv` above (checked with `cmp`), and the last 65 are this file. `ledger.csv` is left as in version 2.1 so
 that every count printed in the report, in the paper and by `recount.py` stays recomputable from it; for counts that
-include the extension, read the two files one after the other. The `source` of these rows is relative to the private
+include the extension, read the two files one after the other, or run `python ledger/recount.py --with-extension`. The `source` of these rows is relative to the private
 repository `pipeline_pulita` (paths `research/estensione_hf/…`).
 Four things to know about these rows. (1) Their `variant` labels are those of the private ledger and are kept as
 identifiers: «A · senza quando» is the simple rule without trees, which does have a rule-based «when», and «C · solo
 quando» is the simple filter (appendix I.2 of the report gives the plan's definitions). (2) The redaction removes every
 net and cost; it keeps the gross result of the descriptive rows and, in the rows of D minus B, the 95 % interval of that
-difference, which appendix I prints anyway and from which no cost can be recovered without the net of D, which is not
-published. (3) `data_hash` is the fingerprint of the results file of the run, not of the market data. (4) Three rows
+difference, which appendix I prints anyway. One more rule applies to these rows only (`P_VALUE_ROUNDING` in
+`build_public_ledger.py`, 2026-12-06): the ten p-values of the test «D net > 0» are written with one decimal, because
+read as one-sided normal tests together with that interval they would give back the net of D and, with the gross of B,
+the cost (found by the critical review of version 2.2.0). The p-values of D minus B are kept as they are. (3) `data_hash` is the fingerprint of the results file of the run, not of the market data. (4) Three rows
 of MNQ 120' (the two with p = 1 and the row of the canary E, not estimated there) carry the author's first name in the text of the decision they cite.
 `campaign_summary.csv` and `method_coverage.csv` stay at the 133 campaigns of version 2.1 and do not include this one;
 its plan was sealed, its power written before the data and its verdict given by a separate validator (appendix I).
@@ -54,7 +56,7 @@ its plan was sealed, its power written before the data and its verdict given by 
 | file | what it is |
 |---|---|
 | `ledger.csv` | the ledger, English column names, values as in the private file except the cost keys removed from the JSON cells (below); sha256 `0acd7967e63faa402360658de903bd9446fbc61c92b53f76e302113b182da0d1` |
-| `ledger_hf_extension_2026-12.csv` | the 65 rows of the high-frequency extension (version 2.2.0), same columns and the same redaction as `ledger.csv`; sha256 `6d4f16fe055e8ff728dbfcc1c27b99e4eb6418e612ee7c50071214295c71d5df` |
+| `ledger_hf_extension_2026-12.csv` | the 65 rows of the high-frequency extension (version 2.2.0), same columns and the same redaction as `ledger.csv`, plus the p-values of «D net > 0» with one decimal; sha256 `cce919dd89de7ab57ef6ecb2c51a4a6d34a36bee32565a31c1ee6590dbe5a0ac` |
 | `build_public_ledger.py` | builds `ledger.csv` from the private ledger and runs the checks below |
 | `campaign_summary.csv`, `campaign_summary.md` | one row per campaign (133): counts from the ledger, verdict from the cited source |
 | `method_coverage.csv` | per campaign, whether a plan was sealed, power was written before the data and a separate validator gave the verdict; it covers the **112 campaigns of 2026-11-14** (7 280 rows), not the 21 added later (left as it is on 2026-11-24, 2026-11-26 and 2026-11-27; report, section 3.2) |
