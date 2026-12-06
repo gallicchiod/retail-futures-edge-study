@@ -2957,6 +2957,7 @@ why a cost cannot be given); for "proved" rows the verdict and the ledger rows a
 ### Appendix I. The high-frequency extension (December 2026)
 
 Added in version 2.2.0, in a separate file: `report/HIGH_FREQUENCY_EXTENSION.md`. A third model that filters the trades
-of the complete strategy (MNQ and MGC, 5-120 minutes) adds nothing that pays the costs: FALSIFIED in the five cells that
-admit a verdict, net negative in all nine measured cells. The order flow is not tried (power about 0). The conclusions
+of the complete strategy (MNQ and MGC, 5-120 minutes) is FALSIFIED in the five cells that admit a verdict and undecided
+where power is lacking; its estimated net is negative in all nine measured cells. The order flow was not measured: the
+sealed rule says its data are not worth buying, and nothing was bought. The conclusions
 of section 13 do not change.

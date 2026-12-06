@@ -8,9 +8,12 @@ Until 2.1.4 the same list was in the README and in the abstract of `CITATION.cff
 - Appendix I, the high-frequency extension of December 2026 (`report/ESTENSIONE_ALTA_FREQUENZA.md`, English translation in
   `report/HIGH_FREQUENCY_EXTENSION.md`): a third model that filters the trades of the complete strategy, on 5 horizons, and
   the decision on order-flow data. The filter is FALSIFIED in the five cells that admit a verdict (MNQ 5'; MGC 5', 15',
-  30', 60'), its net is negative in all nine measured cells, and the sealed rule says the order-flow data are not worth
-  buying (power about 0). The conclusions of section 13 do not change.
-- Ledger: ⟦n⟧ new rows (⟦campaign⟧); coverage map: unchanged (112 lines), two new lines listed in appendix I.5; errata: ⟦90…⟧.
+  30', 60') and undecided where power is lacking; its estimated net is negative in all nine measured cells; the sealed
+  rule says the order-flow data are not worth buying, and on 6/12/2026 the author decided not to buy them: the
+  high-frequency research is closed by that decision, not by the phase kill (which did not trigger). The conclusions of section 13 do not change.
+- Ledger: 65 new rows (phase 1 of the extension) in the separate public file `ledger/ledger_hf_extension_2026-12.csv`;
+  `ledger/ledger.csv` stays as in 2.1; coverage map: unchanged (112 lines), two new lines listed in appendix I.5; errata: entry 90. `paper/number_check.py` checks Appendix A of the paper against entries 1-89, the
+  ones the paper (based on 2.1.3) covers.
 - No earlier number changed.
 
 ## 2.1.4 — 2026-11-28

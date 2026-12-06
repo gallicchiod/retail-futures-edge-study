@@ -7,5 +7,5 @@
                  "ES": {"n": 1021, "threshold": "4.9e-05", "passing": 9},
                  "GC": {"n": 2363, "threshold": "2.12e-05", "passing": 6}},
   "map": {"lines": 112, "proved": 54, "not examinable": 40, "out of reach": 18},
-  "errata": {"last": 89}
+  "errata": {"last": 90, "paper_last": 89}
 }

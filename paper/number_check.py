@@ -8,7 +8,8 @@ For every row of paper/NUMBERS.csv:
   * rows of kind "ledger", "map" and "errata" are recomputed from ledger/ledger.csv, ledger/coverage_map.csv and
     errata/ERRATA.md and compared with paper/number_check_expected.json.
 Also checks that the 112 rows of Appendix B are those of ledger/coverage_map.csv and that the errata table of Appendix A
-has one row per heading of errata/ERRATA.md.
+has one row per heading of errata/ERRATA.md up to the last entry the paper covers (key errata.paper_last; the paper is
+based on version 2.1.3, later entries are in the errata file only).
 
 Usage, from the repository root:  python paper/number_check.py        (exit code 1 if any check fails)
 Standard library only.
@@ -193,7 +194,10 @@ def main() -> int:
            f"{len(ids)} rows, same ids and order as ledger/coverage_map.csv")
     app_a = paper.split("<!-- ERRATA:BEGIN -->")[1].split("<!-- ERRATA:END -->")[0]
     n_rows = len(re.findall(r"^\| \d+(?:-FI)? \|", app_a, re.M))
-    record("Appendix A", n_rows == len(entries), f"{n_rows} rows, {len(entries)} entry headings in errata/ERRATA.md")
+    paper_last = EXPECTED["errata"]["paper_last"]
+    n_entries = sum(1 for e in entries if int(e) <= paper_last)
+    record("Appendix A", n_rows == n_entries,
+           f"{n_rows} rows, {n_entries} entry headings up to {paper_last} in errata/ERRATA.md ({len(entries)} in all)")
     words = len(re.sub(r"\[P\d+\]", "", paper.split("## 1. Abstract")[1].split("---")[0]).split())
     record("Abstract length", 150 <= words <= 250, f"{words} words")
     bad = [p for p in ("/ho" + "me/", "@gmail", "@pm.me") if p in paper]

@@ -45,9 +45,12 @@ cumulative correction counts every earlier trial.
 
 ## I.3 Results
 
-**The third model adds nothing that pays the costs.** In the five cells that admit a verdict the filter D is
-**FALSIFIED**: the upper bound of the 95 % interval of D minus B lies below the round-trip cost of the cell, so the effect
-that would be needed is ruled out. No cell is confirmed. The net of D is negative in all nine measured cells.
+**The filter is falsified where the measurement can decide, and undecided where power is lacking.** In the five cells
+that admit a verdict the filter D is **FALSIFIED**: the upper bound of the 95 % interval of D minus B lies below the
+round-trip cost of the cell, so the effect that would be needed is ruled out. No cell is confirmed. The estimated net of D
+is negative in all nine measured cells; in three descriptive cells (MNQ 30' and 60', MGC 120') its interval crosses zero.
+For this reason the kill of the whole phase, which the plan triggers only if those intervals too lie below zero, did not
+trigger, and the sealed sentence «the filter adds nothing that pays the costs» is not written.
 
 | cell | power | D − B | 95 % CI of D − B | folds with D − B > 0 | p1 | net of D | 95 % CI of net of D | verdict |
 |---|---|---|---|---|---|---|---|---|
@@ -65,18 +68,21 @@ that would be needed is ruled out. No cell is confirmed. The net of D is negativ
 The round-trip cost frozen in the plan is 0.88 bps for MNQ and 2.04-2.05 bps for MGC. The gross of the trades kept by D
 covers between 1 % and 40 % of it.
 
-- **MGC 15'** is the only cell with D minus B positive and an interval above zero, in 5 folds out of 5. It is a nominal
-  difference, not a demonstrated edge: p1 = 0.019 passes neither the Holm of the family of 20 (rank-1 threshold 0.0025)
-  nor the cumulative Holm on gold (2 404 trials, threshold 2.08·10⁻⁵). And even the upper bound, +0.255 bps, is about
-  one eighth of the cost to cover.
+- **MGC 15'** is the only cell with D minus B positive and an interval above zero, in 5 folds out of 5. It is an
+  uncorrected nominal difference, not an edge: it is the cell with the lowest p of nine, so it is read after the fact;
+  p1 = 0.019 passes neither the Holm of the family of 20 (rank-1 threshold 0.0025) nor the cumulative Holm on gold
+  (2 404 trials, threshold 2.08·10⁻⁵); the estimate is 6.9 % of the cost (2.04 bps), and even the upper bound, +0.255 bps,
+  is about one eighth of it.
 - **Multiple-testing correction.** None of the 20 p-values passes the Holm of the family or the cumulative Holm on the
   ledger (Nasdaq: 1 384 trials, threshold 3.61·10⁻⁵).
 - **The descriptive cells** have no verdict by design. There too the upper bound of D minus B lies below the cost.
 - **The strategy without filter (B)** has a negative net in every cell except MNQ 60' (+0.337, CI −0.888 / +1.575,
   power 0.2 %): a descriptive row, not an edge. The simple rule A has a negative net everywhere, MES included.
 
-**Canary E.** The third model trained on shuffled labels behaves like the real one: the difference E minus B has |z| at
-most 1.49 in all nine measured cells (green below 3.29). The filter learns nothing that random labels do not give.
+**Canary E.** The third model trained on shuffled labels beats B in no cell: the difference E minus B has |z| at most
+1.49 in all nine measured cells (green below 3.29). The canary says only that the method does not create gains out of
+nothing; there is no test of D against E. D does not behave like E: it keeps between 38 % and 91 % of the trades
+depending on the fold (nominal 50 %), while E stays close to 50 %.
 
 **Checks.** The `validator` rebuilt 1 194 870 trades one by one from the prices with its own code: 1 306 comparisons with
 the results of the run, no difference. It replayed B and D on 23 folds (MNQ 5' and 60', MGC 5', 15' and 60') and got them
@@ -88,31 +94,48 @@ from the plan, none of which changes an outcome, are in the errata (I.6).
 The sealed rule (§7.3 of the plan) says «worth buying the order-flow data» if the filter comes close to the costs in at
 least one cell, or if the order flow would have power. Neither holds:
 - the gross of the trades kept by D covers at most 40 % of the cost, below the 75 % required, in every cell;
-- the power of the order flow, computed before the data, is at most 1.5·10⁻⁹ on every MNQ horizon.
+- the power of the order flow, computed before the data with the effect from the literature, is about 0 (at most
+  1.5·10⁻⁹) on every MNQ horizon. An older calculation, with the order flow as direction on the Nasdaq at 30 minutes, gave
+  54.8 % on 2019-2023: also below 60 % (line C6-T1 of the map, appendix H).
 
 **Outcome of the rule: not worth it.** The Databento price list read on 6/12/2026 (CME Standard plan, 199 $ a month)
 covers only the last 12 months, which fall in the closed confirmation period. The 2019-2023 history is bought pay as you
-go, for an internal estimate of 630-1 265 $ for the micro Nasdaq alone. The purchase decision is the author's: as of this
-version nothing was bought, and phase 2 was not run.
+go and its rate is not published; an internal estimate, not a quote, gives about 980-1 960 $ for MNQ, MES and MGC
+together. 
+
+**The author's decision (6/12/2026): do not buy.** In the author's words: «if all the analyses gave negative results, yes, that
+is fine». Phase 2 was not run and nothing was bought. The high-frequency research is therefore closed by this decision,
+taken on the recommendation of the sealed rule, and not by the phase kill, which did not trigger (I.3), nor by the outcome
+of a test of the order flow, which did not take place.
 
 ## I.5 What changes in the conclusions
 
-Nothing. Section 13 holds: a third model that filters the trades of the complete strategy does not bring the net above
-zero in any measured cell. Where it has the power to say so, it rules out a gain equal to the round-trip cost, because
-the difference it adds is hundredths or tenths of a basis point against costs of 0.9-2 basis points. The order flow
-remains not examinable for lack of power.
+Nothing. Section 13 holds. Where the measurement has the power to say so, a third model that filters the trades of the
+complete strategy rules out a gain equal to the round-trip cost: the difference it adds is hundredths or tenths of a basis
+point against costs of 0.9-2 basis points. Where power is lacking the question stays undecided, with the estimated net
+negative all the same. The bottleneck remains the direction (AUC 0.52-0.54), not the «when». The order flow was not
+measured.
 
 The coverage map of appendix H stays as it was at the closure of 27/11/2026 (112 lines). The extension adds two lines,
 which are listed here and do not change the counts of appendix H:
 
 | id | line | state | reason |
 |---|---|---|---|
-| HF-1 | Third model that filters the trades of the complete strategy (MNQ, MGC; 5-120 minutes) | proved | 5 cells FALSIFIED, 4 descriptive, 1 excluded before the data; net of D negative in 9 cells out of 9 |
-| HF-2 | Order flow as an input of the filter (MNQ) | not examinable | Power at most 1.5·10⁻⁹; sealed rule «not worth it», nothing bought |
+| HF-1 | Third model that filters the trades of the complete strategy (MNQ, MGC; 5-120 minutes) | proved | Falsified where measurable (5 cells FALSIFIED), undecided in the 4 descriptive cells, 1 cell excluded before the data; estimated net of D negative in 9 cells out of 9 |
+| HF-2 | Order flow as an input of the filter (MNQ) | not examinable | Power about 0 with the effect from the literature; sealed rule «not worth it», nothing bought |
 
 The point of section 13.2 holds here too: on other data (the full order book), other costs or other capital the answer
 may differ.
 
 ## I.6 Ledger and errata
 
-⟦ledger rows added (campaign, range of rows, new total); erratum 90 and later, if any⟧
+- **Ledger.** Phase 1 adds 65 rows to the single private ledger (campaign «Estensione HF · Fase 1 filtro D»): 20 with a
+  p-value (the two tests of D in the ten cells; the two of MNQ 120' with p = 1 by the author's decision) and 45
+  descriptive (A, B, C, E; MNQ 30, MGC 30, MES 5). Their public copy is the separate file
+  `ledger/ledger_hf_extension_2026-12.csv`, made with the same script and the same rules as `ledger/ledger.csv`.
+  `ledger/ledger.csv` stays as in version 2.1 (7 394 rows), so the counts of the report and of the paper remain
+  recomputable; the README of the ledger explains the two files.
+- **Cumulative N** after phase 1, with the plan's perimeters: Nasdaq 1 384 trials, gold (broad) 2 404, S&P 500 1 013. None
+  of the 20 p-values passes the cumulative Holm.
+- **Errata.** Entry 90 (`errata/ERRATA.md`) lists thirteen declared deviations, four found by the validator and nine by
+  the end-of-stage critical review. None changes an outcome.

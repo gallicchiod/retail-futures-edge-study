@@ -24,7 +24,7 @@ cifra era un esempio di conto realistico, non un tetto (sezione 1). La ricerca s
 - 2.1.2 (28/11): dichiarazione dell'autore, §9.3 completata; nessun numero cambiato.
 - 2.1.3 (28/11): dichiarazione dell'autore senza la frase sui listini, che l'autore non aveva controllato; nessun numero cambiato.
 - 2.1.4 (28/11): versione per l'archivio Zenodo (DOI), nessun contenuto cambiato.
-- 2.2.0 (⟦data⟧): l'estensione ad alta frequenza di dicembre 2026 ([appendice I](report/ESTENSIONE_ALTA_FREQUENZA.md)); il filtro è FALSIFIED nelle cinque celle con un verdetto possibile e il suo netto è negativo in tutte le nove misurate; il flusso degli ordini non vale la pena di comprarlo (potenza circa 0); le conclusioni non cambiano. Il dettaglio di ogni versione è in [`CHANGELOG.md`](CHANGELOG.md) (in inglese).
+- 2.2.0 (⟦data⟧): l'estensione ad alta frequenza di dicembre 2026 ([appendice I](report/ESTENSIONE_ALTA_FREQUENZA.md)); il filtro è FALSIFIED nelle cinque celle con un verdetto possibile e non deciso dove la potenza manca, con un netto stimato negativo in tutte le nove misurate; per la regola sigillata i dati del flusso degli ordini non valgono la spesa, e non è stato comprato niente; le conclusioni non cambiano. Il dettaglio di ogni versione è in [`CHANGELOG.md`](CHANGELOG.md) (in inglese).
 
 Il lavoro è passato da una catena di reti
 neurali sull'oro (fase 1, una LSTM: rete a memoria lunga e breve, *long short-term memory*) a una pipeline a stadi con

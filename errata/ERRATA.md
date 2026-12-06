@@ -27,6 +27,8 @@ down; many changed no outcome but produced a working rule, and those rules are t
   public list, and the private list has the same entry (added the same evening).
 - Entry 89 (27/11/2026, the 52 cost-check rows of `phase1_lstm/`, version 2.1.0) changes no published number; the
   private list has an entry 89 with the same content and the internal file names.
+- Entry 90 (06/12/2026, declared deviations of phase 1 of the high-frequency extension, version 2.2.0) changes no
+  published number; the private list has an entry 90 with the same content and the internal file names.
 - In the entries, "published" means uploaded to the study's repository, which was private at the time: nothing had been
   made public.
 - Two parallel work branches used the same number 44: in the merged list the FOMC calendar entry is called **44-FI**.
@@ -1249,6 +1251,35 @@ are told in the private archive (`quadro_ricerca/docs/CAUSA_ERRORE_COSTI.md`) an
   phase 1, before the official costs of 09/10/2026; the recomputation with official costs is [N102]. Nothing is changed.
 - Also in the private list, entry 89 (same content, internal file names). Found by the working session (Claude Opus 5.5,
   27/11/2026).
+
+## Entry 90 — 06/12/2026 · high-frequency extension, phase 1: declared deviations
+
+- No published number changes, and no outcome of the extension (report, appendix I) changes: the 20 p-values, the five
+  FALSIFIED cells, the four descriptive cells, the order-flow rule («not worth it») and the phase kill not triggered stay
+  as in the validator's verdict, which reproduced the run bit for bit.
+- Found by the validator (four points):
+  1. one input of the third model, «minutes since the last exit», is counted in bars, not in clock minutes (the same inside
+     a session, not across breaks and weekends); it uses only the past. With clock minutes 1.5-9 % of the kept trades
+     change and D minus B moves by at most 0.31 bps in the cells with a verdict (0.53 in a descriptive cell), far below
+     the cost;
+  2. the seed of the canary model E differs from the plan; rerun with the plan's seed it is identical bit for bit;
+  3. the set of sessions resampled for the block interval was not written in the plan; with two other choices the bounds
+     of D minus B move by at most 0.01 bps in the five FALSIFIED cells;
+  4. the results table lacked the header the plan asked for (cost fingerprint, N and thresholds, unmeasurable folds,
+     recommendation); it is now in the phase report.
+- Found by the end-of-stage critical review (nine points): the run manifest does not record the input fingerprints, so
+  some checks ran only at run time; one null procedure was rewritten instead of reusing the frozen module, with fold
+  edges taken from timestamps; the causal side of the execution canary is strongly negative at 5 minutes and is green only
+  because the sealed criterion is one-sided (probable cause one-minute reversal, not verified); the look-ahead switch
+  sits inside production functions; some tests are missing (planted gaps, null volatility, breaks); the planted-signal
+  canary K-C5 is green by a narrow margin (p 0.0064 against 0.01) with simulation choices made by the executor and not
+  sealed; a tie-break rule for a threshold was not written in the plan (used once); the validator's replay ran 2 h 22 min
+  without taking the heavy-run lock (no other heavy run was active); and the state file was updated 24 seconds after the
+  seal that fingerprinted it, which note 1 of the plan resolved without changing any criterion.
+- Declared elsewhere and not new: amendment 1 (the K-C2 canary row, the only sealed criterion changed) and the exclusion
+  of MNQ 120' decided by the author before any result of D or E.
+- The private list has an entry 90 with the same content and the internal file names and lines. Found by the validator
+  and the critical reviewer (Claude Fable 5.2, 06/12/2026).
 
 ---
 

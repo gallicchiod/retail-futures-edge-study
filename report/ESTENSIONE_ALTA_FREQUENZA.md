@@ -44,9 +44,12 @@ correzione cumulata conta ogni prova precedente.
 
 ## I.3 Risultati
 
-**Il terzo modello non aggiunge niente che paghi i costi.** Nelle cinque celle con un verdetto possibile il filtro D è
-**FALSIFIED**: il limite superiore dell'intervallo al 95 % di D meno B sta sotto il costo per giro della cella, quindi
-l'effetto che servirebbe è escluso. Nessuna cella è confermata. Il netto di D è negativo in tutte e nove le celle misurate.
+**Il filtro è falsificato dove la misura può decidere, e non deciso dove la potenza manca.** Nelle cinque celle con un
+verdetto possibile il filtro D è **FALSIFIED**: il limite superiore dell'intervallo al 95 % di D meno B sta sotto il costo
+per giro della cella, quindi l'effetto che servirebbe è escluso. Nessuna cella è confermata. Il netto stimato di D è
+negativo in tutte e nove le celle misurate; in tre celle descrittive (MNQ 30' e 60', MGC 120') il suo intervallo
+attraversa lo zero. Per questo il kill dell'intera fase, che il piano fa scattare solo se anche quegli intervalli stanno
+sotto zero, non è scattato, e la frase sigillata «il filtro non aggiunge niente che paghi i costi» non si scrive.
 
 | cella | potenza | D − B | IC95 di D − B | pieghe con D − B > 0 | p1 | netto di D | IC95 del netto di D | verdetto |
 |---|---|---|---|---|---|---|---|---|
@@ -64,18 +67,20 @@ l'effetto che servirebbe è escluso. Nessuna cella è confermata. Il netto di D 
 Il costo per giro congelato nel piano è 0,88 bps per MNQ e 2,04-2,05 bps per MGC. Il lordo delle operazioni tenute da D ne
 copre fra l'1 % e il 40 %.
 
-- **MGC 15'** è l'unica cella con D meno B positivo e intervallo sopra zero, in 5 pieghe su 5. È una differenza nominale,
-  non un margine dimostrato: p1 = 0,019 non passa l'Holm della famiglia di 20 (soglia del rango 1: 0,0025) né l'Holm cumulato
-  sull'oro (2 404 prove, soglia 2,08·10⁻⁵). E anche il limite superiore, +0,255 bps, è circa un ottavo del costo da coprire.
+- **MGC 15'** è l'unica cella con D meno B positivo e intervallo sopra zero, in 5 pieghe su 5. È una differenza nominale
+  non corretta, non un margine: è la cella col p più basso fra nove, quindi letta a posteriori; p1 = 0,019 non passa l'Holm
+  della famiglia di 20 (soglia del rango 1: 0,0025) né l'Holm cumulato sull'oro (2 404 prove, soglia 2,08·10⁻⁵); la stima
+  vale il 6,9 % del costo (2,04 bps), e anche il limite superiore, +0,255 bps, ne è circa un ottavo.
 - **Correzione per le prove multiple.** Nessuno dei 20 p passa l'Holm della famiglia né l'Holm cumulato sul registro
   (Nasdaq: 1 384 prove, soglia 3,61·10⁻⁵).
 - **Le celle descrittive** non hanno un verdetto per disegno. Anche lì il limite superiore di D meno B sta sotto il costo.
 - **La strategia senza filtro (B)** ha netto negativo in tutte le celle tranne MNQ 60' (+0,337, IC −0,888 / +1,575, potenza
   0,2 %): è una riga descrittiva, non un margine. La regola semplice A ha netto negativo ovunque, anche sul MES.
 
-**Canarino E.** Il terzo modello allenato su etichette mescolate si comporta come quello vero: la differenza E meno B ha
-|z| al più 1,49 in tutte e nove le celle misurate (verde sotto 3,29). Il filtro non impara niente che le etichette casuali
-non diano.
+**Canarino E.** Il terzo modello allenato su etichette mescolate non batte B in nessuna cella: la differenza E meno B ha
+|z| al più 1,49 in tutte e nove le celle misurate (verde sotto 3,29). Il canarino dice solo che il metodo non crea guadagni
+dal nulla; non c'è un test di D contro E. D non si comporta come E: tiene fra il 38 % e il 91 % delle operazioni secondo la
+piega (nominale 50 %), E resta vicino al 50 %.
 
 **Controlli.** Il `validator` ha ricostruito una per una 1 194 870 operazioni dai prezzi, con codice proprio: 1 306
 confronti con i risultati della corsa, nessuna differenza. Ha rigiocato B e D su 23 pieghe (MNQ 5' e 60', MGC 5', 15' e
@@ -87,31 +92,46 @@ Quattro scostamenti minori dal piano, nessuno dei quali cambia un esito, sono ne
 La regola sigillata (§7.3 del piano) dice «vale la pena comprare i dati del flusso» se il filtro arriva vicino ai costi
 in almeno una cella, oppure se il flusso avrebbe potenza. Nessuna delle due vale:
 - il lordo delle operazioni tenute da D copre al più il 40 % del costo, sotto il 75 % richiesto, in tutte le celle;
-- la potenza del flusso calcolata prima dei dati è al più 1,5·10⁻⁹ su ogni orizzonte di MNQ.
+- la potenza del flusso calcolata prima dei dati, con l'effetto della letteratura, è circa 0 (al più 1,5·10⁻⁹) su ogni
+  orizzonte di MNQ. Un conto più vecchio, col flusso come verso sul Nasdaq a 30 minuti, dava 54,8 % sul 2019-2023: anche
+  quello sotto il 60 % (riga C6-T1 della mappa, appendice H).
 
 **Esito della regola: non vale la pena.** Il listino Databento letto il 6/12/2026 (piano CME Standard, 199 $ al mese)
-copre solo gli ultimi 12 mesi, che cadono nel periodo di conferma chiuso. Lo storico 2019-2023 si compra a consumo, per
-una stima interna di 630-1 265 $ per il solo micro Nasdaq. La decisione d'acquisto è dell'autore: alla data di questa
-versione non è stato comprato niente, e la fase 2 non è stata eseguita.
+copre solo gli ultimi 12 mesi, che cadono nel periodo di conferma chiuso. Lo storico 2019-2023 si compra a consumo e la
+tariffa non è pubblicata; una stima interna, non un preventivo, dà circa 980-1 960 $ per MNQ, MES e MGC insieme. 
+
+**Decisione dell'autore (6/12/2026): non comprare.** Le sue parole: «se tutte le analisi hanno dato risultati negativi, sì,
+va bene». La fase 2 non è stata eseguita e non è stato comprato niente. La ricerca ad alta frequenza è quindi chiusa per
+questa decisione, presa sulla raccomandazione della regola sigillata, e non per il kill della fase, che non è scattato
+(I.3), né per l'esito di una prova sul flusso, che non c'è stata.
 
 ## I.5 Che cosa cambia nelle conclusioni
 
-Niente. La sezione 13 regge: un terzo modello che filtra le operazioni della strategia completa non porta il netto sopra
-zero in nessuna cella misurata. Dove ha la potenza per dirlo, esclude un guadagno pari al costo per giro, perché la
-differenza che aggiunge è di centesimi o decimi di punto base contro costi di 0,9-2 punti base. Il flusso degli ordini
-resta non esaminabile per potenza.
+Niente. La sezione 13 regge. Dove la misura ha la potenza per dirlo, un terzo modello che filtra le operazioni della
+strategia completa esclude un guadagno pari al costo per giro: la differenza che aggiunge è di centesimi o decimi di punto
+base contro costi di 0,9-2 punti base. Dove la potenza manca la domanda resta non decisa, con il netto stimato comunque
+negativo. Il collo di bottiglia resta il verso (AUC 0,52-0,54), non il quando. Il flusso degli ordini non è stato misurato.
 
 La mappa di copertura dell'appendice H resta quella della chiusura del 27/11/2026 (112 linee). L'estensione aggiunge due
 linee, che stanno qui e non cambiano i conteggi dell'appendice H:
 
 | id | linea | stato | motivo |
 |---|---|---|---|
-| HF-1 | Terzo modello che filtra le operazioni della strategia completa (MNQ, MGC; 5-120 minuti) | provata | 5 celle FALSIFIED, 4 descrittive, 1 esclusa prima dei dati; netto di D negativo in 9 celle su 9 |
-| HF-2 | Flusso degli ordini come input del filtro (MNQ) | non esaminabile | Potenza al più 1,5·10⁻⁹; regola sigillata «non vale la pena», niente comprato |
+| HF-1 | Terzo modello che filtra le operazioni della strategia completa (MNQ, MGC; 5-120 minuti) | provata | Falsificato dove misurabile (5 celle FALSIFIED), non deciso nelle 4 descrittive, 1 cella esclusa prima dei dati; netto stimato di D negativo in 9 celle su 9 |
+| HF-2 | Flusso degli ordini come input del filtro (MNQ) | non esaminabile | Potenza circa 0 con l'effetto della letteratura; regola sigillata «non vale la pena», niente comprato |
 
 La conclusione della sezione 13.2 vale anche qui: su altri dati (libro degli ordini completo), altri costi o altro capitale
 la risposta può essere diversa.
 
 ## I.6 Registro ed errata
 
-⟦righe aggiunte al registro (campagna, intervallo di righe, totale nuovo); errata 90 e seguenti, se ce ne sono⟧
+- **Registro.** La fase 1 aggiunge 65 righe al registro unico privato (campagna «Estensione HF · Fase 1 filtro D»):
+  20 con un p (i due test di D nelle dieci celle; le due di MNQ 120' con p = 1 per la decisione dell'autore) e 45
+  descrittive (A, B, C, E; MNQ 30, MGC 30, MES 5). La loro copia pubblica è il file a parte
+  `ledger/ledger_hf_extension_2026-12.csv`, fatto con lo stesso script e le stesse regole di `ledger/ledger.csv`.
+  `ledger/ledger.csv` resta quello della versione 2.1 (7 394 righe), così i conteggi del rapporto e dell'articolo restano
+  ricalcolabili; il README del registro spiega i due file.
+- **N cumulati** dopo la fase 1, con i perimetri del piano: Nasdaq 1 384 prove, oro (largo) 2 404, S&P 500 1 013. Nessuno
+  dei 20 p passa l'Holm cumulato.
+- **Errata.** La voce 90 (`errata/ERRATA.md`) elenca tredici scostamenti dichiarati, quattro trovati dal validator e nove
+  dalla revisione critica di fine stadio. Nessuno cambia un esito.

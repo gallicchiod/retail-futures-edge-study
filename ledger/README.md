@@ -30,9 +30,22 @@ rebuild, of 2026-11-21, had 7 311 rows from the private file with sha256
 
 **The 38 rows added on 2026-11-27** (version 2.0.0) are the total closure (report, section 8.12): 12 candidate rules of the broker comparison, 6 rows for O1 and O2 on three markets, and the 20 cells of the four questions of block C (exits, confidence filter, exposure, combination), all with an empty p and inside the cumulative N. The private ledger also holds 23 descriptive rows of Project 2 (phase 1 monthly allocation and the tournament of methods, 14 + 9 rows), appended on 2026-11-27 before them: they are not part of this study and are not in the public file. The first 7 356 rows of the public file are identical to the 2026-11-26 version (checked with `cmp`: the new file begins with the old one); the redaction removed 20 values of `potenza_netta_*` and 12 of `effetto_bps` from the new rows (rule of 2026-11-22). The rebuild of 2026-11-27 has public sha256 `0acd7967e63faa402360658de903bd9446fbc61c92b53f76e302113b182da0d1`.
 
+**The 65 rows of the high-frequency extension (version 2.2.0, 2026-12-06)** are in a separate file,
+`ledger_hf_extension_2026-12.csv` (sha256 `6d4f16fe055e8ff728dbfcc1c27b99e4eb6418e612ee7c50071214295c71d5df`), with the
+same header. They are phase 1 of the extension (report, appendix I): 20 rows with a p-value (the two tests of the filter D
+in ten cells; the two rows of MNQ 120' carry p = 1 by the author's decision) and 45 descriptive rows with an empty p
+(variants A, B, C, E; 30 MNQ, 30 MGC, 5 MES). They were built with `build_public_ledger.py` from the private ledger with
+sha256 `354cd9e214c6c9f4a33b6c5db995d04663855f00c076de489b55dc9d0ccfd7c1` (7 973 rows), excluding the 514 rows of Project 2
+(`--exclude-campaign-prefix "Progetto 2" --expect-excluded 514`): the output has 7 459 rows, its first 7 394 are byte for
+byte the `ledger.csv` above (checked with `cmp`), and the last 65 are this file. `ledger.csv` is left as in version 2.1 so
+that every count printed in the report, in the paper and by `recount.py` stays recomputable from it; for counts that
+include the extension, read the two files one after the other. The `source` of these rows is relative to the private
+repository `pipeline_pulita` (paths `research/estensione_hf/…`).
+
 | file | what it is |
 |---|---|
 | `ledger.csv` | the ledger, English column names, values as in the private file except the cost keys removed from the JSON cells (below); sha256 `0acd7967e63faa402360658de903bd9446fbc61c92b53f76e302113b182da0d1` |
+| `ledger_hf_extension_2026-12.csv` | the 65 rows of the high-frequency extension (version 2.2.0), same columns and the same redaction as `ledger.csv`; sha256 `6d4f16fe055e8ff728dbfcc1c27b99e4eb6418e612ee7c50071214295c71d5df` |
 | `build_public_ledger.py` | builds `ledger.csv` from the private ledger and runs the checks below |
 | `campaign_summary.csv`, `campaign_summary.md` | one row per campaign (133): counts from the ledger, verdict from the cited source |
 | `method_coverage.csv` | per campaign, whether a plan was sealed, power was written before the data and a separate validator gave the verdict; it covers the **112 campaigns of 2026-11-14** (7 280 rows), not the 21 added later (left as it is on 2026-11-24, 2026-11-26 and 2026-11-27; report, section 3.2) |

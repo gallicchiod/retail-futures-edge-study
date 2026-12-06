@@ -2929,6 +2929,6 @@ grandezza (sezione 5.4).
 ### Appendice I. L'estensione ad alta frequenza (dicembre 2026)
 
 Aggiunta nella versione 2.2.0, in un file a parte: `report/ESTENSIONE_ALTA_FREQUENZA.md`. Un terzo modello che filtra le
-operazioni della strategia completa (MNQ e MGC, 5-120 minuti) non aggiunge niente che paghi i costi: FALSIFIED nelle cinque
-celle con un verdetto possibile, netto negativo in tutte le nove misurate. Il flusso degli ordini non si prova (potenza circa
-0). Le conclusioni della sezione 13 non cambiano.
+operazioni della strategia completa (MNQ e MGC, 5-120 minuti) è FALSIFIED nelle cinque celle con un verdetto possibile e
+non deciso dove la potenza manca; il suo netto stimato è negativo in tutte le nove misurate. Il flusso degli ordini non è
+stato misurato: per la regola sigillata i suoi dati non valgono la spesa, e non è stato comprato niente. Le conclusioni della sezione 13 non cambiano.

@@ -28,6 +28,8 @@ regole sono la parte più riusabile del progetto.
   in questo elenco pubblico, e l'elenco privato ha la stessa voce (aggiunta la stessa sera).
 - La voce 89 (27/11/2026, le 52 righe del controllo costi in `phase1_lstm/`, versione 2.1.0) non cambia nessun numero
   pubblicato; l'elenco privato ha una voce 89 con lo stesso contenuto e i nomi dei file interni.
+- La voce 90 (06/12/2026, scostamenti dichiarati della fase 1 dell'estensione ad alta frequenza, versione 2.2.0) non
+  cambia nessun numero pubblicato; l'elenco privato ha una voce 90 con lo stesso contenuto e i nomi dei file interni.
 - Nelle voci, «pubblicato» vuol dire caricato nel repository dello studio, allora privato: niente era stato reso
   pubblico.
 - Due rami di lavoro paralleli hanno usato lo stesso numero 44: nell'elenco unito il calendario FOMC si chiama
@@ -1277,6 +1279,36 @@ applicata a tutti) sono raccontati nell'archivio privato (`quadro_ricerca/docs/C
   viene cambiato.
 - Anche nell'elenco privato, voce 89 (stesso contenuto, nomi dei file interni). Rilevato dalla sessione di lavoro
   (Claude Opus 5.5, 27/11/2026).
+
+## Voce 90 — 06/12/2026 · estensione ad alta frequenza, fase 1: scostamenti dichiarati
+
+- Nessun numero pubblicato cambia, e nessun esito dell'estensione (rapporto, appendice I) cambia: i 20 p, le cinque celle
+  FALSIFIED, le quattro descrittive, la regola sul flusso degli ordini («non vale la pena») e il kill della fase non scattato
+  restano quelli del verdetto del validator, che ha riprodotto la corsa al bit.
+- Trovati dal validator (quattro punti):
+  1. un input del terzo modello, «minuti dall'ultima uscita», è contato in barre e non in minuti di orologio (coincidono
+     dentro la sessione, non a cavallo di pause e fine settimana); usa solo il passato. Con i minuti di orologio cambia fra
+     l'1,5 % e il 9 % delle operazioni tenute e D meno B si sposta di al più 0,31 bps nelle celle con verdetto (0,53 in una
+     cella descrittiva), molto sotto il costo;
+  2. il seme del modello canarino E è diverso dal piano; rifatto col seme del piano coincide al bit;
+  3. l'insieme di sessioni ricampionate per l'intervallo a blocchi non era scritto nel piano; con due altre scelte i limiti
+     di D meno B si spostano di al più 0,01 bps nelle cinque celle FALSIFIED;
+  4. alla tabella dei risultati mancava la testa chiesta dal piano (impronta dei costi, N e soglie, pieghe non misurabili,
+     raccomandazione); ora è nel rapporto della fase.
+- Trovati dalla revisione critica di fine stadio (nove punti): il manifest della corsa non registra le impronte degli
+  ingressi, quindi alcuni controlli sono stati fatti solo durante la corsa; una procedura di null è stata riscritta invece
+  di usare il modulo congelato, con i bordi delle pieghe presi dai timestamp; il lato causale del canarino d'esecuzione è
+  molto negativo a 5 minuti ed è verde solo perché il criterio sigillato è a un lato (causa probabile l'inversione a un
+  minuto, non verificata); l'interruttore dell'uso del futuro sta dentro funzioni di produzione; mancano alcuni test (buchi
+  piantati, volatilità nulla, pause); il canarino a segnale piantato K-C5 è verde di poco (p 0,0064 contro 0,01) con scelte
+  della simulazione fatte dall'executor e non sigillate; una regola di spareggio per una soglia non era scritta nel piano
+  (usata una volta); il rigioco del validator è durato 2 h 22 min senza prendere il lucchetto delle corse pesanti (nessun'altra
+  corsa pesante era attiva); il file di stato è stato aggiornato 24 secondi dopo il sigillo che ne conteneva l'impronta, e
+  la nota 1 del piano l'ha sanato senza cambiare criteri.
+- Dichiarati altrove e non nuovi: l'emendamento 1 (la riga del canarino K-C2, l'unico criterio sigillato cambiato) e
+  l'esclusione di MNQ 120' decisa dall'autore prima di qualunque risultato di D ed E.
+- La lista privata ha una voce 90 con lo stesso contenuto e i nomi dei file e le righe interne. Trovati dal validator e dal
+  revisore critico (Claude Fable 5.2, 06/12/2026).
 
 ---
 
