@@ -34,7 +34,7 @@ down; many changed no outcome but produced a working rule, and those rules are t
 - Two parallel work branches used the same number 44: in the merged list the FOMC calendar entry is called **44-FI**.
   Entries 43 and 44 describe the same defect (the zigzag), written once on each branch; the reference number is 44.
   There is also an **unnumbered note** (DMI/ADX convention), placed after 44-FI.
-- Number 70 was used by one branch and skipped by another (see entry 71): from 1 to 89 there are no gaps and no
+- Number 70 was used by one branch and skipped by another (see entry 71): from 1 to 90 there are no gaps and no
   duplicates.
 - At the end is the **agent error log** (since 16/09/2026), merged into the private list on 21/11/2026: its counts are
   given here.
@@ -1264,7 +1264,8 @@ are told in the private archive (`quadro_ricerca/docs/CAUSA_ERRORE_COSTI.md`) an
      the cost;
   2. the seed of the canary model E differs from the plan; rerun with the plan's seed it is identical bit for bit;
   3. the set of sessions resampled for the block interval was not written in the plan; with two other choices the bounds
-     of D minus B move by at most 0.01 bps in the five FALSIFIED cells;
+     of D minus B move by at most 0.01 bps in the five FALSIFIED cells and by up to 0.12 bps in the descriptive cells at 60
+     and 120 minutes;
   4. the results table lacked the header the plan asked for (cost fingerprint, N and thresholds, unmeasurable folds,
      recommendation); it is now in the phase report.
 - Found by the end-of-stage critical review (nine points): the run manifest does not record the input fingerprints, so
@@ -1273,11 +1274,14 @@ are told in the private archive (`quadro_ricerca/docs/CAUSA_ERRORE_COSTI.md`) an
   because the sealed criterion is one-sided (probable cause one-minute reversal, not verified); the look-ahead switch
   sits inside production functions; some tests are missing (planted gaps, null volatility, breaks); the planted-signal
   canary K-C5 is green by a narrow margin (p 0.0064 against 0.01) with simulation choices made by the executor and not
-  sealed; a tie-break rule for a threshold was not written in the plan (used once); the validator's replay ran 2 h 22 min
+  sealed, taken after a first configuration that did not detect the planted signal; a tie-break rule for a threshold was not written in the plan (used once); the validator's replay ran 2 h 22 min
   without taking the heavy-run lock (no other heavy run was active); and the state file was updated 24 seconds after the
   seal that fingerprinted it, which note 1 of the plan resolved without changing any criterion.
-- Declared elsewhere and not new: amendment 1 (the K-C2 canary row, the only sealed criterion changed) and the exclusion
-  of MNQ 120' decided by the author before any result of D or E.
+- Declared in appendix I of the report and not new: amendment 1, written after the K-C2 canary had come out red in one
+  cell (MGC 120'), redefined that row and is the only sealed criterion changed; before its seal the first canaries had
+  written one real statistic of D minus B on MGC 120' (folds 2020-2021, z −0.20, a descriptive cell) and the shares kept
+  by D; the exclusion of MNQ 120' was decided by the author before the real run and before any net result, D minus B or
+  p of D (the canaries had already written the z of E minus B and the shares kept by D).
 - The private list has an entry 90 with the same content and the internal file names and lines. Found by the validator
   and the critical reviewer (Claude Fable 5.2, 06/12/2026).
 

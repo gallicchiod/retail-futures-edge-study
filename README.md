@@ -32,7 +32,7 @@ Nasdaq-100, S&P 500 and gold micro futures (MNQ, MES, MGC), studied on the corre
 GC) (phase 2), and then to other futures, crypto, options and non-price information. The method grew stricter along the way: of the 112
 campaigns registered by 14/11/2026, 88 had a plan sealed before the numbers, 46 had a power calculation or a
 positive control written before the measurement, and a separate validator issued the verdict in 24; the full method
-was in force only from 11-12/11/2026. The trials are recorded in a ledger: 7 394 rows in 133 campaigns, 4 117 of them
+was in force only from 11-12/11/2026. The trials are recorded in a ledger: 7 394 rows in 133 campaigns (version 2.1; the extension of December 2026 adds 65 rows in a separate file), 4 117 of them
 with a p-value, from 29/08/2026 to 27/11/2026, with known gaps. From 09/10/2026 futures costs come from one file of
 official broker and exchange price lists.
 
@@ -357,8 +357,8 @@ trend on 20-30 markets (not operable with this capital), real option prices (rep
 | folder | content |
 |---|---|
 | [`report/`](report/) | the research report ([English](report/RESEARCH_REPORT.md), [Italian original](report/RAPPORTO_DI_RICERCA.md)), [verified references](report/VERIFIED_REFERENCES.md), figures |
-| [`ledger/`](ledger/README.md) | the public ledger of the trials (7 394 rows), the map of the 112 lines (`coverage_map.csv`), campaign summaries, method-coverage table, builders, and `recount.py`, which recomputes the labels of appendix E of the report |
-| [`errata/`](errata/ERRATA.md) | the errors recorded from 11/10/2026, numbered 1-89, plus the case of 31/08 and the counts of the agent error log of September, with their effect on the numbers (English and Italian) |
+| [`ledger/`](ledger/README.md) | the public ledger of the trials (7 394 rows, plus the 65 rows of the December 2026 extension in `ledger_hf_extension_2026-12.csv`), the map of the 112 lines (`coverage_map.csv`), campaign summaries, method-coverage table, builders, and `recount.py`, which recomputes the labels of appendix E of the report |
+| [`errata/`](errata/ERRATA.md) | the errors recorded from 11/10/2026, numbered 1-90, plus the case of 31/08 and the counts of the agent error log of September, with their effect on the numbers (English and Italian) |
 | [`phase1_lstm/`](phase1_lstm/README.md) | code of the LSTM chain, switched off, with the story of the look-ahead error |
 | [`pipeline/`](pipeline/README.md) | code of the staged pre-registered pipeline, one README per stage, a synthetic example |
 | [`reports/`](reports/README.md) | English summaries of the 112 campaigns registered by 14/11, written before 18/11 for an earlier draft (some carry older cost figures; the report and the ledger prevail) |

@@ -7,6 +7,7 @@ else is touched.
 from __future__ import annotations
 
 import csv
+import json
 import re
 import sys
 from pathlib import Path
@@ -21,10 +22,12 @@ STATE_LABEL = {"proved": "tested"}
 def errata_table() -> str:
     """One row per erratum: number, date, title, from the headings of errata/ERRATA.md."""
     lines = (ROOT / "errata" / "ERRATA.md").read_text(encoding="utf-8").splitlines()
+    # The paper is based on version 2.1.3: it lists the entries up to errata.paper_last of number_check_expected.json.
+    paper_last = json.loads((ROOT / "paper" / "number_check_expected.json").read_text(encoding="utf-8"))["errata"]["paper_last"]
     rows = []
     for line in lines:
         m = re.match(r"^## Entry (\d+(?:-FI)?) — (\d{2}/\d{2}/\d{4}) · (.+)$", line)
-        if m:
+        if m and int(m.group(1).split("-")[0]) <= paper_last:
             rows.append((m.group(1), m.group(2), m.group(3).strip().replace("|", "/")))
     out = ["| entry | date | subject |", "|---|---|---|"]
     out += [f"| {n} | {d} | {t} |" for n, d, t in rows]

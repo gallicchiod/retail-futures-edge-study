@@ -41,6 +41,15 @@ byte the `ledger.csv` above (checked with `cmp`), and the last 65 are this file.
 that every count printed in the report, in the paper and by `recount.py` stays recomputable from it; for counts that
 include the extension, read the two files one after the other. The `source` of these rows is relative to the private
 repository `pipeline_pulita` (paths `research/estensione_hf/…`).
+Four things to know about these rows. (1) Their `variant` labels are those of the private ledger and are kept as
+identifiers: «A · senza quando» is the simple rule without trees, which does have a rule-based «when», and «C · solo
+quando» is the simple filter (appendix I.2 of the report gives the plan's definitions). (2) The redaction removes every
+net and cost; it keeps the gross result of the descriptive rows and, in the rows of D minus B, the 95 % interval of that
+difference, which appendix I prints anyway and from which no cost can be recovered without the net of D, which is not
+published. (3) `data_hash` is the fingerprint of the results file of the run, not of the market data. (4) Three rows
+of MNQ 120' (the two with p = 1 and the row of the canary E, not estimated there) carry the author's first name in the text of the decision they cite.
+`campaign_summary.csv` and `method_coverage.csv` stay at the 133 campaigns of version 2.1 and do not include this one;
+its plan was sealed, its power written before the data and its verdict given by a separate validator (appendix I).
 
 | file | what it is |
 |---|---|

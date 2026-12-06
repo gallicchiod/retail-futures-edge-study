@@ -35,7 +35,7 @@ regole sono la parte più riusabile del progetto.
 - Due rami di lavoro paralleli hanno usato lo stesso numero 44: nell'elenco unito il calendario FOMC si chiama
   **44-FI**. Le voci 43 e 44 descrivono lo stesso difetto (lo zigzag), scritto una volta su ciascun ramo; il numero di
   riferimento è il 44. C'è anche una **nota senza numero** (convenzione del DMI/ADX), riportata dopo la 44-FI.
-- Il numero 70 è stato usato da un ramo e saltato da un altro (vedi voce 71): da 1 a 88 non ci sono buchi né
+- Il numero 70 è stato usato da un ramo e saltato da un altro (vedi voce 71): da 1 a 90 non ci sono buchi né
   doppioni.
 - In coda c'è il **registro degli errori degli agenti** (dal 16/09/2026), unito all'elenco privato il 21/11/2026:
   qui ne riporto i conteggi.
@@ -1292,7 +1292,8 @@ applicata a tutti) sono raccontati nell'archivio privato (`quadro_ricerca/docs/C
      cella descrittiva), molto sotto il costo;
   2. il seme del modello canarino E è diverso dal piano; rifatto col seme del piano coincide al bit;
   3. l'insieme di sessioni ricampionate per l'intervallo a blocchi non era scritto nel piano; con due altre scelte i limiti
-     di D meno B si spostano di al più 0,01 bps nelle cinque celle FALSIFIED;
+     di D meno B si spostano di al più 0,01 bps nelle cinque celle FALSIFIED e fino a 0,12 bps nelle celle descrittive a 60
+     e 120 minuti;
   4. alla tabella dei risultati mancava la testa chiesta dal piano (impronta dei costi, N e soglie, pieghe non misurabili,
      raccomandazione); ora è nel rapporto della fase.
 - Trovati dalla revisione critica di fine stadio (nove punti): il manifest della corsa non registra le impronte degli
@@ -1301,12 +1302,16 @@ applicata a tutti) sono raccontati nell'archivio privato (`quadro_ricerca/docs/C
   molto negativo a 5 minuti ed è verde solo perché il criterio sigillato è a un lato (causa probabile l'inversione a un
   minuto, non verificata); l'interruttore dell'uso del futuro sta dentro funzioni di produzione; mancano alcuni test (buchi
   piantati, volatilità nulla, pause); il canarino a segnale piantato K-C5 è verde di poco (p 0,0064 contro 0,01) con scelte
-  della simulazione fatte dall'executor e non sigillate; una regola di spareggio per una soglia non era scritta nel piano
+  della simulazione fatte dall'executor e non sigillate, prese dopo una prima configurazione che non rilevava il segnale
+  piantato; una regola di spareggio per una soglia non era scritta nel piano
   (usata una volta); il rigioco del validator è durato 2 h 22 min senza prendere il lucchetto delle corse pesanti (nessun'altra
   corsa pesante era attiva); il file di stato è stato aggiornato 24 secondi dopo il sigillo che ne conteneva l'impronta, e
   la nota 1 del piano l'ha sanato senza cambiare criteri.
-- Dichiarati altrove e non nuovi: l'emendamento 1 (la riga del canarino K-C2, l'unico criterio sigillato cambiato) e
-  l'esclusione di MNQ 120' decisa dall'autore prima di qualunque risultato di D ed E.
+- Dichiarati nell'appendice I del rapporto e non nuovi: l'emendamento 1, scritto dopo che il canarino K-C2 era risultato
+  rosso in una cella (MGC 120'), ne ha ridefinito la riga ed è l'unico criterio sigillato cambiato; prima del suo sigillo i
+  primi canarini avevano scritto una statistica reale di D meno B su MGC 120' (pieghe 2020-2021, z −0,20, cella
+  descrittiva) e le quote tenute da D; l'esclusione di MNQ 120' è stata decisa dall'autore prima della corsa vera e di
+  qualunque netto, D meno B o p di D (i canarini avevano già scritto lo z di E meno B e le quote tenute da D).
 - La lista privata ha una voce 90 con lo stesso contenuto e i nomi dei file e le righe interne. Trovati dal validator e dal
   revisore critico (Claude Fable 5.2, 06/12/2026).
 

@@ -33,7 +33,7 @@ Nasdaq-100, S&P 500 e oro (MNQ, MES, MGC), studiati sui contratti grandi corrisp
 altri future, alle cripto, alle opzioni e alle informazioni diverse dal prezzo. Il metodo è diventato più severo lungo il percorso: delle 112
 campagne registrate fino al 14/11/2026, 88 avevano un piano sigillato prima dei numeri, 46 una potenza o un controllo
 positivo scritti prima della misura, e in 24 il verdetto l'ha dato un validatore separato; il metodo intero è in
-vigore solo dall'11-12/11/2026. Le prove sono annotate in un registro: 7 394 righe in 133 campagne, 4 117 con un valore
+vigore solo dall'11-12/11/2026. Le prove sono annotate in un registro: 7 394 righe in 133 campagne (versione 2.1; l'estensione di dicembre 2026 aggiunge 65 righe in un file a parte), 4 117 con un valore
 p, dal 29/08/2026 al 27/11/2026, con lacune note. Dal 09/10/2026 i costi dei future vengono da un solo file con i
 listini ufficiali del broker e della borsa.
 
@@ -366,8 +366,8 @@ l'esame 2024-2025 per verso, ampiezza e sistema (sull'esame è stato provato sol
 | cartella | contenuto |
 |---|---|
 | [`report/`](report/) | il rapporto di ricerca ([italiano, originale](report/RAPPORTO_DI_RICERCA.md); [traduzione inglese](report/RESEARCH_REPORT.md)), i [riferimenti verificati](report/RIFERIMENTI_VERIFICATI.md), le figure |
-| [`ledger/`](ledger/README.md) | il registro pubblico delle prove (7 394 righe), la mappa delle 112 linee (`coverage_map.csv`), i riassunti delle campagne, la tabella di copertura del metodo, i costruttori, e `recount.py`, che ricalcola le etichette dell'appendice E del rapporto |
-| [`errata/`](errata/ERRATA.it.md) | gli errori annotati dall'11/10/2026, numerati da 1 a 89, più il caso del 31/08 e i conteggi del registro degli errori degli agenti di settembre, con il loro effetto sui numeri (inglese e italiano) |
+| [`ledger/`](ledger/README.md) | il registro pubblico delle prove (7 394 righe, più le 65 righe dell'estensione di dicembre 2026 in `ledger_hf_extension_2026-12.csv`), la mappa delle 112 linee (`coverage_map.csv`), i riassunti delle campagne, la tabella di copertura del metodo, i costruttori, e `recount.py`, che ricalcola le etichette dell'appendice E del rapporto |
+| [`errata/`](errata/ERRATA.it.md) | gli errori annotati dall'11/10/2026, numerati da 1 a 90, più il caso del 31/08 e i conteggi del registro degli errori degli agenti di settembre, con il loro effetto sui numeri (inglese e italiano) |
 | [`phase1_lstm/`](phase1_lstm/README.md) | il codice della catena LSTM, spenta, con la storia dell'uso del futuro |
 | [`pipeline/`](pipeline/README.md) | il codice della pipeline a stadi con piani sigillati, un README per stadio, un esempio sintetico |
 | [`reports/`](reports/README.md) | riassunti in inglese delle 112 campagne registrate fino al 14/11, scritti prima del 18/11 per una bozza precedente (alcuni hanno costi vecchi; prevalgono il rapporto e il registro) |

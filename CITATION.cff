@@ -3,7 +3,7 @@ message: "If you use this study, its ledger or its code, please cite it as below
 title: "Is there a net edge for a retail trader in micro futures? A study with sealed plans, 2025-2026"
 abstract: >-
   A single-author study, closed in November 2026, of whether a private trader can find a net, stable edge in futures after real retail
-  costs, and from what account size, if any, such an edge would leave a margin (capital examined up to 250 000 CHF). Report (Italian original and English translation), ledger of the trials (7 394 rows in 133 campaigns),
+  costs, and from what account size, if any, such an edge would leave a margin (capital examined up to 250 000 CHF). Report (Italian original and English translation), ledger of the trials (7 394 rows in 133 campaigns, plus 65 rows of the December 2026 extension in a separate file),
   errata, and code of the two phases (an LSTM chain and a staged pre-registered pipeline with gradient-boosted trees),
   without market data. No net edge was found with these means. Version 1.1 adds the single exam trial of the "when"
   model on 2024-2025: on the Nasdaq and the S&P 500 it holds on new data but beats a simple hour-plus-volatility rule
