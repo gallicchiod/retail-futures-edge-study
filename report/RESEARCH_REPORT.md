@@ -2953,3 +2953,10 @@ why a cost cannot be given); for "proved" rows the verdict and the ledger rows a
 | Q2 | Q questions of the mandate | Filter on signal confidence (meta-labelling) on the simple rules | not examinable | power 0.68 % (MNQ, ×0.42); without decay 59.96 % (MNQ; validator 59.98 %, 61.4 % with the dispersion of the kept trades: on the threshold), 51.9 % (MES); the yardstick ×0.42 decides; threshold 60 %; C_POTENZA.md §2(b) |
 | Q3 | Q questions of the mandate | Increasing exposure when volatility rises | not examinable | power ≤ α (0.01 %) in every scenario, with and without decay; C_POTENZA.md §2(c) |
 | Q4 | Q questions of the mandate | Combination (average) of many simple rules | not examinable | power 0.11 % (MNQ, ×0.42); without decay 17.9 % (MES 10.8 %); gross 0.99 % / 43.1 %; C_POTENZA.md §2(d) |
+
+### Appendix I. The high-frequency extension (December 2026)
+
+Added in version 2.2.0, in a separate file: `report/HIGH_FREQUENCY_EXTENSION.md`. A third model that filters the trades
+of the complete strategy (MNQ and MGC, 5-120 minutes) adds nothing that pays the costs: FALSIFIED in the five cells that
+admit a verdict, net negative in all nine measured cells. The order flow is not tried (power about 0). The conclusions
+of section 13 do not change.

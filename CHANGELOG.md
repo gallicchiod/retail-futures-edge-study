@@ -7,9 +7,11 @@ Until 2.1.4 the same list was in the README and in the abstract of `CITATION.cff
 
 - Appendix I, the high-frequency extension of December 2026 (`report/ESTENSIONE_ALTA_FREQUENZA.md`, English translation in
   `report/HIGH_FREQUENCY_EXTENSION.md`): a third model that filters the trades of the complete strategy, on 5 horizons, and
-  the decision on order-flow data. ⟦outcome in one sentence, from the validator's verdict⟧
-- Ledger: ⟦n⟧ new rows (⟦campaign⟧); coverage map: ⟦changes⟧; errata: ⟦90…⟧.
-- No earlier number changed. ⟦confirm, or list what changed⟧
+  the decision on order-flow data. The filter is FALSIFIED in the five cells that admit a verdict (MNQ 5'; MGC 5', 15',
+  30', 60'), its net is negative in all nine measured cells, and the sealed rule says the order-flow data are not worth
+  buying (power about 0). The conclusions of section 13 do not change.
+- Ledger: ⟦n⟧ new rows (⟦campaign⟧); coverage map: unchanged (112 lines), two new lines listed in appendix I.5; errata: ⟦90…⟧.
+- No earlier number changed.
 
 ## 2.1.4 — 2026-11-28
 

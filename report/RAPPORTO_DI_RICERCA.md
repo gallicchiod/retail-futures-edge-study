@@ -2925,3 +2925,10 @@ grandezza (sezione 5.4).
 | Q2 | Filtro sulla sicurezza del segnale (meta-labeling) sulle regole semplici (mappa §3.2) | non esaminabile | Mai applicato a regole semplici; 3 celle (ultima mezz'ora, metà dei giorni col segnale più forte): MNQ netto +2,77 bps col metro, +7,82 senza decadimento; MGC negativo | potenza 0,68 % (MNQ, ×0,42); senza decadimento 59,96 % (MNQ; validator 59,98 %, 61,4 % con la dispersione delle operazioni tenute: sulla soglia), 51,9 % (MES); decide il metro ×0,42; soglia del 60 %; C_POTENZA.md §2(b) |
 | Q3 | Aumento dell'esposizione quando la volatilità sale (mappa §3.3) | non esaminabile | Sul sistema lento (ES, GC) la letteratura va in senso contrario (la volatilità bersaglio non peggiora, esporsi di più ne è lo specchio); le parenti provate sono K1 ed E9 | potenza ≤ α (0,01 %) in ogni scenario, con e senza decadimento; C_POTENZA.md §2(c) |
 | Q4 | Combinazione (media) di molte regole semplici (mappa §3.4) | non esaminabile | 3 celle (media equiponderata per mercato, un giro al giorno); le regole sono molto correlate (7 su 10 delle migliori sono una sola idea); netto MNQ +1,17 bps col metro, MGC negativo | potenza 0,11 % (MNQ, ×0,42); senza decadimento 17,9 % (MES 10,8 %); lorda 0,99 % / 43,1 %; C_POTENZA.md §2(d) |
+
+### Appendice I. L'estensione ad alta frequenza (dicembre 2026)
+
+Aggiunta nella versione 2.2.0, in un file a parte: `report/ESTENSIONE_ALTA_FREQUENZA.md`. Un terzo modello che filtra le
+operazioni della strategia completa (MNQ e MGC, 5-120 minuti) non aggiunge niente che paghi i costi: FALSIFIED nelle cinque
+celle con un verdetto possibile, netto negativo in tutte le nove misurate. Il flusso degli ordini non si prova (potenza circa
+0). Le conclusioni della sezione 13 non cambiano.
