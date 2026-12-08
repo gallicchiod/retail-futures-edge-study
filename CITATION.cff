@@ -23,7 +23,7 @@ authors:
   - given-names: Dennis
     family-names: Gallicchio
 version: "2.2.0"
-date-released: "2026-11-28" # ⟦date of 2.2.0⟧
+date-released: "2026-12-08"
 doi: "10.5281/zenodo.24624366"
 license:
   - CC-BY-4.0

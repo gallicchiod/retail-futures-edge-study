@@ -24,7 +24,7 @@ realistic account, not a ceiling (section 1). The research closed on 20/11/2026.
 - 2.1.2 (28/11): the author's statement, section 9.3 completed; no number changed.
 - 2.1.3 (28/11): author's statement without the sentence on the price lists, which the author had not checked; no number changed.
 - 2.1.4 (28/11): version for the Zenodo archive (DOI), no content change.
-- 2.2.0 (⟦date⟧): the high-frequency extension of December 2026 ([appendix I](report/HIGH_FREQUENCY_EXTENSION.md)); the filter is FALSIFIED in the five cells that admit a verdict and undecided where power is lacking, with an estimated net negative in all nine measured cells; under the sealed rule the order-flow data are not worth buying, nothing was bought; the conclusions do not change. Details of every version: [`CHANGELOG.md`](CHANGELOG.md).
+- 2.2.0 (8/12): the high-frequency extension of December 2026 ([appendix I](report/HIGH_FREQUENCY_EXTENSION.md)); the filter is FALSIFIED in the five cells that admit a verdict and undecided where power is lacking, with an estimated net negative in all nine measured cells; under the sealed rule the order-flow data are not worth buying, nothing was bought; the conclusions do not change. Details of every version: [`CHANGELOG.md`](CHANGELOG.md).
 
 The work moved from a neural-network chain on gold (phase 1, an LSTM: long short-term memory
 network) to a staged pre-registered pipeline with gradient-boosted trees (GBM: gradient boosting machine) on the

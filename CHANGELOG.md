@@ -3,7 +3,7 @@
 All versions of the study. Tags are `study-v<version>-<date>` (the first ones carry a month or a name instead of a day).
 Until 2.1.4 the same list was in the README and in the abstract of `CITATION.cff`.
 
-## 2.2.0 — ⟦date⟧ (DRAFT, not released)
+## 2.2.0 — 2026-12-08
 
 - Appendix I, the high-frequency extension of December 2026 (`report/ESTENSIONE_ALTA_FREQUENZA.md`, English translation in
   `report/HIGH_FREQUENCY_EXTENSION.md`): a third model that filters the trades of the complete strategy, on 5 horizons, and
