@@ -654,7 +654,7 @@
  "quadro_ricerca · famiglie_20261002 (tredici famiglie, esplorazione < 2022-01-01)": {
   "gloss": "Thirteen classic long/short and selective rule families, exploration before 2022",
   "what_was_tried": "95 literature variants (trend, Donchian, carry, basis momentum, COT, intraday momentum, ORB, EIA, calendar, mean reversion, compression, spreads, cross-sectional) on 20 CME futures roots and crypto pairs; five sealed criteria; positive control",
-  "verdict": "0 PASSA; 273 FALSIFICATA, 854 NON RILEVABILE, 12 NON TESTATA (cost-amendment verdict, 1 127 assessed); no family portfolio passes",
+  "verdict": "0 PASSA; 273 FALSIFICATA, 842 NON RILEVABILE, 12 without any position (erratum 95), 12 NON TESTATA (cost-amendment verdict); no family portfolio passes",
   "verdict_source": "quadro_ricerca/risultati/famiglie_20261002/costi_emendamento/MAPPA_VERDETTI.md",
   "public_summary": "reports/2026-10_to_11/thirteen_families.md"
  },
@@ -689,7 +689,7 @@
  "quadro_ricerca · otto_strategie S3": {
   "gloss": "Overnight drift (S3)",
   "what_was_tried": "11 variants: SPY/QQQ overnight at auctions, MES/MNQ overnight; seven sealed criteria",
-  "verdict": "0/11 pass; MES/MNQ NON RILEVABILE or negative",
+  "verdict": "3/11 pass the exploration (S3.02, S3.05, S3.06), never confirmed (erratum 99; the source says 0/11); MES/MNQ NON RILEVABILE or negative",
   "verdict_source": "quadro_ricerca/risultati/otto_strategie/DECISIONE_2.md",
   "public_summary": "reports/2026-10_to_11/eight_strategies.md"
  },

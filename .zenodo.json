@@ -2,7 +2,7 @@
   "title": "Is there a net edge for a retail trader in micro futures? A study with sealed plans, 2025-2026",
   "upload_type": "publication",
   "publication_type": "preprint",
-  "description": "A single-author study, closed in November 2026, of whether a private trader can find a net, stable edge in futures after real retail costs, and from what account size, if any, such an edge would leave a margin (capital examined up to 250,000 CHF). Report (Italian original and English translation), ledger of the trials (7,394 rows in 133 campaigns, plus 65 rows of the December 2026 extension in a separate file), errata, preprint article, and code of the two phases (an LSTM chain and a staged pre-registered pipeline), without market data. No net edge was found with these means. Version 2.2.0 adds the high-frequency extension of December 2026 (appendix I): the filter is FALSIFIED in the five cells that admit a verdict and undecided where power is lacking, with an estimated net negative in all nine measured cells; under the sealed rule the order-flow data are not worth buying, nothing was bought; the conclusions do not change.",
+  "description": "A study by one author, working with artificial-intelligence agents, of whether a private trader can find a net, stable edge in micro futures after real retail costs (capital examined up to 250,000 CHF). It contains the report (Italian original and English translation), the ledger of the trials, the errata, a preprint article and the code of the two phases, without market data. The ledger has 7,394 rows in 133 campaigns up to November 2026, 65 rows of a high-frequency extension and 8,199 rows of trials run in December 2026, after the declared closure and mostly on years already read. No confirmed net edge was found. One modest positive result remains: a large move can be partly predicted, mostly from time of day and recent volatility, but not its direction. Many trials had low power, so the study does not show that an edge cannot exist. Verification is internal: the validator is an agent of the same project. Version 2.3.0 adds appendices J and K, a literature update to 1 January 2027 and errata 91-102, which correct some counts and one verdict. The preprint article is based on version 2.1.3; the errata prevail.",
   "creators": [
     {
       "name": "Gallicchio, Dennis"
@@ -18,7 +18,7 @@
     "reproducibility",
     "negative results"
   ],
-  "version": "2.2.0",
+  "version": "2.3.0",
   "language": "eng",
   "access_right": "open",
   "related_identifiers": [

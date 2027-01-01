@@ -33,7 +33,7 @@ Quoted from the study report (section 8.2) and the project plan.
 - On 2019-2023 stage 5 confirmed, as a discovery, a direction at 30 minutes in 3 cells out of 7 (Nasdaq and gold),
   with an AUC between 0.53 and 0.56 and about 1.3-2.1 points more right directions on the large moves than the most
   frequent direction [N130].
-- It does not pay the cost: at 30 minutes the break-even asks for 52.1 % right directions on the Nasdaq and 53.8 % on
+- It does not pay the cost: at 30 minutes, at the most moving moments, the break-even asks for 52.1 % right directions on the Nasdaq and 53.8 % on
   the S&P 500 [C98] [C113]; in size, on the Nasdaq the direction chosen by stage 5 earns 0.015 range units per trade
   (95 % interval -0.12 to +0.15, not distinguishable from zero) against a cost of about 0.26 units [N49].
 - A return on stage 5 (11-12/11/2026) closed the 30-minute direction on the Nasdaq without further variants (plan,

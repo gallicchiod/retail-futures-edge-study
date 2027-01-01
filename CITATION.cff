@@ -2,28 +2,22 @@ cff-version: 1.2.0
 message: "If you use this study, its ledger or its code, please cite it as below."
 title: "Is there a net edge for a retail trader in micro futures? A study with sealed plans, 2025-2026"
 abstract: >-
-  A single-author study, closed in November 2026, of whether a private trader can find a net, stable edge in futures after real retail
-  costs, and from what account size, if any, such an edge would leave a margin (capital examined up to 250 000 CHF). Report (Italian original and English translation), ledger of the trials (7 394 rows in 133 campaigns, plus 65 rows of the December 2026 extension in a separate file),
-  errata, and code of the two phases (an LSTM chain and a staged pre-registered pipeline with gradient-boosted trees),
-  without market data. No net edge was found with these means. Version 1.1 adds the single exam trial of the "when"
-  model on 2024-2025: on the Nasdaq and the S&P 500 it holds on new data but beats a simple hour-plus-volatility rule
-  by less than a useful margin; on gold the trial does not decide. The outcome of the trial is negative, and the period
-  had already been touched by nearby trials, so its positive verdicts remain research hypotheses. Version 1.2 changes
-  no number: it completes the errata and the list of price-list sources; 1.2.1 only adjusts wording. Version 1.3.0
-  adds the extension of 26/11 (trade volumes, direction at days to months on long histories, a coverage pass, and
-  full-size contracts with capital up to 250 000 CHF): no trial was run; almost every question was closed for power
-  below 60 %, one (5-minute volumes, power 62 %) for the data budget, and three had a power that could not be computed;
-  the closure clause sealed beforehand triggered. Version 1.3.1 adds a reading of the
-  scenario rows and erratum 87 (declared deviations), and changes no number. Version 2.0.0 (27/11/2026) adds the total
-  closure: a comparison of the brokers (with the cheapest, nothing changes), options with real prices (not bought, power
-  below 0.1 %), and the complete coverage map of 112 lines (54 tested, 40 not examinable with the power attached, 18 out
-  of reach, none without a state); the closure clause triggers; erratum 88. Version 2.1.0 (27/11/2026) changes no number: it adds the pre-publication checks (erratum 89, `docs/COST_CHECK_PHASE1.md`), the preprint article in `paper/` (see preferred-citation) and the corrections after its referee review (`paper/REVIEW_RESPONSE.md`). Version 2.1.1 (28/11/2026) changes no number: the title no longer says "pre-registered". Version 2.2.0 adds appendix I, the high-frequency extension of December 2026 (a third model filtering the trades of the complete strategy on five horizons, and the decision on order-flow data): the filter is FALSIFIED in the five cells that admit a verdict and undecided where power is lacking, with an estimated net negative in all nine measured cells; under the sealed rule the order-flow data are not worth buying, nothing was bought; the conclusions do not change.
+  A study by one author, working with artificial-intelligence agents, of whether a private trader can find a net,
+  stable edge in micro futures after real retail costs (capital examined up to 250 000 CHF). It contains the report
+  (Italian original and English translation), the ledger of the trials, the errata, a preprint article and the code of
+  the two phases, without market data. The ledger has 7 394 rows in 133 campaigns up to November 2026, 65 rows of a
+  high-frequency extension and 8 199 rows of trials run in December 2026, after the declared closure and mostly on
+  years already read. No confirmed net edge was found. One modest positive result remains: a large move can be partly
+  predicted, mostly from time of day and recent volatility, but not its direction. Many trials had low power, so the
+  study does not show that an edge cannot exist. Verification is internal: the validator is an agent of the same
+  project. Version 2.3.0 adds appendices J and K, a literature update to 1 January 2027 and errata 91-102, which
+  correct some counts and one verdict. The preprint article is based on version 2.1.3; the errata prevail.
 type: dataset
 authors:
   - given-names: Dennis
     family-names: Gallicchio
-version: "2.2.0"
-date-released: "2026-12-08"
+version: "2.3.0"
+date-released: "2027-01-01"
 doi: "10.5281/zenodo.24624366"
 license:
   - CC-BY-4.0

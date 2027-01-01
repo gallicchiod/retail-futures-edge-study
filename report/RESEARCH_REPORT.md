@@ -1,6 +1,6 @@
 # Is there a net edge for a retail trader in micro futures? A study with sealed plans, 2025-2026
 
-*Version 2.2.0 of 8/12/2026: adds only appendix I, in a separate file (`report/HIGH_FREQUENCY_EXTENSION.md`); text and numbers of sections 1-13 and appendices A-H stay those of 2.1.3 (the ledger too, 7 394 rows: the 65 of the extension are in a separate file). Version 2.1.3 of 28/11/2026 (author's statement without the sentence on the price lists; no number changed), 2.1.2 of 28/11/2026 (author's statement in section 10.5, section 9.3 completed; no number changed), 2.1.1 of 28/11/2026 (title without "pre-registered"; no number changed), 2.1.0 of 27/11/2026 (no number changed; corrections after the referee review of the preprint: fingerprints of the public ledger and of the public cost file, the recount code moved to `ledger/recount.py`, the row N-20 of the coverage map aligned with its source, the count of closures in section 12.2), 2.0.0 of 27/11/2026, complete (adds the total closure: sections 8.12 and 8.13, appendix H, new rows in the coverage map of section 8.1 and in appendix D, erratum 88; no earlier number changed), 1.3.1 of 27/11/2026, final (adds to section 8.10 a reading of the 7 rows with the lower bound above zero, the extra power check among the declared deviations, and erratum 87; no number changed), 1.3.0 of 26/11/2026 (adds the extension of 26/11: sections 8.10 and 8.11, new rows in the coverage map of section 8.1 and in appendix D; ledger counts updated with the 36 rows of 25-26/11; no earlier result changed), 1.2.1 of 26/11/2026 (wording after the final review; three costs written as an order of magnitude; no result changed), 1.2 of 25/11/2026 (1.1 of 24/11/2026, 1.0 of 22/11/2026), study closed; what changes in 1.1 is in errata 82-84, and 1.1 adds the exam trial of the "when" on 2024-2025 (section 8.9); 1.2 changes no number: it completes the errata as one list 1-85 and adds the list of price-list sources (`docs/PRICE_LIST_SOURCES.md`). English translation of the Italian original, [`RAPPORTO_DI_RICERCA.md`](RAPPORTO_DI_RICERCA.md) ("Esiste un guadagno netto per un privato sui future micro? Uno studio con piani sigillati, 2025-2026"); where the two differ, the Italian text prevails. The ledger counts 7 394 trial rows [N1].*
+*Version 2.3.0 of 1/1/2027: adds appendix K (trials of December 2026, `report/DECEMBER_2026_TRIALS.md`), a paragraph at the end of the Summary and one at the end of section 13, section 10.8 (what the negative covers), section 4.6 (literature update), a paragraph on the E-nano contracts (section 8.11), the re-read regulatory fee (section 5.3) and errata 92-102; errata 95-99 correct some counts and the verdict on the overnight drift, errata 100-102 qualify three statements. Version 2.2.1 of 9/12/2026, released with 2.3.0: adds only appendix J, in a separate file (`report/NULL_DISTRIBUTION_CONTROLS.md`). Version 2.2.0 of 8/12/2026: adds only appendix I, in a separate file (`report/HIGH_FREQUENCY_EXTENSION.md`); text and numbers of sections 1-13 and appendices A-H stay those of 2.1.3 (the ledger too, 7 394 rows: the 65 of the extension are in a separate file). Version 2.1.3 of 28/11/2026 (author's statement without the sentence on the price lists; no number changed), 2.1.2 of 28/11/2026 (author's statement in section 10.5, section 9.3 completed; no number changed), 2.1.1 of 28/11/2026 (title without "pre-registered"; no number changed), 2.1.0 of 27/11/2026 (no number changed; corrections after the referee review of the preprint: fingerprints of the public ledger and of the public cost file, the recount code moved to `ledger/recount.py`, the row N-20 of the coverage map aligned with its source, the count of closures in section 12.2), 2.0.0 of 27/11/2026, complete (adds the total closure: sections 8.12 and 8.13, appendix H, new rows in the coverage map of section 8.1 and in appendix D, erratum 88; no earlier number changed), 1.3.1 of 27/11/2026, final (adds to section 8.10 a reading of the 7 rows with the lower bound above zero, the extra power check among the declared deviations, and erratum 87; no number changed), 1.3.0 of 26/11/2026 (adds the extension of 26/11: sections 8.10 and 8.11, new rows in the coverage map of section 8.1 and in appendix D; ledger counts updated with the 36 rows of 25-26/11; no earlier result changed), 1.2.1 of 26/11/2026 (wording after the final review; three costs written as an order of magnitude; no result changed), 1.2 of 25/11/2026 (1.1 of 24/11/2026, 1.0 of 22/11/2026), study closed; what changes in 1.1 is in errata 82-84, and 1.1 adds the exam trial of the "when" on 2024-2025 (section 8.9); 1.2 changes no number: it completes the errata as one list 1-85 and adds the list of price-list sources (`docs/PRICE_LIST_SOURCES.md`). English translation of the Italian original, [`RAPPORTO_DI_RICERCA.md`](RAPPORTO_DI_RICERCA.md) ("Esiste un guadagno netto per un privato sui future micro? Uno studio con piani sigillati, 2025-2026"); where the two differ, the Italian text prevails. The ledger counts 7 394 trial rows [N1].*
 
 **Author:** Dennis Gallicchio
 
@@ -37,7 +37,8 @@ The answer, within the scope of the project, is that **no net advantage was foun
 7 394 rows in 133 campaigns, 4 117 of them with a p-value, dated from 29/08/2026 to 27/11/2026 [N1] [N2]. The 112
 campaigns registered up to 14/11 group into 47 families (a family brings together the rows of one line of work, as the
 table of gross returns of 19/11 groups them) [C239] and into the 12 chapters of the coverage map (section 8.1). No
-directional rule passed the gain criterion of its own campaign; some measurements of direction were confirmed as
+directional rule passed both the exploration and a confirmation (the overnight drift on SPY and QQQ passed the exploration
+in 3 variants of 11 and was never confirmed, erratum 99); some measurements of direction were confirmed as
 information, but did not pay the costs (section 8.7). After the correction for all the trials already run on the same
 three main underlyings (Holm over the cumulative ledger) 22 rows pass, all of them measurements of volatility or of the
 moment when a move arrives, 8 of which are the exam trial of 24/11 (4 confirmed, 2 refuted, 2 INCONCLUSIVE) [N7] [N179];
@@ -77,7 +78,13 @@ result certified internally as a gain was produced by an entry price taken 59 se
 chose it existed [N100].
 
 The study does not show that an edge does not exist: it says that with these data, these costs, this capital and these
-means it was not found, and it says precisely what was not tried.
+means it was not found, and it says what was not tried, as far as it was written down (section 10.8).
+
+**Added in version 2.3.0.** After the closure, in December 2026, further trials were run on
+micro futures (appendix K; largely on years already read, erratum 92). The conclusion stands: **the study found neither a steady
+gain nor a single automatic system that always works.** None of the December rules passed every check. The simple "when"
+rule was confirmed on files never opened before on 4 markets of 7, but it says only that a large move is more likely, not how large it
+will be nor which way (it comes in 22-45 % of cases), and its probability is too high by 3 to 16 points.
 
 ---
 
@@ -298,7 +305,7 @@ The criterion was made operational with four tools, introduced step by step.
 4. **Closed periods.** The years from 2024-01-01 to 2025-09-26 were reserved as the final exam, to be opened only once
    and only by the author; the data from 28/09/2025 were a second confirmation [N40]. Up to the closure neither was
    opened, because no trial got that far; on 24/11 the author opened the exam period once, for the "when" model only
-   (section 8.9), and the confirmation stays closed. Section 10 explains why the exam was, in any case, no longer
+   (section 8.9), and the confirmation stayed closed until 22/12/2026 (erratum 93). Section 10 explains why the exam was, in any case, no longer
    untouched.
 
 The method was not uniform along the way, and the study says so. Of the 112 campaigns in the ledger at 14/11, a plan
@@ -317,8 +324,9 @@ the older campaigns are worth less than the more recent ones.
 
 This section places the study within five strands of the literature. For each work only what the source states is
 reported, on its own sample (instruments, period, gross or net of costs); no number cited here belongs to this study.
-The sources were read mostly on the abstract page alone: 41 of the 50 entries reopened on 21/11 (the bibliography has 52:
-Holm 1979, read in full text, and Aquilina et al. 2022, abstract, were added on 22/11); of the 9 opened in full text, 7 were
+The sources were read mostly on the abstract page alone: 41 of the 50 entries reopened on 21/11 (on 22/11 the
+bibliography had 52: Holm 1979, read in full text, and Aquilina et al. 2022, abstract, were added that day; the later additions
+are in `VERIFIED_REFERENCES.md`); of the 9 opened in full text, 7 were
 read only in the abstract or the first page [N149]. The text does not attribute to a work what that page does not say.
 Addresses, consultation dates and supporting sentences are in `VERIFIED_REFERENCES.md`; the sources that could not
 be opened are listed separately and are not used as evidence.
@@ -351,7 +359,8 @@ day trading between 2013 and 2015 and continued for at least 300 days (period an
 paraphrase): according to the sentence transcribed on 16/11/2026 from the working version, 97 % lost money and only
 0.4 % earned more than a bank teller; an SSRN version reports 0.5 %.
 
-These studies concern equities or futures of other markets, not CME micro futures. They describe a low but non-zero
+These studies concern equities or futures of other markets, not CME micro futures (section 4.6 adds one that includes
+them, without day trades). They describe a low but non-zero
 *base rate*: a small persistent group exists, and section 11 returns to who it is.
 
 ### 4.2 The decay of anomalies after publication
@@ -373,8 +382,8 @@ disappear: according to Kurov, Wolfe and Gilbert (2021) the price drift before F
 (*pre-FOMC drift*) has essentially disappeared after 2015. On costs, Novy-Marx and Velikov (2016)
 show that most anomalies with less than 50 % monthly turnover, if constructed to contain
 costs, retain significant net returns, while few of those with higher turnover manage to do so. Almost all of
-this evidence concerns equities; among the sources consulted none measures the decay of intraday
-*timing* rules on futures.
+this evidence concerns equities; among the sources consulted up to November 2026 none measures the decay
+of intraday *timing* rules on futures; section 4.6 adds two on this point, without a result after costs in the text read.
 
 ### 4.3 Multiple testing, data snooping and inflated backtests
 
@@ -457,13 +466,52 @@ unlike low-frequency predictability, which is rare and inconsistent, and attach 
 Finally, a recent study not yet peer-reviewed compares LSTM and gradient boosting on five-minute bars
 of the Nasdaq-100 micro future (MNQ) over four years, with expanding-window validation: no
 configuration significantly beats, out of sample, the base rate of 51.8 %, and the permutation tests
-give p-values of 0.135 and 0.515 (Mesfin, 2026).
+give p-values of 0.135 and 0.515 (Mesfin, 2026a).
 
 The literature consulted, therefore, does not say that intraday prediction is impossible. It says that the robust part
 of predictability lies at horizons of seconds or milliseconds and in order-book data, that the gains of the
 models have shrunk over time, and that costs absorb a large part of the gross effects.
 
 ---
+
+### 4.6 Update of 1 January 2027
+
+Sources opened on 1/1/2027, after the trials of this study: they chose no trial and change no verdict. Levels of
+verification and addresses are in [`VERIFIED_REFERENCES.md`](VERIFIED_REFERENCES.md).
+
+**Who loses in futures.** Ferko, Mixon and Onur (2024), a staff paper of the US regulator CFTC, follow 36 538 retail
+accounts on 50 futures markets from February 2021 to November 2022, many of them in micro equity index contracts: the
+median trader has an estimated loss of 100-200 dollars and the 60th percentile breaks even. The data are end-of-day
+positions, so trades closed within the day are not in them. Kuo and Lin (2013) study 3 470 individual day traders on Taiwan
+futures: on average they lose 26 700 New Taiwan dollars before costs and 61 500 after (October 2007 - September
+2008), so costs are more than half of the
+net loss. In India, the regulator SEBI (2026) finds net losses for 66.0 % of the individual traders in equity futures (index and single-stock) in
+the year to March 2026, against 87.7 % in options: about one in three did not lose in that year. The figure is not limited to day trades and does not
+say whether the same people gain again, so it is not comparable with the base rate of section 4.1.
+
+**Decay of intraday rules on futures.** Boyarchenko, Larsen and Whelan (2026), authors of an earlier study on the
+overnight drift, report that the return of the E-mini S&P 500 between 2 and 3 a.m. New York time, about 3.7 % a year in the
+original sample, has averaged close to zero in 2021-2025; the Nasdaq-100 contract shows the same. It is one hour of the night on a future,
+not the whole-night rule on SPY and QQQ of this study (erratum 99), and the authors attribute most of
+the decline to a smaller dispersion of the end-of-day order imbalance. Rosa
+(2022) finds that the rule by which the overnight return predicts the last half hour loses its predictive power out of sample, while a version
+that trades only beyond a threshold does better than one always active. Neither source gives a result after costs in the text read.
+
+**A study on the same contract, with a partly different reading.** Mesfin (2026b, not the paper of section 4.5;
+preprint, not peer-reviewed) tests 14
+families of intraday signals on MNQ, 947 days of 2021-2025: none passes all five of its criteria, and eleven have a gross below the
+assumed cost of 2 points (4 dollars per round trip on MNQ, more than twice the floor of 1.72 in section 5b). The same paper presents two signals as positive after costs: RTH Confluence (196 trades) and London Session B (247).
+For the first its text itself reports a contaminated test fold and at least 53 parameter combinations evaluated before the final choice. This study has not tested those two signals: they are neither confirmed nor refuted here.
+
+**Searching with AI agents.** Gençay (2026, preprint) records every evaluation made by the search and corrects the result for that number: on 453 US stocks and 39 ETFs every strategy found by
+language models is rejected, while a rule built on purpose with future data (Sharpe ratio 35) passes the two statistical tests used
+(Deflated Sharpe and probability of backtest overfitting). It shows why a check on causality (section 6.4) cannot be replaced
+by statistics. Benhamou et al. (2026, preprint) show that repeating an uncorrected test as data arrive
+produces at least one false promotion in 94.5 % of 3 000 paths without an edge, and propose a sequential correction. The cumulative Holm of this study
+(section 6.5) corrects for the number of trials, not for repeated looks at the same trial. Li et al. (2025, preprint) find that the backtested returns of agents based on language models fade once the knowledge window of the model ends: this is why such an
+agent cannot be judged on years its model has already read (section 8.4).
+
+No study of the net results of retail day traders on CME micro futures was found.
 
 ## 5. Data and costs
 
@@ -495,8 +543,8 @@ test and a mask that rejects every instant from 2024-01-01 [N39]. Two periods we
 
 - the **2024-2025 exam period** (from 2024-01-01 to 2025-09-26), to be opened once at stage 10, never opened by the
   pipeline up to the closure; on 24/11 the author opened it once for the stage 4 "when" model only (section 8.9);
-- the **confirmation**, that is the data bought from 28/09/2025 onwards: 18 files on disk, never converted or read
-  [N40].
+- the **confirmation**, that is the data bought from 28/09/2025 onwards: 18 files on disk, not converted or read
+  until 22/12/2026 [N40] (erratum 93).
 
 For the slow system the held-out period started on 2026-06-01 and was read once (section 8.3) [N47]. For crypto the
 years 2024-2025 were working data and the closed period starts on 2026-02-01 [N48].
@@ -521,7 +569,8 @@ ETF instead of that of the future, and the cost of a round trip came out 11.4 ti
 cost file in force is the version of 2026-10-09, with a sha256 fingerprint starting with `31e1fc0f` [N44]: that is the fingerprint of the private file `COSTI_IBKR.json`, which the public file `data/costs_ibkr_public.json` records in its field `source_file_sha256`. The public file is a different file, with sha256 `785eb02e7b3a179fa26a18bbc908fd5c201d764e275e5c52535532fd41ea828d` (computed on 27/11/2026 on the file of this repository: `sha256sum data/costs_ibkr_public.json`). For the three
 micros the fees per contract and per side are: MNQ and MES 0.25 dollars of commission, 0.35 exchange and 0.01
 regulatory, total 0.61; MGC 0.25, 0.70 and 0.01, total 0.96 [N43]. The regulatory fee of 0.01 dollars per side is the
-price-list value written in the cost file, version 2026-10-09; it has not been re-read after that date.
+price-list value written in the cost file, version 2026-10-09. Re-read on 1/1/2027 on the NFA page: 0.01 per side as of
+1/7/2026, and 0.02 from 1/7/2027, that is 0.02 dollars more per round trip from that date; no result of this study changes.
 
 The spread is paid as half a spread on each side, and its floor is one tick per round trip: 0.50 dollars on MNQ, 1.25
 on MES and 1.00 on MGC [C264] [C259] [C254], that is of the order of a tenth of a basis point of the notional on the
@@ -629,17 +678,20 @@ with lower prices, the median round trips were below 1 bp on micro Nasdaq and ab
 
 If a trade gains on average |r| when it gets the direction right and loses it when it is wrong, the round trip c is
 paid only with a share of correct directions a* = 1/2 + c/(2·E|r|). The campaigns measured this threshold on the
-realised move at the moments when their models entered, with the round trip measured on their trades. This is the
+realised move at the moments when their models entered, with the round trip measured on their trades. The thresholds by
+horizon are not for the average of all moments: on the Nasdaq, the S&P 500 and bitcoin they are measured in the tenth of
+the moments that the detector rated as the most moving, on gold on the signals of one of the tested systems (S1); the
+one-session thresholds use one decision in every session. This is the
 correct form after erratum 40, which had used the nominal width of a barrier. The file
 `figure/pareggio_per_orizzonte.csv` reports the thresholds without the average move and the round trip from which they
 are computed: together these would allow the measured cost to be derived.
 
 ![Break-even threshold by horizon](figure/pareggio_per_orizzonte_en.png)
 
-On the Nasdaq 52.9 % correct directions are needed at 15 minutes [C95], 52.1 % at 30 [C98] and 50.8 % at 240 [C107]:
+On the Nasdaq, at the most moving moments, 52.9 % correct directions are needed at 15 minutes [C95], 52.1 % at 30 [C98] and 50.8 % at 240 [C107]:
 the threshold falls because the average move grows with the horizon faster than the cost. On the S&P 500, where the
-move is smaller, it goes from 55.1 % at 15 minutes [C110] and 53.8 % at 30 [C113] to 51.5 % at 240 [C122]. On gold with
-micro costs it goes from 58.7 % [C141] to 52.5 % [C145]. With one decision per session the threshold falls further:
+move is smaller, at the most moving moments it goes from 55.1 % at 15 minutes [C110] and 53.8 % at 30 [C113] to 51.5 % at 240 [C122]. On gold, on the signals of system S1 and with
+micro costs, it goes from 58.7 % [C141] to 52.5 % [C145]. With one decision per session the threshold falls further:
 51.0 % on ES and 50.6 % on NQ [C138] [C139]. Bitcoin with Binance costs asks for 60.9 % at 15 minutes [C125] and 52.8 %
 at one session [C140].
 
@@ -667,8 +719,8 @@ Among the families in which the cost exceeds the gross, some came close to break
 gross of 1.55 bps against a cost of about 2 [C204] [C205]. BTC leading gold at 5 minutes has a gross of 0.22 bps,
 against a cost below 1 bp but higher than the gross [C216] [C217].
 
-In other families the highest written gross exceeds the lowest written cost. None of these is an edge: in none did the
-trial pass its own statistical criterion (depending on the trial, a correction for multiple testing, Holm or
+In other families the highest written gross exceeds the lowest written cost. None of these is a demonstrated edge: in
+all of them, except the overnight drift (erratum 99), the trial did not pass its own statistical criterion (depending on the trial, a correction for multiple testing, Holm or
 Benjamini-Hochberg, or a confidence interval above zero), and in some the power was not enough.
 
 - **Opening range breakout** (thirteen families of rules). The best cell on NQ has a gross of 4.21 bps against a median
@@ -676,7 +728,7 @@ Benjamini-Hochberg, or a confidence interval above zero), and in some the power 
   highest gross, 20.24 bps, exceeds the median cost of the market [C183] [C184]. Across the family as a whole, 12 cells
   have a positive net [C246]. But the trial's criterion (Benjamini-Hochberg at 10 % global and deflated Sharpe at least
   0.95) does not pass in any cell, with any of the three costs tested [C247]; and in the whole campaign of the thirteen
-  families 854 cells out of 1 127 were "not detectable" (section 10.3) [N109].
+  families 854 cells out of 1 127 were "not detectable" (section 10.3) [N109]; 12 of these never opened a position (erratum 95).
 - **Breakout played in reverse** (edge diagnosis, 22/10). Over 39 cells in which one enters against the break of a high
   or a low, with the micro and with the full-size contract at the one-tick floor, the highest gross is +7.71 bps, on NQ
   at 240 minutes, against a cost below 1 bp [C156] [C157]: but "always long" at the same moments does better, and the
@@ -696,8 +748,9 @@ Benjamini-Hochberg, or a confidence interval above zero), and in some the power 
   the same point falls (section 8.7) [N141].
 - **Overnight drift of the indices on SPY and QQQ** (exchange-traded funds). The gross per night ranges from 3.2 to 5.9
   bps [C281], against a cost of about 2 bps per night with 10 000 dollars [C282]. Three variants have the first six
-  criteria true in the file; the verdict is 0 out of 11, and the source does not write which criterion made them fail
-  [N138].
+  criteria true in the file; the verdict written in the source is 0 out of 11, but it is wrong: the seventh criterion had
+  never been computed, and once computed it passes for all three [N138]. The correct outcome is 3 out of 11 in
+  exploration, never confirmed; it is not a demonstrated edge (erratum 99).
 
 The file also lists in the same group the ten GBM targets on gold (2.6 against about 2 [C162] [C163]) and the best row
 on MNQ of the "from the when to the system" trial (2.11 against a cost below 1 [C177] [C178]), with the statistical
@@ -1042,9 +1095,9 @@ tested.
 | **A · Neural networks** (August-September, then 14/10) [N70] | does an LSTM network on one-minute bars predict when and which way? | LSTM chain with filters and a tree exit on gold and bitcoin; revalidation of 14 techniques; network instants against instants of a tree model | 27 rows for the chain (only 29-31/08) and 36 for the revalidation; 342 in the comparison | previously published gains withdrawn; 0 confirmed out of 14; null gross | direction slightly below chance [N143]; the predicted "energy" is known volatility | not written in the map | networks on other data (order book, trades) |
 | **B · Tree models on intraday direction** (September-October) [N71] | does a GBM predict direction at 1-480 minutes well enough to pay the costs? | 1-5 minute bars; direction at the moments of a detector; ten targets; break-even map; nine indicator families; diagnosis with the full-size contract; contest of 168 targets | 192, 201, 443, 57, 312 rows and others | 0 out of 192, 0 out of 200, 8 out of 8 refuted, 0 out of 168 admitted | correct direction 49-52 % against the 51-59 % required; gross below costs even at the lowest cost; in the target contest a positive net is also given by randomly shuffled labels [N144] | insufficient in the break-even map from 240 minutes up; otherwise not written in the map | models on information other than bars and quotes |
 | **C · The "when" and the staged pipeline** (October-November) [N72] | does knowing when a large move arrives, and then the direction, give a system? | detector; stages 3-6; return to stage 5; from the when to the system at 60-240 minutes and at the close; complete system on MNQ; the "when" on the 2024-2025 exam period (24/11) | 25, 484, 12, 526, 42, 6, 1 084, 227, 9 rows | the "when" is measured (AUC 0.84-0.86 on 2019-2023), almost all clock and volatility; selection refuted, 0 out of 32; no candidate; MNQ −28 029 dollars; on the exam period the "when" holds on the Nasdaq and the S&P 500 but beats the hour-plus-volatility rule by less than the useful margin (outcome negative) | the "when" is clock and volatility; the direction, where present, earns less than the cost | sufficient for four noes: indicators in the "when", selection, VIX, RVF and V direction on MES [N132]; insufficient for 354 direction rows out of 372 of the trial of 12/11 and for the system on MNQ (8 %) | stages 7-10 (entry and exit, size, adaptivity, judgement); the 2024-2025 exam period for direction, amplitude and system (the "when" on the exam period: section 8.9) |
-| **D · Classic rules** (September-October) [N73] | do breakouts, momentum, trend, seasonality, mean reversion and the like pay the costs? | thirteen rule families on several futures and crypto; intraday rule factory; daily rules; overnight drift; 70 long/short rules | 1 139, 30, 14, 11, 194 rows | 0 pass; finalists not confirmed | where the gross is positive, the cost exceeds it or the statistical criterion does not pass (section 5b); the overnight drift on SPY and QQQ has gross above cost but falls on a criterion the source does not name [N138] | insufficient in 854 cells out of 1 127 of the thirteen families [N109]; otherwise not written in the map | variants with institutional costs |
+| **D · Classic rules** (September-October) [N73] | do breakouts, momentum, trend, seasonality, mean reversion and the like pay the costs? | thirteen rule families on several futures and crypto; intraday rule factory; daily rules; overnight drift; 70 long/short rules | 1 139, 30, 14, 11, 194 rows | 0 confirmed; the overnight drift passes the exploration in 3 variants of 11 (erratum 99); the other finalists not confirmed | where the gross is positive, the cost exceeds it or the statistical criterion does not pass (section 5b); the overnight drift on SPY and QQQ has gross above cost but was never confirmed [N138] | insufficient in 842 cells out of 1 115 of the thirteen families (erratum 95) [N109]; otherwise not written in the map | variants with institutional costs; Candle Range Theory and other price-pattern rules; false breakouts (tried in December, appendix K) (section 10.8) |
 | **E · More markets, trend, capital** (September-November) [N74] | does a basket of markets or a longer horizon change the answer? | baskets of micros; trend on 13-49 markets; edge map on 7 futures; rebalancing of commodity indices; long horizons; commodity families; position sizing of the slow system | 11, 7, 27, 577, 2, 27 rows; 0 run in the long horizons | no selectable market; trend not distinguishable from staying long; capital gate not passed | NQ at 240 minutes: net +3.4 basis points, p 0.06, which falls with other methods (section 8.7) | insufficient: NQ at 240 minutes (about 18 years of signals would be needed), trend on micros (15-17 % [N96]), long horizons (247 cells out of 292 below 60 %), commodities (at most 36 % [N97]) | trend on 20-30 markets (not operable with the capital) |
-| **F · High frequency and quotes** (September-November) [N75] | at 1-240 minutes, or on the single trade, is there a direction? | convolutional networks, trees, price patterns; model on the single gold trade; size imbalance at the top level of the quotes; limit orders | 96, 3, 1, 24 rows | 0 out of 96; the top level of the quotes at chance level: 50.11 % against a break-even of 52.9 % on the realised move, p 1.000 [C244] [N142] (the source also writes 50.86 % and p 0.985, on the width of the barrier, the form superseded after erratum 40) | correct direction 48.5-52.5 %; in the 84 trials on the barrier, which there is the label itself (form admitted by erratum 40), against 51.6-56.1 % required; in the 12 trials on quotes the label is the sign and the thresholds, from 56.1 to 73.5 %, are on the expected amplitude, the superseded form [N142] | insufficient for limit orders; otherwise not written in the map | full book, millisecond trades |
+| **F · High frequency and quotes** (September-November) [N75] | at 1-240 minutes, or on the single trade, is there a direction? | convolutional networks, trees, price patterns; model on the single gold trade; size imbalance at the top level of the quotes; limit orders | 96, 3, 1, 24 rows | 0 out of 96; the top level of the quotes at chance level: 50.11 % against a break-even of 52.9 % on the realised move at the moments of the "when" (the most moving tenth), p 1.000 [C244] [N142] (the source also writes 50.86 % and p 0.985, on the width of the barrier, the form superseded after erratum 40) | correct direction 48.5-52.5 %; in the 84 trials on the barrier, which there is the label itself (form admitted by erratum 40), against 51.6-56.1 % required; in the 12 trials on quotes the label is the sign and the thresholds, from 56.1 to 73.5 %, are on the expected amplitude, the superseded form [N142] | insufficient for limit orders; otherwise not written in the map | full book, millisecond trades |
 | **G · Order flow** (October-November) [N76] | do imbalanced aggressive trades anticipate the price? | Solana and Dogecoin perpetuals on Binance; large trades at 15 and 60 minutes; depth within ±1 % | 12 rows (0 examined); 3 cells on 19/11 | two cells do not pass, one not examined | gross −0.18 and +0.47 basis points against about 10 of cost | insufficient: 9-28 % in the October perpetuals, 48.5 % the 60-minute cell of 19/11 | flow on CME futures (section 8.4) |
 | **H · Options** (September-November) [N77] | does buying or selling volatility, or using the "when" with options, pay? | options on gold; volatility premium on Cboe indices; XSP and VIX options; same-day expiry options at the moments of the "when" | 12, 3, 21, 146 rows | volatility premium present but not an advantage; "closed, without edge" | realised move 0.81 of the priced one against a break-even of 1.0155 | realised 27 % for the "when" with options; otherwise not written in the map | real option prices (estimated from the VIX) |
 | **I · Crypto, direction** (September-October) [N78] | do direction models on bitcoin, ether and other coins beat staying long? | daily GBM and logistic regression; wide exploration; money-weighted targets; edge map with Binance costs | 210, 96, 366, 44, 128 rows | 0 out of 42, 0 out of 84, 0 out of 84; 0 in confirmation | they do not beat always staying long; direction at short horizons present, and it passes the campaign's correction, but gross +0.34 against about 2-3 basis points of cost | not written in the map | blockchain data; crypto futures as a professional client |
@@ -1055,10 +1108,10 @@ tested.
 | **M · Extension: days to months** (26/11) [N196] [N198] | is there a direction at days to months on long histories that beats staying long? | power only: trend, rotation of sectors and countries, ADX and DMI on the French data from 1926 and long indices | 7 rows, 0 run | closed for power; ADX, DMI and ETF flows not computable | 12 sectors with correlation 0.83: a century is worth 1.2-1.4 independent markets; effect reduced to 42 % | insufficient: G1 1.2 % (38.5 % without decay), the others at most 1.3 % | ADX and DMI with highs and lows (no free source); ETFs since the 1990s |
 | **M · Extension: coverage pass** (26/11) [N197] | which lines are left without a trial, and could any be run? | 35 lines reviewed: status, reason, what is needed, cost | 0 | no line at 60 % power; no trial proposed | data paid for, or power too low at the cumulative threshold | insufficient: the closest, weekly ETF flows, about 38 % only in the most optimistic case, and not causal | the 35 lines of the pass |
 | **M · Extension: full-size contracts and capital** (26/11) [N200] [N201] [N202] | with capital up to 250 000 francs and full-size contracts, does a rule already measured pay? | costs and capital per contract; scenario on 1 424 recorded gross results; power of 3 candidates | 3 rows, 0 run (the scenario is not a trial) | 313 rows of 1 349 with positive net at the point, none had passed its own criterion; 3 candidates not examinable; closure clause triggered | the full-size contract saves a fraction of a basis point on the indices; candidates' effects 2.8-5.6 times below what 60 % needs | insufficient: 0.07-2.1 % | the exam period 2024-2025 (block 4 not started) |
-| **M · Total closure: brokers** (27/11) [N207] [N208] | with the cheapest broker accessible to a Swiss resident, does any rule already measured become profitable? | table of broker costs (documentation); scenario recomputation with zero commission on 1 349 recorded gross results; power of 12 candidates | 12 rows, 0 run (the recomputation is not a trial) | with the cheapest broker nothing changes: 36 rows change sign (at most +0.6 basis points), none had passed its own criterion; 12 candidates not examinable | exchange fees and spread are the same for everyone and the commission is worth about a tenth of a basis point | insufficient: 0.002-0.012 % | crypto (Swiss access not verified, spread not published); US brokers whose country is not verified |
+| **M · Total closure: brokers** (27/11) [N207] [N208] | with the cheapest broker that publishes its price list (Swiss access not verified), does any rule already measured become profitable? | table of broker costs (documentation); scenario recomputation with zero commission on 1 349 recorded gross results; power of 12 candidates | 12 rows, 0 run (the recomputation is not a trial) | with the cheapest broker nothing changes: 36 rows change sign (at most +0.6 basis points), none had passed its own criterion; 12 candidates not examinable | exchange fees and spread are the same for everyone and the commission is worth about a tenth of a basis point | insufficient: 0.002-0.012 % | crypto (Swiss access not verified, spread not published); US brokers whose country is not verified |
 | **M · Total closure: options** (27/11) [N209] | does a straddle bought only at the alarms of the "when" pay after real costs? does selling volatility stay positive with real prices? | power only, before buying: O1 and O2 on three markets; quotes of the sources | 6 rows, 0 run | not bought (0 euros); O1 and O2 not examinable | about 20 000 alarm sessions per market would be needed, against 414-917 | insufficient: O1 0.02-0.09 %, O2 below 0.01 % | volatility selling net of the cost of the tails (items not in the cost file) |
 | **M · Total closure: coverage** (27/11) [N210] [N211] [N212] | does every line of the study have a state? | 112 lines with state, reason and source; power of the four questions never tried (exits, filter, exposure, combination) | 20 rows, 0 run | 54 proved, 40 not examinable, 18 out of reach, 0 without a state; clause triggered | literature effects below the cost, or power below 60 % | insufficient: none at 60 % with the yardstick (the confidence filter, 59.96 % without decay) | the 18 out-of-reach lines (appendix H) |
-| **Z · Never run** [N82] | — | cells declared in the plans and never run | 283 rows without a date, plus 1 sealed and never launched | they count in N with p = 1 | data not in house or no market selected | — | — |
+| **Z · Never run** [N82] | — | cells declared in the plans and never run | 340 rows (up to version 2.2.0: 283 without a date plus 1 sealed and never launched, erratum 96) | they count in N with p = 1 | data not in house or no market selected | — | — |
 
 The rows are taken, in abbreviated form, from the project's coverage map and its addition of 20/11; the four "M" rows
 of the extension are added in version 1.3.0 (section 8.10) and the three of the total closure in 2.0.0 (section 8.12). In some places the
@@ -1092,9 +1145,9 @@ Four limits reduce its value.
   margin of 0.01, and by +0.0135 on gold (section 8.9) [N179].
 - **The direction is there, but it does not pay the cost.** Stage 5 confirmed as discovery, on the same years
   2019-2023, a 30-minute direction in 3 cells out of 7 (Nasdaq and gold), with AUC between 0.53 and 0.56 and about
-  1.3-2.1 points more correct directions on large moves than the most frequent direction [N130]. At 30 minutes
-  break-even requires 52.1 % correct directions on the Nasdaq and 53.8 % on the S&P 500 [C98] [C113]; on gold at
-  15 minutes 57-60 %, against a direction measured at the moments of the "when" of around 51 % [N86]. In amplitude, on
+  1.3-2.1 points more correct directions on large moves than the most frequent direction [N130]. At 30 minutes,
+  at the most moving moments, break-even requires 52.1 % correct directions on the Nasdaq and 53.8 % on the S&P 500 [C98] [C113]; on gold at
+  15 minutes, on the signals of the detector's top decile, 57-60 %, against a direction measured at the moments of the "when" of around 51 % [N86]. In amplitude, on
   the Nasdaq the direction chosen by stage 5 earns 0.015 amplitude units per trade (95 % interval from −0.12 to +0.15,
   not distinguishable from zero) against
   a cost of about 0.26 units [N49]. The trade selection of stage 6 found no admissible cell
@@ -1258,8 +1311,9 @@ here, each with the reason why it is not an edge.
   required, the report writes that it does not beat "always long", and the full-size contract requires about ten times
   the capital of the micro. The trial was an exploratory diagnosis, on the validation set only [N137].
 - **The overnight drift on SPY and QQQ.** Gross from 3.2 to 5.9 bps per night against a cost of about 2 [C281] [C282],
-  annual net from +1.2 % to +7.9 %; three variants have the first six criteria true, but the verdict is 0 out of 11 and
-  the source does not write which criterion made them fall [N138].
+  annual net from +1.2 % to +7.9 %; three variants pass all the exploration criteria; the verdict published up to
+  version 2.2.0, 0 out of 11, was wrong [N138] (erratum 99). They were never confirmed, and against buy and hold at equal
+  volatility the difference cannot be told from zero.
 - **Collecting the funding rate on KuCoin.** In the trial of 4/10 it earned +3.61 % a year above the T-bill, with
   an interval from +0.46 to +7.52; it was not counted because the exchange of the verdict, fixed in the sealed plan, was
   another one (Deribit, +0.03 %) [N139]. The replica of 19/11, on Binance, does not pass (chapter J).
@@ -1289,8 +1343,8 @@ here, each with the reason why it is not an edge.
   and ether +19.3 % in 2021, against a risk-free rate of 0.05 %; at 1× leverage from 2022 the excess is close to zero or negative. The
   part before 2024 is only descriptive, without a criterion or p, and is not a result [N164].
 
-None of these cases is an edge: where the trial had a gain criterion written beforehand, it did not pass it, or
-(KuCoin) it was not the cell the plan made count; the direction of stage 5 passed its own, which required information and not money. Almost all are on the same years
+None of these cases is a confirmed edge: where the trial had a gain criterion written beforehand, it did not pass it
+(except the overnight drift, which passed the exploration and was never confirmed, erratum 99), or (KuCoin) it was not the cell the plan made count; the direction of stage 5 passed its own, which required information and not money. Almost all are on the same years
 looked at by all the trials; some had a confirmation on a window kept closed (2023-09-28 → 2025-09-28 for
 the October campaigns, then read several times; 1990-2009 for the R3.4 carry): none passed it with the criterion of its
 own plan, except the first confirmation of the carry, which failed in the second [N160].
@@ -1688,7 +1742,8 @@ closure clause triggered**: the search for an edge is closed for every capital u
 the data in house, including the development years 2019-2023, the exam period 2024-2025 and the confirmation data
 (section 8.11). To the question "is there an edge with more capital?" the answer of the study is: with the data in
 house, no candidate could even be examined. The full-size contract lowers the cost by a fraction of a basis point on
-the indices, and none of the rules measured had passed its own criterion.
+the indices, and none of the rules measured on futures had passed its own criterion (the overnight drift, which passed
+the exploration, is on exchange-traded funds: erratum 99).
 
 **Declared deviations** (three of those of the last campaign are also erratum 87).
 
@@ -1773,6 +1828,14 @@ full-size S&P 500, from about 88 000 gold, from about 115 000 the Nasdaq (sectio
 cost of the full-size contract and that of the micro, a band of a fraction of a basis point on the indices; no rule
 measured by the project was found with a gross in that band that had passed its own criterion. A reopening on the side
 of costs would therefore need a documented change of the price lists, not more capital alone.
+
+**Contracts smaller than the micros (added on 1/1/2027).** CME now also lists E-nano contracts, worth one tenth of a micro: NNQ
+on the Nasdaq-100 (tick 0.10 dollars) and NES on the S&P 500 (tick 0.25). They lower the capital for one contract about ten times,
+but not the cost in proportion to the exposure, which rises. With the discounted exchange
+fee of 0.15 dollars per side (1/12/2026 - 31/1/2028), the regulatory fee and one tick, and without the broker's commission, a round trip costs at least
+0.42 dollars on NNQ and 0.57 on NES: for the same exposure, 4.20 against 1.72 on MNQ and 5.70 against 2.47 on MES, where the
+commission is included (section 5b). They are therefore not the change of costs the clause asks for. No trial was run on them. Their size and
+tick were read only through a search engine, and the exchange fees of the micros are those of 9/10/2026 (`VERIFIED_REFERENCES.md`).
 
 ### 8.12 Total closure (27/11/2026)
 
@@ -1894,7 +1957,7 @@ appendix H [N210].
 **Lines without a state: 0.** A "proved" line without power counts for the study as "not detected", not "false" (section
 10.3). The "out of reach" lines are paid data (trade volumes, 630-1,265 dollars against 20 euros; dealer
 options), high frequency below the second and the full order book, crypto assets a retail client of IB UK
-cannot trade, closed periods (2024-2025, confirmation from 28/09/2025) and tail events that no data measure.
+cannot trade, closed periods (2024-2025; confirmation from 28/09/2025, read once in December: erratum 93) and tail events that no data measure.
 
 *The author's choices.* The map also lists the sixteen things the author excluded by choice, with the date (for example
 the purchase of trade volumes, 26/11; the full order book and high frequency below the second, 26/11; intraday direction
@@ -1995,8 +2058,8 @@ each line the map says what it would cost):
   dollars against 20 euros and the purchase was not authorised (line M1-V5v).
 - Whether a small effect exists in strategies with power below 60 %: 40 lines (appendix H, state "not examinable"). They
   are not rejected, they are **not detectable** with 5 years of data and the cumulative threshold.
-- What the closed periods say: 2024-2025 (already touched by nearby trials) and the period from 28/09/2025, opened only
-  with the author's written authorisation.
+- What the closed periods say: 2024-2025 (already touched by nearby trials) and the period from 28/09/2025,
+  opened only with the author's written authorisation (read once on 22/12/2026 for the simple "when" rule: appendix K, erratum 93).
 - How one-day options behave with real prices, on the indices and on gold: they were not bought because about 80 years
   of them would be needed; a descriptive test on a single market would cost about 16-18 dollars in the central scenario,
   to be confirmed with a real quote.
@@ -2093,7 +2156,8 @@ pipeline would reach two months later, by other means (section 8.2).
 
 ### 10.1 Data already read
 
-No result of this study is confirmed on untouched data: the only one that passed a confirmation on a period never
+No gain found by this study is confirmed on untouched data (the simple "when" rule, which measures no gain, was confirmed
+in December on 4 markets of 7: appendix K): the only one that passed a confirmation on a period never
 read, the R3.4 carry on 1990-2009, failed the second one on 2022-2025 (section 8.7) [N159]. The 2024-2025 exam period
 was not opened by the final pipeline up to the closure; on 24/11 it was opened once for the "when" model only (section
 8.9), and its positive verdicts remain research hypotheses precisely because the exam period is not virgin: the campaigns of 13-22/10 used the period 2020-01 → 2025-09
@@ -2128,7 +2192,7 @@ the threshold [N11].
 ### 10.3 Low power
 
 Many negative outcomes are "not detected", not "false". In the campaign of the thirteen families of rules, out of
-1 127 cells 273 are refuted and 854 not detectable [N109]; in the "from the when to the system" trial 354 direction rows
+1 127 cells 273 are refuted and 854 not detectable (842 plus 12 that never opened a position, erratum 95) [N109]; in the "from the when to the system" trial 354 direction rows
 out of 372 had no power, and according to the plan the trial closes no idea [N110]; the complete system on MNQ had power
 of 8 % [N3]. These outcomes do not say that the effect is not there: they say that, if it is there and is small, these
 data are not enough to see it after costs. Moreover, the literature effects used for power were collected by the
@@ -2177,6 +2241,39 @@ The modelled cost includes commissions, fees and spread. It does not include sli
 real-time data subscriptions, the exchange between dollars and Swiss francs, taxes, and the latency between the signal
 and the order. These are costs a retail trader would pay, and all in the same direction: they would raise the cost,
 not lower it.
+
+### 10.8 What the negative covers, and what was never tried (added in version 2.3.0)
+
+This note narrows some sentences of the earlier versions. It adds no trial and no conclusion.
+
+1. **Techniques never tried and not listed until now.** The list of what was not tried was incomplete. Up to the closure
+   these techniques were never tested as rules, and no power calculation exists for them: the false breakout (price takes
+   out an extreme and then closes back inside the range), in any of its named forms (Turtle Soup, Wyckoff spring and
+   upthrust); Candle Range Theory; order blocks, fair value gaps and liquidity sweeps; entries on the previous day's or
+   week's high and low with a return inside the range; candlestick patterns as rules of their own. The bars needed to
+   compute most of them were in house. The nearest trials are different: 39 exploratory cells that enter against a breakout
+   as soon as it happens, without waiting for a close back inside; fades near the session high or low; and 25 candle
+   features given to a model, on gold only. In December 2026 one form of the false breakout was tried, with the outcome
+   "tested, no" (appendix K, points 6 and 13); the other techniques named here remain never tried.
+2. **"Every line closed" refers to the coverage map.** The 112 lines are the lines this study wrote down, not all known
+   techniques. The closure is a decision taken with a written rule; for a technique that is not on the map it is not
+   evidence.
+3. **Many "0 pass" outcomes are not refutations.** In the thirteen rule families most cells were not detectable, including
+   all 78 opening-range breakout cells. In the first daily crypto and gold direction trial 30 of the 42 cells were not
+   detectable. "Did not pass" must be read with the power next to it.
+4. **The criterion of the thirteen families was barely reachable.** The smallest possible p with 1 000 replicas (about
+   0.001) is above the first Benjamini-Hochberg threshold (about 0.00009), so at least 12 cells had to reach the floor
+   together; 7 did. The highest deflated Sharpe ratio was 0.023, against the 0.95 required.
+5. **Direction as information and direction as gain are two questions.** No direction trial came close to the cumulative
+   threshold on paying the cost. Against a coin, four gold cells at 15 and 30 minutes (51.5-51.8 % correct) are below it.
+   They are far from the share needed to pay the cost.
+6. **The confirmation period.** "Never read" refers to the files bought for confirmation, up to 22/12/2026. Other campaigns
+   used other data that fall in the same calendar period (erratum 93).
+7. **The count of p-values.** The 4 117 rows with a p include values set to 1 by convention, for cells that were not run,
+   not measurable or without a position, and for informative rows. They make the correction stricter; they are not
+   measurements.
+8. **The 192 direction cells on gold** include 12 that used a broken indicator (erratum 44). Those 12 are not proved,
+   rather than refuted.
 
 ---
 
@@ -2258,7 +2355,7 @@ The third column reports what the sources say about access for a retail trader; 
 | relative speed (latency, colocation) | HFT firms; revenues concentrated in the fastest | no: according to the sources the latency rank is what counts, and slower new entrants earn less and exit more often | Baron et al. (2019; 2017 working paper); Budish et al. (2015); Aït-Sahalia et al. (2026) |
 | liquidity provision (capturing the spread) | market makers and HFTs with passive orders | the sources do not measure it for retail traders; they indicate that whoever takes liquidity loses and that even the passive orders of HFTs suffer adverse selection | Menkveld (2013); Brogaard et al. (2014); Barber et al. (2009); Grossman and Miller (1988) |
 | order flow and order book data | high-frequency traders, researchers with quote and trade data | the sources do not say whether a retail trader can buy them; the horizon over which they predict is seconds | Sirignano and Cont (2019); Brogaard et al. (2014) |
-| low execution costs and commissions | institutions | the sources do not measure a retail trader's costs on futures; they document that retail traders lose mainly with aggressive orders and that institutions gain | Barber et al. (2009); Novy-Marx and Velikov (2016) |
+| low execution costs and commissions | institutions | the sources do not measure a retail trader's costs on CME futures (on Taiwan futures they are more than half of the net loss of day traders: Kuo and Lin 2013, section 4.6); they document that retail traders lose mainly with aggressive orders and that institutions gain | Barber et al. (2009); Novy-Marx and Velikov (2016) |
 | capital and diversification over dozens of markets | futures managers and CTAs | the sources study 58-67 markets and do not say whether the result can be obtained with a small account; they recall that arbitrage requires capital | Moskowitz et al. (2012); Hurst et al. (2017); Shleifer and Vishny (1997) |
 | risk premium (momentum, carry, others' hedging) | speculators who take on the hedgers' risk | in principle yes, but as compensation for recession, liquidity and volatility risks, not as a sure gain | Moskowitz et al. (2012); Koijen et al. (2018); Kang et al. (2020) |
 | local or sector knowledge | some individual investors | yes, for some retail traders, on stocks of small, nearby companies; the sources do not study it on index or gold futures | Ivković and Weisbenner (2005); Coval et al. (2021) |
@@ -2268,7 +2365,7 @@ The third column reports what the sources say about access for a retail trader; 
 ### 11.6 What the sources do not say
 
 None of the studies consulted concerns a retail trader trading CME micro futures with an account of 10-15 thousand
-Swiss francs [N35]. The sources do not show that every edge is closed to a retail trader: a small, persistent group
+Swiss francs [N35] (Ferko, Mixon and Onur 2024, section 4.6, include micro contracts, but without trades closed within the day). The sources do not show that every edge is closed to a retail trader: a small, persistent group
 exists, among the day traders of Taiwan as among the individual investors studied by Coval, Hirshleifer and Shumway
 (2021). Taken together, however, in the sources consulted repeated gains go mostly with advantages that do not depend
 on forecasting skill alone on public price data: speed, the role of intermediary, capital and diversification, low
@@ -2367,7 +2464,7 @@ family is in section 8.8.
 
 The project searched, with a method that grew progressively stricter, for a rule that a retail trader could use to
 earn on futures after real costs, and did not find it. It leaves a ledger of the trials, a list of the errors, a
-reusable method and a map of what remains to be tried, with the reason why it was not tried.
+reusable method and a map of the lines the study considered, with the reason why some were not tried.
 
 ### 13.1 What can be concluded
 
@@ -2390,7 +2487,7 @@ reusable method and a map of what remains to be tried, with the reason why it wa
   contracts with more capital were closed almost all for power below 60 %, the 5-minute volumes for the data budget
   (power 62 %), and three questions because their power could not be computed; the clause sealed beforehand closes the search
   for every capital up to 250 000 francs and for all the data in house (sections 8.10 and 8.11).
-- The total closure of 27/11 also closed the lines that remained: with the cheapest broker nothing changes (exchange fees and spread are the same for everyone); options with real prices are not bought because the power is below 0.1 %; of the 112 lines of the map 54 are proved, 40 not examinable and 18 out of reach, none without a state. Section 8.13 says what we know, what we do not know and what cannot be known with these means.
+- The total closure of 27/11 also gave a final state to the lines that remained on the coverage map: with the cheapest broker nothing changes (exchange fees and spread are the same for everyone); options with real prices are not bought because the power is below 0.1 %; of the 112 lines of the map 54 are proved, 40 not examinable and 18 out of reach, none without a state. Section 8.13 says what we know, what we do not know and what cannot be known with these means.
 - A strict method, applied with software agents, produces results that can be recalculated within the project and a
   ledger of the trials, with the gaps declared in section 10.4; verification from outside remains limited (section
   10.6), and the method does not by itself produce compliance with its own rules.
@@ -2408,9 +2505,14 @@ reusable method and a map of what remains to be tried, with the reason why it wa
 
 ---
 
+**After the trials of December 2026 (version 2.3.0).** Appendix K does not change the conclusions of this
+section. The study found neither a steady gain nor a single automatic system that always works; many trials had little power, so
+this does not show that it cannot be done. That techniques work in rotation is an untested hypothesis. The closure clause
+was not respected for those trials, and the period from 28/9/2025 was read once for the "when" (errata 92 and 93).
+
 ## References
 
-The entries were reopened on 21/11/2026, mostly on the abstract page only (section 4), except where indicated; Holm (1979), Aquilina et al. (2022) and the price lists on 22/11/2026; the three sources of the power calculation of section 8.10 (Arnott et al., Chordia, Roll and Subrahmanyam, Lempérière et al.) on 26/11/2026; addresses, level of verification and matching sentences are in [`VERIFIED_REFERENCES.md`](VERIFIED_REFERENCES.md).
+The entries were reopened on 21/11/2026, mostly on the abstract page only (section 4), except where indicated; Holm (1979), Aquilina et al. (2022) and the price lists on 22/11/2026; the three sources of the power calculation of section 8.10 (Arnott et al., Chordia, Roll and Subrahmanyam, Lempérière et al.) on 26/11/2026; the nine sources of section 4.6 on 1/1/2027; addresses, level of verification and matching sentences are in [`VERIFIED_REFERENCES.md`](VERIFIED_REFERENCES.md).
 
 - **Arnott, R. D., Clements, M., Kalesnik, V., Linnainmaa, J. T. (2018).** Factor Momentum. Working paper, SSRN 3116974. doi:10.2139/ssrn.3116974. Published as Arnott, R. D., Kalesnik, V., Linnainmaa, J. T. (2023), Factor Momentum, *Review of Financial Studies* 36(8), 3034-3070, doi:10.1093/rfs/hhad006.
 - **Asness, C. S., Moskowitz, T. J., Pedersen, L. H. (2013).** Value and Momentum Everywhere. *Journal of Finance* 68(3), 929-985. doi:10.1111/jofi.12021.
@@ -2425,8 +2527,10 @@ The entries were reopened on 21/11/2026, mostly on the abstract page only (secti
 - **Barber, B. M., Lee, Y.-T., Liu, Y.-J., Odean, T., Zhang, K. (2020).** Learning, Fast or Slow. *Review of Asset Pricing Studies* 10(1), 61-93. doi:10.1093/rapstu/raz006.
 - **Barber, B. M., Odean, T. (2000).** Trading Is Hazardous to Your Wealth: The Common Stock Investment Performance of Individual Investors. *Journal of Finance* 55(2), 773-806. doi:10.1111/0022-1082.00226.
 - **Baron, M., Brogaard, J., Hagströmer, B., Kirilenko, A. (2019).** Risk and Return in High-Frequency Trading. *Journal of Financial and Quantitative Analysis* 54(3), 993-1024. doi:10.1017/S0022109018001096.
+- **Benhamou, E., Ohana, J.-J., Guez, B., Setrouk, E., Saadi, C., Jacquot, T. (2026).** Can We Stop the Backtest Yet? Anytime-Valid Promotion Tests for Adaptive Financial Research Agents. arXiv:2611.03384, 2/11/2026.
 - **Benjamini, Y., Hochberg, Y. (1995).** Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing. *Journal of the Royal Statistical Society, Series B* 57(1), 289-300. doi:10.1111/j.2517-6161.1995.tb02031.x.
 - **Bhardwaj, G., Gorton, G. B., Rouwenhorst, K. G. (2014).** Fooling Some of the People All of the Time: The Inefficient Performance and Persistence of Commodity Trading Advisors. *Review of Financial Studies* 27(11), 3099-3132. doi:10.1093/rfs/hhu040.
+- **Boyarchenko, N., Larsen, L. C., Whelan, P. (2026).** The Disappearing Overnight Drift. *Liberty Street Economics*, Federal Reserve Bank of New York, 1/7/2026.
 - **Brogaard, J., Hendershott, T., Riordan, R. (2014).** High-Frequency Trading and Price Discovery. *Review of Financial Studies* 27(8), 2267-2306. doi:10.1093/rfs/hhu032.
 - **Budish, E., Cramton, P., Shim, J. (2015).** The High-Frequency Trading Arms Race: Frequent Batch Auctions as a Market Design Response. *Quarterly Journal of Economics* 130(4), 1547-1621. doi:10.1093/qje/qjv027.
 - **Chague, F., De-Losso, R., Giovannetti, B. (2020).** Day Trading for a Living? Textos para discussão 525, FGV EESP, Fundação Getulio Vargas (also SSRN 3423101, 2019). Working paper, not a journal article.
@@ -2436,8 +2540,10 @@ The entries were reopened on 21/11/2026, mostly on the abstract page only (secti
 - **Chordia, T., Subrahmanyam, A., Tong, Q. (2014).** Have Capital Market Anomalies Attenuated in the Recent Era of High Liquidity and Trading Activity? *Journal of Accounting and Economics* 58(1), 41-58. doi:10.1016/j.jacceco.2014.06.001.
 - **Coval, J. D., Hirshleifer, D., Shumway, T. (2021).** Can Individual Investors Beat the Market? *Review of Asset Pricing Studies* 11(3), 552-579. doi:10.1093/rapstu/raab017.
 - **Fama, E. F., French, K. R. (2010).** Luck versus Skill in the Cross-Section of Mutual Fund Returns. *Journal of Finance* 65(5), 1915-1947. doi:10.1111/j.1540-6261.2010.01598.x.
+- **Ferko, A., Mixon, S., Onur, E. (2024).** Retail Traders in Futures Markets. CFTC, Office of the Chief Economist, Staff Papers 2023-002.
 - **Fischer, T., Krauss, C. (2018).** Deep Learning with Long Short-Term Memory Networks for Financial Market Predictions. *European Journal of Operational Research* 270(2), 654-669. doi:10.1016/j.ejor.2017.11.054.
 - **Gao, L., Han, Y., Li, S. Z., Zhou, G. (2018).** Market Intraday Momentum. *Journal of Financial Economics* 129(2), 394-414. doi:10.1016/j.jfineco.2018.05.009.
+- **Gençay, E. (2026).** What survives honest evaluation? Leakage-safe, search-aware assessment of LLM-driven trading strategy discovery. arXiv:2608.27734, 27/8/2026.
 - **Grant, J. L., Wolf, A., Yu, S. (2005).** Intraday Price Reversals in the US Stock Index Futures Market: A 15-Year Study. *Journal of Banking & Finance* 29(5), 1311-1327. doi:10.1016/j.jbankfin.2004.04.006.
 - **Grossman, S. J., Miller, M. H. (1988).** Liquidity and Market Structure. *Journal of Finance* 43(3), 617-633. doi:10.1111/j.1540-6261.1988.tb04594.x.
 - **Grossman, S. J., Stiglitz, J. E. (1980).** On the Impossibility of Informationally Efficient Markets. *American Economic Review* 70(3), 393-408. JSTOR 1805228 (no DOI registered on Crossref).
@@ -2455,16 +2561,21 @@ The entries were reopened on 21/11/2026, mostly on the abstract page only (secti
 - **Kang, W., Rouwenhorst, K. G., Tang, K. (2020).** A Tale of Two Premiums: The Role of Hedgers and Speculators in Commodity Futures Markets. *Journal of Finance* 75(1), 377-417. doi:10.1111/jofi.12845.
 - **Koijen, R. S. J., Moskowitz, T. J., Pedersen, L. H., Vrugt, E. B. (2018).** Carry. *Journal of Financial Economics* 127(2), 197-225. doi:10.1016/j.jfineco.2017.11.002.
 - **Krauss, C., Do, X. A., Huck, N. (2017).** Deep Neural Networks, Gradient-Boosted Trees, Random Forests: Statistical Arbitrage on the S&P 500. *European Journal of Operational Research* 259(2), 689-702. doi:10.1016/j.ejor.2016.10.031.
+- **Kuo, W.-Y., Lin, T.-C. (2013).** Overconfident Individual Day Traders: Evidence from the Taiwan Futures Market. *Journal of Banking & Finance* 37(9), 3548-3561. doi:10.1016/j.jbankfin.2013.04.036.
 - **Kurov, A., Wolfe, M. H., Gilbert, T. (2021).** The Disappearing Pre-FOMC Announcement Drift. *Finance Research Letters* 40, 101781. doi:10.1016/j.frl.2020.101781.
 - **Lempérière, Y., Deremble, C., Seager, P., Potters, M., Bouchaud, J.-P. (2014).** Two Centuries of Trend Following. *Journal of Investment Strategies* 3(3), 41-61. doi:10.21314/JOIS.2014.043. arXiv:1404.3274.
+- **Li, X., Zeng, Y., Xing, X., Xu, J., Xu, X. (2025).** Profit Mirage: Revisiting Information Leakage in LLM-based Financial Agents. arXiv:2510.07920, 9/10/2025.
 - **McLean, R. D., Pontiff, J. (2016).** Does Academic Research Destroy Stock Return Predictability? *Journal of Finance* 71(1), 5-32. doi:10.1111/jofi.12365.
 - **Menkveld, A. J. (2013).** High Frequency Trading and the New Market Makers. *Journal of Financial Markets* 16(4), 712-740. doi:10.1016/j.finmar.2013.06.006.
-- **Mesfin, M. (2026).** Sequential Structure in Intraday Futures Data: LSTM vs Gradient Boosting on MNQ. arXiv 2605.17724 (preprint, not peer-reviewed).
+- **Mesfin, M. (2026a).** Sequential Structure in Intraday Futures Data: LSTM vs Gradient Boosting on MNQ. arXiv 2605.17724 (preprint, not peer-reviewed).
+- **Mesfin, M. (2026b).** Structural Limits of OHLCV-Based Intraday Momentum Signals in MNQ Futures: A Systematic Falsification Study. arXiv:2605.04004, v3, 15/9/2026.
 - **Moskowitz, T. J., Ooi, Y. H., Pedersen, L. H. (2012).** Time Series Momentum. *Journal of Financial Economics* 104(2), 228-250. doi:10.1016/j.jfineco.2011.11.003.
 - **Nagel, S. (2012).** Evaporating Liquidity. *Review of Financial Studies* 25(7), 2005-2039. doi:10.1093/rfs/hhs066.
 - **Novy-Marx, R., Velikov, M. (2016).** A Taxonomy of Anomalies and Their Trading Costs. *Review of Financial Studies* 29(1), 104-147. doi:10.1093/rfs/hhv063.
 - **Romano, J. P., Wolf, M. (2005).** Stepwise Multiple Testing as Formalized Data Snooping. *Econometrica* 73(4), 1237-1282. doi:10.1111/j.1468-0262.2005.00615.x.
+- **Rosa, C. (2022).** Understanding Intraday Momentum Strategies. *Journal of Futures Markets* 42(12), 2218-2234. doi:10.1002/fut.22375.
 - **Saretto, A. (2005).** Option Returns and the Cross-Sectional Predictability of Implied Volatility. Working paper (text read on 27/11/2026; the published version, Goyal and Saretto, *Journal of Financial Economics*, 2009, was not read).
+- **Securities and Exchange Board of India (2026).** Profitability of Individual Traders in the Equity Derivatives Segment (FY25-FY26), August 2026.
 - **Shleifer, A., Vishny, R. W. (1997).** The Limits of Arbitrage. *Journal of Finance* 52(1), 35-55. doi:10.1111/j.1540-6261.1997.tb03807.x.
 - **Sirignano, J., Cont, R. (2019).** Universal Features of Price Formation in Financial Markets: Perspectives from Deep Learning. *Quantitative Finance* 19(9), 1449-1459. doi:10.1080/14697688.2019.1622295.
 - **Sullivan, R., Timmermann, A., White, H. (1999).** Data-Snooping, Technical Trading Rule Performance, and the Bootstrap. *Journal of Finance* 54(5), 1647-1691. doi:10.1111/0022-1082.00163.
@@ -2552,7 +2663,7 @@ are the identifiers of the reports and of the plans.
 - **CFTC**: the US futures authority; every week it publishes positions by type of trader (COT report).
 - **CME**: Chicago Mercantile Exchange, the exchange of US futures on indices, gold and more.
 - **2024-2025 exam period and confirmation**: periods kept closed for the final judgement, to be opened once. The exam
-  period was opened once on 24/11, for the "when" model only (section 8.9); the confirmation stays closed.
+  period was opened once on 24/11, for the "when" model only (section 8.9); the confirmation on 22/12/2026, for the simple "when" rule (appendix K, erratum 93).
 - **ETF**: exchange-traded fund.
 - **Future; micro and full-size**: contract to buy or sell an asset at a future date; the micro (MGC, MES, MNQ) is the
   small version of the full-size contract (GC, ES, NQ).
@@ -2615,7 +2726,7 @@ except where "reports" is stated. The full list, campaign by campaign, is in the
 |---|---|---|---|---|---|
 | up to 31/08 | A1 | multi-stage LSTM chain | gold, bitcoin | 27 (only 29-31/08) | withdrawn after the look-ahead |
 | 05-14/09 | H1 | gold options and "last attempts" | options on GC, gold, bitcoin, silver | 12 | discarded or falsified |
-| 06-10/09 | E1 | basket of 6 micros: momentum, carry, relative value | 6 micros | 11 | falsified |
+| 06-10/09 | E1 | basket of 6 micros: momentum, carry, relative value | 6 micros | 11 | was "falsified"; for the 12-month trend the comparison with chance is not valid (erratum 101) |
 | 07-14/09 | A2 | revalidation of 14 LSTM techniques | MGC, MBT | 36 | 0 confirmed, 9 falsified, 3 undecided, 2 invalid |
 | 10/09 | F2 | model on the single trade | MGC | 3 | 2 falsified, 1 invalid |
 | 10/09 | H2 | volatility premium on the Cboe indices | Cboe indices | 3 | premium, not edge |
@@ -2631,7 +2742,7 @@ except where "reports" is stated. The full list, campaign by campaign, is in the
 | 02/10 | I4 | money-weighted targets | bitcoin, ether | 44 | 0 out of 2 in confirmation |
 | 02-03/10 | D1-D2 | thirteen families of rules | several classes | 1 139 | 0 pass |
 | 04/10 | J1 | strategies on a crypto exchange | crypto | 6 | not confirmed |
-| 05/10 | D5 | overnight drift of the indices | SPY/QQQ, MES/MNQ | 11 | 0 out of 11 |
+| 05/10 | D5 | overnight drift of the indices | SPY/QQQ, MES/MNQ | 11 | 3 out of 11 in exploration, never confirmed (erratum 99) |
 | 05/10 | E3 | 49 futures: trend, carry, breakouts | 49 futures | 27 | 0 out of 20; carry closed |
 | 05/10 | H3 | volatility premium with XSP and VIX | XSP, VIX | 21 | 0 out of 21 |
 | 05/10 | K2 | volatility-managed ETF portfolio | ETFs | 17 | not significant against the 60/40 |
@@ -2844,7 +2955,7 @@ why a cost cannot be given); for "proved" rows the verdict and the ledger rows a
 | A1 | A neural networks | LSTM chain + filters + tree-based exit (gold, bitcoin) | proved | — |
 | A2 | A neural networks | LSTM revalidation, 14 techniques | proved | — |
 | A3 | A neural networks | Moments chosen by LSTM against moments chosen by GBM | proved | — |
-| A4 | A neural networks | LSTM (third revision) and classic rules on 28 listed funds | proved | — |
+| A4 | A neural networks | LSTM (third revision) and classic rules on 28 listed funds | proved | "Trend loses to chance 11 times out of 11" holds only for the 30 rules with random entries; for the LSTM network and the stage 0 trials on ETFs the null was defective for long signals, and the "no" stands on the other criteria (erratum 102) |
 | B1 | B trees on direction | ML on 1-5 minute bars (trees, forests, states, 5 techniques), gold and bitcoin | proved | — |
 | B2 | B trees on direction | The "triangle" (when, how much, time, direction) and the final when/how-much | proved | — |
 | B3 | B trees on direction | Direction at the detector's moments, gold (direction module) | proved | — |
@@ -2863,12 +2974,12 @@ why a cost cannot be given); for "proved" rows the verdict and the ledger rows a
 | C7 | C when and stages | From the when to the system, 60-240 minutes, exits, limit order (milestone 12/11) | proved | — |
 | C8 | C when and stages | Complete intraday system on MNQ, single trial | proved | — |
 | D1 | D classic rules | Opening-range breakout (ORB) and intraday momentum (thirteen families) | proved | — |
-| D2 | D classic rules | The other eleven of the thirteen families (Donchian, EIA, COT, seasonality, mean reversion...) | proved | — |
+| D2 | D classic rules | The other eleven of the thirteen families (Donchian, EIA, COT, seasonality, mean reversion...) | proved | 0 pass; 842 cells of 1 115 without power (erratum 95) |
 | D3 | D classic rules | Intraday rule factory, gold/silver/bitcoin | proved | — |
 | D4 | D classic rules | Daily rules and filters for staying long (night, gap, premia, regimes) | proved | — |
-| D5 | D classic rules | Overnight drift of the indices | proved | — |
+| D5 | D classic rules | Overnight drift of the indices | proved | 3 of 11 pass the exploration, never confirmed (erratum 99) |
 | D6 | D classic rules | Wide selection of 70 long/short rules and confirmation of the finalists | proved | — |
-| E1 | E markets and capital | Basket of 6 micro futures: momentum, carry, relative value | proved | — |
+| E1 | E markets and capital | Basket of 6 micro futures: momentum, carry, relative value | proved | Not demonstrated: out of sample it does not beat holding long. The comparison with chance (p 0.42) is not valid for 12-month signals: the null contained part of the gain. This applies to the 12-month trend; pure carry and the 1 and 3-month versions are not affected; for the combination of carry and 12-month trend the p is not reliable, and the "no" stands on the out-of-sample interval, which includes zero; for the 12-month ranking the p is not valid but the "no" stands on other evidence. The historical label was "falsified", and this support for it has fallen (erratum 101) |
 | E2 | E markets and capital | Trend on 13 and 26 markets with listed funds since 1993 | proved | — |
 | E3 | E markets and capital | 49 futures: 20 rules, carry, five new strategies | proved | — |
 | E4 | E markets and capital | Margin map: 7 futures, NQ and ES, gold redo, system S1 | proved | — |
@@ -2946,7 +3057,7 @@ why a cost cannot be given); for "proved" rows the verdict and the ledger rows a
 | N-25 | N other untested lines | Oil to stocks (T08) | out of reach | cost not given, reason: not a matter of price; there is no verifiable source and no tradable index (discarded 14/11, M3:105) |
 | N-27 | N other untested lines | Stages 7-10 of the chain (entry and exit, size, adaptivity, money judgement) | not examinable | max power 8 % (C8) with the yardstick; max 59.96 % without decay (via filter (b)); stages 7-9 = tests (a), (b), (c), (d) and E9, B8; C_POTENZA.md §3 |
 | N-28 | N other untested lines | 2024-2025 exam for direction, amplitude, profit, costs, system | out of reach | what it would take: written authorisation; data cost 0 (in house) |
-| N-29 | N other untested lines | Confirmation from 28/09/2025 (18 never-converted vendor files) and crypto from 2026-02-01 | out of reach | what it would take: the author's go-ahead and conversion; data cost 0 (on disk) |
+| N-29 | N other untested lines | Confirmation from 28/09/2025 (18 never-converted vendor files) and crypto from 2026-02-01 | out of reach | what it would take: the author's go-ahead and conversion; data cost 0 (on disk) (the confirmation was read on 22/12/2026 for the "when" only, erratum 93) |
 | N-30 | N other untested lines | Institutional cost for the six families with positive gross; gross of the 11 without a number | out of reach | cost not given, reason: there is no price; an institutional cost book is measured only by an exchange member (M3:110) |
 | N-31b | N other untested lines | 64 bitcoin cells on Binance bars (PIANO_Y phase 3, not run) | out of reach | what it would take: an accessible crypto broker (country check for Binance); data 0 |
 | Q1 | Q questions of the mandate | Smart exits (dynamic stop, take profit, barrier exit) with a 50 % entry | not examinable | net power 0.0 % (decides); gross 4.1 % with the yardstick, 90.8 % without decay (validator 76-77 %, gap from Monte Carlo noise; only with the generous continuation); C_POTENZA.md §2(a) |
@@ -2961,3 +3072,22 @@ of the complete strategy (MNQ and MGC, 5-120 minutes) is FALSIFIED in the five c
 where power is lacking; its estimated net is negative in all nine measured cells. The order flow was not measured: the
 sealed rule says its data are not worth buying, and nothing was bought. The conclusions
 of section 13 do not change.
+
+### Appendix J. Descriptive controls against a null distribution (version 2.2.1)
+
+Version 2.2.1, in a separate file: `report/NULL_DISTRIBUTION_CONTROLS.md`. The three comparisons that the study had
+judged against a single reference (S1: the volatility-managed ETF portfolio; the certified long per asset, ES and GC; E0:
+long/short against always-long) are placed inside nulls: for S1 random fixed portfolios and random strategies, for the long per asset random exposure, for E0
+random sides. It is a
+descriptive control: the published verdicts do not change and no row is «better than chance». For S1 the null of random
+strategies is not read (turnover outside the band [0.9; 1.1]); for the long per asset the tract is 2010-06 to 2025-08, cut
+before the confirmation period. The conclusions of section 13 do not change.
+
+### Appendix K. Trials of December 2026, after the closure (version 2.3.0)
+
+Version 2.3.0, in a separate file: `report/DECEMBER_2026_TRIALS.md`. Rules on events and releases, an
+artificial-intelligence agent on events, the confirmation of the "when" on the period from 28/9/2025, index rules, false
+breakout, published techniques, the direction of the Nasdaq within an hour and a combination of six signals. Ledger in
+`ledger/ledger_december_trials_2026-12.csv` (8 199 rows, apart from `ledger.csv`), net results in
+`ledger/ledger_december_net_results_2026-12.csv`. No single automatic system that always
+works was found.

@@ -29,12 +29,18 @@ down; many changed no outcome but produced a working rule, and those rules are t
   private list has an entry 89 with the same content and the internal file names.
 - Entry 90 (06/12/2026, declared deviations of phase 1 of the high-frequency extension, version 2.2.0) changes no
   published number; the private list has an entry 90 with the same content and the internal file names.
+- Entry 91 (09/12/2026, null-distribution controls, version 2.2.1, released with 2.3.0) changes no published number; the private
+  list has an entry 91 with the same content and the internal file names.
+- Entries 92-94 (24/12/2026, December trials, version 2.3.0) change no published number; entries 95-99
+  (25/12/2026, same version) correct counts, one sentence and one verdict of the published versions; entries 100-102
+  (25/12/2026, same version) add what was missing from three statements and change no number. They are
+  written in this list only.
 - In the entries, "published" means uploaded to the study's repository, which was private at the time: nothing had been
   made public.
 - Two parallel work branches used the same number 44: in the merged list the FOMC calendar entry is called **44-FI**.
   Entries 43 and 44 describe the same defect (the zigzag), written once on each branch; the reference number is 44.
   There is also an **unnumbered note** (DMI/ADX convention), placed after 44-FI.
-- Number 70 was used by one branch and skipped by another (see entry 71): from 1 to 90 there are no gaps and no
+- Number 70 was used by one branch and skipped by another (see entry 71): from 1 to 102 there are no gaps and no
   duplicates.
 - At the end is the **agent error log** (since 16/09/2026), merged into the private list on 21/11/2026: its counts are
   given here.
@@ -1287,6 +1293,153 @@ are told in the private archive (`quadro_ricerca/docs/CAUSA_ERRORE_COSTI.md`) an
   and the critical reviewer (Claude Fable 5.2, 06/12/2026).
 
 ---
+
+## Entry 91 — 09/12/2026 · null-distribution controls, version 2.2.1: procedure error and corrections
+
+- No published number changes: every percentile, p-value and Holm-corrected p-value of appendix J is the one the validator
+  recomputed from the raw draws (maximum difference 0). Found by the validator (points 1, 3), by the cost check (points 4
+  and 7) and by the critical review of the text (points 2, 5, 6).
+  1. Procedure: before the sealed note of the code hashes (09:19:43 UTC of 8/12) the executor ran four trial runs on a
+     fraction of the draws (n 99/49), with the sealed seeds. Two have a canary that «failed» (n of 50 and 20 draws), and the
+     fourth produced complete numbers at 09:14 UTC, before the note. None was written in the execution log. The sealed code
+     reproduces them to the bit, so no choice appears to have been made after seeing them. Rule from now on: every run, even on a
+     fraction, goes in the log, and no real statistic is computed before the code is sealed.
+  2. The plan asked for the 100 p-values in the ledger as a «descriptive control» (§10) and they had not been written; they are
+     now, outside the cumulative N (`ledger/ledger_null_controls_2026-12.csv`).
+  3. Point 5 of the plan (share of positive months of the long per asset): the look-ahead canary does not stay below it, it
+     sits at the 100th percentile; the statistic is outside the family and does not decide.
+  4. A cost-scanner false positive in the code of S1 (`costi` renamed `tot_spesa`, five lines, same logic proved to the bit).
+  5. Costs: the exceptions to the cost rule are two, not one: the SEC fee of S1 and the funding of the leverage of S1.17
+     (T-bill + 1.5 %), both imported from the closed study.
+  6. Median of the 90 percentiles of E0: 45.5 (the verdict wrote 45.8, the 46th ordered value).
+  7. The same false positive of the cost check in the code the validator used to recompute the numbers (`costi` renamed
+     `tot_spesa`; the three recomputed files stay identical to the byte).
+
+## Entry 92 — 24/12/2026 · the December trials do not respect the closure clause (version 2.3.0)
+
+- **What was written.** The study is closed and "reopens only with a new datum never used or with a documented change of
+  costs" (sections 8.11 and 8.12, README), with the single declared exception of the December extension (appendix I.1).
+- **What happened.** Between 8 and 24/12/2026 the author ran further trials on micro futures, largely on years of data
+  already in house and already read (appendix K). The confirmation of the "when" and the agent replays used data not read
+  before.
+- **Effect.** No published number changes. The sentence on the closure no longer describes what was done: the December
+  results are added as an appendix, with their count, and not as confirmations.
+
+## Entry 93 — 24/12/2026 · the confirmation period was opened (version 2.3.0)
+
+- **What was written.** The period from 28/9/2025 is described as kept closed for confirmation, its files never converted
+  or read (report, 5.1, 5.2, 8.9, 8.13, 10.1, glossary, row N-29 of appendix H; READMEs; `docs/reproduce.md`, 1.4;
+  preprint).
+- **What happened.** On 22/12/2026, with the author's authorisation, the files of 28/9/2025 - 16/10/2026 were read once
+  to confirm the simple "when" rule (appendix K, point 9). On the same day some of them were also read and converted to
+  prepare a trial on the agent that was never run: technical checks only, no result computed.
+- **What was imprecise before.** "Never read" held for the files bought for confirmation, not for the calendar period:
+  phase 1 had used gold and bitcoin data up to August 2026, and the slow system daily S&P 500 and gold data up to
+  4/9/2026 (report, 10.1).
+- **Effect.** No published number changes. That period is no longer intact, for the "when" and for the markets of that
+  trial. The probability given by the rule turns out too high by 3 to 16 points.
+
+## Entry 94 — 24/12/2026 · our own errors within the December trials (version 2.3.0)
+
+- Trial on releases: a counting program, requested by the validator, read times, contracts and missing minutes of
+  2022-2025 (no price) before the rules were frozen; the part with adapted series is not judged.
+- False breakout: the text of the construction study did not describe the measured rule (following it gives results
+  20-30 % lower). Found by the validator before the verification, which used the measured rule.
+- Volume and trend confirmations: the trial reopened earlier closures with a generic approval of the author, not with the
+  phrase the plan required. Flagged by the validator.
+- **Effect.** No number of the earlier versions changes.
+
+## Entry 95 — 25/12/2026 · thirteen families: 12 cells without a position counted as assessed (version 2.3.0)
+
+- **What was wrong.** Of the 1 127 cells reported as assessed, 12 never opened a position: the single-market carry rules
+  whose threshold (5 % or 10 % a year) was never crossed. They were labelled "not detectable".
+- **Correct count** of the 1 139 cells: 273 refuted, **842** not detectable, 12 without any position, 12 not tested.
+- **Where.** Report 5b, 8.1 (row D) and 10.3; coverage map (D2) and appendix H; `ledger/README.md`; campaign summary;
+  `reports/README.md`; `reports/2026-10_to_11/thirteen_families.md`; preprint 6.4 and 9. Where these texts still say 854,
+  this entry prevails.
+- **Effect.** The rows stay in the ledger with p = 1: N, the thresholds and the verdict (no cell passes) do not change.
+
+## Entry 96 — 25/12/2026 · cells never run: the count was incomplete (version 2.3.0)
+
+- **What was wrong.** Row Z of table 8.1 gives 283 rows without a date plus one sealed and never launched. Three of the 283
+  are archived registry entries, not cells never run; and 60 rows with a date, including the sealed one, were never run
+  either.
+- **Correct count.** The ledger holds **340** rows never run.
+- **Effect.** Verdicts and N do not change.
+
+## Entry 97 — 25/12/2026 · "101 cells below 0.05 is about what chance produces" (version 2.3.0)
+
+- **What was wrong.** The sentence, in `reports/2026-10_to_11/thirteen_families.md`. With the 1 115 cells that opened a
+  position, chance gives about 56 cells below 0.05, not 101; 40 of the 101 are in the opening-range breakout family
+  (78 cells).
+- **How to read the excess.** The cells are correlated, so it is not a test. A low p here means doing better than random
+  entries with the same exposure, which often means losing less.
+- **Effect.** None on the verdict: no cell passes the sealed criterion.
+
+## Entry 98 — 25/12/2026 · the broker "a Swiss resident can use" (version 2.3.0)
+
+- **What was wrong.** The READMEs and the row on brokers of table 8.1 said that the cheapest broker is one a Swiss resident
+  can use. Whether it accepts a Swiss resident was not verified (erratum 88).
+- **Correct wording.** "The cheapest broker that publishes its price list".
+- **Effect.** No number changes.
+
+## Entry 99 — 25/12/2026 · overnight drift: 3 variants out of 11 pass the exploration, not 0 (version 2.3.0)
+
+- **What was wrong.** The verdict "0 out of 11" for the overnight drift on SPY and QQQ (S3). Three variants (S3.02, QQQ
+  every night; S3.05, SPY, and S3.06, QQQ, above the 200-day average) meet all seven sealed criteria and the power check.
+  The seventh criterion (Benjamini-Hochberg at 10 % over the 56 variants of S2, S3 and S6) had never been computed. It can
+  be recomputed from the public ledger, lines 2880, 2883 and 2884 of `ledger/ledger.csv`.
+- **Correct outcome.** 3 out of 11 in exploration. Under the plan two of them (S3.06 and S3.02) are finalists; the only
+  admissible confirmation, forward on paper, was never done.
+- **Also wrong.** The statement in `eight_strategies.md` that the gross was below the costs: it was about 4 bps per night
+  against about 2.2. The sentences saying that no trial, or no directional rule, passed its own gain criterion do not hold
+  for S3: they hold for confirmed results only.
+- **This is not a demonstrated edge.** Against buy and hold at equal volatility the difference is not distinguishable from
+  zero (from −0.4 % to +1.4 % per year), one cent of slippage per order cancels the gain, and in 2020-2025 (descriptive,
+  already read) all intervals include zero.
+- **How it went unnoticed.** The internal review of 7/10/2026 had already found the error; it was not carried over into the
+  published version.
+- **Where.** READMEs (main conclusions, row D), report 5b, 8.1, 8.7 and appendices D and H, coverage map (D5), campaign
+  summary, `reports/README.md`, `eight_strategies.md`: corrected in version 2.3.0. The preprint in `paper/` (6.6, tag P39)
+  keeps the old text until its next version: this entry prevails.
+- **Effect.** The general conclusion, that no edge was demonstrated, does not change.
+
+## Entry 100 — 25/12/2026 · break-even shares stated without the moments they refer to (version 2.3.0)
+
+- **What was wrong.** The shares of correct directions needed to break even (for example 52.9 % and 50.8 % on the Nasdaq,
+  55.1 % on the S&P 500, 58.7 % and 52.5 % on gold, 52.1 % and 53.8 % at 30 minutes, 57-60 % on gold at
+  15 minutes) could be read as holding for an average moment.
+- **Correct reading.** On the Nasdaq and the S&P 500 (and bitcoin) they are measured in the tenth of the moments that the
+  detector rated as the most moving; on gold on the signals of one tested system (S1); the one-session values use one
+  decision in every session. The 57-60 % on gold is measured on the signals of the detector's top decile. Source: `report/figure/pareggio_per_orizzonte.csv`, column `momenti`.
+- **Where.** READMEs, report 5b, 8 and row F of the chapter table, `docs/ANALYSES.md`, the two `pipeline/` READMEs, the
+  detector summary and the preprint in `paper/`: corrected in version 2.3.0.
+- **Effect.** No number changes.
+
+## Entry 101 — 25/12/2026 · 12-month trend on the futures basket: the comparison with chance is not valid (version 2.3.0)
+
+- **What was wrong.** Line E1 of the coverage map said "falsified: gross not distinguishable from chance (p 0.42)". For
+  12-month signals the null, a permutation of the signals in 12-month blocks, contained part of the gain, so that p is
+  not a test of the rule. The same holds for the p-values of the 12-month trend (P3: 0.393 and 0.519) and of the 12-month
+  rank (P3b: 0.539 and 0.507).
+- **Correct reading.** For the 12-month trend: not demonstrated; out of sample it does not beat holding long. For the
+  12-month rank the p is not valid, and the "no" stands on other evidence that does not use the null. Pure carry and the 1 and
+  3-month versions are not affected. For the combination of carry and 12-month trend (P7) the p is not reliable, and the
+  "no" stands on the out-of-sample interval, which includes zero. The label was "falsified" (ledger, registry state `failed`, unchanged), and the
+  support that the p gave it has fallen.
+- **How it was found.** An internal check of 25/12/2026 on nulls built by moving the signals in time.
+- **Where.** `ledger/coverage_map.csv` (line E1), appendices of the report, the campaign summary of 06/09: corrected or
+  annotated in version 2.3.0.
+- **Effect.** No reported number changes. The general conclusion, that no edge was demonstrated, does not change.
+
+## Entry 102 — 25/12/2026 · "trend loses to chance 11 times out of 11" holds only for the 30 rules (version 2.3.0)
+
+- **What was wrong.** Line A4 puts that sentence on a line that also covers the LSTM network and the stage 0 trials on
+  ETFs.
+- **Correct reading.** The sentence holds only for the 30 rules compared with random entries. For the LSTM network and
+  the stage 0 trials the null was defective for long signals; their "no" stands on the other criteria.
+- **Where.** Appendix H of both reports and `ledger/coverage_map.csv` (line A4): annotated in version 2.3.0.
+- **Effect.** No number changes.
 
 ## Agent error log (16-18/09/2026)
 

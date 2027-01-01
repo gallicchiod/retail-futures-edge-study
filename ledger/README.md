@@ -53,10 +53,24 @@ of MNQ 120' (the two with p = 1 and the row of the canary E, not estimated there
 `campaign_summary.csv` and `method_coverage.csv` stay at the 133 campaigns of version 2.1 and do not include this one;
 its plan was sealed, its power written before the data and its verdict given by a separate validator (appendix I).
 
+**The 100 rows of the null-distribution controls (version 2.2.1, 2026-12-08)** are in a second separate file,
+`ledger_null_controls_2026-12.csv` (sha256 `20b83bfcc8b4b014321beddcce4e9b096c9742fab6389f5edc608e3ad0106efc`), with the same header and
+the same redaction. They are the 100 p-values of the descriptive controls of appendix J (S1 8, long per asset 2, E0 90).
+They are **not trials**: the variant is «controllo descrittivo, fuori dall'N cumulato», the column `p_value` is empty, and the
+percentile, the p and the Holm-corrected p are in `metrics`; they do not enter the cumulative N, the counts of appendix E or
+`recount.py`. The observed values of E0 (nets in bps) are removed by the redaction. Built with `build_public_ledger.py` from the
+private ledger (8 074 rows, `pipeline_pulita` commit `96944e47`, sha256
+`707125e7ce63f35e40104343daf53609649a166678c594e3be2f77798fb31b70`; 514 rows of Project 2 excluded, as for the extension), same call as for the extension: the first 7 394 rows
+are byte for byte `ledger.csv`, the next 65 are the HF file, then one row of another project, then these 100. `campaign_summary.csv` and `method_coverage.csv` do not include this file either.
+
 | file | what it is |
 |---|---|
 | `ledger.csv` | the ledger, English column names, values as in the private file except the cost keys removed from the JSON cells (below); sha256 `0acd7967e63faa402360658de903bd9446fbc61c92b53f76e302113b182da0d1` |
 | `ledger_hf_extension_2026-12.csv` | the 65 rows of the high-frequency extension (version 2.2.0), same columns and the same redaction as `ledger.csv`, plus the p-values of «D net > 0» with one decimal; sha256 `cce919dd89de7ab57ef6ecb2c51a4a6d34a36bee32565a31c1ee6590dbe5a0ac` |
+| `ledger_null_controls_2026-12.csv` | the 100 descriptive rows of the null-distribution controls (version 2.2.1), same columns and redaction, outside the cumulative N; sha256 `20b83bfcc8b4b014321beddcce4e9b096c9742fab6389f5edc608e3ad0106efc` |
+| `ledger_december_trials_2026-12.csv` | the 8 199 rows of the trials of December 2026 (version 2.3.0), same columns, no result in money or risk units; sha256 `243ba758414006e283c99ecd4ce1577dfe823d17ed2ca071816a4c108dfaa1bc` |
+| `ledger_december_net_results_2026-12.csv` | the result after costs of those trials, or only its sign and class, or the reason why there is none (8 276 lines; version 2.3.0); sha256 `cb03db0f648652bd610729acda90f9e04399c32ea6c1c13fcf71709be05bff1e` |
+| `build_december_ledger.py`, `build_december_net_results.py` | build those two files from the private ledgers and run their checks |
 | `build_public_ledger.py` | builds `ledger.csv` from the private ledger and runs the checks below |
 | `campaign_summary.csv`, `campaign_summary.md` | one row per campaign (133): counts from the ledger, verdict from the cited source |
 | `method_coverage.csv` | per campaign, whether a plan was sealed, power was written before the data and a separate validator gave the verdict; it covers the **112 campaigns of 2026-11-14** (7 280 rows), not the 21 added later (left as it is on 2026-11-24, 2026-11-26 and 2026-11-27; report, section 3.2) |
@@ -73,6 +87,54 @@ itself is not published. Paths that contain `storage/` (for example `gold_predic
 to run outputs that are private and **not under version control** even in the private repositories (checked with
 `git ls-files` for every such path cited in this repository: none is tracked); 2 576 rows of the `source` column cite one.
 They are kept as written, because ledger values are identifiers.
+
+## The December 2026 file (version 2.3.0)
+
+`ledger_december_trials_2026-12.csv` holds the trials run after the closure (report, appendix K): **8 199 rows, 25
+campaigns, 1 367 with a p-value** (540 of them equal to 1 by rule; one below 0.05, the 2017-2021 reconstruction of the
+index rule, on the years it was built on). One row, the first-five-minutes rule, is outside the cumulative N. 8 182 rows
+come from the private ledger of the events work (sha256
+`c9f877082ecb82df597ccecfc10c61bbd36e434b0c2dd6f7169ad7fe58d08def`), 17 (the volume and trend confirmations) from a
+private ledger of the main archive (sha256 `c240223698fa28b39007621013d0d477d0a209705c7bd40281647fe20945e42a`).
+The redaction is stricter than for `ledger.csv`: `metrics` keeps only counts, the share of correct directions (`giuste`, in
+percent, in 2 889 rows of the construction studies), labels, states, notes, period and unit; every other result (gross or net, in any unit) is removed, so that no pair of figures can give back a cost; `source` keeps only
+the fingerprint of the private file and the row number. Text values are in Italian, as written. `recount.py` does not
+read this file. Some readings have no row here (appendix K, section K.4): the count is a minimum.
+
+`ledger_december_net_results_2026-12.csv` gives the net results of the same trials, losses included. Columns: `trial_row`
+(line number in the trials file, header = line 1), `campaign`, `part` (duration or rule, when a trial has more than one),
+`status` (`reported`; `class only`, sign and class of t; `withheld`, sign only; `no number`), `net_result`, `unit`,
+`standard_error`, `t_net`, `t_class`, the interval with its level, `n` (trades, days or events, as in the private row),
+`sign`, `caution` and `reason`. `standard_error` and `t_net` are empty when the private ledger does not hold them. Units
+differ between campaigns: lines with different units cannot be compared or added. For the event trials (`R per event`) each event counts once, with the
+mean of its trades, and zero if there is no trade. A result smaller than the last decimal reads 0.000 and
+keeps its sign.
+
+Not every number is there. The two construction studies (5 745 lines) have only sign and class, because most of their rules
+have a gross result close to zero and the net results together would give back the cost of each market. Fifteen other
+lines have only the sign because, paired with a published one, they would give back a cost; the builder looks for such
+pairs in the private gross results and stops if one is left. For the same reason the p-values against chance of four rows
+of the trials file have one decimal. What is left does not give back the cost of a single market beyond an order of magnitude. Both files were
+built from the private events ledger at the version whose sha256 is given above; rows of another campaign added to it later are not used.
+
+| campaign name in the file (beginning) | point of appendix K |
+|---|---|
+| `E5 · registro ricostruito Eventi` | 1 |
+| `Eventi F1-V` | 3 |
+| `Eventi EV-LOGICA` | 4 |
+| `Eventi EV-S1` | 5 |
+| `ev_1b_riaperta` | 6 |
+| `Regole combinate V3` | 8 |
+| `Studio di costruzione · quando, direzione, entrata, uscita` | 10 |
+| `Studio di costruzione · tenute da 2 ore a 20 giorni` | 11 |
+| `Algoritmo indici` | 12 |
+| `Falsa rottura` | 13 |
+| `tecniche_1` | 14 |
+| `Candidata 2` | 15 |
+| `combinate_1` | 16 |
+
+Points 2, 7 and 9 have no rows. Codes such as K3-S, K9-L, 1-A or 1-B inside names and states are internal identifiers of the
+sealed plans: K... is the stopping rule that fired, 1-A and 1-B the parts of a stage.
 
 ## What a row is
 
@@ -105,7 +167,7 @@ JSON cells stay in Italian, because they are the identifiers used in every priva
 | `seed` | `seed` | random seeds, when the run manifest records them | 4 203 |
 | `hash_dati` | `data_hash` | sha256 of the run inputs (tables, targets, signals, cost book), not of raw prices | 3 934 |
 | `metrica` | `metrics` | compact JSON with the measured statistics and the outcome or verdict written by the source (there is no separate outcome column) | 7 356 |
-| `p_value` | `p_value` | raw p-value of the cell; empty when the source has none, or several without a primary one (then all are in `metrics`) | 4 117 |
+| `p_value` | `p_value` | raw p-value of the cell; empty when the source has none, or several without a primary one (then all are in `metrics`); also empty in the rows of `ledger_null_controls_2026-12.csv`, whose p-values are inside `metrics` | 4 117 |
 | `modello` | `model` | Claude model of each role (executor, validator), filled only from 2026-10-21 on; no earlier source records it | 3 403 |
 | `effort` | `effort` | reasoning effort of the same roles, same coverage | 3 403 |
 | `fonte` | `source` | private-archive relative path of the file the row was read from, plus `#` locator (JSON key, index, CSV row, SQL table); several sources separated by ` ; ` | 7 356 |
@@ -234,7 +296,7 @@ Each item is stated in the private files cited; none was corrected in the ledger
 | item | source |
 |---|---|
 | Thirteen families: the variant register counts 1 197 cells, the result CSVs have 1 139 (the 4 cross-sectional variants are one portfolio cell each) | `ledger_riconciliazione.md:313-315` |
-| Thirteen families: the final report's counts match the hypothetical-cost file, not the file it names; the verdict that counts is the cost-amendment folder (1 127 assessed, 273 `FALSIFICATA`, 854 `NON RILEVABILE`, 12 `NON TESTATA`) | `ledger_riconciliazione.md:316-319` |
+| Thirteen families: the final report's counts match the hypothetical-cost file, not the file it names; the verdict that counts is the cost-amendment folder (1 127 assessed, 273 `FALSIFICATA`, 854 `NON RILEVABILE`, of which 12 without any position (erratum 95), 12 `NON TESTATA`) | `ledger_riconciliazione.md:316-319` |
 | Wide exploration H: 48 cells declared, 36 in the result file | `ledger_riconciliazione.md:320-321` |
 | Screening CSVs said to be committed are git-ignored and exist only on disk | `ledger_riconciliazione.md:322-324` |
 | target_soldi: 27 cells pass stage 1, 25 go to stage 2 (two ETH cells removed by the 50-trades-a-year filter) | `ledger_riconciliazione.md:325-326` |

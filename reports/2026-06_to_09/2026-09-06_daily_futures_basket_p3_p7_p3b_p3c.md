@@ -40,6 +40,12 @@ combination with 12-month momentum), three cross-sectional ranks (1, 3, 12 month
 ES/RTY). Seed 42. Read in the declared order P3, P7, P3b, P3c.
 
 ## Result
+> Note added on 25/12/2026 (erratum 101). The p-values of the 12-month signals below (P3: 0.393 and 0.519; P3b: 0.539 and
+> 0.507) are not valid: the null contained part of the gain. The numbers are kept as reported. The 1 and 3-month versions
+> and pure carry are not affected. For the combination of carry and 12-month momentum (P7) the p is not reliable, and the
+> "no" stands on its out-of-sample interval, which includes zero. For P3, out of sample the rule does not beat holding long; for the 12-month rank of P3b the
+> "no" stands on other evidence that does not use the null.
+
 - **P3 momentum.** No variant survived discovery; 12-month momentum had net Sharpe +0.704 in discovery
   (CI [-0.131, 1.422], p 0.393) and +0.363 OOS (CI [-0.23, 0.726], p 0.519)
   (gold_prediction/docs/VERDETTO_P3_MOMENTUM_20260907.md:28, :42). The 10 best OOS months were 188 % of the
@@ -76,7 +82,7 @@ separate registry entry, `p3_p3b_finestra_intera_non_esclusi`, state exploratory
 - Erratum 69 (2026-11-15) concerns the ledger row `p3_p3b_finestra_intera_non_esclusi`
   (pipeline_pulita/research/ledger.csv:690): its multi-instrument `strumento` field was counted in the NQ perimeter of
   a later plan's cumulative N but not by the ledger builder; no effect on this programme's numbers
-  (pipeline_pulita/docs/pipeline_pulita/ERRATA.md:1112-1118). No other erratum concerns this programme.
+  (pipeline_pulita/docs/pipeline_pulita/ERRATA.md:1112-1118). Erratum 101 (25/12/2026) concerns the p-values of the 12-month signals (note under "Result").
 
 ## What it shows and what it does not
 It shows that on 5-6 futures, 2011-2026, none of the four premia met the sealed gates, and that the gates

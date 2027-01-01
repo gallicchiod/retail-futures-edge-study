@@ -1,6 +1,6 @@
 # Esiste un guadagno netto per un privato sui future micro? Uno studio con piani sigillati, 2025-2026
 
-*Versione 2.2.0 dell'8/12/2026: aggiunge solo l'appendice I, in un file a parte (`report/ESTENSIONE_ALTA_FREQUENZA.md`); testo e numeri delle sezioni 1-13 e delle appendici A-H restano quelli della 2.1.3 (anche il registro, 7 394 righe: le 65 dell'estensione sono in un file a parte). Versione 2.1.3 del 28/11/2026 (dichiarazione dell'autore senza la frase sui listini; nessun numero cambiato), 2.1.2 del 28/11/2026 (dichiarazione dell'autore nella sezione 10.5, sezione 9.3 completata; nessun numero cambiato), 2.1.1 del 28/11/2026 (titolo senza «pre-registered»; nessun numero cambiato), 2.1.0 del 27/11/2026 (nessun numero cambiato; correzioni dopo la revisione del preprint: impronte del registro pubblico e del file pubblico dei costi, il codice di ricalcolo spostato in `ledger/recount.py`, la riga N-20 della mappa di copertura allineata alla sua fonte, il conteggio delle chiusure nella sezione 12.2), 2.0.0 del 27/11/2026, completa (aggiunge la chiusura totale: sezioni 8.12 e 8.13, appendice H, righe nuove nella mappa di copertura della sezione 8.1 e nell'appendice D, errata 88; nessun numero precedente cambiato), 1.3.1 del 27/11/2026, definitiva (aggiunge alla sezione 8.10 una lettura delle 7 righe col limite inferiore sopra zero, il controllo di potenza in più fra gli scostamenti dichiarati e l'errata 87; nessun numero cambiato), 1.3.0 del 26/11/2026 (aggiunge l'estensione del 26/11: sezioni 8.10 e 8.11, righe nuove nella mappa di copertura della sezione 8.1 e nell'appendice D; conteggi del registro aggiornati con le 36 righe del 25-26/11; nessun risultato precedente cambiato), 1.2.1 del 26/11/2026 (formulazione dopo la revisione finale; tre costi scritti come ordine di grandezza; nessun risultato cambiato), 1.2 del 25/11/2026 (1.1 del 24/11/2026, 1.0 del 22/11/2026), studio chiuso; che cosa cambia nella 1.1 è nelle errata 82-84, e la 1.1 aggiunge la prova d'esame del «quando» sul 2024-2025 (sezione 8.9); la 1.2 non cambia nessun numero: completa le errata in un elenco unico 1-85 e aggiunge l'elenco delle fonti dei listini (`docs/PRICE_LIST_SOURCES.md`). Titolo inglese: «Is there a net edge for a retail trader in micro futures? A study with sealed plans, 2025-2026». Il registro conta 7 394 righe di prova [N1].*
+*Versione 2.3.0 dell'1/1/2027: aggiunge l'appendice K (prove di dicembre 2026, `report/PROVE_DICEMBRE_2026.md`), un capoverso in coda al Sommario e uno in coda alla sezione 13, la sezione 10.8 (che cosa copre il negativo), la sezione 4.6 (aggiornamento della letteratura), un capoverso sui contratti E-nano (sezione 8.11), la tassa regolatoria riletta (sezione 5.3) e le errata 92-102; le errata 95-99 correggono alcuni conteggi e il verdetto sulla deriva notturna, le 100-102 precisano tre affermazioni. Versione 2.2.1 del 9/12/2026, uscita con la 2.3.0: aggiunge solo l'appendice J, in un file a parte (`report/CONTROLLI_NULLO.md`). Versione 2.2.0 dell'8/12/2026: aggiunge solo l'appendice I, in un file a parte (`report/ESTENSIONE_ALTA_FREQUENZA.md`); testo e numeri delle sezioni 1-13 e delle appendici A-H restano quelli della 2.1.3 (anche il registro, 7 394 righe: le 65 dell'estensione sono in un file a parte). Versione 2.1.3 del 28/11/2026 (dichiarazione dell'autore senza la frase sui listini; nessun numero cambiato), 2.1.2 del 28/11/2026 (dichiarazione dell'autore nella sezione 10.5, sezione 9.3 completata; nessun numero cambiato), 2.1.1 del 28/11/2026 (titolo senza «pre-registered»; nessun numero cambiato), 2.1.0 del 27/11/2026 (nessun numero cambiato; correzioni dopo la revisione del preprint: impronte del registro pubblico e del file pubblico dei costi, il codice di ricalcolo spostato in `ledger/recount.py`, la riga N-20 della mappa di copertura allineata alla sua fonte, il conteggio delle chiusure nella sezione 12.2), 2.0.0 del 27/11/2026, completa (aggiunge la chiusura totale: sezioni 8.12 e 8.13, appendice H, righe nuove nella mappa di copertura della sezione 8.1 e nell'appendice D, errata 88; nessun numero precedente cambiato), 1.3.1 del 27/11/2026, definitiva (aggiunge alla sezione 8.10 una lettura delle 7 righe col limite inferiore sopra zero, il controllo di potenza in più fra gli scostamenti dichiarati e l'errata 87; nessun numero cambiato), 1.3.0 del 26/11/2026 (aggiunge l'estensione del 26/11: sezioni 8.10 e 8.11, righe nuove nella mappa di copertura della sezione 8.1 e nell'appendice D; conteggi del registro aggiornati con le 36 righe del 25-26/11; nessun risultato precedente cambiato), 1.2.1 del 26/11/2026 (formulazione dopo la revisione finale; tre costi scritti come ordine di grandezza; nessun risultato cambiato), 1.2 del 25/11/2026 (1.1 del 24/11/2026, 1.0 del 22/11/2026), studio chiuso; che cosa cambia nella 1.1 è nelle errata 82-84, e la 1.1 aggiunge la prova d'esame del «quando» sul 2024-2025 (sezione 8.9); la 1.2 non cambia nessun numero: completa le errata in un elenco unico 1-85 e aggiunge l'elenco delle fonti dei listini (`docs/PRICE_LIST_SOURCES.md`). Titolo inglese: «Is there a net edge for a retail trader in micro futures? A study with sealed plans, 2025-2026». Il registro conta 7 394 righe di prova [N1].*
 
 **Autore:** Dennis Gallicchio
 
@@ -36,7 +36,8 @@ La risposta, dentro il perimetro del progetto, è che **non è stato trovato nes
 prove conta 7 394 righe in 133 campagne, di cui 4 117 con un valore p, datate dal 29/08/2026 al 27/11/2026 [N1] [N2]. Le 112
 campagne registrate fino al 14/11 si raggruppano in 47 famiglie (una famiglia riunisce le righe di una stessa linea di lavoro, come le raggruppa
 la tabella dei lordi del 19/11) [C239] e nei 12 capitoli della mappa di copertura (sezione 8.1). Nessuna regola
-direzionale ha passato il criterio di guadagno della propria campagna; alcune misure del verso sono state confermate
+direzionale ha passato sia l'esplorazione sia una conferma (la deriva notturna su SPY e QQQ ha passato l'esplorazione in 3
+varianti su 11 e non è mai stata confermata, errata 99); alcune misure del verso sono state confermate
 come informazione, ma non pagavano i costi (sezione 8.7). Dopo la correzione per tutte le prove già fatte sugli stessi tre
 sottostanti principali (Holm sul registro cumulato) passano 22 righe, tutte misure della volatilità o del momento in cui
 arriva un movimento, 8 delle quali sono la prova d'esame del 24/11 (4 confermate, 2 smentite, 2 INCONCLUSIVE) [N7] [N179]; ma il numero dice poco da solo: solo 25 righe su
@@ -69,7 +70,14 @@ internamente come guadagno era prodotto da un prezzo d'ingresso preso 59 secondi
 sceglieva esistesse [N100].
 
 Lo studio non dimostra che un vantaggio non esista: dice che con questi dati, questi costi, questo capitale e questi
-mezzi non è stato trovato, e dice con precisione che cosa non è stato provato.
+mezzi non è stato trovato, e dice che cosa non è stato provato, per quanto è stato messo per iscritto (sezione 10.8).
+
+**Aggiunta della versione 2.3.0.** Dopo la chiusura, a dicembre 2026, sono state fatte altre
+prove sui micro future (appendice K; in gran parte su anni già letti, errata 92). La conclusione resta: **lo studio non ha trovato né un guadagno
+costante né un unico sistema automatico che valga sempre.** Nessuna delle regole di dicembre ha
+passato tutti i controlli. La regola semplice del «quando» è stata confermata su file mai aperti prima in 4 mercati su 7, ma
+dice solo che un movimento ampio è più probabile, non di quanto né da che parte (arriva nel 22-45 % dei casi), e la sua
+probabilità è troppo alta di 3-16 punti.
 
 ---
 
@@ -289,7 +297,7 @@ Il criterio è stato reso operativo con quattro strumenti, introdotti per gradi.
 4. **Periodi chiusi.** Gli anni dal 2024-01-01 al 2025-09-26 erano riservati come esame finale, da aprire una sola volta
    e solo dall'autore; i dati dal 28/09/2025 erano una seconda conferma [N40]. Fino alla chiusura nessuno dei due è stato
    aperto, perché nessuna prova è arrivata fin lì; il 24/11 l'autore ha aperto l'esame una volta, per il solo modello del
-   quando (sezione 8.9), e la conferma resta chiusa. La sezione 10 spiega perché l'esame, comunque, non era più vergine.
+   quando (sezione 8.9), e la conferma è rimasta chiusa fino al 22/12/2026 (errata 93). La sezione 10 spiega perché l'esame, comunque, non era più vergine.
 
 Il metodo non è stato uniforme lungo il percorso, e lo studio lo dice. Sulle 112 campagne del registro al 14/11, un
 piano era sigillato prima dei numeri in 88; una potenza o un controllo positivo erano scritti nel piano prima della
@@ -307,8 +315,8 @@ irrigidite col tempo, e le campagne più vecchie valgono meno delle più recenti
 
 Questa sezione colloca lo studio in cinque filoni della letteratura. Di ogni lavoro si riporta solo ciò che la fonte
 afferma, sul suo campione (strumenti, periodo, al lordo o al netto dei costi); nessun numero citato qui è di questo
-studio. Le fonti sono state lette per lo più nella sola pagina dell'abstract: 41 delle 50 voci riaperte il 21/11 (la bibliografia ne ha 52: Holm 1979, letta nel testo
-completo, e Aquilina et al. 2022, abstract, sono state aggiunte il 22/11); delle 9 aperte nel testo
+studio. Le fonti sono state lette per lo più nella sola pagina dell'abstract: 41 delle 50 voci riaperte il 21/11 (il 22/11 la bibliografia ne aveva 52: Holm 1979, letta nel testo
+completo, e Aquilina et al. 2022, abstract, sono state aggiunte quel giorno; le aggiunte successive sono in `RIFERIMENTI_VERIFICATI.md`); delle 9 aperte nel testo
 completo, 7 sono state lette solo nell'abstract o nella prima pagina [N149]. Il testo non attribuisce a un lavoro ciò
 che quella pagina non dice. Indirizzi, date di consultazione e frasi di riscontro sono in `RIFERIMENTI_VERIFICATI.md`; le
 fonti che non è stato possibile aprire sono elencate a parte e non vengono usate come prova.
@@ -340,7 +348,8 @@ fare day trading fra il 2013 e il 2015 e ha continuato per almeno 300 giorni (pe
 parafrasi): secondo la frase trascritta il 16/11/2026 dalla versione di lavoro, il 97 % ha perso denaro e solo lo
 0,4 % ha guadagnato più di un impiegato di sportello bancario; una versione SSRN riporta 0,5 %.
 
-Questi studi riguardano azioni o future di altri mercati, non i micro future CME. Descrivono una frequenza di base
+Questi studi riguardano azioni o future di altri mercati, non i micro future CME (la sezione 4.6 ne aggiunge uno che li
+comprende, senza le operazioni chiuse in giornata). Descrivono una frequenza di base
 (*base rate*) bassa ma non nulla: un piccolo gruppo persistente esiste, e la sezione 11 torna su chi sia.
 
 ### 4.2 Il decadimento delle anomalie dopo la pubblicazione
@@ -362,8 +371,9 @@ calendario possono sparire: secondo Kurov, Wolfe e Gilbert (2021) la deriva dei 
 Federal Reserve (*pre-FOMC drift*) è sostanzialmente scomparsa dopo il 2015. Sui costi, Novy-Marx e Velikov (2016)
 mostrano che la maggior parte delle anomalie con meno del 50 % di rotazione mensile, se costruite per contenere i
 costi, conserva rendimenti netti significativi, mentre poche di quelle con rotazione più alta ci riescono. Quasi tutta
-questa evidenza riguarda le azioni; fra le fonti consultate nessuna misura il decadimento di regole di
-temporizzazione (*timing*) intraday su future.
+questa evidenza riguarda le azioni; fra le fonti consultate fino a novembre 2026 nessuna misura il
+decadimento di regole di temporizzazione (*timing*) intraday su future; la sezione 4.6 ne aggiunge due su questo punto, senza un
+risultato al netto dei costi nel testo letto.
 
 ### 4.3 Test multipli, data snooping e backtest gonfiati
 
@@ -443,13 +453,51 @@ al contrario di quella a bassa frequenza, rara e incostante, e attribuiscono un 
 Infine, uno studio recente non ancora sottoposto a revisione confronta LSTM e gradient boosting su barre di cinque
 minuti del micro future sul Nasdaq-100 (MNQ) su quattro anni, con convalida a finestra espansiva: nessuna
 configurazione supera in modo significativo, fuori campione, il tasso di base del 51,8 %, e i test di permutazione
-danno p-value di 0,135 e 0,515 (Mesfin, 2026).
+danno p-value di 0,135 e 0,515 (Mesfin, 2026a).
 
 La letteratura consultata, quindi, non dice che la previsione intraday sia impossibile. Dice che la parte robusta
 della prevedibilità sta a orizzonti di secondi o millisecondi e nei dati del libro degli ordini, che i guadagni dei
 modelli si sono ridotti nel tempo, e che i costi assorbono una parte grande degli effetti lordi.
 
 ---
+
+### 4.6 Aggiornamento del 1° gennaio 2027
+
+Fonti aperte l'1/1/2027, dopo le prove di questo studio: non hanno scelto nessuna prova e non cambiano nessun verdetto.
+Livelli di verifica e indirizzi sono in [`RIFERIMENTI_VERIFICATI.md`](RIFERIMENTI_VERIFICATI.md).
+
+**Chi perde sui future.** Ferko, Mixon e Onur (2024), un documento dello staff dell'autorità americana CFTC, seguono
+36 538 conti di privati su 50 mercati di future da febbraio 2021 a novembre 2022, molti dei quali sui micro degli indici
+azionari: il trader mediano ha una perdita stimata di 100-200 dollari e il 60° percentile va in pari. I dati sono le posizioni di fine giornata,
+quindi le operazioni chiuse in giornata non ci sono. Kuo e Lin (2013) studiano 3 470 day trader privati sui future di
+Taiwan: in media perdono 26 700 nuovi dollari di Taiwan prima dei costi e 61 500 dopo (ottobre 2007 - settembre 2008), quindi i costi sono più di metà della perdita
+netta. In India l'autorità SEBI (2026) trova perdite nette per il 66,0 % dei privati che negoziano future del comparto azionario (indici e singole azioni) nell'anno chiuso
+a marzo 2026, contro l'87,7 % nelle opzioni: circa uno su tre non ha perso in quell'anno. Il dato non riguarda solo le operazioni in
+giornata e non dice se sono sempre gli stessi, quindi non si confronta con la frequenza di base della sezione 4.1.
+
+**Il decadimento di regole intraday sui future.** Boyarchenko, Larsen e Whelan (2026), autori di uno studio precedente sulla
+deriva notturna, riportano che il rendimento dell'E-mini S&P 500 fra le 2 e le 3 di notte di New York, circa 3,7 % l'anno nel campione
+originale, è stato in media vicino a zero nel 2021-2025; il contratto sul Nasdaq-100 mostra lo stesso. È un'ora della notte su un future, non
+la regola dell'intera notte su SPY e QQQ di questo studio (errata 99), e gli autori attribuiscono gran parte
+del calo a una minore dispersione dello squilibrio degli ordini di fine giornata. Rosa (2022) trova
+che la regola per cui il rendimento notturno predice l'ultima mezz'ora perde la capacità di previsione fuori campione, mentre una
+versione che opera solo oltre una soglia fa meglio di una sempre attiva. Nessuna delle due fonti dà, nel testo letto, un risultato al netto dei costi.
+
+**Uno studio sullo stesso contratto, con una lettura in parte diversa.** Mesfin (2026b, un lavoro diverso
+da quello della sezione 4.5; preprint, non sottoposto a revisione) prova 14 famiglie di
+segnali intraday su MNQ, 947 giorni del 2021-2025: nessuna supera tutti e cinque i suoi criteri, e undici hanno un lordo sotto il costo ipotizzato
+di 2 punti (4 dollari per giro su MNQ, più del doppio del minimo di 1,72 della sezione 5b). Lo stesso lavoro presenta due segnali come positivi dopo i costi: RTH Confluence (196 operazioni) e London Session B (247). Per il
+primo il suo testo stesso segnala un tratto di prova contaminato e almeno 53 combinazioni di parametri valutate prima della scelta finale. Questo studio non ha provato quei due segnali: qui non sono né confermati né smentiti.
+
+**Cercare con agenti di intelligenza artificiale.** Gençay (2026, preprint) registra ogni valutazione fatta dalla ricerca e corregge il risultato
+per quel numero: su 453 azioni americane e 39 ETF ogni strategia trovata dai modelli linguistici è respinta, mentre una
+regola costruita apposta con dati futuri (indice di Sharpe 35) passa i due test statistici usati (Deflated Sharpe e
+probabilità di backtest overfitting). Mostra perché un controllo di causalità (sezione 6.4) non si può sostituire con la statistica. Benhamou et al. (2026, preprint) mostrano che ripetere un test non corretto
+mentre arrivano i dati produce almeno una promozione falsa nel 94,5 % di 3 000 percorsi senza margine, e propongono una correzione sequenziale. L'Holm cumulato di
+questo studio (sezione 6.5) corregge per il numero di prove, non per le letture ripetute della stessa prova. Li et al. (2025, preprint) trovano che i rendimenti simulati di agenti basati su modelli linguistici svaniscono quando finisce la finestra di conoscenza del modello: per questo un
+agente del genere non si può giudicare su anni che il suo modello ha già letto (sezione 8.4).
+
+Non è stato trovato nessuno studio sui risultati netti dei day trader privati sui micro future CME.
 
 ## 5. Dati e costi
 
@@ -481,7 +529,7 @@ prova e una maschera che rifiuta ogni istante dal 2024-01-01 [N39]. Due periodi 
 
 - l'**esame 2024-2025** (dal 2024-01-01 al 2025-09-26), da aprire una volta allo stadio 10, mai aperto dalla pipeline
   fino alla chiusura; il 24/11 l'autore l'ha aperto una volta per il solo modello del quando dello stadio 4 (sezione 8.9);
-- la **conferma**, cioè i dati comprati dal 28/09/2025 in poi: 18 file su disco, mai convertiti né letti [N40].
+- la **conferma**, cioè i dati comprati dal 28/09/2025 in poi: 18 file su disco, mai convertiti né letti fino al 22/12/2026 [N40] (errata 93).
 
 Per il sistema lento il periodo tenuto da parte cominciava il 2026-06-01 ed è stato letto una volta (sezione 8.3) [N47].
 Per le cripto gli anni 2024-2025 erano dati di lavoro e il periodo chiuso comincia il 2026-02-01 [N48].
@@ -505,7 +553,8 @@ sull'oro invece che con quello del future, e il costo di un giro risultava 11,4 
 dei costi in vigore è la versione del 2026-10-09, con impronta sha256 che comincia per `31e1fc0f` [N44]: è l'impronta del file privato `COSTI_IBKR.json`, che il file pubblico `data/costs_ibkr_public.json` riporta nel campo `source_file_sha256`. Il file pubblico è un altro file, con sha256 `785eb02e7b3a179fa26a18bbc908fd5c201d764e275e5c52535532fd41ea828d` (calcolata il 27/11/2026 sul file di questo repository: `sha256sum data/costs_ibkr_public.json`). Per i tre
 micro le tariffe per contratto e per lato sono: MNQ e MES 0,25 dollari di commissione, 0,35 di borsa e 0,01
 regolamentari, totale 0,61; MGC 0,25, 0,70 e 0,01, totale 0,96 [N43]. La tariffa regolamentare di 0,01 dollari per lato è
-il valore del listino scritto nel file dei costi, versione 2026-10-09; dopo quella data non è stata riletta.
+il valore del listino scritto nel file dei costi, versione 2026-10-09. Riletta l'1/1/2027 sulla pagina della NFA: 0,01 per lato dal
+1/7/2026 e 0,02 dal 1/7/2027, cioè 0,02 dollari in più per giro da quella data; nessun risultato di questo studio cambia.
 
 Lo spread si paga come mezzo spread a ogni lato, e il suo pavimento è un tick per giro: 0,50 dollari su MNQ, 1,25 su MES
 e 1,00 su MGC [C264] [C259] [C254], cioè dell'ordine di un decimo di punto base del nozionale sul Nasdaq e di qualche
@@ -611,16 +660,19 @@ giri mediani sono stati sotto 1 bp sul micro Nasdaq e circa 1 sul micro S&P 500 
 
 Se un'operazione guadagna in media |r| quando indovina il verso e lo perde quando sbaglia, il giro c si paga solo con
 una quota di versi giusti a* = 1/2 + c/(2·E|r|). Le campagne hanno misurato questa soglia sul movimento realizzato nei
-momenti in cui i loro modelli entravano, con il giro misurato sulle loro operazioni. È la forma corretta dopo l'errata
+momenti in cui i loro modelli entravano, con il giro misurato sulle loro operazioni. Le soglie per orizzonte non valgono
+per la media di tutti i momenti: su Nasdaq, S&P 500 e bitcoin sono misurate nel decimo dei momenti che il rilevatore
+indicava come più mossi, sull'oro sui segnali di uno dei sistemi provati (S1); quelle a una sessione usano una decisione
+per ogni sessione. È la forma corretta dopo l'errata
 40, che aveva usato l'ampiezza nominale di una barriera. Il file `figure/pareggio_per_orizzonte.csv` riporta le soglie
 senza il movimento medio e il giro da cui sono calcolate: insieme permetterebbero di ricavare il costo misurato.
 
 ![Soglia di pareggio per orizzonte](figure/pareggio_per_orizzonte.png)
 
-Sul Nasdaq servono il 52,9 % di versi giusti a 15 minuti [C95], il 52,1 % a 30 [C98] e il 50,8 % a 240 [C107]: la
+Sul Nasdaq, nei momenti più mossi, servono il 52,9 % di versi giusti a 15 minuti [C95], il 52,1 % a 30 [C98] e il 50,8 % a 240 [C107]: la
 soglia scende perché il movimento medio cresce con l'orizzonte più del costo. Sull'S&P 500, dove il movimento è più
-piccolo, si va dal 55,1 % a 15 minuti [C110] e dal 53,8 % a 30 [C113] al 51,5 % a 240 [C122]. Sull'oro con i costi del
-micro si va dal 58,7 % [C141] al 52,5 % [C145]. Con una decisione per sessione la soglia scende ancora: 51,0 % su ES e
+piccolo, nei momenti più mossi si va dal 55,1 % a 15 minuti [C110] e dal 53,8 % a 30 [C113] al 51,5 % a 240 [C122]. Sull'oro, sui segnali del sistema S1 e con i costi del
+micro, si va dal 58,7 % [C141] al 52,5 % [C145]. Con una decisione per sessione la soglia scende ancora: 51,0 % su ES e
 50,6 % su NQ [C138] [C139]. Bitcoin con i costi Binance chiede il 60,9 % a 15 minuti [C125] e il 52,8 % a una sessione
 [C140].
 
@@ -647,8 +699,8 @@ Fra le famiglie in cui il costo supera il lordo, alcune sono arrivate vicine al 
 NQ ha un lordo di 1,55 bps contro un costo di circa 2 [C204] [C205]. L'anticipo di BTC sull'oro a 5 minuti ha un lordo di
 0,22 bps, contro un costo sotto 1 bp ma più alto del lordo [C216] [C217].
 
-In altre famiglie il lordo più alto scritto supera il costo più basso scritto. Nessuna di queste è un margine: in
-nessuna la prova ha passato il proprio criterio statistico (secondo la prova, una correzione per le prove multiple,
+In altre famiglie il lordo più alto scritto supera il costo più basso scritto. Nessuna di queste è un margine
+dimostrato: in tutte, salvo la deriva notturna (errata 99), la prova non ha passato il proprio criterio statistico (secondo la prova, una correzione per le prove multiple,
 Holm o Benjamini-Hochberg, oppure un intervallo di confidenza sopra zero), e in alcune la potenza non bastava.
 
 - **Rottura del range d'apertura** (tredici famiglie di regole). La cella migliore su NQ ha un lordo di 4,21 bps
@@ -656,7 +708,7 @@ Holm o Benjamini-Hochberg, oppure un intervallo di confidenza sopra zero), e in 
   [C245]; su NG il lordo più alto, 20,24 bps, supera il costo mediano del mercato [C183] [C184]. Nell'insieme della
   famiglia, 12 celle hanno il netto positivo [C246]. Ma il criterio della prova (Benjamini-Hochberg al 10 % globale e
   Sharpe deflazionato almeno 0,95) non passa in nessuna cella, con nessuno dei tre costi provati [C247]; e nell'intera
-  campagna delle tredici famiglie 854 celle su 1 127 erano «non rilevabili» (sezione 10.3) [N109].
+  campagna delle tredici famiglie 854 celle su 1 127 erano «non rilevabili» (sezione 10.3) [N109]; 12 di queste non hanno mai aperto una posizione (errata 95).
 - **Rottura giocata al contrario** (diagnosi del margine, 22/10). Su 39 celle in cui si entra contro la rottura di un
   massimo o di un minimo, col micro e col contratto grande al pavimento di un tick, il lordo più alto è +7,71 bps, su NQ a
   240 minuti, contro un costo sotto 1 bp [C156] [C157]: ma il «sempre lungo» negli stessi momenti fa di più, e i semestri
@@ -676,7 +728,9 @@ Holm o Benjamini-Hochberg, oppure un intervallo di confidenza sopra zero), e in 
   stesso punto scende (sezione 8.7) [N141].
 - **Deriva notturna degli indici su SPY e QQQ** (fondi quotati). Il lordo per notte va da 3,2 a 5,9 bps [C281], contro
   un costo di circa 2 bps per notte con 10 000 dollari [C282]. Tre varianti hanno veri nel file i primi sei criteri; il
-  verdetto è 0 su 11, e la fonte non scrive quale criterio le abbia fatte cadere [N138].
+  verdetto scritto nella fonte è 0 su 11, ma è sbagliato: il settimo criterio non era mai stato calcolato, e calcolato passa
+  per tutte e tre [N138]. L'esito giusto è 3 su 11 in esplorazione, mai confermate; non è un vantaggio dimostrato
+  (errata 99).
 
 Il file elenca nello stesso gruppo anche i dieci bersagli GBM sull'oro (2,6 contro circa 2 [C162] [C163]) e la riga
 migliore su MNQ della prova «dal quando al sistema» (2,11 contro un costo sotto 1 [C177] [C178]), con il criterio
@@ -1021,9 +1075,9 @@ quella domanda, non è stato provato.
 | **A · Reti neurali** (agosto-settembre, poi 14/10) [N70] | una rete LSTM su barre di un minuto prevede quando e da che parte? | catena LSTM con filtri e uscita ad alberi su oro e bitcoin; rivalidazione di 14 tecniche; istanti della rete contro istanti di un modello ad alberi | 27 righe per la catena (solo 29-31/08) e 36 per la rivalidazione; 342 nel confronto | guadagni pubblicati prima ritirati; 0 confermate su 14; lordo nullo | verso leggermente sotto il caso [N143]; l'«energia» prevista è la volatilità nota | non scritta nella mappa | reti su altri dati (libro degli ordini, scambi) |
 | **B · Modelli ad alberi sul verso dentro la giornata** (settembre-ottobre) [N71] | un GBM prevede il verso a 1-480 minuti abbastanza da pagare i costi? | barre di 1-5 minuti; verso nei momenti di un rilevatore; dieci bersagli; mappa di pareggio; nove famiglie di indicatori; diagnosi col contratto grande; gara di 168 bersagli | 192, 201, 443, 57, 312 righe e altre | 0 su 192, 0 su 200, 8 su 8 smentite, 0 su 168 ammessi | verso giusto 49-52 % contro il 51-59 % richiesto; lordo sotto i costi anche al costo più basso; nella gara dei bersagli il netto positivo lo danno anche etichette mescolate a caso [N144] | insufficiente nella mappa di pareggio da 240 minuti in su; per il resto non scritta nella mappa | modelli su informazione diversa da barre e quote |
 | **C · Il «quando» e la pipeline a stadi** (ottobre-novembre) [N72] | sapere quando arriva un movimento grande, e poi il verso, dà un sistema? | rilevatore; stadi 3-6; ritorno sullo stadio 5; dal quando al sistema a 60-240 minuti e alla chiusura; sistema completo su MNQ; il quando sull'esame 2024-2025 (24/11) | 25, 484, 12, 526, 42, 6, 1 084, 227, 9 righe | quando misurato (AUC 0,84-0,86 sul 2019-2023), quasi tutto orologio e volatilità; selezione smentita, 0 su 32; nessun candidato; MNQ −28 029 dollari; sull'esame il quando regge su Nasdaq e S&P 500 ma batte la regola orario più volatilità di meno del margine utile (esito negativo) | il quando è orologio e volatilità; il verso, dove c'è, rende meno del costo | sufficiente per quattro no: indicatori nel quando, selezione, VIX, verso RVF e V su MES [N132]; insufficiente per 354 righe di verso su 372 della prova del 12/11 e per il sistema su MNQ (8 %) | stadi 7-10 (entrata e uscita, dimensione, adattività, giudizio); esame 2024-2025 per verso, ampiezza e sistema (il quando sull'esame: sezione 8.9) |
-| **D · Regole classiche** (settembre-ottobre) [N73] | rotture, momentum, tendenza, stagionalità, ritorno alla media e simili pagano i costi? | tredici famiglie di regole su più future e cripto; fabbrica di regole dentro la giornata; regole giornaliere; deriva notturna; 70 regole lungo/corto | 1 139, 30, 14, 11, 194 righe | 0 passano; finaliste non confermate | dove il lordo è positivo, il costo lo supera o il criterio statistico non passa (sezione 5b); la deriva notturna su SPY e QQQ ha il lordo sopra il costo ma cade su un criterio che la fonte non nomina [N138] | insufficiente in 854 celle su 1 127 delle tredici famiglie [N109]; per il resto non scritta nella mappa | varianti con costi da istituto |
+| **D · Regole classiche** (settembre-ottobre) [N73] | rotture, momentum, tendenza, stagionalità, ritorno alla media e simili pagano i costi? | tredici famiglie di regole su più future e cripto; fabbrica di regole dentro la giornata; regole giornaliere; deriva notturna; 70 regole lungo/corto | 1 139, 30, 14, 11, 194 righe | 0 confermate; la deriva notturna passa l'esplorazione in 3 varianti su 11 (errata 99); le altre finaliste non confermate | dove il lordo è positivo, il costo lo supera o il criterio statistico non passa (sezione 5b); la deriva notturna su SPY e QQQ ha il lordo sopra il costo ma non è mai stata confermata [N138] | insufficiente in 842 celle su 1 115 delle tredici famiglie (errata 95) [N109]; per il resto non scritta nella mappa | varianti con costi da istituto; Candle Range Theory e altre regole su figure di prezzo; false rotture (provate in dicembre, appendice K) (sezione 10.8) |
 | **E · Più mercati, tendenza, capitale** (settembre-novembre) [N74] | un paniere di mercati o un orizzonte più lungo cambia la risposta? | panieri di micro; tendenza su 13-49 mercati; mappa dei margini su 7 future; ribilanciamento degli indici di materie prime; orizzonti lunghi; famiglie di materie prime; dimensione delle posizioni del sistema lento | 11, 7, 27, 577, 2, 27 righe; 0 eseguite negli orizzonti lunghi | nessun mercato selezionabile; tendenza non distinguibile dal restare lunghi; cancello del capitale non passato | NQ a 240 minuti: netto +3,4 punti base, p 0,06, che con altri metodi scende (sezione 8.7) | insufficiente: NQ a 240 minuti (servirebbero circa 18 anni di segnali), tendenza su micro (15-17 % [N96]), orizzonti lunghi (247 celle su 292 sotto il 60 %), materie prime (al più 36 % [N97]) | tendenza su 20-30 mercati (non operabile col capitale) |
-| **F · Alta frequenza e quote** (settembre-novembre) [N75] | a 1-240 minuti, o sul singolo scambio, c'è un verso? | reti convolutive, alberi, figure di prezzo; modello sul singolo scambio dell'oro; sbilanciamento delle quantità al primo livello delle quote; ordini limite | 96, 3, 1, 24 righe | 0 su 96; il primo livello delle quote al livello del caso: 50,11 % contro un pareggio del 52,9 % sul movimento realizzato, p 1,000 [C244] [N142] (la fonte scrive anche 50,86 % e p 0,985, sulla larghezza della barriera, la forma superata dopo l'errata 40) | verso giusto 48,5-52,5 %; nelle 84 prove sulla barriera, che lì è l'etichetta stessa (forma ammessa dall'errata 40), contro 51,6-56,1 % richiesti; nelle 12 prove sulle quote l'etichetta è il segno e le soglie, dal 56,1 al 73,5 %, sono sull'ampiezza attesa, la forma superata [N142] | insufficiente per gli ordini limite; per il resto non scritta nella mappa | libro completo, scambi al millisecondo |
+| **F · Alta frequenza e quote** (settembre-novembre) [N75] | a 1-240 minuti, o sul singolo scambio, c'è un verso? | reti convolutive, alberi, figure di prezzo; modello sul singolo scambio dell'oro; sbilanciamento delle quantità al primo livello delle quote; ordini limite | 96, 3, 1, 24 righe | 0 su 96; il primo livello delle quote al livello del caso: 50,11 % contro un pareggio del 52,9 % sul movimento realizzato nei momenti del quando (il decimo più mosso), p 1,000 [C244] [N142] (la fonte scrive anche 50,86 % e p 0,985, sulla larghezza della barriera, la forma superata dopo l'errata 40) | verso giusto 48,5-52,5 %; nelle 84 prove sulla barriera, che lì è l'etichetta stessa (forma ammessa dall'errata 40), contro 51,6-56,1 % richiesti; nelle 12 prove sulle quote l'etichetta è il segno e le soglie, dal 56,1 al 73,5 %, sono sull'ampiezza attesa, la forma superata [N142] | insufficiente per gli ordini limite; per il resto non scritta nella mappa | libro completo, scambi al millisecondo |
 | **G · Flusso degli ordini** (ottobre-novembre) [N76] | gli scambi aggressivi sbilanciati anticipano il prezzo? | perpetui di Solana e Dogecoin su Binance; scambi grandi a 15 e 60 minuti; profondità entro ±1 % | 12 righe (0 esaminate); 3 celle il 19/11 | due celle non passano, una non esaminata | lordo −0,18 e +0,47 punti base contro circa 10 di costo | insufficiente: 9-28 % nei perpetui di ottobre, 48,5 % la cella a 60 minuti del 19/11 | flusso sui future del CME (sezione 8.4) |
 | **H · Opzioni** (settembre-novembre) [N77] | comprare o vendere volatilità, o usare il quando con le opzioni, paga? | opzioni sull'oro; premio di volatilità sugli indici Cboe; opzioni XSP e VIX; opzioni in scadenza in giornata nei momenti del quando | 12, 3, 21, 146 righe | premio di volatilità presente ma non un vantaggio; «chiuso, senza margine» | movimento realizzato 0,81 di quello prezzato contro un pareggio di 1,0155 | realizzata 27 % per il quando con le opzioni; per il resto non scritta nella mappa | prezzi veri delle opzioni (stimati dal VIX) |
 | **I · Cripto, direzione** (settembre-ottobre) [N78] | modelli di direzione su bitcoin, ether e altre monete battono il restare lunghi? | GBM e regressione logistica giornalieri; esplorazione larga; bersagli pesati sui soldi; mappa dei margini con i costi di Binance | 210, 96, 366, 44, 128 righe | 0 su 42, 0 su 84, 0 su 84; 0 in conferma | non battono il restare sempre lunghi; verso a orizzonti brevi presente, e passa la correzione della campagna, ma lordo +0,34 contro circa 2-3 punti base di costo | non scritta nella mappa | dati delle catene di blocchi; future cripto da cliente professionale |
@@ -1034,10 +1088,10 @@ quella domanda, non è stato provato.
 | **M · Estensione: giorni-mesi** (26/11) [N196] [N198] | c'è un verso a giorni-mesi su storie lunghe che batte il restare lunghi? | solo potenza: tendenza, rotazione di settori e paesi, ADX e DMI sui dati French dal 1926 e su indici lunghi | 7 righe, 0 eseguite | chiusa per potenza; ADX, DMI e flussi ETF non calcolabili | 12 settori con correlazione 0,83: un secolo vale 1,2-1,4 mercati indipendenti; effetto ridotto al 42 % | insufficiente: G1 1,2 % (38,5 % senza decadimento), le altre al più 1,3 % | ADX e DMI con massimi e minimi (nessuna fonte gratuita); ETF dagli anni '90 |
 | **M · Estensione: passaggio di copertura** (26/11) [N197] | quali linee restano senza prova, e se ne potrebbe fare una? | 35 linee riviste: stato, motivo, che cosa serve, costo | 0 | nessuna linea al 60 % di potenza; nessuna prova proposta | dati a pagamento, o potenza troppo bassa alla soglia cumulata | insufficiente: la più vicina, i flussi settimanali degli ETF, circa 38 % solo nel caso più ottimista, e non causale | le 35 linee del passaggio |
 | **M · Estensione: contratti interi e capitale** (26/11) [N200] [N201] [N202] | con capitale fino a 250 000 franchi e contratti interi, una regola già misurata paga? | costi e capitale per contratto; scenario su 1 424 lordi registrati; potenza di 3 candidate | 3 righe, 0 eseguite (lo scenario non è una prova) | 313 righe su 1 349 con netto positivo nel punto, nessuna aveva passato il proprio criterio; 3 candidate non esaminabili; clausola di chiusura scattata | il contratto intero risparmia una frazione di punto base sugli indici; gli effetti delle candidate sono 2,8-5,6 volte sotto quello che serve per il 60 % | insufficiente: 0,07-2,1 % | il periodo d'esame 2024-2025 (blocco 4 non partito) |
-| **M · Chiusura totale: broker** (27/11) [N207] [N208] | con il broker più economico accessibile a un residente svizzero, qualche regola già misurata diventa profittevole? | tabella dei costi dei broker (documentazione); ricalcolo-scenario con commissione zero su 1 349 lordi registrati; potenza di 12 candidate | 12 righe, 0 eseguite (il ricalcolo non è una prova) | con il broker più economico non cambia niente: 36 righe cambiano segno (al massimo +0,6 punti base), nessuna aveva passato il proprio criterio; 12 candidate non esaminabili | le tasse di borsa e lo spread sono uguali per tutti e la commissione vale circa un decimo di punto base | insufficiente: 0,002-0,012 % | le cripto (accesso svizzero non verificato, spread non pubblicato); i broker USA con paese non verificato |
+| **M · Chiusura totale: broker** (27/11) [N207] [N208] | con il broker più economico che pubblica il suo listino (accesso svizzero non verificato), qualche regola già misurata diventa profittevole? | tabella dei costi dei broker (documentazione); ricalcolo-scenario con commissione zero su 1 349 lordi registrati; potenza di 12 candidate | 12 righe, 0 eseguite (il ricalcolo non è una prova) | con il broker più economico non cambia niente: 36 righe cambiano segno (al massimo +0,6 punti base), nessuna aveva passato il proprio criterio; 12 candidate non esaminabili | le tasse di borsa e lo spread sono uguali per tutti e la commissione vale circa un decimo di punto base | insufficiente: 0,002-0,012 % | le cripto (accesso svizzero non verificato, spread non pubblicato); i broker USA con paese non verificato |
 | **M · Chiusura totale: opzioni** (27/11) [N209] | uno straddle comprato solo agli allarmi del «quando» paga dopo i costi reali? la vendita di volatilità resta positiva con prezzi veri? | solo potenza prima di comprare: O1 e O2 su tre mercati; preventivi delle fonti | 6 righe, 0 eseguite | non si compra (0 euro); O1 e O2 non esaminabili | servirebbero circa 20 000 sessioni d'allarme per mercato contro 414-917 | insufficiente: O1 0,02-0,09 %, O2 sotto 0,01 % | la vendita di volatilità al netto dei costi delle code (voci non nel file dei costi) |
 | **M · Chiusura totale: copertura** (27/11) [N210] [N211] [N212] | ogni linea dello studio ha uno stato? | 112 linee con stato, motivo e fonte; potenza delle quattro domande mai provate (uscite, filtro, esposizione, combinazione) | 20 righe, 0 eseguite | 54 provate, 40 non esaminabili, 18 fuori portata, 0 senza stato; clausola scattata | effetti di letteratura sotto il costo, o potenza sotto il 60 % | insufficiente: nessuna al 60 % col metro (il filtro sulla sicurezza, 59,96 % senza decadimento) | le 18 linee fuori portata (appendice H) |
-| **Z · Mai eseguite** [N82] | — | celle dichiarate nei piani e mai eseguite | 283 righe senza data, più 1 sigillata e mai lanciata | contano nell'N con p = 1 | dati non in casa o nessun mercato selezionato | — | — |
+| **Z · Mai eseguite** [N82] | — | celle dichiarate nei piani e mai eseguite | 340 righe (fino alla versione 2.2.0 era scritto 283 senza data più 1 sigillata e mai lanciata: errata 96) | contano nell'N con p = 1 | dati non in casa o nessun mercato selezionato | — | — |
 
 Le righe sono riprese, in forma abbreviata, dalla mappa di copertura del progetto e dalla sua aggiunta del 20/11; le
 quattro righe «M» dell'estensione sono aggiunte nella versione 1.3.0 (sezione 8.10) e le tre della chiusura totale nella 2.0.0 (sezione 8.12). In
@@ -1071,8 +1125,8 @@ Quattro limiti ne riducono il valore.
   sull'S&P 500, sotto il vantaggio utile di 0,01, e di +0,0135 sull'oro (sezione 8.9) [N179].
 - **Il verso c'è, ma non paga il costo.** Lo stadio 5 ha confermato come scoperta, sugli stessi anni 2019-2023, un verso
   a 30 minuti in 3 celle su 7 (Nasdaq e oro), con AUC fra 0,53 e 0,56 e circa 1,3-2,1 punti in più di versi giusti sui
-  movimenti grandi rispetto al verso più frequente [N130]. A 30 minuti il pareggio chiede il 52,1 % di versi giusti sul
-  Nasdaq e il 53,8 % sull'S&P 500 [C98] [C113]; sull'oro a 15 minuti il 57-60 %, contro un verso misurato nei momenti
+  movimenti grandi rispetto al verso più frequente [N130]. A 30 minuti, nei momenti più mossi, il pareggio chiede il 52,1 % di versi giusti sul
+  Nasdaq e il 53,8 % sull'S&P 500 [C98] [C113]; sull'oro a 15 minuti, sui segnali del decile alto del rilevatore, il 57-60 %, contro un verso misurato nei momenti
   del quando intorno al 51 % [N86]. In ampiezza, sul Nasdaq il verso scelto dallo stadio 5 rende 0,015 unità di
   ampiezza per operazione (intervallo al 95 % da −0,12 a +0,15, non distinguibile da zero) contro
   un costo di circa 0,26 unità [N49]. La selezione delle operazioni dello stadio 6 non ha trovato nessuna cella
@@ -1236,8 +1290,9 @@ qui, ognuna con il motivo per cui non è un margine.
   scrive che non batte il «sempre lungo», e il contratto grande chiede circa dieci volte il capitale del micro. La prova
   era una diagnosi esplorativa, sulla sola validazione [N137].
 - **La deriva notturna su SPY e QQQ.** Lordo da 3,2 a 5,9 bps per notte contro un costo di circa 2 [C281] [C282], netto
-  annuo da +1,2 % a +7,9 %; tre varianti hanno veri i primi sei criteri, ma il verdetto è 0 su 11 e la fonte non scrive
-  quale criterio le abbia fatte cadere [N138].
+  annuo da +1,2 % a +7,9 %; tre varianti passano tutti i criteri dell'esplorazione; il verdetto pubblicato fino alla
+  versione 2.2.0, 0 su 11, era sbagliato [N138] (errata 99). Non sono mai state confermate, e contro il comprare e tenere a
+  pari volatilità la differenza non si distingue da zero.
 - **L'incasso del tasso di finanziamento su KuCoin.** Nella prova del 4/10 rendeva +3,61 % l'anno sopra il T-bill, con
   un intervallo da +0,46 a +7,52; non è stato contato perché la borsa del verdetto, fissata nel piano sigillato, era
   un'altra (Deribit, +0,03 %) [N139]. La replica del 19/11, su Binance, non passa (capitolo J).
@@ -1267,8 +1322,8 @@ qui, ognuna con il motivo per cui non è un margine.
   l'ether +19,3 % nel 2021, contro un tasso senza rischio dello 0,05 %; a leva 1× dal 2022 l'eccesso è vicino a zero o negativo. La
   parte prima del 2024 è solo descrittiva, senza criterio né p, e non è un risultato [N164].
 
-Nessuno di questi casi è un margine: dove la prova aveva un criterio di guadagno scritto prima, non l'ha passato, o
-(KuCoin) non era la cella che il piano faceva contare; il verso dello stadio 5 ha passato il suo, che chiedeva informazione e non soldi. Quasi tutti sono sugli stessi anni
+Nessuno di questi casi è un margine confermato: dove la prova aveva un criterio di guadagno scritto prima, non l'ha
+passato (salvo la deriva notturna, che ha passato l'esplorazione e non è mai stata confermata, errata 99), o (KuCoin) non era la cella che il piano faceva contare; il verso dello stadio 5 ha passato il suo, che chiedeva informazione e non soldi. Quasi tutti sono sugli stessi anni
 guardati da tutte le prove, alcuni hanno avuto una conferma su una finestra tenuta chiusa (2023-09-28 → 2025-09-28 per
 le campagne di ottobre, poi letta più volte; il 1990-2009 per il carry R3.4): nessuno l'ha passata con il criterio del
 proprio piano, salvo la prima conferma del carry, fallita nella seconda [N160].
@@ -1662,7 +1717,8 @@ settimanali degli ETF perché la loro potenza non si poteva calcolare. **La clau
 franchi svizzeri e per tutti i dati in casa, compresi gli anni di sviluppo 2019-2023, il periodo d'esame 2024-2025 e i
 dati di conferma (sezione 8.11). Alla domanda «c'è un margine con più capitale?» la risposta dello studio è: con i dati
 in casa, nessuna candidata si poteva nemmeno esaminare. Il contratto intero abbassa il costo di una frazione di punto
-base sugli indici, e nessuna delle regole misurate aveva passato il proprio criterio.
+base sugli indici, e nessuna delle regole misurate sui future aveva passato il proprio criterio (la deriva
+notturna, che ha passato l'esplorazione, è su fondi quotati: errata 99).
 
 **Scostamenti dichiarati** (tre di quelli dell'ultima campagna sono anche l'errata 87).
 
@@ -1747,6 +1803,13 @@ l'S&P 500 intero, da circa 88 000 l'oro, da circa 115 000 il Nasdaq (la sezione 
 del contratto intero e quello del micro, una fascia di una frazione di punto base sugli indici; nessuna regola misurata
 dal progetto è stata trovata con un lordo in quella fascia che avesse passato il proprio criterio. Una riapertura dal
 lato dei costi richiederebbe quindi un cambiamento documentato dei listini, non soltanto più capitale.
+
+**Contratti più piccoli dei micro (aggiunto l'1/1/2027).** Il CME ora quota anche i contratti E-nano, che valgono un decimo di un
+micro: NNQ sul Nasdaq-100 (tick da 0,10 dollari) e NES sull'S&P 500 (tick da 0,25). Abbassano di circa dieci volte il capitale per un
+contratto, ma non il costo in proporzione all'esposizione, che sale. Con la tassa di borsa scontata di 0,15 dollari per lato (1/12/2026 - 31/1/2028), la tassa regolatoria e un tick, e senza la commissione del broker, un
+giro costa almeno 0,42 dollari su NNQ e 0,57 su NES: a parità di esposizione, 4,20 contro 1,72 su MNQ e 5,70 contro 2,47 su MES, dove la
+commissione è compresa (sezione 5b). Non sono quindi il cambiamento di costi che la clausola richiede. Nessuna prova è stata fatta su questi contratti. La loro dimensione e il
+tick sono stati letti solo attraverso un motore di ricerca, e le tasse di borsa dei micro sono quelle del 9/10/2026 (`RIFERIMENTI_VERIFICATI.md`).
 
 ### 8.12 Chiusura totale (27/11/2026)
 
@@ -1869,7 +1932,7 @@ nell'appendice H [N210].
 **Linee senza stato: 0.** Una «provata» senza potenza vale per lo studio «non rilevata», non «falsa» (sezione 10.3). Le
 linee «fuori portata» sono dati a pagamento (volumi degli scambi, 630-1 265 dollari contro 20 euro; opzioni dei
 dealer), l'alta frequenza sotto il secondo e il libro completo, le cripto non negoziabili da un
-privato di IB UK, i periodi chiusi (2024-2025, conferma dal 28/09/2025) e gli eventi di coda che nessun dato misura.
+privato di IB UK, i periodi chiusi (2024-2025; conferma dal 28/09/2025, letta una volta a dicembre: errata 93) e gli eventi di coda che nessun dato misura.
 
 *Le scelte dell'autore.* La mappa elenca anche le sedici cose che l'autore ha escluso per scelta, con la data (per esempio
 l'acquisto dei volumi degli scambi, 26/11; il libro completo e l'alta frequenza sotto il secondo, 26/11; il verso
@@ -1971,7 +2034,8 @@ linea la mappa dice quanto costerebbe):
 - Se un effetto piccolo esiste nelle strategie con potenza inferiore al 60 %: 40 linee (appendice H, stato «non
   esaminabile»). Non sono smentite, sono **non rilevabili** con 5 anni di dati e con la soglia cumulata.
 - Che cosa dicono i periodi chiusi: il 2024-2025 (già toccato da prove vicine) e il periodo dal 28/09/2025, aperti solo
-  con l'autorizzazione scritta dell'autore.
+  con l'autorizzazione scritta dell'autore; il secondo è stato letto una volta il
+  22/12/2026 per la regola semplice del «quando» (appendice K, errata 93).
 - Come si comportano le opzioni a un giorno con prezzi veri, sugli indici e sull'oro: non sono state comprate perché ne
   servirebbero circa 80 anni; una prova descrittiva su un solo mercato costerebbe circa 16-18 dollari nello scenario centrale, da confermare con un preventivo vero.
 - Gli effetti di strategie che il progetto non ha provato per scelta dell'autore (sedici esclusioni, appendice H e sezione
@@ -2068,7 +2132,8 @@ pulita sarebbe arrivata due mesi dopo, con altri mezzi (sezione 8.2).
 
 ### 10.1 Dati già letti
 
-Nessun risultato di questo studio è confermato su dati intatti: l'unico che ha passato una conferma su un periodo mai
+Nessun guadagno di questo studio è confermato su dati intatti (la regola semplice del «quando», che non misura guadagni, è
+stata confermata in dicembre su 4 mercati su 7: appendice K): l'unico che ha passato una conferma su un periodo mai
 letto, il carry R3.4 sul 1990-2009, ha fallito la seconda sul 2022-2025 (sezione 8.7) [N159]. L'esame 2024-2025 non è stato aperto dalla pipeline
 finale fino alla chiusura; il 24/11 è stato aperto una volta per il solo modello del quando (sezione 8.9), e i suoi
 verdetti positivi restano ipotesi di ricerca proprio perché l'esame non è vergine: le campagne del 13-22/10 hanno usato il periodo 2020-01 → 2025-09 come prova; le verifiche al
@@ -2103,7 +2168,7 @@ della soglia [N11].
 ### 10.3 Potenza bassa
 
 Molti esiti negativi sono «non rilevato», non «falso». Nella campagna delle tredici famiglie di regole, su 1 127 celle
-273 sono smentite e 854 non rilevabili [N109]; nella prova «dal quando al sistema» 354 righe di verso su 372 erano senza
+273 sono smentite e 854 non rilevabili (842 più 12 che non hanno mai aperto una posizione, errata 95) [N109]; nella prova «dal quando al sistema» 354 righe di verso su 372 erano senza
 potenza, e per il piano la prova non chiude nessuna idea [N110]; il sistema completo su MNQ aveva potenza dell'8 % [N3].
 Questi esiti non dicono che l'effetto non c'è: dicono che, se c'è ed è piccolo, questi dati non bastano per vederlo dopo
 i costi. In più, gli effetti della letteratura usati per la potenza sono stati raccolti dall'agente proponente, e la
@@ -2151,6 +2216,38 @@ risultati.
 Il costo modellato comprende commissioni, tariffe e spread. Non comprende lo scivolamento oltre lo spread (sezione 5b),
 gli abbonamenti ai dati in tempo reale, il cambio fra dollari e franchi, le tasse e la latenza fra il segnale e
 l'ordine. Sono costi che un privato pagherebbe, e tutti nello stesso verso: alzerebbero il costo, non lo abbasserebbero.
+
+### 10.8 Che cosa copre il negativo, e che cosa non è mai stato provato (aggiunta della versione 2.3.0)
+
+Questa nota restringe alcune frasi delle versioni precedenti. Non aggiunge prove né conclusioni.
+
+1. **Tecniche mai provate e finora non elencate.** L'elenco di ciò che non è stato provato era incompleto. Fino alla
+   chiusura non sono mai state provate come regole, e per loro non esiste un calcolo di potenza: la falsa rottura (il prezzo
+   supera un estremo e poi richiude dentro il range), in tutte le sue forme con un nome (Turtle Soup, spring e upthrust di
+   Wyckoff); la Candle Range Theory; order block, fair value gap e liquidity sweep; gli ingressi sul massimo e minimo del
+   giorno o della settimana prima con rientro nel range; le figure di candela come regole a sé. Le barre per calcolarne la
+   maggior parte erano in casa. Le prove più vicine sono diverse: 39 celle esplorative che entrano contro la rottura appena
+   avviene, senza aspettare la chiusura dentro; gli ingressi contro il prezzo vicino al massimo o al minimo di sessione; 25
+   variabili di candela date a un modello, solo sull'oro. In dicembre 2026 una forma della falsa rottura è stata provata,
+   con esito «provata, no» (appendice K, punti 6 e 13); le altre tecniche dette qui restano mai provate.
+2. **«Ogni linea chiusa» riguarda la mappa di copertura.** Le 112 linee sono quelle scritte da questo studio, non tutte le
+   tecniche conosciute. La chiusura è una decisione presa con una regola scritta; per una tecnica che non sta sulla mappa
+   non è una prova.
+3. **Molti «0 passano» non sono smentite.** Nelle tredici famiglie di regole la maggior parte delle celle non era
+   rilevabile, comprese tutte le 78 della rottura del range d'apertura. Nella prima prova giornaliera di direzione su cripto
+   e oro 30 celle su 42 non erano rilevabili. «Non passa» va letto con la potenza accanto.
+4. **Il criterio delle tredici famiglie era quasi irraggiungibile.** Il p più piccolo possibile con 1 000 repliche (circa
+   0,001) è sopra la prima soglia di Benjamini-Hochberg (circa 0,00009): servivano almeno 12 celle insieme al minimo, e ce
+   n'erano 7. Lo Sharpe deflazionato più alto era 0,023, contro lo 0,95 richiesto.
+5. **Direzione come informazione e direzione come guadagno sono due domande.** Nessuna prova di direzione si è avvicinata
+   alla soglia cumulata sul pagare il costo. Contro una moneta, quattro celle dell'oro a 15 e 30 minuti (51,5-51,8 % di versi
+   giusti) stanno sotto quella soglia. Sono lontane dalla quota che serve per pagare il costo.
+6. **Il periodo di conferma.** «Mai letti» riguarda i file comprati per la conferma, fino al 22/12/2026. Altre campagne hanno
+   usato altri dati che cadono nello stesso periodo di calendario (errata 93).
+7. **Il conto dei p.** Le 4 117 righe con un p comprendono valori messi a 1 per convenzione, per celle non eseguite, non
+   misurabili o senza posizioni, e per righe informative. Rendono la correzione più severa; non sono misure.
+8. **Le 192 celle di direzione sull'oro** ne comprendono 12 che usavano un indicatore guasto (errata 44). Quelle 12 sono non
+   provate, non smentite.
 
 ---
 
@@ -2236,7 +2333,7 @@ La terza colonna riporta che cosa dicono le fonti sull'accesso di un privato; do
 | velocità relativa (latenza, co-locazione) | società HFT; ricavi concentrati nelle più veloci | no: secondo le fonti conta il rango di latenza, e i nuovi entranti più lenti guadagnano meno ed escono più spesso | Baron et al. (2019; versione di lavoro 2017); Budish et al. (2015); Aït-Sahalia et al. (2026) |
 | fornitura di liquidità (incasso dello spread) | market maker e HFT con ordini passivi | le fonti non lo misurano per i privati; indicano che chi prende liquidità perde e che anche gli ordini passivi degli HFT subiscono selezione avversa | Menkveld (2013); Brogaard et al. (2014); Barber et al. (2009); Grossman e Miller (1988) |
 | dati del flusso degli ordini e del libro | operatori ad alta frequenza, ricercatori con dati di quotazioni e transazioni | le fonti non dicono se un privato possa acquistarli; l'orizzonte in cui predicono è di secondi | Sirignano e Cont (2019); Brogaard et al. (2014) |
-| costi di esecuzione e commissioni bassi | istituzioni | le fonti non misurano i costi di un privato sui future; documentano che i privati perdono soprattutto con gli ordini aggressivi e che le istituzioni guadagnano | Barber et al. (2009); Novy-Marx e Velikov (2016) |
+| costi di esecuzione e commissioni bassi | istituzioni | le fonti non misurano i costi di un privato sui future CME (sui future di Taiwan sono più di metà della perdita netta dei day trader: Kuo e Lin 2013, sezione 4.6); documentano che i privati perdono soprattutto con gli ordini aggressivi e che le istituzioni guadagnano | Barber et al. (2009); Novy-Marx e Velikov (2016) |
 | capitale e diversificazione su decine di mercati | gestori di future e CTA | le fonti studiano 58-67 mercati e non dicono se il risultato si ottenga con un conto piccolo; ricordano che l'arbitraggio richiede capitale | Moskowitz et al. (2012); Hurst et al. (2017); Shleifer e Vishny (1997) |
 | premio per il rischio (momentum, carry, copertura altrui) | speculatori che si assumono il rischio degli hedger | in principio sì, ma come compenso per rischi di recessione, liquidità e volatilità, non come guadagno sicuro | Moskowitz et al. (2012); Koijen et al. (2018); Kang et al. (2020) |
 | conoscenza locale o di settore | alcuni investitori individuali | sì, per alcuni privati, su azioni di società piccole e vicine; le fonti non la studiano sui future su indici o sull'oro | Ivković e Weisbenner (2005); Coval et al. (2021) |
@@ -2246,7 +2343,7 @@ La terza colonna riporta che cosa dicono le fonti sull'accesso di un privato; do
 ### 11.6 Che cosa le fonti non dicono
 
 Nessuno degli studi consultati riguarda un privato che negozia micro future CME con un conto di 10-15 mila franchi
-[N35]. Le
+[N35] (Ferko, Mixon e Onur 2024, sezione 4.6, comprendono i micro, ma senza le operazioni chiuse in giornata). Le
 fonti non dimostrano che a un privato sia precluso ogni margine: un gruppo piccolo e persistente esiste, fra i day
 trader di Taiwan come fra gli investitori individuali studiati da Coval,
 Hirshleifer e Shumway (2021). Nell'insieme, però, nelle fonti consultate i guadagni
@@ -2347,7 +2444,7 @@ sezione 8.8.
 
 Il progetto ha cercato, con un metodo diventato via via più severo, una regola che un privato potesse usare per
 guadagnare sui future dopo i costi reali, e non l'ha trovata. Lascia un registro delle prove, un elenco degli
-errori, un metodo riusabile e una mappa di ciò che resta da provare, con il motivo per cui non è stato provato.
+errori, un metodo riusabile e una mappa delle linee che lo studio ha considerato, con il motivo per cui alcune non sono state provate.
 
 ### 13.1 Che cosa si può concludere
 
@@ -2370,7 +2467,7 @@ errori, un metodo riusabile e una mappa di ciò che resta da provare, con il mot
   contratti interi con più capitale sono stati chiusi quasi tutti per potenza sotto il 60 %, i volumi a 5 minuti per il
   budget dei dati (potenza 62 %), e tre domande perché la loro potenza non si poteva calcolare; la clausola sigillata prima chiude la
   ricerca per ogni capitale fino a 250 000 franchi e per tutti i dati in casa (sezioni 8.10 e 8.11).
-- La chiusura totale del 27/11 ha chiuso anche le linee rimaste: con il broker più economico non cambia niente (le tasse di borsa e lo spread sono uguali per tutti); le opzioni con prezzi veri non si comprano perché la potenza è sotto lo 0,1 %; delle 112 linee della mappa 54 sono provate, 40 non esaminabili e 18 fuori portata, nessuna senza stato. La sezione 8.13 dice che cosa sappiamo, che cosa non sappiamo e che cosa non si può sapere con questi mezzi.
+- La chiusura totale del 27/11 ha dato uno stato finale anche alle linee rimaste della mappa di copertura: con il broker più economico non cambia niente (le tasse di borsa e lo spread sono uguali per tutti); le opzioni con prezzi veri non si comprano perché la potenza è sotto lo 0,1 %; delle 112 linee della mappa 54 sono provate, 40 non esaminabili e 18 fuori portata, nessuna senza stato. La sezione 8.13 dice che cosa sappiamo, che cosa non sappiamo e che cosa non si può sapere con questi mezzi.
 - Un metodo severo, applicato con agenti software, produce risultati ricalcolabili dentro il progetto e un registro
   delle prove, con le lacune dichiarate nella sezione 10.4; la verifica da fuori resta limitata (sezione 10.6), e il
   metodo non produce da solo il rispetto delle proprie regole.
@@ -2388,9 +2485,16 @@ errori, un metodo riusabile e una mappa di ciò che resta da provare, con il mot
 
 ---
 
+**Dopo le prove di dicembre 2026 (versione 2.3.0).** L'appendice K non cambia le conclusioni di questa
+sezione. Lo studio non ha trovato né un guadagno
+costante né un unico sistema automatico che valga sempre; molte prove avevano
+poca potenza, quindi questo non dimostra che non si possa. Che le tecniche funzionino a rotazione è un'ipotesi non
+provata. La clausola di chiusura non è stata rispettata per quelle prove, e il periodo dal 28/9/2025 è stato letto una
+volta per il «quando» (errata 92 e 93).
+
 ## Riferimenti bibliografici
 
-Le voci sono state riaperte il 21/11/2026, per lo più nella sola pagina dell'abstract (sezione 4), salvo dove indicato; Holm (1979), Aquilina et al. (2022) e i listini il 22/11/2026; le tre fonti del calcolo di potenza della sezione 8.10 (Arnott e altri, Chordia, Roll e Subrahmanyam, Lempérière e altri) il 26/11/2026; indirizzi, livello di verifica e frasi di riscontro sono in [`RIFERIMENTI_VERIFICATI.md`](RIFERIMENTI_VERIFICATI.md).
+Le voci sono state riaperte il 21/11/2026, per lo più nella sola pagina dell'abstract (sezione 4), salvo dove indicato; Holm (1979), Aquilina et al. (2022) e i listini il 22/11/2026; le tre fonti del calcolo di potenza della sezione 8.10 (Arnott e altri, Chordia, Roll e Subrahmanyam, Lempérière e altri) il 26/11/2026; le nove fonti della sezione 4.6 l'1/1/2027; indirizzi, livello di verifica e frasi di riscontro sono in [`RIFERIMENTI_VERIFICATI.md`](RIFERIMENTI_VERIFICATI.md).
 
 - **Arnott, R. D., Clements, M., Kalesnik, V., Linnainmaa, J. T. (2018).** Factor Momentum. Working paper, SSRN 3116974. doi:10.2139/ssrn.3116974. Published as Arnott, R. D., Kalesnik, V., Linnainmaa, J. T. (2023), Factor Momentum, *Review of Financial Studies* 36(8), 3034-3070, doi:10.1093/rfs/hhad006.
 - **Asness, C. S., Moskowitz, T. J., Pedersen, L. H. (2013).** Value and Momentum Everywhere. *Journal of Finance* 68(3), 929-985. doi:10.1111/jofi.12021.
@@ -2405,8 +2509,10 @@ Le voci sono state riaperte il 21/11/2026, per lo più nella sola pagina dell'ab
 - **Barber, B. M., Lee, Y.-T., Liu, Y.-J., Odean, T., Zhang, K. (2020).** Learning, Fast or Slow. *Review of Asset Pricing Studies* 10(1), 61-93. doi:10.1093/rapstu/raz006.
 - **Barber, B. M., Odean, T. (2000).** Trading Is Hazardous to Your Wealth: The Common Stock Investment Performance of Individual Investors. *Journal of Finance* 55(2), 773-806. doi:10.1111/0022-1082.00226.
 - **Baron, M., Brogaard, J., Hagströmer, B., Kirilenko, A. (2019).** Risk and Return in High-Frequency Trading. *Journal of Financial and Quantitative Analysis* 54(3), 993-1024. doi:10.1017/S0022109018001096.
+- **Benhamou, E., Ohana, J.-J., Guez, B., Setrouk, E., Saadi, C., Jacquot, T. (2026).** Can We Stop the Backtest Yet? Anytime-Valid Promotion Tests for Adaptive Financial Research Agents. arXiv:2611.03384, 2/11/2026.
 - **Benjamini, Y., Hochberg, Y. (1995).** Controlling the False Discovery Rate: A Practical and Powerful Approach to Multiple Testing. *Journal of the Royal Statistical Society, Series B* 57(1), 289-300. doi:10.1111/j.2517-6161.1995.tb02031.x.
 - **Bhardwaj, G., Gorton, G. B., Rouwenhorst, K. G. (2014).** Fooling Some of the People All of the Time: The Inefficient Performance and Persistence of Commodity Trading Advisors. *Review of Financial Studies* 27(11), 3099-3132. doi:10.1093/rfs/hhu040.
+- **Boyarchenko, N., Larsen, L. C., Whelan, P. (2026).** The Disappearing Overnight Drift. *Liberty Street Economics*, Federal Reserve Bank of New York, 1/7/2026.
 - **Brogaard, J., Hendershott, T., Riordan, R. (2014).** High-Frequency Trading and Price Discovery. *Review of Financial Studies* 27(8), 2267-2306. doi:10.1093/rfs/hhu032.
 - **Budish, E., Cramton, P., Shim, J. (2015).** The High-Frequency Trading Arms Race: Frequent Batch Auctions as a Market Design Response. *Quarterly Journal of Economics* 130(4), 1547-1621. doi:10.1093/qje/qjv027.
 - **Chague, F., De-Losso, R., Giovannetti, B. (2020).** Day Trading for a Living? Textos para discussão 525, FGV EESP, Fundação Getulio Vargas (anche SSRN 3423101, 2019). Documento di lavoro, non articolo di rivista.
@@ -2416,8 +2522,10 @@ Le voci sono state riaperte il 21/11/2026, per lo più nella sola pagina dell'ab
 - **Chordia, T., Subrahmanyam, A., Tong, Q. (2014).** Have Capital Market Anomalies Attenuated in the Recent Era of High Liquidity and Trading Activity? *Journal of Accounting and Economics* 58(1), 41-58. doi:10.1016/j.jacceco.2014.06.001.
 - **Coval, J. D., Hirshleifer, D., Shumway, T. (2021).** Can Individual Investors Beat the Market? *Review of Asset Pricing Studies* 11(3), 552-579. doi:10.1093/rapstu/raab017.
 - **Fama, E. F., French, K. R. (2010).** Luck versus Skill in the Cross-Section of Mutual Fund Returns. *Journal of Finance* 65(5), 1915-1947. doi:10.1111/j.1540-6261.2010.01598.x.
+- **Ferko, A., Mixon, S., Onur, E. (2024).** Retail Traders in Futures Markets. CFTC, Office of the Chief Economist, Staff Papers 2023-002.
 - **Fischer, T., Krauss, C. (2018).** Deep Learning with Long Short-Term Memory Networks for Financial Market Predictions. *European Journal of Operational Research* 270(2), 654-669. doi:10.1016/j.ejor.2017.11.054.
 - **Gao, L., Han, Y., Li, S. Z., Zhou, G. (2018).** Market Intraday Momentum. *Journal of Financial Economics* 129(2), 394-414. doi:10.1016/j.jfineco.2018.05.009.
+- **Gençay, E. (2026).** What survives honest evaluation? Leakage-safe, search-aware assessment of LLM-driven trading strategy discovery. arXiv:2608.27734, 27/8/2026.
 - **Grant, J. L., Wolf, A., Yu, S. (2005).** Intraday Price Reversals in the US Stock Index Futures Market: A 15-Year Study. *Journal of Banking & Finance* 29(5), 1311-1327. doi:10.1016/j.jbankfin.2004.04.006.
 - **Grossman, S. J., Miller, M. H. (1988).** Liquidity and Market Structure. *Journal of Finance* 43(3), 617-633. doi:10.1111/j.1540-6261.1988.tb04594.x.
 - **Grossman, S. J., Stiglitz, J. E. (1980).** On the Impossibility of Informationally Efficient Markets. *American Economic Review* 70(3), 393-408. JSTOR 1805228 (nessun DOI registrato su Crossref).
@@ -2435,16 +2543,21 @@ Le voci sono state riaperte il 21/11/2026, per lo più nella sola pagina dell'ab
 - **Kang, W., Rouwenhorst, K. G., Tang, K. (2020).** A Tale of Two Premiums: The Role of Hedgers and Speculators in Commodity Futures Markets. *Journal of Finance* 75(1), 377-417. doi:10.1111/jofi.12845.
 - **Koijen, R. S. J., Moskowitz, T. J., Pedersen, L. H., Vrugt, E. B. (2018).** Carry. *Journal of Financial Economics* 127(2), 197-225. doi:10.1016/j.jfineco.2017.11.002.
 - **Krauss, C., Do, X. A., Huck, N. (2017).** Deep Neural Networks, Gradient-Boosted Trees, Random Forests: Statistical Arbitrage on the S&P 500. *European Journal of Operational Research* 259(2), 689-702. doi:10.1016/j.ejor.2016.10.031.
+- **Kuo, W.-Y., Lin, T.-C. (2013).** Overconfident Individual Day Traders: Evidence from the Taiwan Futures Market. *Journal of Banking & Finance* 37(9), 3548-3561. doi:10.1016/j.jbankfin.2013.04.036.
 - **Kurov, A., Wolfe, M. H., Gilbert, T. (2021).** The Disappearing Pre-FOMC Announcement Drift. *Finance Research Letters* 40, 101781. doi:10.1016/j.frl.2020.101781.
 - **Lempérière, Y., Deremble, C., Seager, P., Potters, M., Bouchaud, J.-P. (2014).** Two Centuries of Trend Following. *Journal of Investment Strategies* 3(3), 41-61. doi:10.21314/JOIS.2014.043. arXiv:1404.3274.
+- **Li, X., Zeng, Y., Xing, X., Xu, J., Xu, X. (2025).** Profit Mirage: Revisiting Information Leakage in LLM-based Financial Agents. arXiv:2510.07920, 9/10/2025.
 - **McLean, R. D., Pontiff, J. (2016).** Does Academic Research Destroy Stock Return Predictability? *Journal of Finance* 71(1), 5-32. doi:10.1111/jofi.12365.
 - **Menkveld, A. J. (2013).** High Frequency Trading and the New Market Makers. *Journal of Financial Markets* 16(4), 712-740. doi:10.1016/j.finmar.2013.06.006.
-- **Mesfin, M. (2026).** Sequential Structure in Intraday Futures Data: LSTM vs Gradient Boosting on MNQ. arXiv 2605.17724 (preprint, non sottoposto a revisione).
+- **Mesfin, M. (2026a).** Sequential Structure in Intraday Futures Data: LSTM vs Gradient Boosting on MNQ. arXiv 2605.17724 (preprint, non sottoposto a revisione).
+- **Mesfin, M. (2026b).** Structural Limits of OHLCV-Based Intraday Momentum Signals in MNQ Futures: A Systematic Falsification Study. arXiv:2605.04004, v3, 15/9/2026.
 - **Moskowitz, T. J., Ooi, Y. H., Pedersen, L. H. (2012).** Time Series Momentum. *Journal of Financial Economics* 104(2), 228-250. doi:10.1016/j.jfineco.2011.11.003.
 - **Nagel, S. (2012).** Evaporating Liquidity. *Review of Financial Studies* 25(7), 2005-2039. doi:10.1093/rfs/hhs066.
 - **Novy-Marx, R., Velikov, M. (2016).** A Taxonomy of Anomalies and Their Trading Costs. *Review of Financial Studies* 29(1), 104-147. doi:10.1093/rfs/hhv063.
 - **Romano, J. P., Wolf, M. (2005).** Stepwise Multiple Testing as Formalized Data Snooping. *Econometrica* 73(4), 1237-1282. doi:10.1111/j.1468-0262.2005.00615.x.
+- **Rosa, C. (2022).** Understanding Intraday Momentum Strategies. *Journal of Futures Markets* 42(12), 2218-2234. doi:10.1002/fut.22375.
 - **Saretto, A. (2005).** Option Returns and the Cross-Sectional Predictability of Implied Volatility. Documento di lavoro (testo letto il 27/11/2026; la versione pubblicata, Goyal e Saretto, *Journal of Financial Economics*, 2009, non è stata letta).
+- **Securities and Exchange Board of India (2026).** Profitability of Individual Traders in the Equity Derivatives Segment (FY25-FY26), August 2026.
 - **Shleifer, A., Vishny, R. W. (1997).** The Limits of Arbitrage. *Journal of Finance* 52(1), 35-55. doi:10.1111/j.1540-6261.1997.tb03807.x.
 - **Sirignano, J., Cont, R. (2019).** Universal Features of Price Formation in Financial Markets: Perspectives from Deep Learning. *Quantitative Finance* 19(9), 1449-1459. doi:10.1080/14697688.2019.1622295.
 - **Sullivan, R., Timmermann, A., White, H. (1999).** Data-Snooping, Technical Trading Rule Performance, and the Bootstrap. *Journal of Finance* 54(5), 1647-1691. doi:10.1111/0022-1082.00163.
@@ -2532,7 +2645,7 @@ identificativi dei rapporti e dei piani.
 - **CFTC**: l'autorità americana dei future; pubblica ogni settimana le posizioni per tipo di operatore (rapporto COT).
 - **CME**: Chicago Mercantile Exchange, la borsa dei future americani su indici, oro e altro.
 - **Esame 2024-2025 e conferma**: periodi tenuti chiusi per il giudizio finale, da aprire una volta. L'esame è stato
-  aperto una volta il 24/11, per il solo modello del quando (sezione 8.9); la conferma resta chiusa.
+  aperto una volta il 24/11, per il solo modello del quando (sezione 8.9); la conferma il 22/12/2026, per la regola semplice del quando (appendice K, errata 93).
 - **ETF**: fondo quotato in borsa.
 - **Future; micro e grande**: contratto per comprare o vendere un'attività a una data futura; il micro (MGC, MES, MNQ) è la
   versione piccola del contratto grande (GC, ES, NQ).
@@ -2594,7 +2707,7 @@ repository (`ledger/campaign_summary.csv`, rigenerato sul registro di 7 394 righ
 |---|---|---|---|---|---|
 | fino al 31/08 | A1 | catena LSTM a più stadi | oro, bitcoin | 27 (solo 29-31/08) | ritirata dopo l'uso del futuro |
 | 05-14/09 | H1 | opzioni sull'oro e «ultimi tentativi» | opzioni su GC, oro, bitcoin, argento | 12 | scartate o smentite |
-| 06-10/09 | E1 | paniere di 6 micro: momentum, carry, valore relativo | 6 micro | 11 | smentita |
+| 06-10/09 | E1 | paniere di 6 micro: momentum, carry, valore relativo | 6 micro | 11 | era «smentita»; per la tendenza a 12 mesi il confronto col caso non vale (errata 101) |
 | 07-14/09 | A2 | rivalidazione di 14 tecniche LSTM | MGC, MBT | 36 | 0 confermate, 9 smentite, 3 non decise, 2 non valide |
 | 10/09 | F2 | modello sul singolo scambio | MGC | 3 | 2 smentite, 1 non valida |
 | 10/09 | H2 | premio di volatilità sugli indici Cboe | indici Cboe | 3 | premio, non vantaggio |
@@ -2610,7 +2723,7 @@ repository (`ledger/campaign_summary.csv`, rigenerato sul registro di 7 394 righ
 | 02/10 | I4 | bersagli pesati sui soldi | bitcoin, ether | 44 | 0 su 2 in conferma |
 | 02-03/10 | D1-D2 | tredici famiglie di regole | più classi | 1 139 | 0 passano |
 | 04/10 | J1 | strategie su una borsa cripto | cripto | 6 | non confermate |
-| 05/10 | D5 | deriva notturna degli indici | SPY/QQQ, MES/MNQ | 11 | 0 su 11 |
+| 05/10 | D5 | deriva notturna degli indici | SPY/QQQ, MES/MNQ | 11 | 3 su 11 in esplorazione, mai confermate (errata 99) |
 | 05/10 | E3 | 49 future: tendenza, carry, rotture | 49 future | 27 | 0 su 20; carry chiuso |
 | 05/10 | H3 | premio di volatilità con XSP e VIX | XSP, VIX | 21 | 0 su 21 |
 | 05/10 | K2 | portafoglio di ETF a volatilità gestita | ETF | 17 | non significativo contro il 60/40 |
@@ -2816,7 +2929,7 @@ grandezza (sezione 5.4).
 | A1 | Catena LSTM + filtri + uscita ad alberi (oro, bitcoin) | provata | Ritirato: il guadagno pubblicato veniva dal prezzo d'ingresso con look-ahead (31/08) | verdetto: ritirato; registro: 22 righe research_office (27 nel rapporto) |
 | A2 | Rivalidazione LSTM, 14 tecniche | provata | 0 confermate su 14; AUC del verso 0,489-0,494; l'«energia» è volatilità nota | verdetto: 0 CONFIRMED, 9 FALSIFIED, 3 INCONCLUSIVE, 2 INVALID; registro r678-689 |
 | A3 | Istanti scelti da LSTM contro istanti scelti da GBM | provata | 12 su 342 con lordo sopra zero, spiegate da ora e volatilità; max +0,75 bps contro ~2,2 di costo | verdetto: lordo nullo; registro r3481-3822 |
-| A4 | LSTM (terza revisione) e regole classiche su 28 fondi quotati | provata | Smentita: la tendenza perde contro il caso 11 volte su 11 | verdetto: smentita; nessuna riga nel registro (solo rapporto) |
+| A4 | LSTM (terza revisione) e regole classiche su 28 fondi quotati | provata | Smentita: la tendenza perde contro il caso 11 volte su 11. La frase vale solo per le 30 regole con ingressi a caso; per la rete LSTM e gli stadi 0 sugli ETF il caso era difettoso per i segnali lunghi e il «no» resta per gli altri criteri (errata 102) | verdetto: smentita; nessuna riga nel registro (solo rapporto) |
 | B1 | ML su barre 1-5 minuti (alberi, foreste, stati, 5 tecniche), oro e bitcoin | provata | 0 candidate; lordo oro +0,03 bps contro 0,67 di costo | verdetto: smentita; registro 22 righe (1 mai eseguita) |
 | B2 | «Triangolo» (quando, quanto, tempo, verso) e quando/quanto definitivo | provata | 0 su 20 celle e 0 su 405 prove in soldi; lordo max +0,91 bps contro 3,0-3,8 | verdetto: 0/20, 0/405; fuori dal registro (solo rapporto) |
 | B3 | Verso nei momenti del rilevatore, oro (modulo direzione) | provata | 0 su 192 al pareggio; 51,6 % giusto contro 55-59 % richiesto | verdetto: 0/192; registro r2970-3161 |
@@ -2835,12 +2948,12 @@ grandezza (sezione 5.4).
 | C7 | Dal quando al sistema 60-240 minuti, uscite, ordine limite (milestone 12/11) | provata | 0 candidati; 354 righe di verso su 372 senza potenza (non rilevato); lordo positivo spiegato dal mercato | verdetto: 0 candidati; registro r5837-6908 |
 | C8 | Sistema completo dentro la giornata su MNQ, prova unica | provata | No: −28 029 USD sul 2020-2023; potenza 8 % (non rilevato) | verdetto: NO (validator); registro r7055-7281 |
 | D1 | Rottura prima ora (ORB) e momentum intraday (tredici famiglie) | provata | 0 passano; lordo positivo ma sotto i costi (NG +10,4 contro 16,2 bps) | verdetto: 0 passano; registro r786-1924 |
-| D2 | Le altre undici delle tredici famiglie (Donchian, EIA, COT, stagionalità, ritorno alla media...) | provata | 0 passano; per la maggior parte non rilevabili (854 celle su 1 127 senza potenza) | verdetto: 0 passano; registro r786-1924 |
+| D2 | Le altre undici delle tredici famiglie (Donchian, EIA, COT, stagionalità, ritorno alla media...) | provata | 0 passano; per la maggior parte non rilevabili (842 celle su 1 115 senza potenza, errata 95) | verdetto: 0 passano; registro r786-1924 |
 | D3 | Fabbrica di regole intraday, oro/argento/bitcoin | provata | Nessuna batte il caso; cancello economico non passa | verdetto: 0; registro r699-728 |
 | D4 | Regole giornaliere e filtri per stare lunghi (notte, gap, premi, regimi) | provata | Scartate o smentite; salto d'apertura MGC +27 → +15 fuori campione, p 0,15 | verdetto: smentite; registro 14 righe |
-| D5 | Deriva notturna degli indici | provata | 0 su 11; il criterio che fa cadere le tre migliori non è scritto | verdetto: 0/11; registro r2879-2889 |
+| D5 | Deriva notturna degli indici | provata | 3 su 11 passano l'esplorazione, mai confermate; il verdetto 0/11 era sbagliato (errata 99) | verdetto: 0/11, corretto in 3/11; registro r2879-2889 |
 | D6 | Selezione larga di 70 regole lungo/corto e conferma delle finaliste | provata | Finaliste non confermate (Holm p 0,0679) | verdetto: non confermate; registro r1925-2118 |
-| E1 | Paniere di 6 micro future: momentum, carry, valore relativo | provata | Smentita: lordo non distinguibile dal caso (p 0,42) | verdetto: FALSIFIED; registro r615-624 |
+| E1 | Paniere di 6 micro future: momentum, carry, valore relativo | provata | Non dimostrata: fuori campione non batte lo stare in acquisto. Il confronto col caso (p 0,42) non è valido per i segnali a 12 mesi: il caso conteneva parte del guadagno. Vale per la tendenza a 12 mesi; il carry puro e le versioni a 1 e 3 mesi non sono toccati; per la combinazione di carry e tendenza a 12 mesi il p non è affidabile, e il «no» resta per l'intervallo fuori campione, che comprende lo zero; per la classifica a 12 mesi il p non vale ma il «no» resta per altre prove. L'etichetta storica era «smentita» (FALSIFIED) e questo sostegno è caduto (errata 101) | verdetto: FALSIFIED; registro r615-624 |
 | E2 | Tendenza su 13 e 26 mercati con fondi quotati dal 1993 | provata | Regge solo sulla cripto; non regge fuori campione (+3,2 → +0,45) | verdetto: smentita; registro r661-667 |
 | E3 | 49 future: 20 regole, carry, cinque strategie nuove | provata | 0/20, 0/5; carry chiuso (una conferma sì, una no) | verdetto: 0/25; registro r3823-3849 |
 | E4 | Mappa dei margini: 7 future, NQ ed ES, rifacimento oro, sistema S1 | provata | Nessun mercato selezionabile; 0/78; 0/15; NQ 240' +3,4 bps p 0,06 senza potenza | verdetto: 0/78, 0/15; registro r2-605, r3850-3942 |
@@ -2918,7 +3031,7 @@ grandezza (sezione 5.4).
 | N-25 | Petrolio → azioni (T08) | fuori portata | Legame su un indice fuori taglia, fonte dalla memoria; scartata il 14/11 | costo non dato, motivo: non è questione di prezzo; manca una fonte verificabile e un indice operabile (scartata il 14/11, M3:105) |
 | N-27 | Stadi 7-10 della catena (entrata e uscita, dimensione, adattività, giudizio in soldi) | non esaminabile | Mai iniziati; chiusi da Dennis il 13/11; verso degli stadi 5-6 sotto i costi; sistema completo MNQ potenza 8 % | potenza max 8 % (C8) col metro; max 59,96 % senza decadimento (via filtro (b)); stadi 7-9 = prove (a), (b), (c), (d) e E9, B8; C_POTENZA.md §3 |
 | N-28 | Esame 2024-2025 per verso, ampiezza, guadagno, costi, sistema | fuori portata | Lo apre solo Dennis (autorizzazione scritta, prova per prova); non è vergine | cosa servirebbe: autorizzazione scritta; costo dei dati 0 (in casa) |
-| N-29 | Conferma dal 28/09/2025 (18 file Databento mai convertiti) e cripto dal 2026-02-01 | fuori portata | Periodi chiusi: aspettano il via di Dennis | cosa servirebbe: via di Dennis e conversione; costo dati 0 (su disco) |
+| N-29 | Conferma dal 28/09/2025 (18 file Databento mai convertiti) e cripto dal 2026-02-01 | fuori portata | Periodi chiusi: aspettano il via di Dennis (la conferma è stata letta il 22/12/2026 per il solo «quando», errata 93) | cosa servirebbe: via di Dennis e conversione; costo dati 0 (su disco) |
 | N-30 | Costo da istituto per le sei famiglie col lordo positivo; lordo delle 11 senza numero | fuori portata | Nessun libro dei costi da istituto misurato | costo non dato, motivo: non esiste un prezzo; un libro dei costi da istituto si misura solo da membro di borsa (M3:110) |
 | N-31b | 64 celle bitcoin su barre Binance (PIANO_Y Fase 3, non eseguita) | fuori portata | Cripto non negoziabili da retail IB UK. Blocco A: la cripto più economica letta è Binance 0,10 %/lato (20 bps per giro), accesso svizzero non verificato; spread non pubblicato; Coinbase non leggibile (HTTP 403); K.6 e K.7 (2 candidate cripto) elencate e non provate, FALSIFICATE in origine | cosa servirebbe: broker cripto accessibile (verifica del paese per Binance); dati 0 |
 | Q1 | Uscite intelligenti (stop dinamico, take profit, uscita a barriera) con ingresso al 50 % (mappa §3.1) | non esaminabile | Mai provata come linea a sé; 12 celle (4 uscite × MNQ, MES, MGC): l'effetto massimo plausibile è 0,47 bps contro 0,88-2,17 bps di costo per giro, netto negativo in tutte le celle | potenza netta 0,0 % (decide); lorda 4,1 % col metro, 90,8 % senza decadimento (validator 76-77 %, scarto dal rumore Monte Carlo; solo con l'estensione generosa della continuazione); C_POTENZA.md §2(a) |
@@ -2932,3 +3045,22 @@ Aggiunta nella versione 2.2.0, in un file a parte: `report/ESTENSIONE_ALTA_FREQU
 operazioni della strategia completa (MNQ e MGC, 5-120 minuti) è FALSIFIED nelle cinque celle con un verdetto possibile e
 non deciso dove la potenza manca; il suo netto stimato è negativo in tutte le nove misurate. Il flusso degli ordini non è
 stato misurato: per la regola sigillata i suoi dati non valgono la spesa, e non è stato comprato niente. Le conclusioni della sezione 13 non cambiano.
+
+### Appendice J. Controlli descrittivi contro una distribuzione nulla (versione 2.2.1)
+
+Versione 2.2.1, in un file a parte: `report/CONTROLLI_NULLO.md`. I tre confronti che lo studio aveva giudicato
+contro un solo riferimento (S1: il portafoglio di ETF a volatilità gestita; il long per asset certificato, ES e GC; E0:
+long/short contro sempre-long) si collocano dentro dei nulli: per S1 portafogli fissi casuali e strategie casuali, per il long per asset un'esposizione
+casuale, per E0 lati casuali. È un
+controllo descrittivo: i verdetti pubblicati non cambiano e nessuna riga è «meglio del caso». Per S1 il nullo a strategie
+casuali non si legge (giro fuori dalla banda [0,9; 1,1]); per il long per asset il tratto è 2010-06 → 2025-08, tagliato
+prima del periodo di conferma. Le conclusioni della sezione 13 non cambiano.
+
+### Appendice K. Prove di dicembre 2026 dopo la chiusura (versione 2.3.0)
+
+Versione 2.3.0, in un file a parte: `report/PROVE_DICEMBRE_2026.md`. Regole sugli eventi e sulle notizie, un
+agente di intelligenza artificiale sugli eventi, la conferma del «quando» sul periodo dal 28/9/2025, regole sugli indici,
+falsa rottura, tecniche pubblicate, il verso del Nasdaq entro un'ora e un insieme di sei segnali. Registro in
+`ledger/ledger_december_trials_2026-12.csv` (8 199 righe, a parte da `ledger.csv`), risultati netti in
+`ledger/ledger_december_net_results_2026-12.csv`. Nessun unico sistema automatico che
+valga sempre è stato trovato.

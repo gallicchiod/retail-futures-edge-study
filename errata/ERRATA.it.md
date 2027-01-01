@@ -30,12 +30,18 @@ regole sono la parte più riusabile del progetto.
   pubblicato; l'elenco privato ha una voce 89 con lo stesso contenuto e i nomi dei file interni.
 - La voce 90 (06/12/2026, scostamenti dichiarati della fase 1 dell'estensione ad alta frequenza, versione 2.2.0) non
   cambia nessun numero pubblicato; l'elenco privato ha una voce 90 con lo stesso contenuto e i nomi dei file interni.
+- La voce 91 (09/12/2026, controlli contro la distribuzione nulla, versione 2.2.1, uscita con la 2.3.0) non cambia nessun numero
+  pubblicato; l'elenco privato ha una voce 91 con lo stesso contenuto e i nomi dei file interni.
+- Le voci 92-94 (24/12/2026, prove di dicembre, versione 2.3.0) non cambiano nessun numero
+  pubblicato; le voci 95-99 (25/12/2026, stessa versione) correggono conteggi, una frase e un verdetto delle versioni
+  pubblicate; le voci 100-102 (25/12/2026, stessa versione) precisano tre affermazioni e non cambiano numeri. Sono scritte
+  solo in questo elenco.
 - Nelle voci, «pubblicato» vuol dire caricato nel repository dello studio, allora privato: niente era stato reso
   pubblico.
 - Due rami di lavoro paralleli hanno usato lo stesso numero 44: nell'elenco unito il calendario FOMC si chiama
   **44-FI**. Le voci 43 e 44 descrivono lo stesso difetto (lo zigzag), scritto una volta su ciascun ramo; il numero di
   riferimento è il 44. C'è anche una **nota senza numero** (convenzione del DMI/ADX), riportata dopo la 44-FI.
-- Il numero 70 è stato usato da un ramo e saltato da un altro (vedi voce 71): da 1 a 90 non ci sono buchi né
+- Il numero 70 è stato usato da un ramo e saltato da un altro (vedi voce 71): da 1 a 102 non ci sono buchi né
   doppioni.
 - In coda c'è il **registro degli errori degli agenti** (dal 16/09/2026), unito all'elenco privato il 21/11/2026:
   qui ne riporto i conteggi.
@@ -1318,6 +1324,155 @@ applicata a tutti) sono raccontati nell'archivio privato (`quadro_ricerca/docs/C
   revisore critico (Claude Fable 5.2, 06/12/2026).
 
 ---
+
+## Voce 91 — 09/12/2026 · controlli contro la distribuzione nulla, versione 2.2.1: errore di procedura e correzioni
+
+- Nessun numero pubblicato cambia: ogni percentile, p e p corretto con Holm dell'appendice J è quello che il validator ha
+  ricalcolato dai grezzi (scarto massimo 0). Trovati dal validator (punti 1, 3), dal controllo dei costi (punti 4 e 7) e
+  dalla revisione critica del testo (punti 2, 5, 6).
+  1. Procedura: prima della nota degli sha del codice (09:19:43 UTC dell'8/12) l'executor ha girato quattro prove su una
+     frazione delle estrazioni (n 99/49), coi semi sigillati. Due hanno un canarino «fallito» (n di 50 e 20 estrazioni), e la
+     quarta ha prodotto numeri completi alle 09:14 UTC, prima della nota. Nessuna era scritta nel log di esecuzione. Il codice
+     sigillato le riproduce al bit, quindi non risulta nessuna scelta presa dopo averle viste. Regola d'ora in poi: ogni
+     corsa, anche a frazione, nel log, e nessuna statistica vera prima del sigillo del codice.
+  2. Il piano chiedeva i 100 p nel registro come «controllo descrittivo» (§10) e non erano stati scritti; ora lo sono, fuori
+     dall'N cumulato (`ledger/ledger_null_controls_2026-12.csv`).
+  3. Punto 5 del piano (quota di mesi positivi del long per asset): il canarino col futuro non resta sotto, sta al 100°
+     percentile; la statistica è fuori famiglia e non decide.
+  4. Un falso positivo dello scanner dei costi nel codice di S1 (`costi` rinominato `tot_spesa`, cinque righe, stessa logica
+     provata al bit).
+  5. Costi: le eccezioni alla regola dei costi sono due, non una: la SEC fee di S1 e il finanziamento della leva di S1.17
+     (T-bill + 1,5 %), entrambi importati dallo studio chiuso.
+  6. Mediana dei 90 percentili di E0: 45,5 (il verdetto scriveva 45,8, il 46° valore ordinato).
+  7. Lo stesso falso positivo del controllo dei costi nel codice con cui il validator ha ricalcolato i numeri (`costi`
+     rinominato `tot_spesa`; i tre file ricalcolati restano identici al byte).
+
+## Voce 92 — 24/12/2026 · le prove di dicembre non rispettano la clausola di chiusura (versione 2.3.0)
+
+- **Che cosa era scritto.** Lo studio è chiuso e «si riapre solo con un dato nuovo mai usato o con un cambiamento di
+  costi documentato» (sezioni 8.11 e 8.12, README), con la sola eccezione dichiarata dell'estensione di dicembre
+  (appendice I.1).
+- **Che cosa è successo.** Fra l'8 e il 24/12/2026 l'autore ha fatto altre prove sui micro future, in gran parte su anni
+  di dati già in casa e già letti (appendice K). La conferma del «quando» e i rigiochi dell'agente hanno usato dati non
+  ancora letti.
+- **Effetto.** Nessun numero pubblicato cambia. La frase sulla chiusura non descrive più il comportamento seguito: i
+  risultati di dicembre si aggiungono come appendice, con il loro conteggio, e non come conferme.
+
+## Voce 93 — 24/12/2026 · il periodo di conferma è stato aperto (versione 2.3.0)
+
+- **Che cosa era scritto.** Il periodo dal 28/9/2025 è descritto come tenuto chiuso per la conferma, con i file mai
+  convertiti né letti (rapporto, 5.1, 5.2, 8.9, 8.13, 10.1, glossario, riga N-29 dell'appendice H; README;
+  `docs/reproduce.md`, 1.4; preprint).
+- **Che cosa è successo.** Il 22/12/2026, con l'autorizzazione dell'autore, i file del 28/9/2025 - 16/10/2026 sono stati
+  letti una volta per confermare la regola semplice del «quando» (appendice K, punto 9). Lo stesso giorno alcuni sono
+  stati letti e convertiti anche per preparare una prova sull'agente mai eseguita: solo controlli tecnici, nessun
+  risultato calcolato.
+- **Che cosa era impreciso prima.** «Mai letti» valeva per i file comprati per la conferma, non per il periodo di
+  calendario: la fase 1 aveva usato dati di oro e bitcoin fino ad agosto 2026, e il sistema lento i dati giornalieri di
+  S&P 500 e oro fino al 4/9/2026 (rapporto, 10.1).
+- **Effetto.** Nessun numero pubblicato cambia. Quel periodo non è più intatto, per il «quando» e per i mercati di quella
+  prova. La probabilità data dalla regola risulta troppo alta di 3-16 punti.
+
+## Voce 94 — 24/12/2026 · errori nostri dentro le prove di dicembre (versione 2.3.0)
+
+- Prova sulle notizie: un programma di conteggio, chiesto dal validator, ha letto orari, contratti e minuti mancanti del
+  2022-2025 (nessun prezzo) prima del congelamento delle regole; la parte con le serie adattate non è giudicata.
+- Falsa rottura: il testo dello studio di costruzione non descriveva la regola misurata (seguendolo si ottengono
+  risultati più bassi del 20-30 %). Trovato dal validator prima della verifica, che ha usato la regola misurata.
+- Conferme di volume e trend: la prova riapriva chiusure precedenti con un'approvazione generica dell'autore, non con la
+  frase prevista dal piano. Segnalato dal validator.
+- **Effetto.** Nessun numero delle versioni precedenti cambia.
+
+## Voce 95 — 25/12/2026 · tredici famiglie: 12 celle senza posizioni contate come valutate (versione 2.3.0)
+
+- **Che cosa era sbagliato.** Delle 1 127 celle date per valutate, 12 non hanno mai aperto una posizione: sono le regole di
+  carry su un solo mercato con una soglia (5 % o 10 % l'anno) mai superata. Erano chiamate «non rilevabili».
+- **Conto giusto** delle 1 139 celle: 273 smentite, **842** non rilevabili, 12 senza nessuna posizione, 12 non provate.
+- **Dove.** Rapporto 5b, 8.1 (riga D) e 10.3; mappa di copertura (D2) e appendice H; `ledger/README.md`; riassunto delle
+  campagne; `reports/README.md`; `reports/2026-10_to_11/thirteen_families.md`; preprint 6.4 e 9. Dove questi testi dicono
+  ancora 854, vale questa voce.
+- **Effetto.** Le righe restano nel registro con p = 1: N, soglie e verdetto (nessuna cella passa) non cambiano.
+
+## Voce 96 — 25/12/2026 · celle mai eseguite: il conto era incompleto (versione 2.3.0)
+
+- **Che cosa era sbagliato.** La riga Z della tabella 8.1 dà 283 righe senza data più una sigillata e mai lanciata. Tre
+  delle 283 sono voci d'archivio, non celle mai eseguite; e altre 60 righe con la data, compresa quella sigillata, non sono
+  mai state eseguite.
+- **Conto giusto.** Nel registro le righe mai eseguite sono **340**.
+- **Effetto.** Verdetti e N non cambiano.
+
+## Voce 97 — 25/12/2026 · «101 celle sotto 0,05 sono circa quelle del caso» (versione 2.3.0)
+
+- **Che cosa era sbagliato.** La frase, in `reports/2026-10_to_11/thirteen_families.md`. Con le 1 115 celle che hanno aperto
+  una posizione il caso ne dà circa 56 sotto 0,05, non 101; 40 delle 101 sono nella famiglia della rottura d'apertura
+  (78 celle).
+- **Come leggere l'eccesso.** Le celle sono correlate, quindi non è una prova. Un p basso qui vuol dire fare meglio di
+  ingressi a caso con la stessa esposizione, e spesso significa perdere meno.
+- **Effetto.** Nessuno sul verdetto: nessuna cella passa il criterio sigillato.
+
+## Voce 98 — 25/12/2026 · il broker «che un residente svizzero può usare» (versione 2.3.0)
+
+- **Che cosa era sbagliato.** I README e la riga dei broker della tabella 8.1 dicevano che il broker più economico è uno che
+  un residente svizzero può usare. Non è stato verificato se lo accetta (errata 88).
+- **Testo giusto.** «Il broker più economico che pubblica il suo listino».
+- **Effetto.** Nessun numero cambia.
+
+## Voce 99 — 25/12/2026 · deriva notturna: 3 varianti su 11 passano l'esplorazione, non 0 (versione 2.3.0)
+
+- **Che cosa era sbagliato.** Il verdetto «0 su 11» per la deriva notturna su SPY e QQQ (S3). Tre varianti (S3.02, QQQ ogni
+  notte; S3.05, SPY, e S3.06, QQQ, sopra la media a 200 giorni) soddisfano tutti e sette i criteri sigillati e il controllo
+  di potenza. Il settimo criterio (Benjamini-Hochberg al 10 % sulle 56 varianti di S2, S3 e S6) non era mai stato
+  calcolato. Si può ricalcolare dal registro pubblico, righe 2880, 2883 e 2884 di `ledger/ledger.csv`.
+- **Esito giusto.** 3 su 11 in esplorazione. Secondo il piano due di esse (S3.06 e S3.02) sono finaliste; l'unica conferma
+  ammessa, in avanti su carta, non è mai stata fatta.
+- **Sbagliato anche.** La frase di `eight_strategies.md` secondo cui il lordo era sotto i costi: era circa 4 bps per notte
+  contro circa 2,2. Le frasi per cui nessuna prova, o nessuna regola direzionale, ha passato il proprio criterio di guadagno
+  non valgono per S3: valgono solo per i risultati confermati.
+- **Non è un vantaggio dimostrato.** Contro il comprare e tenere a pari volatilità la differenza non si distingue da zero (da
+  −0,4 % a +1,4 % l'anno), un centesimo di scivolamento per ordine annulla il guadagno, e nel 2020-2025 (descrittivo,
+  periodo già letto) tutti gli intervalli contengono lo zero.
+- **Come è sfuggito.** La revisione interna del 7/10/2026 aveva già trovato l'errore, che non è stato riportato nella versione
+  pubblicata.
+- **Dove.** README (conclusioni principali, riga D), rapporto 5b, 8.1, 8.7 e appendici D e H, mappa di copertura (D5),
+  riassunto delle campagne, `reports/README.md`, `eight_strategies.md`: corretti nella versione 2.3.0. Il preprint in `paper/`
+  (6.6, etichetta P39) tiene il vecchio testo fino alla sua prossima versione: vale questa voce.
+- **Effetto.** La conclusione generale, nessun vantaggio dimostrato, non cambia.
+
+## Voce 100 — 25/12/2026 · soglie di pareggio scritte senza i momenti a cui si riferiscono (versione 2.3.0)
+
+- **Che cosa era sbagliato.** Le quote di versi giusti necessarie per pareggiare (per esempio 52,9 % e 50,8 % sul Nasdaq,
+  55,1 % sull'S&P 500, 58,7 % e 52,5 % sull'oro, 52,1 % e 53,8 % a 30 minuti, 57-60 % sull'oro a 15 minuti) potevano essere lette come valide per un momento qualsiasi.
+- **Lettura giusta.** Su Nasdaq e S&P 500 (e bitcoin) sono misurate nel decimo dei momenti che il rilevatore indicava come
+  più mossi; sull'oro sui segnali di un sistema provato (S1); i valori a una sessione usano una decisione per ogni
+  sessione. Il 57-60 % sull'oro è misurato sui segnali del decile alto del rilevatore. Fonte: `report/figure/pareggio_per_orizzonte.csv`, colonna `momenti`.
+- **Dove.** README, rapporto 5b, 8 e riga F della tabella dei capitoli, `docs/ANALYSES.md`, i due README di `pipeline/`, la
+  sintesi del rilevatore e il preprint in `paper/`: corretti nella versione 2.3.0.
+- **Effetto.** Nessun numero cambia.
+
+## Voce 101 — 25/12/2026 · tendenza a 12 mesi sul paniere di future: il confronto col caso non è valido (versione 2.3.0)
+
+- **Che cosa era sbagliato.** La linea E1 della mappa di copertura diceva «smentita: lordo non distinguibile dal caso
+  (p 0,42)». Per i segnali a 12 mesi il caso, una permutazione dei segnali a blocchi di 12 mesi, conteneva parte del
+  guadagno: quel p non è una prova sulla regola. Vale lo stesso per i p della tendenza a 12 mesi (P3: 0,393 e 0,519) e
+  della classifica a 12 mesi (P3b: 0,539 e 0,507).
+- **Lettura giusta.** Per la tendenza a 12 mesi: non dimostrata; fuori campione non batte lo stare in acquisto. Per la
+  classifica a 12 mesi il p non vale, e il «no» resta per altre prove che non usano il caso. Il carry puro e le versioni a 1 e
+  3 mesi non sono toccati. Per la combinazione di carry e tendenza a 12 mesi (P7) il p non è affidabile, e il «no» resta
+  per l'intervallo fuori campione, che comprende lo zero. L'etichetta era «smentita» (registro, stato `failed`, invariato) e il sostegno che le dava il p
+  è caduto.
+- **Come è stato trovato.** Un controllo interno del 25/12/2026 sui casi costruiti spostando i segnali nel tempo.
+- **Dove.** `ledger/coverage_map.csv` (linea E1), appendici del rapporto, sintesi della campagna del 06/09: corretti o
+  annotati nella versione 2.3.0.
+- **Effetto.** Nessun numero riportato cambia. La conclusione generale, nessun vantaggio dimostrato, non cambia.
+
+## Voce 102 — 25/12/2026 · «la tendenza perde contro il caso 11 volte su 11» vale solo per le 30 regole (versione 2.3.0)
+
+- **Che cosa era sbagliato.** La linea A4 mette quella frase su una linea che comprende anche la rete LSTM e gli stadi 0
+  sugli ETF.
+- **Lettura giusta.** La frase vale solo per le 30 regole confrontate con ingressi a caso. Per la rete LSTM e gli stadi 0
+  il caso era difettoso per i segnali lunghi; il loro «no» resta per gli altri criteri.
+- **Dove.** Appendice H dei due rapporti e `ledger/coverage_map.csv` (linea A4): annotati nella versione 2.3.0.
+- **Effetto.** Nessun numero cambia.
 
 ## Registro degli errori degli agenti (16-18/09/2026)
 

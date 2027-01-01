@@ -2,7 +2,7 @@
 ledger_campaigns: ["quadro_ricerca · famiglie_20261002 (tredici famiglie, esplorazione < 2022-01-01)"]
 period: 2026-10-02..2026-10-03
 instruments: [6B, 6E, 6J, 6S, BZ, CL, ES, GC, HG, HO, NG, NQ, RB, RTY, SI, ZB, ZC, ZN, ZS, ZW, BTC, crypto pairs vs BTC]
-verdict: "0 PASSA; 273 FALSIFICATA (falsified), 854 NON RILEVABILE (not detectable), 12 NON TESTATA (not tested) — cost-amendment verdict"
+verdict: "0 PASSA; 273 FALSIFICATA (falsified), 842 NON RILEVABILE (not detectable), 12 without any position (erratum 95), 12 NON TESTATA (not tested) — cost-amendment verdict"
 original_report: quadro_ricerca/risultati/famiglie_20261002/RAPPORTO_FINALE.md
 original_verdict: quadro_ricerca/risultati/famiglie_20261002/costi_emendamento/MAPPA_VERDETTI.md
 sealed_plan: "quadro_ricerca/PREREG_FAMIGLIE_ESPLORAZIONE.md (sha256 55bb2edbe27a78e28fb8f73f3e2d2db519b289f83c30facdf93d97ba0d9db79c, commit 9fedb36); amendments quadro_ricerca/PREREG_FAMIGLIE_EMENDAMENTO_COSTI.md (sha256 bdf68236d411c5d79d5fb36665afbdcd1257d9809a5b33c18243678afb464890, commit 62e2c87) and quadro_ricerca/PREREG_FAMIGLIE_EMENDAMENTO_ESECUZIONE.md (sha256 7d0e6ff7986a852f5b87b0dfebae995dfb909c108f62d9f51eca59659a34d69e, commit dd11172)"
@@ -50,9 +50,11 @@ at the main-session open instead of the evening reopen and added one equal-weigh
 ## Result
 
 - Cost-amendment verdict: **1 127 cells assessed out of 1 139**; deflated-Sharpe trial count 1 319; NON RILEVABILE
-  854, FALSIFICATA 273, NON TESTATA 12 (`quadro_ricerca/risultati/famiglie_20261002/costi_emendamento/MAPPA_VERDETTI.md:3-11`).
+  854, FALSIFICATA 273, NON TESTATA 12 (`quadro_ricerca/risultati/famiglie_20261002/costi_emendamento/MAPPA_VERDETTI.md:3-11`). Of the
+  854, 12 never opened a position: 842 not detectable (erratum 95).
 - Cells passing each criterion alone: c1 17, c2 101, c3 332, c4 **0**, c5 184 (`costi_emendamento/MAPPA_VERDETTI.md:15-21`).
-  101 cells with raw p < 0.05 out of 1 127 is about what chance produces.
+  101 cells have a raw p < 0.05, against about 56 expected by chance among the 1 115 with a position; 40 of them are in the
+  breakout family. The cells are correlated, and a low p here often means losing less than chance (erratum 97).
 - No finalist, confirmation not opened (`costi_emendamento/MAPPA_VERDETTI.md:218-220`).
 - Main-session execution: same states (0 / 273 / 854 / 12), c1 13, c2 98, c3 379, c4 0, c5 254
   (`quadro_ricerca/risultati/famiglie_20261002/RAPPORTO_PUNTI_1_4.md:21-24`).

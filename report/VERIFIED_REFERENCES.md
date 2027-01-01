@@ -13,7 +13,8 @@ repository, authors' website); the source is cited only for what the abstract sa
 21/11/2026, 41 are at the *abstract* level; of the 9 at the *full text* level, 7 were read only in the abstract or on the
 first page. The two entries added on 22/11/2026 bring the bibliography to 52: Holm (1979), *full text*, and Aquilina et
 al. (2022), *abstract*. The three entries added on 26/11/2026 for the power calculation of the extension (section
-8.10 of the report) bring it to 55.
+8.10 of the report) bring it to 55, and the nine added on 1/1/2027 for section 4.6 to 64. The bibliography of the report
+has 66 entries: Saretto (2005) and Almeida et al. (2025), read on 27/11/2026, have no entry here.
 
 **Third-party copies.** Where the text was read on a copy of a protected article put online by third parties, the
 address of that copy is not given: the DOI (or the JSTOR identifier) of the published article is given instead, with
@@ -370,7 +371,7 @@ Learning. *Quantitative Finance* 19(9), 1449-1459. doi:10.1080/14697688.2019.162
   "predictability in high frequency returns and durations is large, systematic and pervasive over short horizons.";
   "a valuation of each millisecond gained."
 
-**Mesfin, M. (2026).** Sequential Structure in Intraday Futures Data: LSTM vs Gradient Boosting on MNQ. arXiv
+**Mesfin, M. (2026a).** Sequential Structure in Intraday Futures Data: LSTM vs Gradient Boosting on MNQ. arXiv
 2605.17724 (preprint, not peer-reviewed).
 - Verification: https://arxiv.org/abs/2605.17724, 21/11/2026, abstract.
 - Supports: "four years of single-instrument five-minute OHLCV data"; "strict expanding-window walk-forward validation";
@@ -565,6 +566,53 @@ published article).
 - Supports: "Factors display strong cross-sectional momentum that subsumes momentum in industries and other portfolio
   characteristics."
 - Used for: G2 (rotation into the strongest sectors) in milestone 2.
+
+## Section 4.6: update of 1 January 2027
+
+**Ferko, A., Mixon, S., Onur, E. (2024).** Retail Traders in Futures Markets. CFTC, Office of the Chief Economist, Staff Papers 2023-002.
+- Verification: https://www.cftc.gov/sites/default/files/2024-02/Retail_Traders_Futures_V2_website_ada.pdf, 1/1/2027, full text (passages cited).
+- Supports: "The median trader in our sample has estimated losses in the range of $100 - $200 depending on how many events they trade in. Traders in the 60th percentile of the P&L distribution break even." Also (paraphrase): 36 538 distinct retail accounts, analysis on the top 50 markets, frequent use of micro equity index contracts.
+- Limit: The positions are those at the end of the day and the prices of the trades are estimated.
+
+**Kuo, W.-Y., Lin, T.-C. (2013).** Overconfident Individual Day Traders: Evidence from the Taiwan Futures Market. *Journal of Banking & Finance* 37(9), 3548-3561. doi:10.1016/j.jbankfin.2013.04.036.
+- Verification: https://ideas.repec.org/a/eee/jbfina/v37y2013i9p3548-3561.html, 1/1/2027, abstract.
+- Supports: "the 3470 individual day traders in the sample incur on average a significant loss of 61,500 (26,700) New Taiwan dollars after (before) transaction costs over October 2007–September 2008."
+
+**Securities and Exchange Board of India (2026).** Profitability of Individual Traders in the Equity Derivatives Segment (FY25-FY26), August 2026.
+- Verification: https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1787233506209.pdf, 1/1/2027, full text (passages cited).
+- Supports: Net loss-makers in the year to March 2026: 66.0 % in futures, 87.7 % in options (paraphrase).
+- Limit: Indian market, not only day trades.
+
+**Boyarchenko, N., Larsen, L. C., Whelan, P. (2026).** The Disappearing Overnight Drift. *Liberty Street Economics*, Federal Reserve Bank of New York, 1/7/2026.
+- Verification: https://libertystreeteconomics.newyorkfed.org/2026/07/the-disappearing-overnight-drift/, 1/1/2027, full text.
+- Supports: "the 2:00–3:00 window that previously generated roughly 3.7 percent per annum has averaged close to zero since 2021." "The same pattern holds in the E-mini Nasdaq-100 (NQ) and E-mini Dow Jones (YM) contracts." "Our decomposition attributes the bulk of the decline to one input to the pricing equation—the compression in end-of-day imbalance dispersion." Recent sample: January 2021 - December 2025.
+- Limit: A blog post of the authors, without an analysis of costs.
+
+**Rosa, C. (2022).** Understanding Intraday Momentum Strategies. *Journal of Futures Markets* 42(12), 2218-2234. doi:10.1002/fut.22375.
+- Verification: https://econpapers.repec.org/article/wlyjfutmk/v_3a42_3ay_3a2022_3ai_3a12_3ap_3a2218-2234.htm, 1/1/2027, abstract.
+- Supports: "The predictability disappears in the out-of-sample period." (The rule: "the overnight return predicts the return of the last half-hour of trading".) "A strategy with thresholds delivers higher returns than a strategy that is always active."
+
+**Mesfin, M. (2026b).** Structural Limits of OHLCV-Based Intraday Momentum Signals in MNQ Futures: A Systematic Falsification Study. arXiv:2605.04004, v3, 15/9/2026.
+- Verification: https://arxiv.org/abs/2605.04004, 1/1/2027, abstract and the passage on the contaminated fold.
+- Supports: "None passed all five." "Eleven families fail because gross return before friction is 0.07-1.50 points, below the 2.0-point friction floor." Also (paraphrase): 14 families on 947 trading days; positive after costs out of sample with 196 and 247 trades; first test fold "mildly contaminated" and "53 or more parameter combinations" evaluated for RTH Confluence.
+- Limit: Preprint, not peer-reviewed; the two positive signals are RTH Confluence and London Session B.
+
+**Gençay, E. (2026).** What survives honest evaluation? Leakage-safe, search-aware assessment of LLM-driven trading strategy discovery. arXiv:2608.27734, 27/8/2026.
+- Verification: https://arxiv.org/abs/2608.27734, 1/1/2027, abstract.
+- Supports: "a deliberately leaky oracle posting a Sharpe ratio of 35 survives Deflated Sharpe and probability-of-backtest-overfitting testing completely." "rejects every LLM-discovered strategy", on "a 453-stock point-in-time US equity universe and a 39-ETF multi-asset universe".
+- Limit: Preprint.
+
+**Benhamou, E., Ohana, J.-J., Guez, B., Setrouk, E., Saadi, C., Jacquot, T. (2026).** Can We Stop the Backtest Yet? Anytime-Valid Promotion Tests for Adaptive Financial Research Agents. arXiv:2611.03384, 2/11/2026.
+- Verification: https://arxiv.org/abs/2611.03384, 1/1/2027, abstract.
+- Supports: "Repeated unadjusted tests produce a family crossing in 94.5% of null paths, versus 0.0% for PROMOTE" on "3,000 shared-sign null paths".
+- Limit: Preprint.
+
+**Li, X., Zeng, Y., Xing, X., Xu, J., Xu, X. (2025).** Profit Mirage: Revisiting Information Leakage in LLM-based Financial Agents. arXiv:2510.07920, 9/10/2025.
+- Verification: https://arxiv.org/abs/2510.07920, 1/1/2027, abstract.
+- Supports: "dazzling back-tested returns evaporate once the model's knowledge window ends, because of the inherent information leakage in LLMs."
+- Limit: Preprint.
+
+**Facts on prices.** NFA assessment fee: https://www.nfa.futures.org/faqs/members/nfa-assessment-fees.html, 1/1/2027. E-nano exchange fee: CME and CBOT submission 26-538 to the CFTC, 9/11/2026, https://www.cftc.gov/filings/orgrules/rules11092650213.pdf, 1/1/2027, full text. Size and tick of the E-nano contracts: CME page https://www.cmegroup.com/articles/faqs/faq-e-nano-equity-index-futures.html, read only as returned by a search engine on 1/1/2027. The CME fee schedule dated 1/1/2027 could not be opened: the exchange fees of the micros stay those read on 9/10/2026.
 
 ## Unverified sources (not used as evidence)
 

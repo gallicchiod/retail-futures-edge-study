@@ -2,7 +2,7 @@
 ledger_campaigns: ["quadro_ricerca · otto_strategie S1", "quadro_ricerca · otto_strategie S2", "quadro_ricerca · otto_strategie S3", "quadro_ricerca · otto_strategie S6"]
 period: 2026-10-05..2026-10-05
 instruments: [SPY, IEF, EFA, EEM, TLT, LQD, GLD, DBC, XSP/SPX options, VX/VXM futures, QQQ, MES, MNQ, futures of the S6 signals (CL, NG, NQ in the ledger)]
-verdict: "S1 17/17 pass the investment criterion (confirmation only paper-forward); S2 0/21; S3 0/11; S6 0/24 (all NON RILEVABILE [not detectable] for power)"
+verdict: "S1 17/17 pass the investment criterion (confirmation only paper-forward); S2 0/21; S3 3/11 pass the exploration, never confirmed (erratum 99; the source says 0/11); S6 0/24 (all NON RILEVABILE [not detectable] for power)"
 original_report: quadro_ricerca/risultati/otto_strategie/S1_RAPPORTO.md (S1); none for S2, S3, S6
 original_verdict: quadro_ricerca/risultati/otto_strategie/DECISIONE_2.md
 sealed_plan: quadro_ricerca/PREREG_OTTO_ESPLORAZIONE.md, seal sha256 cce33dd88a280060656c7ada0bd2ee131918ad774df9dcba22c84dc2f92b964b (quadro_ricerca/docs/prereg_seals/PREREG_OTTO_ESPLORAZIONE.sha256)
@@ -58,8 +58,9 @@ S7 (mergers) were not tested by the author's decision, S8 (short leveraged ETFs)
   not an edge over the market" (`S1_RAPPORTO.md:3-5`).
 - **S2**: 0 of 21. Monthly XSP put spreads −6 % to −29 %/year; weeklies −17 % to +0.5 %; short VIX futures +1 % to
   +7 %/year but IC95 always containing zero (`DECISIONE_2.md:15`).
-- **S3**: 0 of 11. SPY/QQQ overnight gross +4 bps per night, below the costs at 10 000 USD [omitted: cost computed on vendor quotes; order of magnitude in the report, section 5b], no variant passes all
-  criteria; MES/MNQ NON RILEVABILE or negative (`DECISIONE_2.md:16`).
+- **S3**: 3 of 11 (S3.02, S3.05, S3.06); the source says 0 of 11, but its seventh criterion had never been computed
+  (erratum 99). SPY/QQQ overnight gross about +4 bps per night, above a cost of about 2 at 10 000 USD (report, section
+  5b). Never confirmed; against buy and hold at equal volatility the difference cannot be told from zero; MES/MNQ NON RILEVABILE or negative (`DECISIONE_2.md:16`).
 - **S6**: 0 of 24. Limit orders miss 3-27 % of orders and the missed ones are the best trades (S6.01: filled +14 bps
   gross, missed +42 bps); all NON RILEVABILI for power (`DECISIONE_2.md:19`).
 
@@ -82,8 +83,9 @@ because 2020-2025 ETF data had already been read by earlier studies: only paper 
 
 ## What it does and does not show
 
-- It shows that, with these data and IBKR retail costs, none of the 56 tested edge variants of S2, S3, S6 passed the
-  sealed exploration criteria; for S6 the reason is lack of power (not detected).
+- It shows that, with these data and IBKR retail costs, none of the 45 variants of S2 and S6 passed the sealed
+  exploration criteria; for S6 the reason is lack of power (not detected). Three of the 11 variants of S3 passed them and
+  were never confirmed (erratum 99): not a demonstrated edge.
 - It shows S1 as a risk-control portfolio whose benefit in 2007-2019 is a smaller drawdown concentrated in one crisis.
 - It does not show anything out of sample for S1: there is no confirmation, only a possible paper-forward test.
 - It says nothing about S4, S5, S7, S8 (not tested).

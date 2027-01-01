@@ -91,7 +91,7 @@ Results are quoted from the study report, with its labels; nothing here is new.
   below the +0.015 written in advance, so stage 4 on the indicators is falsified [N84] (report section 8.2).
 - The *which way* exists in places but does not pay the cost: stage 5 confirmed, on the same years, a direction at 30
   minutes in 3 cells out of 7 (Nasdaq and gold), with an AUC between 0.53 and 0.56 [N130], against a break-even of
-  52.1 % right directions on the Nasdaq [C98]; trade selection (stage 6) found no admissible cell out of 32 [N116]
+  52.1 % right directions on the Nasdaq at the most moving moments [C98]; trade selection (stage 6) found no admissible cell out of 32 [N116]
   (report section 8.2).
 - Because the pipeline is rebuilt at every change, a number in a report can always be traced to the code, the
   configuration and the input files that produced it.

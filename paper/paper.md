@@ -6,6 +6,11 @@ Preprint, November 2026, based on version 2.1.3 of the study (28/11/2026). Licen
 International (CC BY 4.0). Companion repository files: `report/RESEARCH_REPORT.md` (the full report, from which this
 article is derived), `ledger/` (public trial ledger and coverage map), `errata/ERRATA.md`.
 
+*Note added with version 2.3.0 of the study (1/1/2027). This article describes the study up to 28/11/2026; one clause on the
+30-minute break-even was added later (erratum 100). Since then the overnight drift was found to pass the exploration in 3
+variants of 11, never confirmed (erratum 99), the confirmation period was read on 22/12/2026 (erratum 93) and further trials
+were run (report, appendix K). Where they differ, the errata prevail.*
+
 **How to read the source tags.** This article contains no result that is not in the full report. Every number that
 reports a result of the study carries a tag such as [P12]. `paper/NUMBERS.csv` gives, for each tag, the number as
 written, what it is, the section of the report or the file of `ledger/` it comes from, and how it is checked;
@@ -302,7 +307,7 @@ labels at +5.52, so the net did not come from the model [P28].
 
 Stage 4 predicts whether in the next 30 minutes a move of at least 0.75 times the typical amplitude (the unit of move size of the pipeline: the hourly average true range divided by √60) will arrive (section 7). Stage 5 confirmed, as discovery and on the same years, a 30-minute direction in 3 cells out of 7 (Nasdaq and gold), with
 AUC between 0.53 and 0.56 and about 1.3-2.1 points more correct directions on large moves than the most frequent
-direction; but at 30 minutes break-even requires 52.1 % correct directions on the Nasdaq and 53.8 % on the S&P 500 [P29]. In units of that typical amplitude the direction chosen by stage 5 earns 0.015 per trade (95 % interval from −0.12 to +0.15) against a cost of
+direction; but at 30 minutes, at the most moving moments, break-even requires 52.1 % correct directions on the Nasdaq and 53.8 % on the S&P 500 [P29]. In units of that typical amplitude the direction chosen by stage 5 earns 0.015 per trade (95 % interval from −0.12 to +0.15) against a cost of
 about 0.26 [P29]. Stage 6 found no admissible cell out of 32 [P29]. Figure 4 shows the break-even share of correct
 directions by horizon: the threshold falls as the horizon grows because the average move grows faster than the cost, but
 signals become few and power is lacking (about 18 years of signals would be needed to confirm the Nasdaq at 240

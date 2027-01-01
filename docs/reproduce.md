@@ -1,6 +1,6 @@
 # How to reproduce
 
-> Updated on 2026-11-28 to version 2.1.3 of the study, as prepared for publication. The numbers of the study are in
+> Updated to version 2.3.0 of the study; the reference run is that of 27/11/2026. The numbers of the study are in
 > [`report/RAPPORTO_DI_RICERCA.md`](../report/RAPPORTO_DI_RICERCA.md) (English: [`report/RESEARCH_REPORT.md`](../report/RESEARCH_REPORT.md)).
 > This page is the complete guide: part A is what can be checked with this repository alone, with commands and
 > expected results; parts 1-4 say what data to buy again, what the computations need, the order of the pipeline and
@@ -151,12 +151,13 @@ The certified long system uses a separate daily file of Databento continuous `v.
 `0c434781928875dbd932506fc322ea25f3124fac463c8fb1b929bd548ecb37d9`
 (`gold_prediction/storage/research/long_per_asset/certified_window_v3_20261009_costi_ibkr.json` (private, not under version control), key `info.sha256`).
 
-### 1.4 Data that were bought but never opened
+### 1.4 Data bought for confirmation, opened only on 22/12/2026
 
 The confirmation set: 18 Databento files for 2025-09-28 to 2026-10-16 (`ohlcv-1m` of GC, ES, NQ, CL, ZN, 6E, BTC; `bbo-1m`
 of `MGC.v.0` and of individual MGC contracts around the rolls), never decoded
-(`pipeline_pulita/docs/pipeline_pulita/famiglie_intraday/manifest_conferma.json`, fields `file` and `non_aperti`). Anyone repeating the study can buy the same range and use it as genuinely unseen data, which the project
-itself never did.
+(`pipeline_pulita/docs/pipeline_pulita/famiglie_intraday/manifest_conferma.json`, fields `file` and `non_aperti`) up to 22/12/2026. On that day the minute files were read once, with the
+author's authorisation, to confirm the simple "when" rule on seven markets (appendix K, point 9; erratum 93). For that rule
+and those markets this range is no longer unseen data.
 
 ### 1.5 What it cost
 

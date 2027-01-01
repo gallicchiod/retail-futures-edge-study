@@ -6,6 +6,10 @@ Versione italiana breve dell'articolo `paper/paper.md` (inglese), basata sulla v
 solo l'abstract e le conclusioni; il testo che prevale, per i numeri, è il rapporto italiano `report/RAPPORTO_DI_RICERCA.md`.
 Licenza: CC BY 4.0.
 
+*Nota aggiunta con la versione 2.3.0 dello studio (1/1/2027). Questo articolo descrive lo studio fino al 28/11/2026. Da allora:
+la deriva notturna passa l'esplorazione in 3 varianti su 11, mai confermate (errata 99); il periodo di conferma è stato letto il
+22/12/2026 (errata 93); sono state fatte altre prove (rapporto, appendice K). Dove differiscono valgono le errata.*
+
 ## Abstract
 
 Un privato con un conto piccolo (lo studio è partito da 10 000-15 000 franchi svizzeri) può trovare una regola sistematica sui

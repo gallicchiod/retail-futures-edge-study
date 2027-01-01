@@ -233,11 +233,53 @@ Each of these took the best signal available at the time and tried to turn it in
 | the "when" without a direction (13/11) | buy or sell movement with same-day options | closed, without an edge | [summary](../reports/2026-10_to_11/when_without_direction_options.md) |
 | complete intraday system on MNQ (14/11) | the whole chain on one market, 2020-2023 | −28 029 USD net, p 0.81, power 8 % | [summary](../reports/2026-10_to_11/night_mnq_intraday_system.md) |
 
-Why they fail is the same every time: the "when" is measured (AUC 0.84-0.86 on 2019-2023, almost all clock and volatility) but it is not a direction, and the direction that exists is
+Most of them stop at the same point: the "when" is measured (AUC 0.84-0.86 on 2019-2023, almost all clock and volatility) but it is not a direction, and the direction that exists is
 measured as an AUC of 0.53-0.56, a measure of ranking, while a round trip asks for a share of correct directions (the
 tree models on intraday direction measured 49-52 % against 51-59 % needed; next section).
 
 ## 6. Three ideas that explain the result
+
+*Updated in version 2.3.0 with the trials of December 2026
+([appendix K](../report/DECEMBER_2026_TRIALS.md)).*
+
+One person, with powerful computing tools and artificial-intelligence agents, looked for more than a year for a net gain
+in micro futures with a small account. **The study found neither a steady gain nor a single automatic system that always
+works.** Some rules gain in certain periods or on certain markets, but none passed every check: the "false breakout" rule
+made +3.54 cents of an average day per trade on the 2017-2021 years it was built on (inflated) and −4.20 on years and
+markets it had never seen; the
+index rule made +13.1 bps per traded day on 2017-2021 (inflated) and −4.6 ± 6.5 on 2022-2025. The one certified rule, a
+long position sized to a volatility target, is not an exception of that kind: it passes its criterion on the S&P 500 (at
+the limit on gold) but earns less than simply staying long. The result does not say that it is impossible: many trials
+had little power. It says that, in this case, computing power was not enough.
+
+**What was measured**
+
+1. **The shorter the horizon, the larger the share of correct directions needed to pay the costs** (first idea below): no
+   model measured here reached it.
+2. **Capital limits what can be done, but does not create the advantage** (second idea below): with larger contracts a
+   round trip costs less in proportion and one can diversify, but none of the rules tried becomes good only by adding
+   capital. More contracts multiply the same loss.
+3. **An advantage may not last** (third idea below): the carry on 49 futures had a net Sharpe of 0.81 in 1990-2009 and of
+   0.14 in 2022-2025. The second reading had little power and a wide interval (−0.93 to 1.20): it does not prove that the
+   advantage is gone.
+4. **Putting several confirmations together did not show a gain**; the question is not decided. A mix of six signals on 11
+   markets, 1 130 trades in 2017-2021: −1.1 ± 4.2 cents of the average daily move. Outcome "not decided": the trial saw a
+   realistic advantage 34 times out of 100. Volume and trend as confirmations of four rules: improvement not
+   distinguishable from zero.
+5. **We could predict when, not where.** A large move can be partly recognised in advance; we did not manage to predict its
+   direction well enough to pay the costs, and on the Nasdaq within an hour the question stays open. On files never opened
+   before (28/9/2025 - 16/10/2026) a simple hour-plus-volatility rule was confirmed on 4 of 7 markets, with a probability
+   too high by 3 to 16 points and nothing about gain.
+
+**What the literature says.** On 97 published stock-return predictors, returns are 26 % lower out of sample and 58 %
+lower after publication (McLean and Pontiff, 2016). Almost all this evidence is on stocks.
+
+**Hypotheses, not shown by this study**
+
+- **Rotation.** Techniques might work for periods: whoever finds an inefficiency consumes it and others open. A good
+  period followed by a bad one is also seen by pure chance: alone it does not prove rotation, which was not tested in this study on futures.
+- **A noisy system with many factors.** Rules may change over time. "Chaotic" has a precise technical meaning that was
+  not measured.
 
 ### The shorter the horizon, the more the costs eat
 
@@ -249,6 +291,10 @@ directions needed just to break even is 1/2 + cost / (2 × average move):
 | Nasdaq-100 | 52.9 % | 52.1 % | 50.8 % | 50.6 % |
 | S&P 500 | 55.1 % | 53.8 % | 51.5 % | 51.0 % |
 | gold | 58.7 % | 56.4 % | 52.5 % | — |
+
+The 15, 30 and 240-minute thresholds are not for an average moment: for the Nasdaq and the S&P 500 they are measured in
+the tenth of the moments that the detector rated as the most moving, for gold on the signals of one tested system. The
+last column uses one decision in every session.
 
 The models measured 49-52 % (report, section 5b; figure
 [`pareggio_per_orizzonte_en.png`](../report/figure/pareggio_per_orizzonte_en.png)). Very short horizons are therefore
